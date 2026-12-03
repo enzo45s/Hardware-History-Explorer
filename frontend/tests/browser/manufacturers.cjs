@@ -65,7 +65,7 @@ const {chromium}=require('playwright');
   await page.getByRole('heading',{name,level:1,exact:true}).waitFor({timeout:10000});
   assert.match(await page.locator('main').innerText(),/4 sistemi nell’archivio · 1981–1998/);
   await checkComputerCards();
-  assert(await page.getByRole('img',{name:'Fotografia di '+model+'A',exact:true}).isVisible());
+  await page.getByRole('img',{name:'Immagine di '+model+'A',exact:true}).waitFor();
   assert.match(await page.getByRole('region',{name:'Profilo dell’azienda'}).innerText(),/Storia sintetica italiana/);
   assert(await page.getByRole('region',{name:'Profilo dell’azienda'}).getByRole('link',{name:'Autore testo sintetico',exact:true}).isVisible());
   assert(await page.getByRole('link',{name:'Licenza del testo',exact:true}).isVisible());

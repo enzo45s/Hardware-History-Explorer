@@ -90,6 +90,11 @@ const name = 'HHE Live Navigation Fixture ' + Date.now();
   await p.setViewportSize({width:1440,height:950});
   // Administrative form remains mounted, and background changes never reset a draft.
   await nav.getByRole('button',{name:'Amministrazione',exact:true}).click();
+  await p.getByLabel('Cerca calcolatori',{exact:true}).fill(name);
+  await p.locator('.admin-records button').filter({hasText:name+' renamed'}).click();
+  await p.getByLabel('Nome del modello',{exact:true}).waitFor();
+  await request('/computers/'+computer.id+'?readable=true','PUT',{...draft,model_name:name+' renamed',description:'Pristine editor receives external changes.'});
+  await p.waitForFunction(()=>document.querySelector('textarea')?.value==='Pristine editor receives external changes.');
   await p.getByRole('button',{name:'Nuovo calcolatore',exact:true}).click();
   const model=p.getByLabel('Nome del modello',{exact:true});await model.fill('Unsaved local draft');
   await request('/manufacturers/'+maker.id,'PUT',{name:name+' updated',country:'Test only'});

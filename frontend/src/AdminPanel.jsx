@@ -201,6 +201,12 @@ export default function AdminPanel({ revision = 0, onSaved, onDirtyChange, onOpe
     finally { setBusy(false); }
   }
   useEffect(() => latestRequest(loadData, receive, e => { setError(e.message); setLoading(false); }), [revision]);
+  useEffect(() => {
+    if (!draft?.id || dirty || busy || !['computers','manufacturers','sources'].includes(section)) return;
+    return latestRequest(signal => api(section === 'computers' ? '/admin/computers/' + draft.id + '?readable=true' : '/' + section + '/' + draft.id, { signal }),
+      record => setDraft(section === 'computers' ? computerDraft(record) : record),
+      e => { if (e.status === 404) { setDraft(null); setMessage('L’elemento è stato eliminato dal database.'); } else setError(e.message); });
+  }, [revision, draft?.id, section, dirty, busy]);
   useEffect(() => { onDirtyChange(dirty); }, [dirty, onDirtyChange]);
   useEffect(() => {
     if (!dirty) return;
