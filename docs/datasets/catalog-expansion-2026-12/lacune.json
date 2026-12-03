@@ -1,0 +1,187 @@
+{
+  "scope": {
+    "msx_inventory": 246,
+    "previously_enriched": 29,
+    "msx_researched": 217,
+    "msx_source_records": 205,
+    "olivetti_inventory": 81,
+    "olivetti_date_records": 43,
+    "authorized_new_models": 5
+  },
+  "gaps": [
+    {
+      "manufacturer": "Panasonic",
+      "model_name": "CF-2700",
+      "reason": "Scheda esatta non trovata nelle fonti consultate; nessuna assimilazione automatica.",
+      "url": "https://www.msx.org/wiki/Panasonic_CF-2700"
+    },
+    {
+      "manufacturer": "Sony",
+      "model_name": "HB-55D",
+      "reason": "Scheda esatta non trovata nelle fonti consultate; nessuna assimilazione automatica.",
+      "url": "https://www.msx.org/wiki/Sony_HB-55D"
+    },
+    {
+      "manufacturer": "Ciel",
+      "model_name": "Expert 3 IDE",
+      "reason": "Scheda esatta non trovata nelle fonti consultate; nessuna assimilazione automatica.",
+      "url": "https://www.msx.org/wiki/Ciel_Expert_3_IDE"
+    },
+    {
+      "manufacturer": "Ciel",
+      "model_name": "Expert 3 Turbo",
+      "reason": "Scheda esatta non trovata nelle fonti consultate; nessuna assimilazione automatica.",
+      "url": "https://www.msx.org/wiki/Ciel_Expert_3_Turbo"
+    },
+    {
+      "manufacturer": "Eurohard",
+      "model_name": "Dragon MSX-64",
+      "reason": "Scheda esatta non trovata nelle fonti consultate; nessuna assimilazione automatica.",
+      "url": "https://www.msx.org/wiki/Eurohard_Dragon_MSX-64"
+    },
+    {
+      "manufacturer": "Gradiente",
+      "model_name": "Expert 1.3",
+      "reason": "Scheda esatta non trovata nelle fonti consultate; nessuna assimilazione automatica.",
+      "url": "https://www.msx.org/wiki/Gradiente_Expert_1.3"
+    },
+    {
+      "manufacturer": "Gradiente",
+      "model_name": "Expert 2.0",
+      "reason": "Scheda esatta non trovata nelle fonti consultate; nessuna assimilazione automatica.",
+      "url": "https://www.msx.org/wiki/Gradiente_Expert_2.0"
+    },
+    {
+      "manufacturer": "Gradiente",
+      "model_name": "Expert AC88+",
+      "reason": "Scheda esatta non trovata nelle fonti consultate; nessuna assimilazione automatica.",
+      "url": "https://www.msx.org/wiki/Gradiente_Expert_AC88%2B"
+    },
+    {
+      "manufacturer": "Talent",
+      "model_name": "TPP-311",
+      "reason": "Nessuna fotografia del computer con abbinamento documentato nella galleria consultata.",
+      "url": "https://www.msx.org/wiki/Talent_TPP-311"
+    },
+    {
+      "manufacturer": "Olympia",
+      "model_name": "PHC-28",
+      "reason": "Nessuna fotografia del computer con abbinamento documentato nella galleria consultata.",
+      "url": "https://www.msx.org/wiki/Olympia_PHC-28"
+    },
+    {
+      "manufacturer": "Pioneer",
+      "model_name": "PX-07UK Palcom",
+      "reason": "Scheda esatta non trovata nelle fonti consultate; nessuna assimilazione automatica.",
+      "url": "https://www.msx.org/wiki/Pioneer_PX-07UK_Palcom"
+    },
+    {
+      "manufacturer": "Sanyo",
+      "model_name": "MPC-200SP",
+      "reason": "Scheda esatta non trovata nelle fonti consultate; nessuna assimilazione automatica.",
+      "url": "https://www.msx.org/wiki/Sanyo_MPC-200SP"
+    },
+    {
+      "manufacturer": "Sanyo",
+      "model_name": "PHC-23JB / Wavy23",
+      "reason": "Scheda esatta non trovata nelle fonti consultate; nessuna assimilazione automatica.",
+      "url": "https://www.msx.org/wiki/Sanyo_PHC-23JB_/_Wavy23"
+    },
+    {
+      "manufacturer": "Toshiba",
+      "model_name": "HX-10F",
+      "reason": "Nessuna fotografia del computer con abbinamento documentato nella galleria consultata.",
+      "url": "https://www.msx.org/wiki/Toshiba_HX-10F"
+    },
+    {
+      "manufacturer": "Toshiba",
+      "model_name": "HX-10SA",
+      "reason": "Nessuna fotografia del computer con abbinamento documentato nella galleria consultata.",
+      "url": "https://www.msx.org/wiki/Toshiba_HX-10SA"
+    },
+    {
+      "manufacturer": "Toshiba",
+      "model_name": "HX-51I",
+      "reason": "Scheda esatta non trovata nelle fonti consultate; nessuna assimilazione automatica.",
+      "url": "https://www.msx.org/wiki/Toshiba_HX-51I"
+    },
+    {
+      "manufacturer": "Yamaha",
+      "model_name": "CX5MU",
+      "reason": "Nessuna fotografia del computer con abbinamento documentato nella galleria consultata.",
+      "url": "https://www.msx.org/wiki/Yamaha_CX5M"
+    },
+    {
+      "manufacturer": "Olivetti",
+      "model_name": "Echos P75",
+      "reason": "Nessuna data specifica del modello accertata. Anni del singolo esemplare o della famiglia non sono trasferiti alla data di uscita."
+    },
+    {
+      "manufacturer": "Olivetti",
+      "model_name": "PCS 33",
+      "reason": "Nessuna data specifica del modello accertata. Anni del singolo esemplare o della famiglia non sono trasferiti alla data di uscita."
+    },
+    {
+      "manufacturer": "Olivetti",
+      "model_name": "Philos 11",
+      "reason": "Nessuna data specifica del modello accertata. Anni del singolo esemplare o della famiglia non sono trasferiti alla data di uscita."
+    },
+    {
+      "manufacturer": "Olivetti",
+      "model_name": "M4 40 Modulo",
+      "reason": "Nessuna data specifica del modello accertata. Anni del singolo esemplare o della famiglia non sono trasferiti alla data di uscita."
+    },
+    {
+      "manufacturer": "Olivetti",
+      "model_name": "Notebook S20",
+      "reason": "Nessuna data specifica del modello accertata. Anni del singolo esemplare o della famiglia non sono trasferiti alla data di uscita."
+    },
+    {
+      "manufacturer": "Olivetti",
+      "model_name": "Philos 20",
+      "reason": "Nessuna data specifica del modello accertata. Anni del singolo esemplare o della famiglia non sono trasferiti alla data di uscita."
+    },
+    {
+      "manufacturer": "Olivetti",
+      "model_name": "Philos 22",
+      "reason": "Nessuna data specifica del modello accertata. Anni del singolo esemplare o della famiglia non sono trasferiti alla data di uscita."
+    },
+    {
+      "manufacturer": "Olivetti",
+      "model_name": "PCS 44",
+      "reason": "Nessuna data specifica del modello accertata. Anni del singolo esemplare o della famiglia non sono trasferiti alla data di uscita."
+    },
+    {
+      "manufacturer": "Olivetti",
+      "model_name": "Philos 45 Color",
+      "reason": "Nessuna data specifica del modello accertata. Anni del singolo esemplare o della famiglia non sono trasferiti alla data di uscita."
+    },
+    {
+      "manufacturer": "Olivetti",
+      "model_name": "Philos 33",
+      "reason": "Nessuna data specifica del modello accertata. Anni del singolo esemplare o della famiglia non sono trasferiti alla data di uscita."
+    },
+    {
+      "manufacturer": "JVC",
+      "model_name": "HC-7E / HC-7GB",
+      "reason": "Foto Victor giapponese esclusa: variante di esportazione JVC non identificata."
+    },
+    {
+      "manufacturer": "Talent",
+      "model_name": "TPS-312",
+      "reason": "Solo schermate del firmware nella galleria consultata; nessuna foto del computer selezionata."
+    }
+  ],
+  "limits": [
+    "Sono conservate le identità regionali e le configurazioni sostanziali: nessuna fusione automatica.",
+    "Le revisioni e i suffissi non documentati non ereditano automaticamente tastiera, anno e controller della famiglia.",
+    "Le quantità RAM dipendenti dall’allestimento sono conservate in un unico campo esplicito, senza dichiarare una dotazione universale.",
+    "Le geometrie raster legacy vengono ritirate soltanto se esatte e prive di verifiche o interventi manuali; non diventano modi grafici inventati.",
+    "Per le foto esterne senza licenza libera sono conservati diritti, fonte e attribuzione; solo collegamenti per uso personale locale, nessun binario redistribuito.",
+    "Gli anni di produzione 1000bit, di presentazione e degli opuscoli sono qualificati separatamente. Le date curate discordanti restano in catalogo con una nuova asserzione in conflitto, senza sostituzione automatica.",
+    "Per le varianti con solo una scheda di famiglia non si inventano RAM, CPU o date: la lacuna è esplicita. Le foto di famiglia sono etichettate.",
+    "TI-99/4 e /4A: i 16 KB video utilizzati dal BASIC non sono contati due volte; scratchpad ed espansione opzionale restano separati.",
+    "AIM 65: dotazione minima documentata da 1 KB; 4 KB è un allestimento, non la base. I 375 USD sono documentati nel marzo 1979, non provati come prezzo di lancio del 1978.",
+    "Rettifica di 37 campi misti RAM/VRAM già importati: solo quantità principale confermata identica, fonte e asserzione originale riconoscibili, nessuna modifica manuale o verifica. Gli altri conflitti di capacità restano da valutare."
+  ]
+}

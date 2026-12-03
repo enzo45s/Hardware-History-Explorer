@@ -559,3 +559,21 @@ docker compose -p hhe-import-test exec api python -m app.importing.sakhr_researc
 
 Senza opzioni mostra l’anteprima; aggiungere `--apply` per applicare.
 [Modelli, fonti, limiti e verifica](docs/datasets/sakhr-2026-12/README.md).
+
+## MSX, date Olivetti, Texas Instruments e Rockwell
+
+Il supplemento documenta **205 MSX esistenti**, inclusi Sony, tutti i National e
+Victor MSX censiti, e **43 cronologie Olivetti**. Aggiunge Texas Instruments
+TI-99/4, TI-99/4A, CC-40, TI-74 BASICALC e Rockwell AIM 65, con profili aziendali,
+foto, specifiche e fonti. Le date degli opuscoli e della produzione rimangono
+qualificate; dati curati, copertine e prezzi esistenti sono conservati.
+
+Dopo l’aggiornamento del branch e la ricostruzione dell’API:
+
+```bash
+docker compose -p hhe-import-test exec api python -m app.importing.catalog_expansion
+```
+
+Senza opzioni mostra l’anteprima; aggiungere `--apply` per applicare. Non serve
+reimportare il database né ripetere i supplementi precedenti.
+[Ambito, istruzioni, fonti, lacune e verifiche](docs/datasets/catalog-expansion-2026-12/README.md).
