@@ -68,7 +68,7 @@ export function Claim({ claim, disabled, onReview }) {
   </section>;
 }
 
-export default function ImportPanel({ onSaved, onArchiveReset = onSaved }) {
+export default function ImportPanel({ revision = 0, onSaved, onArchiveReset = onSaved }) {
   const [providers, setProviders] = useState([]);
   const [provider, setProvider] = useState('manual');
   const [file, setFile] = useState(null);
@@ -90,7 +90,12 @@ export default function ImportPanel({ onSaved, onArchiveReset = onSaved }) {
     if (provider !== 'historical_prices') return;
     return latestRequest(signal => api('/admin/imports/price-context-recovery', { signal }),
       setPriceRecoveries, e => setError(e.message));
-  }, [provider, bulkRevision]);
+  }, [provider, bulkRevision, revision]);
+  useEffect(() => {
+    if (!job?.id || busy) return;
+    return latestRequest(signal => api(`/admin/imports/${job.id}?offset=${offset}`, { signal }),
+      setJob, e => { if (e.status === 404) setJob(null); else setError(e.message); });
+  }, [revision, job?.id, offset, busy]);
   async function open(id, nextOffset = 0) {
     setBusy(true); setError('');
     try { const detail = await api(`/admin/imports/${id}?offset=${nextOffset}`); setJob(detail); setOffset(nextOffset); }

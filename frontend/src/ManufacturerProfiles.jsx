@@ -26,12 +26,12 @@ export default function ManufacturerProfiles({ id, onOpen, onBack, onOpenCompute
   const [loading, setLoading] = useState(true), [error, setError] = useState('');
   const [attempt, setAttempt] = useState(0);
   useEffect(() => {
-    setLoading(true); setError(''); setProfile(null); setComputers([]);
+    setError('');
     return latestRequest(signal => id == null ? api('/manufacturers', { signal }) : Promise.all([
       api('/manufacturers/' + id + '/profile', { signal }), allComputers(new URLSearchParams({ manufacturer_id: String(id), sort: 'year' }), signal)
     ]), data => { if (id == null) setManufacturers(data); else { setProfile(data[0]); setComputers(data[1]); } setLoading(false); }, e => { setError(e.message); setLoading(false); });
   }, [id, revision, attempt]);
-  useLayoutEffect(() => { window.scrollTo({ top: 0, left: 0, behavior: 'instant' }); }, [id]);
+  useLayoutEffect(() => { setLoading(true); setProfile(null); setComputers([]); window.scrollTo({ top: 0, left: 0, behavior: 'instant' }); }, [id]);
   if (error) return <>{id != null && <button className="back" onClick={onBack}><ArrowLeft size={16} />Tutti i produttori</button>}<p role="alert" className="error">{error} <button onClick={() => setAttempt(value => value + 1)}>Riprova</button></p></>;
   if (id != null) {
     if (loading || !profile) return <p role="status">Caricamento del produttore…</p>;

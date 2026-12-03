@@ -206,8 +206,13 @@ def test_additive_columns_migrate_existing_rows_and_foreign_keys(client):
     with engine.begin() as conn:
         before=conn.execute(text('SELECT id,property_name,numeric_value,text_value,unit FROM specifications ORDER BY id')).all()
         for table in ('configurations','specifications','releases'):
+            # Reconstruct the old schema before column-aware revision triggers
+            # existed; install the current triggers again after migrating.
+            if engine.dialect.name=='sqlite':conn.exec_driver_sql('DROP TRIGGER IF EXISTS hhe_revision_'+table+'_update')
             conn.exec_driver_sql('ALTER TABLE '+table+' DROP COLUMN catalog_details')
     ensure_schema(engine);ensure_schema(engine)
+    from app.catalog_revision import ensure_schema as ensure_revision_schema
+    ensure_revision_schema(engine)
     with engine.connect() as conn:
         assert conn.execute(text('SELECT id,property_name,numeric_value,text_value,unit FROM specifications ORDER BY id')).all()==before
         for table in ('configurations','specifications','releases'):

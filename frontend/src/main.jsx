@@ -1,3 +1,4 @@
+import { watchCatalog } from './catalog-updates.js';
 import ArchiveImage from './ArchiveImage.jsx';
 import { imageCrop } from './image-crop.js';
 import React, { useEffect, useLayoutEffect, useRef, useState } from 'react';
@@ -231,6 +232,9 @@ function ComputerDetail({ computer, onClose, onChanged, onOpenManufacturer }) {
 
 function App() {
   const detailRequest = useRef(0);
+  const listPosition = useRef(0);
+  const previousView = useRef(null);
+  const wasDetail = useRef(false);
   const [tab, setTab] = useState('home');
   const [manufacturerId, setManufacturerId] = useState(null);
   const [revision, setRevision] = useState(0);
@@ -246,15 +250,40 @@ function App() {
   const [answer, setAnswer] = useState('');
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState('');
-  // Restore the new view before painting; data refreshes keep reading position.
-  useLayoutEffect(() => { window.scrollTo({ top: 0, left: 0, behavior: 'instant' }); }, [tab, selected?.id, manufacturerId]);
+  // Lists stay mounted under the detail, preserving filters, layout and drafts.
+  useLayoutEffect(() => {
+    const view = tab + ':' + manufacturerId;
+    const restoring = wasDetail.current && !selected && previousView.current === view;
+    window.scrollTo({ top: restoring ? listPosition.current : 0, left: 0, behavior: 'instant' });
+    previousView.current = view; wasDetail.current = Boolean(selected);
+  }, [tab, selected?.id, manufacturerId]);
+  useEffect(() => watchCatalog(signal => api('/catalog/revision', { signal }).then(r => r.revision),
+    () => setRevision(v => v + 1)), []);
+  useEffect(() => {
+    const restoration = history.scrollRestoration;
+    history.scrollRestoration = 'manual';
+    // Ignore stale detail markers after a full document reload.
+    if (history.state?.hheDetail) history.replaceState(null, '');
+    const back = event => {
+      const request = ++detailRequest.current;
+      if (!event.state?.hheDetail) { setSelected(null); return; }
+      const view = event.state;
+      api('/computers/' + view.computerId).then(computer => {
+        if (request !== detailRequest.current) return;
+        listPosition.current = view.listPosition;
+        setTab(view.tab); setManufacturerId(view.manufacturerId); setFilters(view.filters); setSelected(computer);
+      }).catch(e => { if (request === detailRequest.current) { setSelected(null); setError(e.message); } });
+    };
+    window.addEventListener('popstate', back);
+    return () => { window.removeEventListener('popstate', back); history.scrollRestoration = restoration; };
+  }, []);
   useEffect(() => {
     setComparisonConfigurations(previous => {
       const kept = Object.entries(previous).filter(([id]) => compare.some(c => String(c.id) === id));
       return kept.length === Object.keys(previous).length ? previous : Object.fromEntries(kept);
     });
   }, [compare.map(c => c.id).join(',')]);
-  useEffect(() => { api('/meta').then(setMeta).catch(e => setError(e.message)); }, [revision]);
+  useEffect(() => latestRequest(signal => api('/meta', { signal }), setMeta, e => setError(e.message)), [revision]);
   useEffect(() => {
     if (tab !== 'timeline' && tab !== 'catalog') return;
     const params = new URLSearchParams(Object.entries(filters).filter(([, v]) => v !== ''));
@@ -267,28 +296,38 @@ function App() {
   // Refresh stored labels after administrative edits without loading the archive for the picker.
   useEffect(() => {
     if (!compare.length) return;
-    return latestRequest(signal => Promise.all(compare.map(c => api('/computers/' + c.id, { signal }))),
-      rows => setCompare(current => current.map(c => comparisonSummary(rows.find(row => row.id === c.id) || c))), () => {});
+    return latestRequest(signal => Promise.all(compare.map(c => api('/computers/' + c.id, { signal }).catch(e => { if (e.status === 404) return null; throw e; }))),
+      rows => setCompare(current => current.filter(c => !compare.some(old => old.id === c.id) || rows.some(row => row?.id === c.id)).map(c => comparisonSummary(rows.find(row => row?.id === c.id) || c))), () => {});
   }, [revision]);
-  async function refreshComputer() {
+  useEffect(() => {
     if (!selected) return;
-    const request = detailRequest.current;
-    const [updated, listing] = await Promise.all([api('/computers/' + selected.id), allComputers()]);
-    if (request !== detailRequest.current) return;
-    setSelected(updated);
-    setItems(previous => previous.map(old => listing.find(c => c.id === old.id) || old));
-  }
+    const id = selected.id, request = detailRequest.current;
+    return latestRequest(signal => api('/computers/' + id, { signal }),
+      updated => { if (request === detailRequest.current) setSelected(current => current?.id === id ? updated : current); },
+      e => { if (request !== detailRequest.current) return; if (e.status === 404) { closeComputer(); setError('Il sistema è stato eliminato dal catalogo.'); } else setError(e.message); });
+  }, [revision, selected?.id]);
+  const refreshComputer = () => setRevision(v => v + 1);
   const openComputer = async id => {
     const request = ++detailRequest.current;
-    try { const computer = await api('/computers/' + id); if (request === detailRequest.current) setSelected(computer); }
-    catch (e) { if (request === detailRequest.current) setError(e.message); }
+    const position = window.scrollY;
+    try {
+      const computer = await api('/computers/' + id);
+      if (request === detailRequest.current) {
+        if (!selected) { listPosition.current = position; history.pushState({ hheDetail: true, computerId: id, tab, manufacturerId, filters, listPosition: position }, ''); }
+        setSelected(computer);
+      }
+    } catch (e) { if (request === detailRequest.current) setError(e.message); }
   };
-  const closeComputer = () => { detailRequest.current += 1; setSelected(null); };
-  const openManufacturer = id => { closeComputer(); setManufacturerId(id); setTab('manufacturers'); };
+  const closeComputer = () => {
+    detailRequest.current += 1;
+    if (history.state?.hheDetail) history.back(); else setSelected(null);
+  };
+  const openManufacturer = id => { detailRequest.current += 1; history.replaceState(null, ''); setSelected(null); setManufacturerId(id); setTab('manufacturers'); };
   const navigate = (id, period = null) => {
     if (id === tab && !selected && manufacturerId == null && !period) { detailRequest.current += 1; return; }
     if (tab === 'admin' && adminDirty && !window.confirm('Ci sono modifiche non salvate. Vuoi abbandonarle?')) return;
     detailRequest.current += 1;
+    history.replaceState(null, '');
     setAdminDirty(false); setTab(id); setSelected(null); setManufacturerId(null);
     if (period) setFilters({ q: '', category_id: '', manufacturer_id: '', year_from: period.year_from, year_to: period.year_to });
   };
@@ -306,9 +345,9 @@ function App() {
     <div className="side-bottom"><div className="status-dot" />Archivio storico<br /><span>Versione 1.1 · Single-user</span></div>
   </aside><main><header><div className="breadcrumb">ARCHIVIO DIGITALE <ChevronRight size={14} /> {nav.find(x => x[0] === tab)?.[1].toUpperCase()}</div><div className="header-actions"><ThemeSwitcher /><div className="header-right"><span className="header-tagline">STORIA DELL'INFORMATICA</span><span className="avatar">H</span></div></div></header>
     <div className={'content' + (tab === 'home' && !selected ? ' home-content' : '')}>{error && <div className="error">{error} <button onClick={() => setError('')}>×</button></div>}
-      {selected ? <ComputerDetail computer={selected} onClose={closeComputer} onChanged={refreshComputer} onOpenManufacturer={openManufacturer} /> : <>
+      {selected && <ComputerDetail computer={selected} onClose={closeComputer} onChanged={refreshComputer} onOpenManufacturer={openManufacturer} />}<div hidden={Boolean(selected)}>
         {tab === 'home' && <HomePage revision={revision} manufacturers={meta.manufacturers} onNavigate={navigate} onOpenComputer={openComputer} onOpenManufacturer={openManufacturer} Cover={SystemCover} />}
-        {tab === 'admin' && <AdminPanel onSaved={() => setRevision(v => v + 1)} onDirtyChange={setAdminDirty} onOpenComputer={openComputer}
+        {tab === 'admin' && <AdminPanel revision={revision} onSaved={() => setRevision(v => v + 1)} onDirtyChange={setAdminDirty} onOpenComputer={openComputer}
           onDeleted={({ type, id }) => {
             if (type === 'computers') {
               setCompare(previous => previous.filter(computer => computer.id !== id));
@@ -331,10 +370,10 @@ function App() {
           <div className="catalog-grid">{items.map(c => <ComputerCard key={c.id} computer={c} Cover={SystemCover} onOpen={openComputer} onOpenManufacturer={openManufacturer} onCompare={toggle} selected={compare.some(s => s.id === c.id)} />)}</div></>}
         {tab === 'analysis' && <><div className="eyebrow">DATA EXPLORATION</div><h1>Analisi dell'archivio</h1><p className="lead">Distribuzioni temporali e per categoria calcolate direttamente dal database.</p><Stats analytics={analytics} /><div className="charts"><section className="panel"><h3>Sistemi per anno di commercializzazione</h3><div className="chart"><ResponsiveContainer><BarChart data={analytics?.by_year || []}><CartesianGrid stroke="var(--chart-grid)" strokeDasharray="3 3" vertical={false} /><XAxis stroke="var(--chart-axis)" tick={{ fill: 'var(--chart-text)' }} dataKey="year" /><YAxis stroke="var(--chart-axis)" allowDecimals={false} /><Tooltip contentStyle={{ backgroundColor: 'var(--chart-tooltip-bg)', color: 'var(--chart-tooltip-text)', borderColor: 'var(--chart-grid)', borderRadius: 8 }} labelStyle={{ color: 'var(--chart-tooltip-text)' }} itemStyle={{ color: 'var(--chart-tooltip-text)' }} cursor={{ fill: 'var(--chart-cursor)' }} /><Bar dataKey="count" fill="var(--chart-bar)" radius={[5, 5, 0, 0]} /></BarChart></ResponsiveContainer></div></section><section className="panel"><h3>Distribuzione per categoria</h3><div className="chart"><ResponsiveContainer><BarChart data={analytics?.by_category || []} layout="vertical" margin={{ left: 35 }}><XAxis stroke="var(--chart-axis)" tick={{ fill: 'var(--chart-text)' }} type="number" allowDecimals={false} /><YAxis stroke="var(--chart-axis)" type="category" dataKey="name" width={110} tick={{ fontSize: 11, fill: 'var(--chart-text)' }} /><Tooltip contentStyle={{ backgroundColor: 'var(--chart-tooltip-bg)', color: 'var(--chart-tooltip-text)', borderColor: 'var(--chart-grid)', borderRadius: 8 }} labelStyle={{ color: 'var(--chart-tooltip-text)' }} itemStyle={{ color: 'var(--chart-tooltip-text)' }} cursor={{ fill: 'var(--chart-cursor)' }} /><Bar dataKey="count" fill="var(--chart-bar)" radius={[0, 5, 5, 0]} /></BarChart></ResponsiveContainer></div></section></div><p className="muted">Le distribuzioni riflettono il campione dimostrativo e non la totalità del mercato storico.</p></>}
         {tab === 'compare' && <><div className="eyebrow">ANALISI COMPARATIVA</div><h1>Confronta i sistemi</h1><p className="lead">Cerca e aggiungi da 2 a 5 sistemi per confrontarli subito. Puoi selezionarli anche dal catalogo e dalla timeline.</p>
-          <ComparisonPicker selected={compare} onSelect={toggle} onRemove={id => setCompare(a => a.filter(c => c.id !== id))} />
-          {compare.length >= 2 ? <ComparisonTable ids={compare.map(c => c.id)} configurations={comparisonConfigurations} onConfigurationChange={(id, value) => setComparisonConfigurations(previous => ({ ...previous, [id]: value }))} Cover={SystemCover} /> : <div className="empty">{compare.length ? 'Aggiungi un altro sistema per visualizzare il confronto.' : 'Cerca e seleziona almeno due calcolatori per visualizzare il confronto.'}</div>}</>}
+          <ComparisonPicker revision={revision} selected={compare} onSelect={toggle} onRemove={id => setCompare(a => a.filter(c => c.id !== id))} />
+          {compare.length >= 2 ? <ComparisonTable revision={revision} ids={compare.map(c => c.id)} configurations={comparisonConfigurations} onConfigurationChange={(id, value) => setComparisonConfigurations(previous => ({ ...previous, [id]: value }))} Cover={SystemCover} /> : <div className="empty">{compare.length ? 'Aggiungi un altro sistema per visualizzare il confronto.' : 'Cerca e seleziona almeno due calcolatori per visualizzare il confronto.'}</div>}</>}
         {tab === 'assistant' && <><div className="eyebrow">INTERROGAZIONE IN LINGUAGGIO NATURALE</div><h1>Assistente storico <em>AI.</em></h1><p className="lead">Fai domande sull'archivio. L'assistente riceve i dati disponibili e ne segnala le lacune.</p><div className="assistant-panel"><div className="assistant-intro"><Bot size={26} /><h3>Come posso aiutarti?</h3><p>Prova: «Quali sistemi sono stati commercializzati negli anni '70?» oppure «Confronta Apple II e IBM PC».</p></div>{answer && <div className="answer">{answer}</div>}<form onSubmit={ask} className="ask-form"><input value={question} onChange={e => setQuestion(e.target.value)} placeholder="Scrivi una domanda sulla storia dell'hardware..." minLength={3} required /><button disabled={loading}>{loading ? 'Elaborazione…' : 'Invia →'}</button></form></div><p className="muted">L'assistente non può modificare il database o eseguire query SQL arbitrarie. Richiede una chiave API OpenAI configurata sul server.</p></>}
-      </>}</div></main></div>;
+      </div></div></main></div>;
 }
 
 createRoot(document.getElementById('root')).render(<App />);

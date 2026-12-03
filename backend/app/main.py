@@ -7,13 +7,14 @@ import httpx
 from datetime import date
 from contextlib import asynccontextmanager
 from typing import Optional, Literal
-from fastapi import FastAPI, Depends, HTTPException, Query, UploadFile, File, Form
+from fastapi import Response, FastAPI, Depends, HTTPException, Query, UploadFile, File, Form
 from fastapi.staticfiles import StaticFiles
 from fastapi.middleware.cors import CORSMiddleware
 from pydantic import BaseModel, Field, HttpUrl, ConfigDict, PositiveInt, field_validator, model_validator
 from sqlalchemy import create_engine, select, func, or_, event, case
 from sqlalchemy.orm import Session, sessionmaker, selectinload
 from .models import *
+from . import catalog_revision as catalog_revision_store
 from .seed import seed
 from . import import_models
 from .import_models import ComputerAlias
@@ -60,6 +61,8 @@ async def lifespan(app):
  ensure_manufacturer_schema(engine)
  photo_jobs.ensure_photo_schema(engine)
  ensure_catalog_schema(engine)
+ from .catalog_revision import ensure_schema as ensure_revision_schema
+ ensure_revision_schema(engine)
  with SessionLocal() as db: seed(db)
  if os.getenv('HHE_MANUFACTURER_ENRICHMENT_AUTO','1')!='0':
   from .manufacturer_enrichment import apply_enrichment
@@ -133,6 +136,11 @@ def full(c):
 EAGER=(selectinload(Computer.images),selectinload(Computer.manufacturer),selectinload(Computer.categories),selectinload(Computer.releases).selectinload(Release.market),selectinload(Computer.releases).selectinload(Release.sources),selectinload(Computer.configurations).selectinload(Configuration.specifications).selectinload(Specification.sources),selectinload(Computer.sales).selectinload(Sale.market),selectinload(Computer.sales).selectinload(Sale.sources),selectinload(Computer.reviews).selectinload(Review.sources),selectinload(Computer.facts).selectinload(Fact.sources),selectinload(Computer.sources))
 @app.get('/api/health')
 def health():return {'status':'ok'}
+@app.get('/api/catalog/revision')
+def catalog_revision(response: Response, db:Session=Depends(get_lookup_db)):
+ from .catalog_revision import token
+ response.headers['Cache-Control']='no-store'
+ return {'revision':token(db)}
 @app.get('/api/meta')
 def meta(db:Session=Depends(get_db)):
  return {'manufacturers':[{'id':x.id,'name':x.name} for x in db.scalars(select(Manufacturer).order_by(Manufacturer.name))],'categories':[{'id':x.id,'name':x.name} for x in db.scalars(select(Category).order_by(Category.name))],'markets':[{'id':x.id,'name':x.name} for x in db.scalars(select(Market).order_by(Market.name))]}

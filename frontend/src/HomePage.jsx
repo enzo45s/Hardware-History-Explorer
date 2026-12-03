@@ -20,7 +20,7 @@ function TextCredit({ attribution }) {
 export default function HomePage({ revision, manufacturers, onNavigate, onOpenComputer, onOpenManufacturer, Cover }) {
   const [data, setData] = useState(null), [error, setError] = useState(''), [attempt, setAttempt] = useState(0);
   useEffect(() => {
-    setError(''); setData(null);
+    setError('');
     return latestRequest(signal => api('/home', { signal }), result => setData(result), e => setError(e.message));
   }, [revision, attempt]);
   const featured = data?.featured || [], hero = data?.spotlight, cover = hero?.cover;

@@ -1,3 +1,4 @@
+import { notifyCatalogChanged } from './catalog-updates.js';
 export async function api(path, options = {}) {
   const isForm = options.body instanceof FormData;
   const response = await fetch('/api' + path, {
@@ -16,7 +17,9 @@ export async function api(path, options = {}) {
     error.retryAfter = response.headers.get('Retry-After');
     throw error;
   }
-  return response.status === 204 ? null : response.json();
+  const result = response.status === 204 ? null : await response.json();
+  if (['POST', 'PUT', 'PATCH', 'DELETE'].includes((options.method || 'GET').toUpperCase()) && path !== '/assistant') notifyCatalogChanged();
+  return result;
 }
 
 // Abort obsolete fetches and ignore responses even if a transport ignores abort.

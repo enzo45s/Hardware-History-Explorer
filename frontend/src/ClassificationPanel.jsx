@@ -2,13 +2,13 @@ import React, { useEffect, useState } from 'react';
 import { api, latestRequest } from './api.js';
 import './imports.css';
 
-export default function ClassificationPanel({ onSaved, onEditComputer }) {
+export default function ClassificationPanel({ revision = 0, onSaved, onEditComputer }) {
   const [preview, setPreview] = useState(null);
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState('');
   const [message, setMessage] = useState('');
   const [query, setQuery] = useState('');
-  useEffect(() => latestRequest(signal => api('/admin/classification/preview', { signal }), setPreview, e => setError(e.message)), []);
+  useEffect(() => latestRequest(signal => api('/admin/classification/preview', { signal }), setPreview, e => setError(e.message)), [revision]);
   async function refresh() {
     setBusy(true); setError(''); setMessage('');
     try { setPreview(await api('/admin/classification/preview')); } catch (e) { setError(e.message); }

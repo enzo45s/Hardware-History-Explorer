@@ -4,7 +4,7 @@ import { latestRequest } from './api.js';
 import { comparisonSuggestions } from './comparison-api.js';
 import './comparison-picker.css';
 
-export default function ComparisonPicker({ selected, onSelect, onRemove }) {
+export default function ComparisonPicker({ revision = 0, selected, onSelect, onRemove }) {
   const [query, setQuery] = useState('');
   const [open, setOpen] = useState(false);
   const [response, setResponse] = useState(null);
@@ -15,7 +15,7 @@ export default function ComparisonPicker({ selected, onSelect, onRemove }) {
   const selectedKey = selected.map(c => c.id).join(',');
   const term = query.trim();
   const full = selected.length >= 5;
-  const requestKey = JSON.stringify([term, selectedKey, attempt]);
+  const requestKey = JSON.stringify([term, selectedKey, attempt, revision]);
   const current = response?.key === requestKey ? response : null;
   const results = current?.items || [];
   const loading = Boolean(term) && !full && !current;

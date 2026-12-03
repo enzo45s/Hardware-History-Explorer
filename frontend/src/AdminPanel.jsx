@@ -160,7 +160,7 @@ function SourceEditor({ draft, setDraft }) {
   </div>;
 }
 
-export default function AdminPanel({ onSaved, onDirtyChange, onOpenComputer, onDeleted = () => {}, onArchiveReset = onSaved }) {
+export default function AdminPanel({ revision = 0, onSaved, onDirtyChange, onOpenComputer, onDeleted = () => {}, onArchiveReset = onSaved }) {
   const [section, setSection] = useState('computers');
   useLayoutEffect(() => { window.scrollTo({ top: 0, left: 0, behavior: 'instant' }); }, [section]);
   const [records, setRecords] = useState([]);
@@ -200,7 +200,7 @@ export default function AdminPanel({ onSaved, onDirtyChange, onOpenComputer, onD
     } catch (e) { setError(e.message); }
     finally { setBusy(false); }
   }
-  useEffect(() => latestRequest(loadData, receive, e => { setError(e.message); setLoading(false); }), []);
+  useEffect(() => latestRequest(loadData, receive, e => { setError(e.message); setLoading(false); }), [revision]);
   useEffect(() => { onDirtyChange(dirty); }, [dirty, onDirtyChange]);
   useEffect(() => {
     if (!dirty) return;
@@ -288,7 +288,7 @@ export default function AdminPanel({ onSaved, onDirtyChange, onOpenComputer, onD
       <div className="admin-save-bar"><button disabled={busy || loading} onClick={enrichManufacturers}>Completa profili documentati</button>
         <button disabled={busy || loading} onClick={downloadManufacturerReport}>Scarica resoconto produttori</button></div>
     </section>}
-    {section === 'classification' ? <ClassificationPanel onEditComputer={editClassifiedComputer} onSaved={() => { onSaved(); reload().catch(e => setError(e.message)); }} /> : section === 'photos' ? <PhotoPanel onSaved={() => { onSaved(); reload().catch(e => setError(e.message)); }} /> : section === 'imports' ? <ImportPanel onSaved={() => { onSaved(); reload().catch(e => setError(e.message)); }}
+    {section === 'classification' ? <ClassificationPanel revision={revision} onEditComputer={editClassifiedComputer} onSaved={() => { onSaved(); reload().catch(e => setError(e.message)); }} /> : section === 'photos' ? <PhotoPanel onSaved={() => { onSaved(); reload().catch(e => setError(e.message)); }} /> : section === 'imports' ? <ImportPanel revision={revision} onSaved={() => { onSaved(); reload().catch(e => setError(e.message)); }}
       onArchiveReset={() => { setDraft(null); setDirty(false); setQuery(''); setMessage(''); onArchiveReset(); reload().catch(e => setError(e.message)); }} /> : <div className="admin-layout"><aside className="panel admin-list">
       <button className="admin-primary" disabled={busy || loading} onClick={create}><Plus size={16} />{entity.create}</button>
       <label className="admin-field"><span>Cerca {entity.plural}</span><input value={query} onChange={e => setQuery(e.target.value)} /></label>

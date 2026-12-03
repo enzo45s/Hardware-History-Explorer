@@ -5,14 +5,14 @@ import { visibleMemoryNotes } from './ram-display.js';
 import { displayDescription, displayConfigurationName, displayConfigurations } from './catalog-display.js';
 import './comparison-table.css';
 
-export default function ComparisonTable({ ids, configurations, onConfigurationChange, Cover }) {
+export default function ComparisonTable({ revision = 0, ids, configurations, onConfigurationChange, Cover }) {
   const [response, setResponse] = useState(null);
   const [attempt, setAttempt] = useState(0);
   const idsKey = ids.join(',');
   const requestKey = idsKey + ':' + attempt;
   const tableId = useId();
   useEffect(() => latestRequest(signal => api('/compare?ids=' + idsKey, { signal }),
-    data => setResponse({ key: requestKey, data }), error => setResponse({ key: requestKey, error: error.message })), [requestKey]);
+    data => setResponse({ key: requestKey, data }), error => setResponse({ key: requestKey, error: error.message })), [requestKey, revision]);
   if (response?.key !== requestKey) return <div className="panel" role="status">Caricamento del confronto…</div>;
   if (response.error) return <div className="panel comparison-table-error"><p role="alert">{response.error}</p><button onClick={() => setAttempt(value => value + 1)}>Riprova confronto</button></div>;
   const data = response.data;
