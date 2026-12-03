@@ -154,14 +154,14 @@ def same_photo(image, proposal):
     return bool(existing and existing == commons_file(proposal['source_url']))
 
 
-def apply(db, path=PACKAGE, *, prepare_package=prepare, entity=ENTITY, source_factory=source, post_apply=None, identity_key=scoped_key, correction_guard=None):
-    try: return _apply(db, path, prepare_package=prepare_package, entity=entity, source_factory=source_factory, post_apply=post_apply, identity_key=identity_key, correction_guard=correction_guard)
+def apply(db, path=PACKAGE, *, prepare_package=prepare, entity=ENTITY, source_factory=source, post_apply=None, identity_key=scoped_key, correction_guard=None, configuration_picker=configuration):
+    try: return _apply(db, path, prepare_package=prepare_package, entity=entity, source_factory=source_factory, post_apply=post_apply, identity_key=identity_key, correction_guard=correction_guard, configuration_picker=configuration_picker)
     except Exception:
         db.rollback()
         raise
 
 
-def _apply(db, path, *, prepare_package=prepare, entity=ENTITY, source_factory=source, post_apply=None, identity_key=scoped_key, correction_guard=None):
+def _apply(db, path, *, prepare_package=prepare, entity=ENTITY, source_factory=source, post_apply=None, identity_key=scoped_key, correction_guard=None, configuration_picker=configuration):
     # Explicit supplements share transactional writes and protection rules; each
     # supplies its own validated scope and existing/new model policy.
     source = source_factory
@@ -220,9 +220,9 @@ def _apply(db, path, *, prepare_package=prepare, entity=ENTITY, source_factory=s
                 previous=previous, status=status, estimated=False, evidence=evidence))
             return s
 
-        cfg = configuration(c)
+        cfg = configuration_picker(c)
         if cfg is None:
-            cfg = Configuration(variant_name='Scheda tecnica'); c.configurations.append(cfg); db.flush()
+            cfg = Configuration(variant_name='Dati generali del sistema' if c.configurations else 'Scheda tecnica'); c.configurations.append(cfg); db.flush()
         # Retire/correct only exact old, unverified, explicitly legacy assertions.
         for rule in data['corrections']:
             if (rule['manufacturer'], rule['model_name']) != (record['manufacturer'], record['model_name']): continue
