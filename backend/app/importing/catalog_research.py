@@ -154,14 +154,14 @@ def same_photo(image, proposal):
     return bool(existing and existing == commons_file(proposal['source_url']))
 
 
-def apply(db, path=PACKAGE, *, prepare_package=prepare, entity=ENTITY, source_factory=source):
-    try: return _apply(db, path, prepare_package=prepare_package, entity=entity, source_factory=source_factory)
+def apply(db, path=PACKAGE, *, prepare_package=prepare, entity=ENTITY, source_factory=source, post_apply=None, identity_key=scoped_key, correction_guard=None):
+    try: return _apply(db, path, prepare_package=prepare_package, entity=entity, source_factory=source_factory, post_apply=post_apply, identity_key=identity_key, correction_guard=correction_guard)
     except Exception:
         db.rollback()
         raise
 
 
-def _apply(db, path, *, prepare_package=prepare, entity=ENTITY, source_factory=source):
+def _apply(db, path, *, prepare_package=prepare, entity=ENTITY, source_factory=source, post_apply=None, identity_key=scoped_key, correction_guard=None):
     # Explicit supplements share transactional writes and protection rules; each
     # supplies its own validated scope and existing/new model policy.
     source = source_factory
@@ -190,7 +190,7 @@ def _apply(db, path, *, prepare_package=prepare, entity=ENTITY, source_factory=s
             # already coexist in some databases; no company merge is implied.
             makers = list(db.scalars(select(Manufacturer)))
             exact = [m for m in makers if m.name.casefold() == record['manufacturer'].casefold()]
-            aliases = [m for m in makers if scoped_key(m.name, record['model_name'])[0] == scoped_key(record['manufacturer'], record['model_name'])[0]]
+            aliases = [m for m in makers if identity_key(m.name, record['model_name'])[0] == identity_key(record['manufacturer'], record['model_name'])[0]]
             choices = exact or aliases
             if len(choices) > 1: raise ValueError('Produttore ambiguo per '+record['model_name'])
             maker = choices[0] if choices else Manufacturer(name=record['manufacturer'])
@@ -229,7 +229,7 @@ def _apply(db, path, *, prepare_package=prepare, entity=ENTITY, source_factory=s
             matches = [s for s in cfg.specifications if spec_values(s) == rule['before']]
             if len(matches) != 1: continue
             target = matches[0]
-            if not legacy_spec(db, target):
+            if not (correction_guard(db, target, rule) if correction_guard else legacy_spec(db, target)):
                 report['protected'].append({'model_name': c.model_name, 'property': target.property_name,
                                             'reason': 'Dato verificato o non riconducibile al legacy: conservato.'}); continue
             before = {**spec_values(target), 'id': target.id,
@@ -237,9 +237,12 @@ def _apply(db, path, *, prepare_package=prepare, entity=ENTITY, source_factory=s
             change['specifications'].append({'before': before, 'after': rule['after'], 'source': rule['source'], 'evidence': rule['evidence']})
             for old in db.scalars(select(ImportClaim).where(ImportClaim.entity == 'Specification',
                     ImportClaim.target_id == target.id, ImportClaim.status == 'pending')):
-                if is_mame_source(old.source):
+                imported = rule.get('imported_memory', {}).get('original_claims', [])
+                supported_import = old.field == 'text_value' and any(
+                    old.source.url == claim['source_url'] and old.value.get('value') == claim['value'] for claim in imported)
+                if is_mame_source(old.source) or supported_import:
                     old.status = 'rejected'
-                    old.review_note = 'Rettifica legacy esplicita: '+data['version']+'; valore precedente conservato nell’audit.'
+                    old.review_note = 'Rettifica documentata esplicita: '+data['version']+'; valore precedente conservato nell’audit.'
             if rule['after'] is None:
                 cfg.specifications.remove(target); report['specifications_retired'] += 1
             else:
@@ -255,6 +258,23 @@ def _apply(db, path, *, prepare_package=prepare, entity=ENTITY, source_factory=s
             values = Spec.model_validate(raw).model_dump(mode='json', exclude_none=True)
             citation = values.pop('source'); evidence = values.pop('evidence'); values.pop('estimated', None)
             matches = matching_specs(cfg.specifications, values)
+            if not matches and len(c.configurations) > 1:
+                # A base-model fact is not automatically shared by every real
+                # configuration. Adding it to the general sheet could let the
+                # physical normalizer propagate it over a curator's variant.
+                variant_matches = [s for variant in c.configurations if variant is not cfg
+                                   for s in matching_specs(variant.specifications, values)]
+                incoming = {k: values.get(k) for k in ('numeric_value','text_value','unit')}
+                different = [s for s in variant_matches if not quantity_equal(s,
+                    {k:getattr(s,k) for k in incoming}, incoming)]
+                if different:
+                    target = different[0]
+                    previous = {k:getattr(target,k) for k in incoming}
+                    claim(target, 'quantity', incoming, previous, citation, evidence, 'conflict')
+                    report['conflicts'].append({'model_name':c.model_name,'property':values['property_name'],
+                        'retained':previous,'incoming':incoming,'candidate_ids':[s.id for s in different],
+                        'reason':'Dotazione del modello non trasferita su allestimenti sostanziali diversi.'})
+                    continue
             previous = {k: getattr(matches[0], k) for k in ('numeric_value', 'text_value', 'unit')} if len(matches) == 1 else {}
             incoming = {k: values.get(k) for k in ('numeric_value', 'text_value', 'unit')}
             if not matches:
@@ -296,9 +316,12 @@ def _apply(db, path, *, prepare_package=prepare, entity=ENTITY, source_factory=s
             for item in record.get('releases', []):
                 day, precision = historical_date(item['release_date']); s = source(db, item['source'])
                 target = Release(market=reference(db, Market, item['market']), release_date=day,
-                    release_precision=precision, sources=[s], catalog_details={'date_scope': 'model', 'date_sources': [s.id]})
+                    release_precision=precision, price=item.get('price'), currency=item.get('currency'),
+                    price_type=item.get('price_type'), sources=[s], catalog_details={'date_scope': 'model', 'date_sources': [s.id]})
                 c.releases.append(target); db.flush(); change['release_ids'].append(target.id)
                 claim(target, 'release_date', {'value': day.isoformat(), 'precision': precision}, {}, item['source'], item['evidence'])
+                if target.price is not None:
+                    claim(target, 'price', {'value':target.price, 'currency':target.currency, 'price_type':target.price_type}, {}, item['source'], item['evidence'])
         primary = bool(c.image_url or any(i.is_primary for i in c.images))
         for photo in data['photos'].get(record['manufacturer']+'|'+record['model_name'], []):
             if any(same_photo(i, photo) for i in c.images) or c.image_url == photo['image_url']: continue
@@ -322,6 +345,8 @@ def _apply(db, path, *, prepare_package=prepare, entity=ENTITY, source_factory=s
             claim(c, 'model_name', {'value': c.model_name}, {'value': old}, rule['source'], rule['evidence'])
             change['renamed_to'] = c.model_name; report['renamed'] += 1
         audit.append(change)
+    if post_apply is not None:
+        report['supplement'] = post_apply(db, data, audit)
     job.status = 'completed'
     db.flush()
     report['import_job_id'] = job.id

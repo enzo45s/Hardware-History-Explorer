@@ -47,7 +47,15 @@ def evidence(computer, release, history):
             and sorted(previous.get('source_ids',[]))==sorted(s.id for s in supporting)):
         return {**previous,'source_ids':sorted(s.id for s in supporting)}
     if any(not is_mame_source(s) for s in supporting):
-        return {'kind':'documented_launch' if details.get('date_evidence',{}).get('kind')=='documented_launch' else 'documented','source_ids':sorted(s.id for s in supporting)}
+        # A dated brochure, production start or presentation is a documented
+        # event, not evidence that sales began on that date. Retain the explicit
+        # role only while the same citations still support it.
+        kind = 'documented_launch' if previous.get('kind') == 'documented_launch' else 'documented'
+        if (previous.get('kind') in {'documented_production',
+                'documented_marketing','documented_presentation'}
+                and sorted(previous.get('source_ids',[])) == sorted(s.id for s in supporting)):
+            kind = previous['kind']
+        return {'kind':kind,'source_ids':sorted(s.id for s in supporting)}
     expected=details.get('model_variant') or computer.model_name
     # A merged regional profile may no longer carry its former model_variant
     # name. Preserve the established role while its supporting IDs agree.

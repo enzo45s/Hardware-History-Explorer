@@ -154,7 +154,7 @@ def computer_plan(db, computer):
         target = row['id'] if row['id'] in candidates else min(candidates)
         used_releases.add(target)
         details = {'catalog_clean':True}
-        for key in ('model_variant','display_model_variant','date_scope','date_evidence','reference_dates','reference_note','commercialization_notes','date_manual'):
+        for key in ('model_variant','display_model_variant','date_scope','date_evidence','date_sources','reference_dates','reference_note','commercialization_notes','date_manual'):
             if row.get(key):details[key]=row[key]
         if row.get('field_sources',{}).get('release_date'):
             details['date_sources']=row['field_sources']['release_date']

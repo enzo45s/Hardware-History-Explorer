@@ -75,7 +75,11 @@ def merge_date_evidence(target, additions, *, refine=False):
         evidence=[g['row'].get('date_evidence', {'kind':'documented','source_ids':[s['id'] for s in g['row'].get('sources',[])]}) for g in additions if g['row'].get('release_date')==target['row'].get('release_date')]
         evidence=[v for v in evidence if v]
         if evidence:
-            target['row']['date_evidence']={'kind':'reference' if all(v['kind']=='reference' for v in evidence) else 'documented',
+            kinds = {v['kind'] for v in evidence}
+            # Keep an explicit event role when the supporting date has one
+            # agreed role; a merge must not turn a brochure into a launch.
+            kind = next(iter(kinds)) if len(kinds) == 1 else 'documented'
+            target['row']['date_evidence']={'kind':kind,
                 'source_ids':sorted({i for v in evidence for i in v.get('source_ids',[])})}
             if target['row']['date_evidence']['kind']=='reference':
                 target['row']['date_evidence']['base']=any(v.get('base') for v in evidence)
