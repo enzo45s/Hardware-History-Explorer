@@ -82,6 +82,14 @@ Per il **Nuevo Video**, la fonte Osborne 1 documenta la piattaforma di base,
 non la configurazione esatta della modifica: aggiunto il contesto, conservate
 le specifiche precedenti in attesa di un manuale specifico.
 
+Una discrepanza testuale resta da rivedere manualmente: l'introduzione già curata
+dell'**Osborne Executive** dice «commercializzato nel 1982». Oldcomputers.net
+colloca nel 1982 l'annuncio del successore, mentre la fonte inglese usata per
+la commercializzazione documenta aprile 1983. Il supplemento aggiorna la data
+strutturata senza riscrivere automaticamente quel testo preesistente. I nuovi
+dati rimangono da verificare; l'assenza di conflitti tecnici nel report non
+equivale alla concordanza di ogni frase delle fonti storiche.
+
 L'inventario completo esaminato è in `research.reviewed_models` nel pacchetto.
 Le altre schede già documentate non ricevono specifiche duplicate soltanto per
 far aumentare il numero di record aggiornati.
