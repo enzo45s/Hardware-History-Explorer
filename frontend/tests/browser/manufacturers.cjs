@@ -81,7 +81,7 @@ const {chromium}=require('playwright');
   }
   await page.locator('.catalog-card').filter({has:page.getByRole('heading',{name:model+'B',exact:true})}).getByRole('button',{name:'Dettagli',exact:true}).click();
   await page.getByRole('heading',{name:model+'B',level:1,exact:true}).waitFor();
-  assert(await page.getByText(longDescription,{exact:true}).isVisible());
+  assert(await page.getByText(longDescription,{exact:true}).filter({visible:true}).isVisible());
   await page.getByRole('button',{name,exact:true}).click();
   await page.getByRole('heading',{name,level:1,exact:true}).waitFor();
   await page.setViewportSize({width:1440,height:1000});

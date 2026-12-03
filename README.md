@@ -593,3 +593,44 @@ docker compose -p hhe-import-test exec api python -m app.importing.olivetti_vict
 
 Senza opzioni mostra l’anteprima; aggiungere `--apply` per applicare.
 [Inventario, fonti, limiti e verifica](docs/datasets/olivetti-victor-photos-2026-12/README.md).
+
+### Posizione di lettura e aggiornamenti del catalogo
+
+Aprendo una scheda da catalogo, timeline o profilo produttore, la lista conserva
+filtri e posizione. «Torna all'esplorazione» e il pulsante Indietro del browser
+riportano al punto di partenza; una nuova sezione continua ad aprirsi in alto.
+
+Dopo un salvataggio, le viste ricevono subito un aggiornamento. Un controllo
+leggero della revisione ogni 2,5 secondi, e al ritorno nella scheda del browser,
+rileva anche importazioni CLI, modifiche da altre finestre e scritture SQL.
+Catalogo, scheda aperta, profili, metadati, home, analisi e confronti si aggiornano
+senza ricaricare il documento. Gli elenchi amministrativi si aggiornano lasciando
+intatte le bozze non salvate. Le risposte AI già ottenute rimangono nella chat:
+le nuove domande interrogano i dati aggiornati senza richiamare API a pagamento
+automaticamente.
+
+La migrazione additiva crea `catalog_revision` e trigger sulle tabelle native e
+sulle associazioni bibliografiche, anche con PostgreSQL e SQLite. La revisione
+cambia con il commit, non con una lettura, un UPDATE senza differenze o una
+transazione annullata. Cache, code e audit non generano cicli di aggiornamento.
+La connessione deve essere attiva; con la scheda nascosta il controllo periodico
+si ferma e riprende quando torni all'app. Dopo aver installato questa versione,
+ricarica una volta la pagina per scaricare il nuovo frontend.
+
+### Specifiche Olivetti, Osborne e Altair
+
+Nuovo supplemento offline per 26 schede esistenti, con fonti per ogni campo:
+
+```bash
+docker compose -p hhe-import-test exec api python -m app.importing.catalog_completion
+docker compose -p hhe-import-test exec api python -m app.importing.catalog_completion --apply
+```
+
+Anteprima nel primo comando, applicazione esplicita nel secondo. Non richiede
+chiavi API o una reimportazione del database. I supplementi precedenti non vanno
+ripetuti. [Fonti, lacune e risultati verificati](docs/datasets/catalog-completion-2026-12/README.md).
+
+Test browser dedicato, su un database di prova:
+`cd frontend && npm run test:browser:navigation` (variabile `HHE_BASE_URL`).
+Crea ed elimina soltanto le proprie fixture; la CI lo esegue prima del reset
+dell'archivio di prova.

@@ -1,0 +1,48 @@
+{
+  "sqlite_full_suite": {
+    "passed": 974,
+    "skipped": 4,
+    "batches": [
+      {
+        "group": 0,
+        "exit_code": 0,
+        "files": 14,
+        "summary": "260 passed, 1 warning in 177.91s (0:02:57)"
+      },
+      {
+        "group": 1,
+        "exit_code": 0,
+        "files": 14,
+        "summary": "207 passed, 1 warning in 185.70s (0:03:05)"
+      },
+      {
+        "group": 2,
+        "exit_code": 0,
+        "files": 14,
+        "summary": "246 passed, 2 skipped, 1 warning in 183.96s (0:03:03)"
+      },
+      {
+        "group": 3,
+        "exit_code": 0,
+        "files": 13,
+        "summary": "261 passed, 2 skipped, 1 warning in 174.80s (0:02:54)"
+      }
+    ],
+    "isolation": "Quattro processi pytest, ciascuno con database SQLite e cartella temporanea propri."
+  },
+  "postgresql": [
+    "53 passed: catalog_completion, catalog_revision, catalog_store, catalog_research",
+    "35 passed: catalog_completion, catalog_revision (concorrenza inclusa), catalog_cleanup, sakhr_research"
+  ],
+  "frontend_unit_tests": {
+    "passed": 49
+  },
+  "docker": "Build api/web e healthcheck db/api/web; PostgreSQL 16. Nessun nuovo requisito di dipendenza.",
+  "browser": {
+    "navigation": "Pass su copia PostgreSQL con modifiche SQL esterne, e su database dimostrativo pulito con editor inattivo aggiornato e bozza non salvata conservata.",
+    "imports": "Pass sul database dimostrativo pulito previsto dalla suite: upload, staging/applicazione, duplicati, fonti/conflitti/verifica e HTML 1000bit.",
+    "manufacturers": "Pass: profili/loghi/fonti, descrizioni complete solo nel dettaglio, riquadri uniformi e temi/layout 320–1440 px.",
+    "admin": "Pass: produttori e computer, cancellazioni, selezioni confronto, persistenza e layout mobile.",
+    "home": "Pass: conteggi, destinazioni, filtri, confronto, bozze non salvate, stato vuoto/errore e temi 320–1440 px."
+  }
+}
