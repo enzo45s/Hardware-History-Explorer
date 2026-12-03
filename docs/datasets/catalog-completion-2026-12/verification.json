@@ -1,0 +1,607 @@
+{
+  "report": {
+    "version": "catalog-completion-2026-12-v1",
+    "checksum": "bb75e62f965af98548deae87f9094dcdf353ccb16f79e0a59158e87aa092063d",
+    "created": 0,
+    "updated": 26,
+    "specifications_added": 168,
+    "specifications_corrected": 6,
+    "specifications_retired": 6,
+    "descriptions_updated": 3,
+    "curated_descriptions_preserved": 0,
+    "photographs_added": 0,
+    "renamed": 0,
+    "skipped": [],
+    "protected": [],
+    "conflicts": [],
+    "supplement": {
+      "chronology": {
+        "dates_updated": 3,
+        "announcement_dates": 0,
+        "release_rows_created": 0,
+        "preserved": [],
+        "skipped": [],
+        "conflicts": [],
+        "import_job_id": 3076
+      },
+      "superseded_claims": []
+    },
+    "import_job_id": 3075,
+    "claims": {
+      "pending": 189
+    },
+    "specifications_created_before_normalization": 168,
+    "specifications_consolidated": 0,
+    "net_specifications_change": 162
+  },
+  "counts_before": {
+    "computers": 1159,
+    "manufacturers": 190,
+    "computer_images": 889,
+    "specifications": 8950,
+    "releases": 1176,
+    "sources": 8257,
+    "configurations": 1197
+  },
+  "counts_after": {
+    "computers": 1159,
+    "manufacturers": 190,
+    "computer_images": 889,
+    "specifications": 9112,
+    "releases": 1176,
+    "sources": 8270,
+    "configurations": 1205
+  },
+  "all_889_photos_unchanged": true,
+  "all_prices_currencies_markets_unchanged": true,
+  "all_existing_source_metadata_unchanged": true,
+  "curated_descriptions_unchanged": true,
+  "only_three_template_descriptions_replaced": [
+    "Osborne-1 with SCREEN-PAC",
+    "Altair 680b",
+    "Altair 8800bt"
+  ],
+  "replay_changes_no_rows": true,
+  "detail_serialization": [
+    "A12",
+    "Altair 680b",
+    "Vixen",
+    "Executive",
+    "Altair 8800bt",
+    "M316",
+    "Notebook S20",
+    "PCS 42",
+    "PCS 44",
+    "Philos 33"
+  ],
+  "coverage": [
+    {
+      "manufacturer": "MITS",
+      "model_name": "Altair 680b",
+      "specifications": 8,
+      "ram": true
+    },
+    {
+      "manufacturer": "MITS",
+      "model_name": "Altair 8800bt",
+      "specifications": 6,
+      "ram": false
+    },
+    {
+      "manufacturer": "Olivetti",
+      "model_name": "A12",
+      "specifications": 13,
+      "ram": true
+    },
+    {
+      "manufacturer": "Olivetti",
+      "model_name": "Audit 5",
+      "specifications": 5,
+      "ram": true
+    },
+    {
+      "manufacturer": "Olivetti",
+      "model_name": "Audit 7",
+      "specifications": 4,
+      "ram": true
+    },
+    {
+      "manufacturer": "Olivetti",
+      "model_name": "BCS 2005",
+      "specifications": 0,
+      "ram": false
+    },
+    {
+      "manufacturer": "Olivetti",
+      "model_name": "BCS 2010",
+      "specifications": 0,
+      "ram": false
+    },
+    {
+      "manufacturer": "Olivetti",
+      "model_name": "BCS 2020",
+      "specifications": 0,
+      "ram": false
+    },
+    {
+      "manufacturer": "Olivetti",
+      "model_name": "BCS 2025",
+      "specifications": 6,
+      "ram": true
+    },
+    {
+      "manufacturer": "Olivetti",
+      "model_name": "BCS 2030",
+      "specifications": 5,
+      "ram": true
+    },
+    {
+      "manufacturer": "Olivetti",
+      "model_name": "BCS 2035",
+      "specifications": 0,
+      "ram": false
+    },
+    {
+      "manufacturer": "Olivetti",
+      "model_name": "BCS 3030",
+      "specifications": 3,
+      "ram": false
+    },
+    {
+      "manufacturer": "Olivetti",
+      "model_name": "CP486",
+      "specifications": 10,
+      "ram": true
+    },
+    {
+      "manufacturer": "Olivetti",
+      "model_name": "D33/C",
+      "specifications": 16,
+      "ram": true
+    },
+    {
+      "manufacturer": "Olivetti",
+      "model_name": "Echos 20",
+      "specifications": 9,
+      "ram": true
+    },
+    {
+      "manufacturer": "Olivetti",
+      "model_name": "Echos 42",
+      "specifications": 13,
+      "ram": true
+    },
+    {
+      "manufacturer": "Olivetti",
+      "model_name": "Echos 43 Color",
+      "specifications": 12,
+      "ram": true
+    },
+    {
+      "manufacturer": "Olivetti",
+      "model_name": "Echos P75",
+      "specifications": 8,
+      "ram": true
+    },
+    {
+      "manufacturer": "Olivetti",
+      "model_name": "Elea 4001",
+      "specifications": 1,
+      "ram": false
+    },
+    {
+      "manufacturer": "Olivetti",
+      "model_name": "Elea 6001",
+      "specifications": 2,
+      "ram": true
+    },
+    {
+      "manufacturer": "Olivetti",
+      "model_name": "Elea 9003",
+      "specifications": 3,
+      "ram": false
+    },
+    {
+      "manufacturer": "Olivetti",
+      "model_name": "Envision 400",
+      "specifications": 9,
+      "ram": true
+    },
+    {
+      "manufacturer": "Olivetti",
+      "model_name": "Envision P75",
+      "specifications": 9,
+      "ram": true
+    },
+    {
+      "manufacturer": "Olivetti",
+      "model_name": "LSX 5000",
+      "specifications": 21,
+      "ram": true
+    },
+    {
+      "manufacturer": "Olivetti",
+      "model_name": "M10",
+      "specifications": 12,
+      "ram": true
+    },
+    {
+      "manufacturer": "Olivetti",
+      "model_name": "M111",
+      "specifications": 10,
+      "ram": true
+    },
+    {
+      "manufacturer": "Olivetti",
+      "model_name": "M15",
+      "specifications": 20,
+      "ram": true
+    },
+    {
+      "manufacturer": "Olivetti",
+      "model_name": "M15 Plus",
+      "specifications": 10,
+      "ram": true
+    },
+    {
+      "manufacturer": "Olivetti",
+      "model_name": "M19",
+      "specifications": 10,
+      "ram": true
+    },
+    {
+      "manufacturer": "Olivetti",
+      "model_name": "M20 BC",
+      "specifications": 11,
+      "ram": true
+    },
+    {
+      "manufacturer": "Olivetti",
+      "model_name": "M20 ST",
+      "specifications": 11,
+      "ram": true
+    },
+    {
+      "manufacturer": "Olivetti",
+      "model_name": "M200",
+      "specifications": 6,
+      "ram": false
+    },
+    {
+      "manufacturer": "Olivetti",
+      "model_name": "M21",
+      "specifications": 16,
+      "ram": true
+    },
+    {
+      "manufacturer": "Olivetti",
+      "model_name": "M211",
+      "specifications": 1,
+      "ram": false
+    },
+    {
+      "manufacturer": "Olivetti",
+      "model_name": "M22",
+      "specifications": 10,
+      "ram": true
+    },
+    {
+      "manufacturer": "Olivetti",
+      "model_name": "M24",
+      "specifications": 17,
+      "ram": true
+    },
+    {
+      "manufacturer": "Olivetti",
+      "model_name": "M24 SP",
+      "specifications": 8,
+      "ram": true
+    },
+    {
+      "manufacturer": "Olivetti",
+      "model_name": "M240",
+      "specifications": 10,
+      "ram": true
+    },
+    {
+      "manufacturer": "Olivetti",
+      "model_name": "M28",
+      "specifications": 4,
+      "ram": true
+    },
+    {
+      "manufacturer": "Olivetti",
+      "model_name": "M28 SP",
+      "specifications": 9,
+      "ram": true
+    },
+    {
+      "manufacturer": "Olivetti",
+      "model_name": "M280",
+      "specifications": 13,
+      "ram": true
+    },
+    {
+      "manufacturer": "Olivetti",
+      "model_name": "M290",
+      "specifications": 7,
+      "ram": true
+    },
+    {
+      "manufacturer": "Olivetti",
+      "model_name": "M290S",
+      "specifications": 10,
+      "ram": true
+    },
+    {
+      "manufacturer": "Olivetti",
+      "model_name": "M300",
+      "specifications": 18,
+      "ram": true
+    },
+    {
+      "manufacturer": "Olivetti",
+      "model_name": "M316",
+      "specifications": 13,
+      "ram": true
+    },
+    {
+      "manufacturer": "Olivetti",
+      "model_name": "M380",
+      "specifications": 22,
+      "ram": true
+    },
+    {
+      "manufacturer": "Olivetti",
+      "model_name": "M4 40 Modulo",
+      "specifications": 0,
+      "ram": false
+    },
+    {
+      "manufacturer": "Olivetti",
+      "model_name": "M700-10",
+      "specifications": 10,
+      "ram": false
+    },
+    {
+      "manufacturer": "Olivetti",
+      "model_name": "Notebook S20",
+      "specifications": 13,
+      "ram": true
+    },
+    {
+      "manufacturer": "Olivetti",
+      "model_name": "Olivetti L1 M20",
+      "specifications": 11,
+      "ram": true
+    },
+    {
+      "manufacturer": "Olivetti",
+      "model_name": "Olivetti L1 M40",
+      "specifications": 6,
+      "ram": true
+    },
+    {
+      "manufacturer": "Olivetti",
+      "model_name": "Olivetti L1 M44",
+      "specifications": 8,
+      "ram": true
+    },
+    {
+      "manufacturer": "Olivetti",
+      "model_name": "P102",
+      "specifications": 3,
+      "ram": false
+    },
+    {
+      "manufacturer": "Olivetti",
+      "model_name": "P203",
+      "specifications": 5,
+      "ram": false
+    },
+    {
+      "manufacturer": "Olivetti",
+      "model_name": "P500",
+      "specifications": 11,
+      "ram": true
+    },
+    {
+      "manufacturer": "Olivetti",
+      "model_name": "P602",
+      "specifications": 4,
+      "ram": false
+    },
+    {
+      "manufacturer": "Olivetti",
+      "model_name": "P603",
+      "specifications": 7,
+      "ram": false
+    },
+    {
+      "manufacturer": "Olivetti",
+      "model_name": "P6040",
+      "specifications": 5,
+      "ram": true
+    },
+    {
+      "manufacturer": "Olivetti",
+      "model_name": "P6040 SBS",
+      "specifications": 3,
+      "ram": false
+    },
+    {
+      "manufacturer": "Olivetti",
+      "model_name": "P6060",
+      "specifications": 12,
+      "ram": true
+    },
+    {
+      "manufacturer": "Olivetti",
+      "model_name": "P6066",
+      "specifications": 16,
+      "ram": true
+    },
+    {
+      "manufacturer": "Olivetti",
+      "model_name": "P652",
+      "specifications": 7,
+      "ram": true
+    },
+    {
+      "manufacturer": "Olivetti",
+      "model_name": "PCS 11",
+      "specifications": 8,
+      "ram": true
+    },
+    {
+      "manufacturer": "Olivetti",
+      "model_name": "PCS 286",
+      "specifications": 8,
+      "ram": true
+    },
+    {
+      "manufacturer": "Olivetti",
+      "model_name": "PCS 33",
+      "specifications": 10,
+      "ram": true
+    },
+    {
+      "manufacturer": "Olivetti",
+      "model_name": "PCS 386",
+      "specifications": 1,
+      "ram": false
+    },
+    {
+      "manufacturer": "Olivetti",
+      "model_name": "PCS 42",
+      "specifications": 9,
+      "ram": true
+    },
+    {
+      "manufacturer": "Olivetti",
+      "model_name": "PCS 44",
+      "specifications": 8,
+      "ram": true
+    },
+    {
+      "manufacturer": "Olivetti",
+      "model_name": "PCS 86",
+      "specifications": 9,
+      "ram": true
+    },
+    {
+      "manufacturer": "Olivetti",
+      "model_name": "PCX 386",
+      "specifications": 8,
+      "ram": true
+    },
+    {
+      "manufacturer": "Olivetti",
+      "model_name": "Philos 11",
+      "specifications": 8,
+      "ram": true
+    },
+    {
+      "manufacturer": "Olivetti",
+      "model_name": "Philos 20",
+      "specifications": 6,
+      "ram": true
+    },
+    {
+      "manufacturer": "Olivetti",
+      "model_name": "Philos 22",
+      "specifications": 8,
+      "ram": true
+    },
+    {
+      "manufacturer": "Olivetti",
+      "model_name": "Philos 33",
+      "specifications": 6,
+      "ram": true
+    },
+    {
+      "manufacturer": "Olivetti",
+      "model_name": "Philos 44",
+      "specifications": 15,
+      "ram": true
+    },
+    {
+      "manufacturer": "Olivetti",
+      "model_name": "Philos 45 Color",
+      "specifications": 7,
+      "ram": true
+    },
+    {
+      "manufacturer": "Olivetti",
+      "model_name": "Prodest PC 1",
+      "specifications": 12,
+      "ram": true
+    },
+    {
+      "manufacturer": "Olivetti",
+      "model_name": "Prodest PC 128",
+      "specifications": 15,
+      "ram": true
+    },
+    {
+      "manufacturer": "Olivetti",
+      "model_name": "Prodest PC 128S",
+      "specifications": 8,
+      "ram": true
+    },
+    {
+      "manufacturer": "Olivetti",
+      "model_name": "Programma 101",
+      "specifications": 5,
+      "ram": false
+    },
+    {
+      "manufacturer": "Olivetti",
+      "model_name": "Quaderno",
+      "specifications": 6,
+      "ram": true
+    },
+    {
+      "manufacturer": "Olivetti",
+      "model_name": "Quaderno 33",
+      "specifications": 10,
+      "ram": true
+    },
+    {
+      "manufacturer": "Olivetti",
+      "model_name": "S6000",
+      "specifications": 6,
+      "ram": true
+    },
+    {
+      "manufacturer": "Osborne",
+      "model_name": "Executive",
+      "specifications": 11,
+      "ram": true
+    },
+    {
+      "manufacturer": "Osborne",
+      "model_name": "Osborne-1",
+      "specifications": 9,
+      "ram": true
+    },
+    {
+      "manufacturer": "Osborne",
+      "model_name": "Osborne-1 with SCREEN-PAC",
+      "specifications": 6,
+      "ram": true
+    },
+    {
+      "manufacturer": "Osborne",
+      "model_name": "Vixen",
+      "specifications": 9,
+      "ram": true
+    },
+    {
+      "manufacturer": "Osborne/Nuevo",
+      "model_name": "Osborne-1",
+      "specifications": 3,
+      "ram": false
+    }
+  ]
+}
