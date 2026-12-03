@@ -577,3 +577,19 @@ docker compose -p hhe-import-test exec api python -m app.importing.catalog_expan
 Senza opzioni mostra l’anteprima; aggiungere `--apply` per applicare. Non serve
 reimportare il database né ripetere i supplementi precedenti.
 [Ambito, istruzioni, fonti, lacune e verifiche](docs/datasets/catalog-expansion-2026-12/README.md).
+
+## Revisione fotografica Olivetti e Victor
+
+Il supplemento associa **49 immagini** a 42 Olivetti e ai sette Victor segnalati
+(HC-5, HC-6, HC-7, HC-80, HC-90, HC-95 e VPC II). Corregge nove immagini di
+omonimi o di modelli diversi con confronti esatti, conservando foto curate e
+tutti gli altri dati. Le immagini di famiglia e di catalogo sono qualificate.
+
+Dopo il pull e la ricostruzione dell’API:
+
+```bash
+docker compose -p hhe-import-test exec api python -m app.importing.olivetti_victor_photos
+```
+
+Senza opzioni mostra l’anteprima; aggiungere `--apply` per applicare.
+[Inventario, fonti, limiti e verifica](docs/datasets/olivetti-victor-photos-2026-12/README.md).

@@ -201,3 +201,13 @@ nessun errore JavaScript o overflow. I file fotografici originali sono stati
 verificati via HTTP e usati dai controlli browser con cache locale: il test
 non prova l’accesso diretto ai siti esterni da Chromium. Il replay conserva
 identiche tutte le tabelle.
+
+
+### Rettifica del controllo fotografico successivo
+
+La verifica precedente contava la presenza di un’immagine. Sei Victor MSX
+avevano ancora fotografie di omonimi estranei al computer: il conteggio non
+ne attestava la correttezza. La [revisione fotografica successiva](../olivetti-victor-photos-2026-12/README.md)
+controlla questi abbinamenti visivamente e li corregge, con tutele per le
+modifiche manuali. Il resoconto JSON precedente rimane come evidenza storica
+della prova eseguita, non come certificazione del soggetto di ogni foto.
