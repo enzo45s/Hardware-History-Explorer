@@ -1,0 +1,352 @@
+{
+  "date": "2026-12-03",
+  "basis": "Clone del database verificato dopo il supplemento fotografico; nessun accesso remoto al Mac.",
+  "result": {
+    "version": "sakhr-research-2026-12-v1",
+    "checksum": "a47969298c53818a207dfb1f51f74bad054beee55e1966d2b37d56fb1d14117c",
+    "created": 0,
+    "updated": 10,
+    "specifications_added": 110,
+    "specifications_corrected": 20,
+    "specifications_retired": 10,
+    "descriptions_updated": 6,
+    "curated_descriptions_preserved": 0,
+    "photographs_added": 10,
+    "renamed": 0,
+    "skipped": [],
+    "protected": [],
+    "conflicts": [],
+    "import_job_id": 3071,
+    "claims": {
+      "pending": 172
+    },
+    "specifications_created_before_normalization": 110,
+    "specifications_consolidated": 0,
+    "net_specifications_change": 100
+  },
+  "replay": {
+    "version": "sakhr-research-2026-12-v1",
+    "already_applied": true,
+    "created": 0,
+    "updated": 0
+  },
+  "all_other_computers_unchanged": true,
+  "all_computer_ids_preserved": true,
+  "all_manufacturers_and_releases_unchanged": true,
+  "all_target_configurations_and_commercialization_preserved": true,
+  "all_previous_images_preserved": true,
+  "replay_all_tables_identical": true,
+  "remaining_without_photo": [],
+  "ram": {
+    "AX-350 II": [
+      {
+        "value": 128.0,
+        "unit": "KB"
+      }
+    ],
+    "AX-350 II F": [
+      {
+        "value": 128.0,
+        "unit": "KB"
+      }
+    ],
+    "AX-150": [
+      {
+        "value": 64.0,
+        "unit": "KB"
+      }
+    ],
+    "AX-370": [
+      {
+        "value": 128.0,
+        "unit": "KB"
+      }
+    ],
+    "AX-500": [
+      {
+        "value": 256.0,
+        "unit": "KB"
+      }
+    ],
+    "AX-170": [
+      {
+        "value": 64.0,
+        "unit": "KB"
+      }
+    ],
+    "AX-200": [
+      {
+        "value": 64.0,
+        "unit": "KB"
+      }
+    ],
+    "AX-200M": [
+      {
+        "value": 64.0,
+        "unit": "KB"
+      }
+    ],
+    "AX-230": [
+      {
+        "value": 64.0,
+        "unit": "KB"
+      }
+    ],
+    "AX-350": [
+      {
+        "value": 128.0,
+        "unit": "KB"
+      }
+    ]
+  },
+  "tables": {
+    "archive_resets": {
+      "before": 2,
+      "after": 2,
+      "unchanged": true
+    },
+    "bit1000_bulk_jobs": {
+      "before": 3,
+      "after": 3,
+      "unchanged": true
+    },
+    "bit1000_bulk_pages": {
+      "before": 7696,
+      "after": 7696,
+      "unchanged": true
+    },
+    "bit1000_bulk_targets": {
+      "before": 3315,
+      "after": 3315,
+      "unchanged": true
+    },
+    "catalog_dirty": {
+      "before": 0,
+      "after": 0,
+      "unchanged": true
+    },
+    "catalog_metric_assertions": {
+      "before": 0,
+      "after": 0,
+      "unchanged": true
+    },
+    "catalog_metric_sources": {
+      "before": 0,
+      "after": 0,
+      "unchanged": true
+    },
+    "catalog_metrics": {
+      "before": 0,
+      "after": 0,
+      "unchanged": true
+    },
+    "catalog_reconciliations": {
+      "before": 300,
+      "after": 302,
+      "unchanged": false
+    },
+    "catalog_snapshots": {
+      "before": 0,
+      "after": 0,
+      "unchanged": true
+    },
+    "categories": {
+      "before": 13,
+      "after": 13,
+      "unchanged": true
+    },
+    "commons_photo_items": {
+      "before": 5203,
+      "after": 5203,
+      "unchanged": true
+    },
+    "commons_photo_jobs": {
+      "before": 6,
+      "after": 6,
+      "unchanged": true
+    },
+    "computer_aliases": {
+      "before": 142,
+      "after": 142,
+      "unchanged": true
+    },
+    "computer_category": {
+      "before": 1154,
+      "after": 1154,
+      "unchanged": true
+    },
+    "computer_images": {
+      "before": 696,
+      "after": 706,
+      "unchanged": false
+    },
+    "computer_sources": {
+      "before": 5333,
+      "after": 5350,
+      "unchanged": false
+    },
+    "computers": {
+      "before": 1154,
+      "after": 1154,
+      "unchanged": false
+    },
+    "configurations": {
+      "before": 1192,
+      "after": 1192,
+      "unchanged": true
+    },
+    "fact_sources": {
+      "before": 986,
+      "after": 1002,
+      "unchanged": false
+    },
+    "facts": {
+      "before": 986,
+      "after": 1002,
+      "unchanged": false
+    },
+    "import_claims": {
+      "before": 73691,
+      "after": 73863,
+      "unchanged": false
+    },
+    "import_identities": {
+      "before": 2616,
+      "after": 2616,
+      "unchanged": true
+    },
+    "import_jobs": {
+      "before": 3057,
+      "after": 3058,
+      "unchanged": false
+    },
+    "import_rows": {
+      "before": 11124,
+      "after": 11134,
+      "unchanged": false
+    },
+    "manufacturer_sources": {
+      "before": 378,
+      "after": 378,
+      "unchanged": true
+    },
+    "manufacturers": {
+      "before": 188,
+      "after": 188,
+      "unchanged": true
+    },
+    "markets": {
+      "before": 19,
+      "after": 19,
+      "unchanged": true
+    },
+    "release_sources": {
+      "before": 1844,
+      "after": 1844,
+      "unchanged": true
+    },
+    "releases": {
+      "before": 1164,
+      "after": 1164,
+      "unchanged": true
+    },
+    "review_sources": {
+      "before": 0,
+      "after": 0,
+      "unchanged": true
+    },
+    "reviews": {
+      "before": 0,
+      "after": 0,
+      "unchanged": true
+    },
+    "sale_sources": {
+      "before": 0,
+      "after": 0,
+      "unchanged": true
+    },
+    "sales": {
+      "before": 0,
+      "after": 0,
+      "unchanged": true
+    },
+    "sources": {
+      "before": 8000,
+      "after": 8015,
+      "unchanged": false
+    },
+    "specification_sources": {
+      "before": 10057,
+      "after": 10157,
+      "unchanged": false
+    },
+    "specifications": {
+      "before": 7728,
+      "after": 7828,
+      "unchanged": false
+    }
+  },
+  "package_sha256": "a47969298c53818a207dfb1f51f74bad054beee55e1966d2b37d56fb1d14117c",
+  "validation": {
+    "sqlite": "40 passed",
+    "postgresql": "40 passed",
+    "frontend": "47 passed",
+    "react_build": "passed",
+    "docker_compose": "db/api/web healthy; API and frontend rebuilt",
+    "docker_cli_replay": {
+      "already_applied": true,
+      "created": 0,
+      "updated": 0
+    },
+    "images": {
+      "associations": 10,
+      "distinct_originals": 9,
+      "all_http_200": true,
+      "decoded_and_visually_reviewed": true,
+      "binary_redistribution": false
+    },
+    "browser": {
+      "records": [
+        {
+          "name": "AX-150",
+          "width": 1440,
+          "theme": "light",
+          "crop": false,
+          "original_link_preserved": true,
+          "source_and_author_visible": true
+        },
+        {
+          "name": "AX-200M",
+          "width": 390,
+          "theme": "dark",
+          "crop": false,
+          "original_link_preserved": true,
+          "source_and_author_visible": true
+        },
+        {
+          "name": "AX-350 II F",
+          "width": 1440,
+          "theme": "light",
+          "crop": false,
+          "original_link_preserved": true,
+          "source_and_author_visible": true
+        },
+        {
+          "name": "AX-500",
+          "width": 390,
+          "theme": "dark",
+          "crop": false,
+          "original_link_preserved": true,
+          "source_and_author_visible": true
+        }
+      ],
+      "page_errors": [],
+      "verified_originals_rendered": 4,
+      "network": "Original bytes from separately HTTP-verified files; no synthetic or replacement photographs."
+    },
+    "warnings": [
+      "Preexisting Vite bundle >500 kB",
+      "Preexisting Starlette/httpx deprecation"
+    ]
+  }
+}

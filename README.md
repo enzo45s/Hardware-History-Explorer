@@ -545,3 +545,17 @@ docker compose -p hhe-import-test exec api python -m app.importing.catalog_photo
 
 Il comando mostra l’anteprima; aggiungere `--apply` per applicare il supplemento.
 [Modelli, condizioni, istruzioni e verifiche](docs/datasets/catalog-photos-deep-2026-11/README.md).
+
+## Foto e caratteristiche Sakhr
+
+Il supplemento MSX Wiki completa **tutti i 10 Sakhr già censiti** con fotografie,
+RAM e memoria video distinte, chipset, periferiche e informazioni in italiano.
+Conserva dati curati, copertine e commercializzazioni; non crea altri modelli.
+Dopo aggiornamento del branch e ricostruzione dell’API:
+
+```bash
+docker compose -p hhe-import-test exec api python -m app.importing.sakhr_research
+```
+
+Senza opzioni mostra l’anteprima; aggiungere `--apply` per applicare.
+[Modelli, fonti, limiti e verifica](docs/datasets/sakhr-2026-12/README.md).

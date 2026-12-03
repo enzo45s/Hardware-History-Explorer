@@ -1,0 +1,3581 @@
+{
+  "version": "sakhr-research-2026-12-v1",
+  "compiled_on": "2026-12-03",
+  "new_models": [],
+  "records": [
+    {
+      "manufacturer": "Sakhr",
+      "model_name": "AX-150",
+      "source": {
+        "title": "MSX Resource Center — Sakhr AX-150",
+        "url": "https://www.msx.org/wiki/Sakhr_AX-150",
+        "publisher": "MSX Resource Center",
+        "source_type": "reference",
+        "access_date": "2026-11-25"
+      },
+      "evidence": "Scheda del modello https://www.msx.org/wiki/Sakhr_AX-150; dati fattuali sintetizzati in italiano. Le ipotesi restano esplicite.",
+      "configurations": [
+        {
+          "variant_name": "Scheda tecnica",
+          "specifications": [
+            {
+              "component_type": "CPU",
+              "component_name": null,
+              "property_name": "Modello",
+              "numeric_value": null,
+              "text_value": "Sharp LH0080A (Z80A)",
+              "unit": null,
+              "source": {
+                "title": "MSX Resource Center — Sakhr AX-150",
+                "url": "https://www.msx.org/wiki/Sakhr_AX-150",
+                "publisher": "MSX Resource Center",
+                "source_type": "reference",
+                "access_date": "2026-11-25"
+              },
+              "evidence": "Tabella e sezioni Specifications/Connections del modello: Modello — Sharp LH0080A (Z80A)"
+            },
+            {
+              "component_type": "RAM",
+              "component_name": null,
+              "property_name": "Capacità",
+              "numeric_value": 64,
+              "text_value": null,
+              "unit": "KB",
+              "source": {
+                "title": "MSX Resource Center — Sakhr AX-150",
+                "url": "https://www.msx.org/wiki/Sakhr_AX-150",
+                "publisher": "MSX Resource Center",
+                "source_type": "reference",
+                "access_date": "2026-11-25"
+              },
+              "evidence": "RAM: 64kB"
+            },
+            {
+              "component_type": "Video",
+              "component_name": null,
+              "property_name": "Memoria video",
+              "numeric_value": 16,
+              "text_value": null,
+              "unit": "KB",
+              "source": {
+                "title": "MSX Resource Center — Sakhr AX-150",
+                "url": "https://www.msx.org/wiki/Sakhr_AX-150",
+                "publisher": "MSX Resource Center",
+                "source_type": "reference",
+                "access_date": "2026-11-25"
+              },
+              "evidence": "VRAM: 16kB"
+            },
+            {
+              "component_type": "Video",
+              "component_name": null,
+              "property_name": "Controller",
+              "numeric_value": null,
+              "text_value": "Yamaha YM2220",
+              "unit": null,
+              "source": {
+                "title": "MSX Resource Center — Sakhr AX-150",
+                "url": "https://www.msx.org/wiki/Sakhr_AX-150",
+                "publisher": "MSX Resource Center",
+                "source_type": "reference",
+                "access_date": "2026-11-25"
+              },
+              "evidence": "Tabella e sezioni Specifications/Connections del modello: Controller — Yamaha YM2220"
+            },
+            {
+              "component_type": "Audio",
+              "component_name": null,
+              "property_name": "Chip audio",
+              "numeric_value": null,
+              "text_value": "YM2149 integrato nel Yamaha S3527",
+              "unit": null,
+              "source": {
+                "title": "MSX Resource Center — Sakhr AX-150",
+                "url": "https://www.msx.org/wiki/Sakhr_AX-150",
+                "publisher": "MSX Resource Center",
+                "source_type": "reference",
+                "access_date": "2026-11-25"
+              },
+              "evidence": "Tabella e sezioni Specifications/Connections del modello: Chip audio — YM2149 integrato nel Yamaha S3527"
+            },
+            {
+              "component_type": "Sistema",
+              "component_name": null,
+              "property_name": "Chipset",
+              "numeric_value": null,
+              "text_value": "Yamaha S3527",
+              "unit": null,
+              "source": {
+                "title": "MSX Resource Center — Sakhr AX-150",
+                "url": "https://www.msx.org/wiki/Sakhr_AX-150",
+                "publisher": "MSX Resource Center",
+                "source_type": "reference",
+                "access_date": "2026-11-25"
+              },
+              "evidence": "Tabella e sezioni Specifications/Connections del modello: Chipset — Yamaha S3527"
+            },
+            {
+              "component_type": "Sistema",
+              "component_name": null,
+              "property_name": "Standard",
+              "numeric_value": null,
+              "text_value": "MSX1",
+              "unit": null,
+              "source": {
+                "title": "MSX Resource Center — Sakhr AX-150",
+                "url": "https://www.msx.org/wiki/Sakhr_AX-150",
+                "publisher": "MSX Resource Center",
+                "source_type": "reference",
+                "access_date": "2026-11-25"
+              },
+              "evidence": "Tabella e sezioni Specifications/Connections del modello: Standard — MSX1"
+            },
+            {
+              "component_type": "Tastiera",
+              "component_name": null,
+              "property_name": "Disposizione",
+              "numeric_value": null,
+              "text_value": "QWERTY/arabo",
+              "unit": null,
+              "source": {
+                "title": "MSX Resource Center — Sakhr AX-150",
+                "url": "https://www.msx.org/wiki/Sakhr_AX-150",
+                "publisher": "MSX Resource Center",
+                "source_type": "reference",
+                "access_date": "2026-11-25"
+              },
+              "evidence": "Tabella e sezioni Specifications/Connections del modello: Disposizione — QWERTY/arabo"
+            },
+            {
+              "component_type": "Espansione",
+              "component_name": null,
+              "property_name": "Slot cartucce",
+              "numeric_value": 2,
+              "text_value": null,
+              "unit": null,
+              "source": {
+                "title": "MSX Resource Center — Sakhr AX-150",
+                "url": "https://www.msx.org/wiki/Sakhr_AX-150",
+                "publisher": "MSX Resource Center",
+                "source_type": "reference",
+                "access_date": "2026-11-25"
+              },
+              "evidence": "Tabella e sezioni Specifications/Connections del modello: Slot cartucce — 2"
+            },
+            {
+              "component_type": "Memorizzazione",
+              "component_name": null,
+              "property_name": "Supporti",
+              "numeric_value": null,
+              "text_value": "Cartucce MSX; registratore a cassette esterno",
+              "unit": null,
+              "source": {
+                "title": "MSX Resource Center — Sakhr AX-150",
+                "url": "https://www.msx.org/wiki/Sakhr_AX-150",
+                "publisher": "MSX Resource Center",
+                "source_type": "reference",
+                "access_date": "2026-11-25"
+              },
+              "evidence": "Tabella e sezioni Specifications/Connections del modello: Supporti — Cartucce MSX; registratore a cassette esterno"
+            },
+            {
+              "component_type": "Interfacce",
+              "component_name": null,
+              "property_name": "Collegamenti",
+              "numeric_value": null,
+              "text_value": "RF; video composito; audio analogico; cassette; parallela Centronics; 2 porte joystick",
+              "unit": null,
+              "source": {
+                "title": "MSX Resource Center — Sakhr AX-150",
+                "url": "https://www.msx.org/wiki/Sakhr_AX-150",
+                "publisher": "MSX Resource Center",
+                "source_type": "reference",
+                "access_date": "2026-11-25"
+              },
+              "evidence": "Tabella e sezioni Specifications/Connections del modello: Collegamenti — RF; video composito; audio analogico; cassette; parallela Centronics; 2 porte joystick"
+            }
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "fact_type": "Localizzazione e software",
+          "statement": "Firmware arabo con videoscrittura, calendario e grafica; applicazioni e lingue variano secondo il modello e l’allestimento.",
+          "source": {
+            "title": "MSX Resource Center — Sakhr AX-150",
+            "url": "https://www.msx.org/wiki/Sakhr_AX-150",
+            "publisher": "MSX Resource Center",
+            "source_type": "reference",
+            "access_date": "2026-11-25"
+          },
+          "evidence": "Sezione Firmware della scheda del modello."
+        },
+        {
+          "fact_type": "Organizzazione della memoria",
+          "statement": "I 64 KB di RAM sono suddivisi in due blocchi da 32 KB negli slot 0-0 e 0-2; questa disposizione può creare incompatibilità con software che gestisce male i sottoslot.",
+          "source": {
+            "title": "MSX Resource Center — Sakhr AX-150",
+            "url": "https://www.msx.org/wiki/Sakhr_AX-150",
+            "publisher": "MSX Resource Center",
+            "source_type": "reference",
+            "access_date": "2026-11-25"
+          },
+          "evidence": "RAM split between slots 0-0 and 0-2; Specifications."
+        }
+      ],
+      "description": "Il Sakhr AX-150, presentato nel 1986, fu uno degli MSX localizzati da Al Alamiah per il mercato arabo. Costruito da Yamaha, abbinava tastiera araba e inglese a un firmware con calendario, grafica e programmi di videoscrittura. Rispetto agli AX-100 e AX-200 rinunciava allo slot per i moduli Yamaha; il modello introdusse inoltre correzioni al firmware delle macchine precedenti."
+    },
+    {
+      "manufacturer": "Sakhr",
+      "model_name": "AX-170",
+      "source": {
+        "title": "MSX Resource Center — Sakhr AX-170",
+        "url": "https://www.msx.org/wiki/Sakhr_AX-170",
+        "publisher": "MSX Resource Center",
+        "source_type": "reference",
+        "access_date": "2026-11-25"
+      },
+      "evidence": "Scheda del modello https://www.msx.org/wiki/Sakhr_AX-170; dati fattuali sintetizzati in italiano. Le ipotesi restano esplicite.",
+      "configurations": [
+        {
+          "variant_name": "Scheda tecnica",
+          "specifications": [
+            {
+              "component_type": "CPU",
+              "component_name": null,
+              "property_name": "Modello",
+              "numeric_value": null,
+              "text_value": "Z80A integrato nel Toshiba T7937/T7937A",
+              "unit": null,
+              "source": {
+                "title": "MSX Resource Center — Sakhr AX-170",
+                "url": "https://www.msx.org/wiki/Sakhr_AX-170",
+                "publisher": "MSX Resource Center",
+                "source_type": "reference",
+                "access_date": "2026-11-25"
+              },
+              "evidence": "Tabella e sezioni Specifications/Connections del modello: Modello — Z80A integrato nel Toshiba T7937/T7937A"
+            },
+            {
+              "component_type": "RAM",
+              "component_name": null,
+              "property_name": "Capacità",
+              "numeric_value": 64,
+              "text_value": null,
+              "unit": "KB",
+              "source": {
+                "title": "MSX Resource Center — Sakhr AX-170",
+                "url": "https://www.msx.org/wiki/Sakhr_AX-170",
+                "publisher": "MSX Resource Center",
+                "source_type": "reference",
+                "access_date": "2026-11-25"
+              },
+              "evidence": "RAM: 64kB"
+            },
+            {
+              "component_type": "Video",
+              "component_name": null,
+              "property_name": "Memoria video",
+              "numeric_value": 16,
+              "text_value": null,
+              "unit": "KB",
+              "source": {
+                "title": "MSX Resource Center — Sakhr AX-170",
+                "url": "https://www.msx.org/wiki/Sakhr_AX-170",
+                "publisher": "MSX Resource Center",
+                "source_type": "reference",
+                "access_date": "2026-11-25"
+              },
+              "evidence": "VRAM: 16kB"
+            },
+            {
+              "component_type": "Video",
+              "component_name": null,
+              "property_name": "Controller",
+              "numeric_value": null,
+              "text_value": "Toshiba T6950 integrato nel T7937/T7937A",
+              "unit": null,
+              "source": {
+                "title": "MSX Resource Center — Sakhr AX-170",
+                "url": "https://www.msx.org/wiki/Sakhr_AX-170",
+                "publisher": "MSX Resource Center",
+                "source_type": "reference",
+                "access_date": "2026-11-25"
+              },
+              "evidence": "Tabella e sezioni Specifications/Connections del modello: Controller — Toshiba T6950 integrato nel T7937/T7937A"
+            },
+            {
+              "component_type": "Audio",
+              "component_name": null,
+              "property_name": "Chip audio",
+              "numeric_value": null,
+              "text_value": "PSG compatibile AY-3-8910 integrato nel Toshiba T7937/T7937A",
+              "unit": null,
+              "source": {
+                "title": "MSX Resource Center — Sakhr AX-170",
+                "url": "https://www.msx.org/wiki/Sakhr_AX-170",
+                "publisher": "MSX Resource Center",
+                "source_type": "reference",
+                "access_date": "2026-11-25"
+              },
+              "evidence": "Tabella e sezioni Specifications/Connections del modello: Chip audio — PSG compatibile AY-3-8910 integrato nel Toshiba T7937/T7937A"
+            },
+            {
+              "component_type": "Sistema",
+              "component_name": null,
+              "property_name": "Chipset",
+              "numeric_value": null,
+              "text_value": "Toshiba T7937 o T7937A",
+              "unit": null,
+              "source": {
+                "title": "MSX Resource Center — Sakhr AX-170",
+                "url": "https://www.msx.org/wiki/Sakhr_AX-170",
+                "publisher": "MSX Resource Center",
+                "source_type": "reference",
+                "access_date": "2026-11-25"
+              },
+              "evidence": "Tabella e sezioni Specifications/Connections del modello: Chipset — Toshiba T7937 o T7937A"
+            },
+            {
+              "component_type": "Sistema",
+              "component_name": null,
+              "property_name": "Standard",
+              "numeric_value": null,
+              "text_value": "MSX1",
+              "unit": null,
+              "source": {
+                "title": "MSX Resource Center — Sakhr AX-170",
+                "url": "https://www.msx.org/wiki/Sakhr_AX-170",
+                "publisher": "MSX Resource Center",
+                "source_type": "reference",
+                "access_date": "2026-11-25"
+              },
+              "evidence": "Tabella e sezioni Specifications/Connections del modello: Standard — MSX1"
+            },
+            {
+              "component_type": "Tastiera",
+              "component_name": null,
+              "property_name": "Disposizione",
+              "numeric_value": null,
+              "text_value": "QWERTY/arabo",
+              "unit": null,
+              "source": {
+                "title": "MSX Resource Center — Sakhr AX-170",
+                "url": "https://www.msx.org/wiki/Sakhr_AX-170",
+                "publisher": "MSX Resource Center",
+                "source_type": "reference",
+                "access_date": "2026-11-25"
+              },
+              "evidence": "Tabella e sezioni Specifications/Connections del modello: Disposizione — QWERTY/arabo"
+            },
+            {
+              "component_type": "Espansione",
+              "component_name": null,
+              "property_name": "Slot cartucce",
+              "numeric_value": 2,
+              "text_value": null,
+              "unit": null,
+              "source": {
+                "title": "MSX Resource Center — Sakhr AX-170",
+                "url": "https://www.msx.org/wiki/Sakhr_AX-170",
+                "publisher": "MSX Resource Center",
+                "source_type": "reference",
+                "access_date": "2026-11-25"
+              },
+              "evidence": "Tabella e sezioni Specifications/Connections del modello: Slot cartucce — 2"
+            },
+            {
+              "component_type": "Memorizzazione",
+              "component_name": null,
+              "property_name": "Supporti",
+              "numeric_value": null,
+              "text_value": "Cartucce MSX; registratore a cassette esterno",
+              "unit": null,
+              "source": {
+                "title": "MSX Resource Center — Sakhr AX-170",
+                "url": "https://www.msx.org/wiki/Sakhr_AX-170",
+                "publisher": "MSX Resource Center",
+                "source_type": "reference",
+                "access_date": "2026-11-25"
+              },
+              "evidence": "Tabella e sezioni Specifications/Connections del modello: Supporti — Cartucce MSX; registratore a cassette esterno"
+            },
+            {
+              "component_type": "Interfacce",
+              "component_name": null,
+              "property_name": "Collegamenti",
+              "numeric_value": null,
+              "text_value": "RF; video composito; cassette; parallela Centronics; 2 porte joystick; RGB solo su alcune versioni",
+              "unit": null,
+              "source": {
+                "title": "MSX Resource Center — Sakhr AX-170",
+                "url": "https://www.msx.org/wiki/Sakhr_AX-170",
+                "publisher": "MSX Resource Center",
+                "source_type": "reference",
+                "access_date": "2026-11-25"
+              },
+              "evidence": "Tabella e sezioni Specifications/Connections del modello: Collegamenti — RF; video composito; cassette; parallela Centronics; 2 porte joystick; RGB solo su alcune versioni"
+            }
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "fact_type": "Localizzazione e software",
+          "statement": "Firmware arabo con videoscrittura, calendario e grafica; applicazioni e lingue variano secondo il modello e l’allestimento.",
+          "source": {
+            "title": "MSX Resource Center — Sakhr AX-170",
+            "url": "https://www.msx.org/wiki/Sakhr_AX-170",
+            "publisher": "MSX Resource Center",
+            "source_type": "reference",
+            "access_date": "2026-11-25"
+          },
+          "evidence": "Sezione Firmware della scheda del modello."
+        }
+      ],
+      "description": "L’AX-170 del 1986 fu uno dei computer Sakhr più diffusi nei paesi arabi. Prodotto da Sanyo, offriva programmi di videoscrittura in arabo e inglese, calendario e grafica nel firmware. È affine al Sanyo MPC-2, ma la fonte descrive questa derivazione come probabile e segnala differenze nella scheda elettronica. Esiste anche l’AX-170F con tastiera arabo-francese; la presenza dell’uscita RGB varia tra gli esemplari."
+    },
+    {
+      "manufacturer": "Sakhr",
+      "model_name": "AX-200",
+      "source": {
+        "title": "MSX Resource Center — Sakhr AX-200",
+        "url": "https://www.msx.org/wiki/Sakhr_AX-200",
+        "publisher": "MSX Resource Center",
+        "source_type": "reference",
+        "access_date": "2026-11-25"
+      },
+      "evidence": "Scheda del modello https://www.msx.org/wiki/Sakhr_AX-200; dati fattuali sintetizzati in italiano. Le ipotesi restano esplicite.",
+      "configurations": [
+        {
+          "variant_name": "Scheda tecnica",
+          "specifications": [
+            {
+              "component_type": "CPU",
+              "component_name": null,
+              "property_name": "Modello",
+              "numeric_value": null,
+              "text_value": "Sharp LH0080A (Z80A)",
+              "unit": null,
+              "source": {
+                "title": "MSX Resource Center — Sakhr AX-200",
+                "url": "https://www.msx.org/wiki/Sakhr_AX-200",
+                "publisher": "MSX Resource Center",
+                "source_type": "reference",
+                "access_date": "2026-11-25"
+              },
+              "evidence": "Tabella e sezioni Specifications/Connections del modello: Modello — Sharp LH0080A (Z80A)"
+            },
+            {
+              "component_type": "RAM",
+              "component_name": null,
+              "property_name": "Capacità",
+              "numeric_value": 64,
+              "text_value": null,
+              "unit": "KB",
+              "source": {
+                "title": "MSX Resource Center — Sakhr AX-200",
+                "url": "https://www.msx.org/wiki/Sakhr_AX-200",
+                "publisher": "MSX Resource Center",
+                "source_type": "reference",
+                "access_date": "2026-11-25"
+              },
+              "evidence": "RAM: 64kB"
+            },
+            {
+              "component_type": "Video",
+              "component_name": null,
+              "property_name": "Memoria video",
+              "numeric_value": 16,
+              "text_value": null,
+              "unit": "KB",
+              "source": {
+                "title": "MSX Resource Center — Sakhr AX-200",
+                "url": "https://www.msx.org/wiki/Sakhr_AX-200",
+                "publisher": "MSX Resource Center",
+                "source_type": "reference",
+                "access_date": "2026-11-25"
+              },
+              "evidence": "VRAM: 16kB"
+            },
+            {
+              "component_type": "Video",
+              "component_name": null,
+              "property_name": "Controller",
+              "numeric_value": null,
+              "text_value": "Yamaha V9938",
+              "unit": null,
+              "source": {
+                "title": "MSX Resource Center — Sakhr AX-200",
+                "url": "https://www.msx.org/wiki/Sakhr_AX-200",
+                "publisher": "MSX Resource Center",
+                "source_type": "reference",
+                "access_date": "2026-11-25"
+              },
+              "evidence": "Tabella e sezioni Specifications/Connections del modello: Controller — Yamaha V9938"
+            },
+            {
+              "component_type": "Audio",
+              "component_name": null,
+              "property_name": "Chip audio",
+              "numeric_value": null,
+              "text_value": "PSG integrato nel Yamaha S3527",
+              "unit": null,
+              "source": {
+                "title": "MSX Resource Center — Sakhr AX-200",
+                "url": "https://www.msx.org/wiki/Sakhr_AX-200",
+                "publisher": "MSX Resource Center",
+                "source_type": "reference",
+                "access_date": "2026-11-25"
+              },
+              "evidence": "Tabella e sezioni Specifications/Connections del modello: Chip audio — PSG integrato nel Yamaha S3527"
+            },
+            {
+              "component_type": "Sistema",
+              "component_name": null,
+              "property_name": "Chipset",
+              "numeric_value": null,
+              "text_value": "Yamaha S3527",
+              "unit": null,
+              "source": {
+                "title": "MSX Resource Center — Sakhr AX-200",
+                "url": "https://www.msx.org/wiki/Sakhr_AX-200",
+                "publisher": "MSX Resource Center",
+                "source_type": "reference",
+                "access_date": "2026-11-25"
+              },
+              "evidence": "Tabella e sezioni Specifications/Connections del modello: Chipset — Yamaha S3527"
+            },
+            {
+              "component_type": "Sistema",
+              "component_name": null,
+              "property_name": "Standard",
+              "numeric_value": null,
+              "text_value": "MSX1 con VDP V9938",
+              "unit": null,
+              "source": {
+                "title": "MSX Resource Center — Sakhr AX-200",
+                "url": "https://www.msx.org/wiki/Sakhr_AX-200",
+                "publisher": "MSX Resource Center",
+                "source_type": "reference",
+                "access_date": "2026-11-25"
+              },
+              "evidence": "Tabella e sezioni Specifications/Connections del modello: Standard — MSX1 con VDP V9938"
+            },
+            {
+              "component_type": "Tastiera",
+              "component_name": null,
+              "property_name": "Disposizione",
+              "numeric_value": null,
+              "text_value": "QWERTY/arabo o AZERTY/arabo secondo allestimento",
+              "unit": null,
+              "source": {
+                "title": "MSX Resource Center — Sakhr AX-200",
+                "url": "https://www.msx.org/wiki/Sakhr_AX-200",
+                "publisher": "MSX Resource Center",
+                "source_type": "reference",
+                "access_date": "2026-11-25"
+              },
+              "evidence": "Tabella e sezioni Specifications/Connections del modello: Disposizione — QWERTY/arabo o AZERTY/arabo secondo allestimento"
+            },
+            {
+              "component_type": "Espansione",
+              "component_name": null,
+              "property_name": "Slot cartucce",
+              "numeric_value": 2,
+              "text_value": null,
+              "unit": null,
+              "source": {
+                "title": "MSX Resource Center — Sakhr AX-200",
+                "url": "https://www.msx.org/wiki/Sakhr_AX-200",
+                "publisher": "MSX Resource Center",
+                "source_type": "reference",
+                "access_date": "2026-11-25"
+              },
+              "evidence": "Tabella e sezioni Specifications/Connections del modello: Slot cartucce — 2"
+            },
+            {
+              "component_type": "Memorizzazione",
+              "component_name": null,
+              "property_name": "Supporti",
+              "numeric_value": null,
+              "text_value": "Cartucce MSX; moduli laterali Yamaha; registratore a cassette esterno",
+              "unit": null,
+              "source": {
+                "title": "MSX Resource Center — Sakhr AX-200",
+                "url": "https://www.msx.org/wiki/Sakhr_AX-200",
+                "publisher": "MSX Resource Center",
+                "source_type": "reference",
+                "access_date": "2026-11-25"
+              },
+              "evidence": "Tabella e sezioni Specifications/Connections del modello: Supporti — Cartucce MSX; moduli laterali Yamaha; registratore a cassette esterno"
+            },
+            {
+              "component_type": "Interfacce",
+              "component_name": null,
+              "property_name": "Collegamenti",
+              "numeric_value": null,
+              "text_value": "RF; video composito; RGB; cassette; parallela Centronics; 2 porte joystick; slot Yamaha a 60 pin",
+              "unit": null,
+              "source": {
+                "title": "MSX Resource Center — Sakhr AX-200",
+                "url": "https://www.msx.org/wiki/Sakhr_AX-200",
+                "publisher": "MSX Resource Center",
+                "source_type": "reference",
+                "access_date": "2026-11-25"
+              },
+              "evidence": "Tabella e sezioni Specifications/Connections del modello: Collegamenti — RF; video composito; RGB; cassette; parallela Centronics; 2 porte joystick; slot Yamaha a 60 pin"
+            }
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "fact_type": "Localizzazione e software",
+          "statement": "Firmware arabo con videoscrittura, calendario e grafica; applicazioni e lingue variano secondo il modello e l’allestimento.",
+          "source": {
+            "title": "MSX Resource Center — Sakhr AX-200",
+            "url": "https://www.msx.org/wiki/Sakhr_AX-200",
+            "publisher": "MSX Resource Center",
+            "source_type": "reference",
+            "access_date": "2026-11-25"
+          },
+          "evidence": "Sezione Firmware della scheda del modello."
+        },
+        {
+          "fact_type": "Organizzazione della memoria",
+          "statement": "I 64 KB di RAM sono suddivisi in due blocchi da 32 KB negli slot 0-0 e 0-2; questa disposizione può creare incompatibilità con software che gestisce male i sottoslot.",
+          "source": {
+            "title": "MSX Resource Center — Sakhr AX-200",
+            "url": "https://www.msx.org/wiki/Sakhr_AX-200",
+            "publisher": "MSX Resource Center",
+            "source_type": "reference",
+            "access_date": "2026-11-25"
+          },
+          "evidence": "RAM split between slots 0-0 and 0-2; Specifications."
+        }
+      ],
+      "description": "Il Sakhr AX-200 del 1986 derivava dallo Yamaha YIS-503II, adattato da Al Alamiah ai mercati di lingua araba. Pur appartenendo alla generazione MSX1, utilizzava il processore video V9938 dell’MSX2. La famiglia comprendeva versioni arabo-inglesi e arabo-francesi; il modulo musicale SFG-05 era generalmente associato all’allestimento AX-200M, che non va confuso con una dotazione universale di tutti gli AX-200."
+    },
+    {
+      "manufacturer": "Sakhr",
+      "model_name": "AX-200M",
+      "source": {
+        "title": "MSX Resource Center — Sakhr AX-200",
+        "url": "https://www.msx.org/wiki/Sakhr_AX-200",
+        "publisher": "MSX Resource Center",
+        "source_type": "reference",
+        "access_date": "2026-11-25"
+      },
+      "evidence": "Scheda del modello https://www.msx.org/wiki/Sakhr_AX-200; dati fattuali sintetizzati in italiano. Le ipotesi restano esplicite.",
+      "configurations": [
+        {
+          "variant_name": "Scheda tecnica",
+          "specifications": [
+            {
+              "component_type": "CPU",
+              "component_name": null,
+              "property_name": "Modello",
+              "numeric_value": null,
+              "text_value": "Sharp LH0080A (Z80A)",
+              "unit": null,
+              "source": {
+                "title": "MSX Resource Center — Sakhr AX-200",
+                "url": "https://www.msx.org/wiki/Sakhr_AX-200",
+                "publisher": "MSX Resource Center",
+                "source_type": "reference",
+                "access_date": "2026-11-25"
+              },
+              "evidence": "Tabella e sezioni Specifications/Connections del modello: Modello — Sharp LH0080A (Z80A)"
+            },
+            {
+              "component_type": "RAM",
+              "component_name": null,
+              "property_name": "Capacità",
+              "numeric_value": 64,
+              "text_value": null,
+              "unit": "KB",
+              "source": {
+                "title": "MSX Resource Center — Sakhr AX-200",
+                "url": "https://www.msx.org/wiki/Sakhr_AX-200",
+                "publisher": "MSX Resource Center",
+                "source_type": "reference",
+                "access_date": "2026-11-25"
+              },
+              "evidence": "RAM: 64kB"
+            },
+            {
+              "component_type": "Video",
+              "component_name": null,
+              "property_name": "Memoria video",
+              "numeric_value": 16,
+              "text_value": null,
+              "unit": "KB",
+              "source": {
+                "title": "MSX Resource Center — Sakhr AX-200",
+                "url": "https://www.msx.org/wiki/Sakhr_AX-200",
+                "publisher": "MSX Resource Center",
+                "source_type": "reference",
+                "access_date": "2026-11-25"
+              },
+              "evidence": "VRAM: 16kB"
+            },
+            {
+              "component_type": "Video",
+              "component_name": null,
+              "property_name": "Controller",
+              "numeric_value": null,
+              "text_value": "Yamaha V9938",
+              "unit": null,
+              "source": {
+                "title": "MSX Resource Center — Sakhr AX-200",
+                "url": "https://www.msx.org/wiki/Sakhr_AX-200",
+                "publisher": "MSX Resource Center",
+                "source_type": "reference",
+                "access_date": "2026-11-25"
+              },
+              "evidence": "Tabella e sezioni Specifications/Connections del modello: Controller — Yamaha V9938"
+            },
+            {
+              "component_type": "Audio",
+              "component_name": null,
+              "property_name": "Chip audio",
+              "numeric_value": null,
+              "text_value": "PSG integrato nel Yamaha S3527",
+              "unit": null,
+              "source": {
+                "title": "MSX Resource Center — Sakhr AX-200",
+                "url": "https://www.msx.org/wiki/Sakhr_AX-200",
+                "publisher": "MSX Resource Center",
+                "source_type": "reference",
+                "access_date": "2026-11-25"
+              },
+              "evidence": "Tabella e sezioni Specifications/Connections del modello: Chip audio — PSG integrato nel Yamaha S3527"
+            },
+            {
+              "component_type": "Sistema",
+              "component_name": null,
+              "property_name": "Chipset",
+              "numeric_value": null,
+              "text_value": "Yamaha S3527",
+              "unit": null,
+              "source": {
+                "title": "MSX Resource Center — Sakhr AX-200",
+                "url": "https://www.msx.org/wiki/Sakhr_AX-200",
+                "publisher": "MSX Resource Center",
+                "source_type": "reference",
+                "access_date": "2026-11-25"
+              },
+              "evidence": "Tabella e sezioni Specifications/Connections del modello: Chipset — Yamaha S3527"
+            },
+            {
+              "component_type": "Sistema",
+              "component_name": null,
+              "property_name": "Standard",
+              "numeric_value": null,
+              "text_value": "MSX1 con VDP V9938",
+              "unit": null,
+              "source": {
+                "title": "MSX Resource Center — Sakhr AX-200",
+                "url": "https://www.msx.org/wiki/Sakhr_AX-200",
+                "publisher": "MSX Resource Center",
+                "source_type": "reference",
+                "access_date": "2026-11-25"
+              },
+              "evidence": "Tabella e sezioni Specifications/Connections del modello: Standard — MSX1 con VDP V9938"
+            },
+            {
+              "component_type": "Tastiera",
+              "component_name": null,
+              "property_name": "Disposizione",
+              "numeric_value": null,
+              "text_value": "QWERTY/arabo",
+              "unit": null,
+              "source": {
+                "title": "MSX Resource Center — Sakhr AX-200",
+                "url": "https://www.msx.org/wiki/Sakhr_AX-200",
+                "publisher": "MSX Resource Center",
+                "source_type": "reference",
+                "access_date": "2026-11-25"
+              },
+              "evidence": "Tabella e sezioni Specifications/Connections del modello: Disposizione — QWERTY/arabo"
+            },
+            {
+              "component_type": "Espansione",
+              "component_name": null,
+              "property_name": "Slot cartucce",
+              "numeric_value": 2,
+              "text_value": null,
+              "unit": null,
+              "source": {
+                "title": "MSX Resource Center — Sakhr AX-200",
+                "url": "https://www.msx.org/wiki/Sakhr_AX-200",
+                "publisher": "MSX Resource Center",
+                "source_type": "reference",
+                "access_date": "2026-11-25"
+              },
+              "evidence": "Tabella e sezioni Specifications/Connections del modello: Slot cartucce — 2"
+            },
+            {
+              "component_type": "Memorizzazione",
+              "component_name": null,
+              "property_name": "Supporti",
+              "numeric_value": null,
+              "text_value": "Cartucce MSX; modulo Yamaha SFG-05; registratore a cassette esterno",
+              "unit": null,
+              "source": {
+                "title": "MSX Resource Center — Sakhr AX-200",
+                "url": "https://www.msx.org/wiki/Sakhr_AX-200",
+                "publisher": "MSX Resource Center",
+                "source_type": "reference",
+                "access_date": "2026-11-25"
+              },
+              "evidence": "Tabella e sezioni Specifications/Connections del modello: Supporti — Cartucce MSX; modulo Yamaha SFG-05; registratore a cassette esterno"
+            },
+            {
+              "component_type": "Interfacce",
+              "component_name": null,
+              "property_name": "Collegamenti",
+              "numeric_value": null,
+              "text_value": "RF; video composito; RGB; cassette; parallela Centronics; 2 porte joystick; slot Yamaha a 60 pin; tramite SFG-05: audio stereo, MIDI IN/OUT e tastiera musicale",
+              "unit": null,
+              "source": {
+                "title": "MSX Resource Center — Sakhr AX-200",
+                "url": "https://www.msx.org/wiki/Sakhr_AX-200",
+                "publisher": "MSX Resource Center",
+                "source_type": "reference",
+                "access_date": "2026-11-25"
+              },
+              "evidence": "Tabella e sezioni Specifications/Connections del modello: Collegamenti — RF; video composito; RGB; cassette; parallela Centronics; 2 porte joystick; slot Yamaha a 60 pin; tramite SFG-05: audio stereo, MIDI IN/OUT e tastiera musicale"
+            },
+            {
+              "component_type": "Audio",
+              "component_name": null,
+              "property_name": "Modulo musicale",
+              "numeric_value": null,
+              "text_value": "Yamaha SFG-05: sintesi FM e MIDI",
+              "unit": null,
+              "source": {
+                "title": "MSX Resource Center — Sakhr AX-200",
+                "url": "https://www.msx.org/wiki/Sakhr_AX-200",
+                "publisher": "MSX Resource Center",
+                "source_type": "reference",
+                "access_date": "2026-11-25"
+              },
+              "evidence": "Tabella e sezioni Specifications/Connections del modello: Modulo musicale — Yamaha SFG-05: sintesi FM e MIDI"
+            }
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "fact_type": "Localizzazione e software",
+          "statement": "Firmware arabo con videoscrittura, calendario e grafica; applicazioni e lingue variano secondo il modello e l’allestimento.",
+          "source": {
+            "title": "MSX Resource Center — Sakhr AX-200",
+            "url": "https://www.msx.org/wiki/Sakhr_AX-200",
+            "publisher": "MSX Resource Center",
+            "source_type": "reference",
+            "access_date": "2026-11-25"
+          },
+          "evidence": "Sezione Firmware della scheda del modello."
+        },
+        {
+          "fact_type": "Organizzazione della memoria",
+          "statement": "I 64 KB di RAM sono suddivisi in due blocchi da 32 KB negli slot 0-0 e 0-2; questa disposizione può creare incompatibilità con software che gestisce male i sottoslot.",
+          "source": {
+            "title": "MSX Resource Center — Sakhr AX-200",
+            "url": "https://www.msx.org/wiki/Sakhr_AX-200",
+            "publisher": "MSX Resource Center",
+            "source_type": "reference",
+            "access_date": "2026-11-25"
+          },
+          "evidence": "RAM split between slots 0-0 and 0-2; Specifications."
+        }
+      ],
+      "description": "L’AX-200M era l’allestimento arabo-inglese della famiglia Sakhr AX-200, basata sullo Yamaha YIS-503II e commercializzata nel 1986. La sigla M compare sull’etichetta inferiore ed è associata al modulo musicale Yamaha SFG-05, con sintesi FM e collegamenti MIDI. Il computer conservava il firmware arabo con calendario e videoscrittura e una tastiera QWERTY con caratteri arabi."
+    },
+    {
+      "manufacturer": "Sakhr",
+      "model_name": "AX-230",
+      "source": {
+        "title": "MSX Resource Center — Sakhr AX-230",
+        "url": "https://www.msx.org/wiki/Sakhr_AX-230",
+        "publisher": "MSX Resource Center",
+        "source_type": "reference",
+        "access_date": "2026-11-25"
+      },
+      "evidence": "Scheda del modello https://www.msx.org/wiki/Sakhr_AX-230; dati fattuali sintetizzati in italiano. Le ipotesi restano esplicite.",
+      "configurations": [
+        {
+          "variant_name": "Scheda tecnica",
+          "specifications": [
+            {
+              "component_type": "CPU",
+              "component_name": null,
+              "property_name": "Modello",
+              "numeric_value": null,
+              "text_value": "Z80A integrato nel Toshiba T7937A",
+              "unit": null,
+              "source": {
+                "title": "MSX Resource Center — Sakhr AX-230",
+                "url": "https://www.msx.org/wiki/Sakhr_AX-230",
+                "publisher": "MSX Resource Center",
+                "source_type": "reference",
+                "access_date": "2026-11-25"
+              },
+              "evidence": "Tabella e sezioni Specifications/Connections del modello: Modello — Z80A integrato nel Toshiba T7937A"
+            },
+            {
+              "component_type": "RAM",
+              "component_name": null,
+              "property_name": "Capacità",
+              "numeric_value": 64,
+              "text_value": null,
+              "unit": "KB",
+              "source": {
+                "title": "MSX Resource Center — Sakhr AX-230",
+                "url": "https://www.msx.org/wiki/Sakhr_AX-230",
+                "publisher": "MSX Resource Center",
+                "source_type": "reference",
+                "access_date": "2026-11-25"
+              },
+              "evidence": "RAM: 64kB"
+            },
+            {
+              "component_type": "Video",
+              "component_name": null,
+              "property_name": "Memoria video",
+              "numeric_value": 16,
+              "text_value": null,
+              "unit": "KB",
+              "source": {
+                "title": "MSX Resource Center — Sakhr AX-230",
+                "url": "https://www.msx.org/wiki/Sakhr_AX-230",
+                "publisher": "MSX Resource Center",
+                "source_type": "reference",
+                "access_date": "2026-11-25"
+              },
+              "evidence": "VRAM: 16kB"
+            },
+            {
+              "component_type": "Video",
+              "component_name": null,
+              "property_name": "Controller",
+              "numeric_value": null,
+              "text_value": "Toshiba T6950 integrato nel T7937A",
+              "unit": null,
+              "source": {
+                "title": "MSX Resource Center — Sakhr AX-230",
+                "url": "https://www.msx.org/wiki/Sakhr_AX-230",
+                "publisher": "MSX Resource Center",
+                "source_type": "reference",
+                "access_date": "2026-11-25"
+              },
+              "evidence": "Tabella e sezioni Specifications/Connections del modello: Controller — Toshiba T6950 integrato nel T7937A"
+            },
+            {
+              "component_type": "Audio",
+              "component_name": null,
+              "property_name": "Chip audio",
+              "numeric_value": null,
+              "text_value": "PSG compatibile AY-3-8910 integrato nel Toshiba T7937A",
+              "unit": null,
+              "source": {
+                "title": "MSX Resource Center — Sakhr AX-230",
+                "url": "https://www.msx.org/wiki/Sakhr_AX-230",
+                "publisher": "MSX Resource Center",
+                "source_type": "reference",
+                "access_date": "2026-11-25"
+              },
+              "evidence": "Tabella e sezioni Specifications/Connections del modello: Chip audio — PSG compatibile AY-3-8910 integrato nel Toshiba T7937A"
+            },
+            {
+              "component_type": "Sistema",
+              "component_name": null,
+              "property_name": "Chipset",
+              "numeric_value": null,
+              "text_value": "Toshiba T7937A",
+              "unit": null,
+              "source": {
+                "title": "MSX Resource Center — Sakhr AX-230",
+                "url": "https://www.msx.org/wiki/Sakhr_AX-230",
+                "publisher": "MSX Resource Center",
+                "source_type": "reference",
+                "access_date": "2026-11-25"
+              },
+              "evidence": "Tabella e sezioni Specifications/Connections del modello: Chipset — Toshiba T7937A"
+            },
+            {
+              "component_type": "Sistema",
+              "component_name": null,
+              "property_name": "Standard",
+              "numeric_value": null,
+              "text_value": "MSX1",
+              "unit": null,
+              "source": {
+                "title": "MSX Resource Center — Sakhr AX-230",
+                "url": "https://www.msx.org/wiki/Sakhr_AX-230",
+                "publisher": "MSX Resource Center",
+                "source_type": "reference",
+                "access_date": "2026-11-25"
+              },
+              "evidence": "Tabella e sezioni Specifications/Connections del modello: Standard — MSX1"
+            },
+            {
+              "component_type": "Tastiera",
+              "component_name": null,
+              "property_name": "Disposizione",
+              "numeric_value": null,
+              "text_value": "QWERTY/arabo",
+              "unit": null,
+              "source": {
+                "title": "MSX Resource Center — Sakhr AX-230",
+                "url": "https://www.msx.org/wiki/Sakhr_AX-230",
+                "publisher": "MSX Resource Center",
+                "source_type": "reference",
+                "access_date": "2026-11-25"
+              },
+              "evidence": "Tabella e sezioni Specifications/Connections del modello: Disposizione — QWERTY/arabo"
+            },
+            {
+              "component_type": "Espansione",
+              "component_name": null,
+              "property_name": "Slot cartucce",
+              "numeric_value": 1,
+              "text_value": null,
+              "unit": null,
+              "source": {
+                "title": "MSX Resource Center — Sakhr AX-230",
+                "url": "https://www.msx.org/wiki/Sakhr_AX-230",
+                "publisher": "MSX Resource Center",
+                "source_type": "reference",
+                "access_date": "2026-11-25"
+              },
+              "evidence": "Tabella e sezioni Specifications/Connections del modello: Slot cartucce — 1"
+            },
+            {
+              "component_type": "Memorizzazione",
+              "component_name": null,
+              "property_name": "Supporti",
+              "numeric_value": null,
+              "text_value": "Cartucce MSX; registratore a cassette esterno",
+              "unit": null,
+              "source": {
+                "title": "MSX Resource Center — Sakhr AX-230",
+                "url": "https://www.msx.org/wiki/Sakhr_AX-230",
+                "publisher": "MSX Resource Center",
+                "source_type": "reference",
+                "access_date": "2026-11-25"
+              },
+              "evidence": "Tabella e sezioni Specifications/Connections del modello: Supporti — Cartucce MSX; registratore a cassette esterno"
+            },
+            {
+              "component_type": "Interfacce",
+              "component_name": null,
+              "property_name": "Collegamenti",
+              "numeric_value": null,
+              "text_value": "RF; video composito; RGB; cassette; parallela Centronics; 2 porte joystick",
+              "unit": null,
+              "source": {
+                "title": "MSX Resource Center — Sakhr AX-230",
+                "url": "https://www.msx.org/wiki/Sakhr_AX-230",
+                "publisher": "MSX Resource Center",
+                "source_type": "reference",
+                "access_date": "2026-11-25"
+              },
+              "evidence": "Tabella e sezioni Specifications/Connections del modello: Collegamenti — RF; video composito; RGB; cassette; parallela Centronics; 2 porte joystick"
+            }
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "fact_type": "Localizzazione e software",
+          "statement": "Firmware arabo con videoscrittura, calendario e grafica; applicazioni e lingue variano secondo il modello e l’allestimento.",
+          "source": {
+            "title": "MSX Resource Center — Sakhr AX-230",
+            "url": "https://www.msx.org/wiki/Sakhr_AX-230",
+            "publisher": "MSX Resource Center",
+            "source_type": "reference",
+            "access_date": "2026-11-25"
+          },
+          "evidence": "Sezione Firmware della scheda del modello."
+        }
+      ],
+      "description": "Il Sakhr AX-230 fu un MSX per i mercati arabi prodotto da Sanyo, documentato dalla fonte nel periodo 1986–1993. Era disponibile in blu, grigio o rosso e affiancava ai programmi di videoscrittura un firmware con quindici giochi educativi e dieci ricreativi. Rispetto ai modelli affini della famiglia MPC-2 disponeva dell’uscita RGB, ma conservava un solo slot per cartucce."
+    },
+    {
+      "manufacturer": "Sakhr",
+      "model_name": "AX-350",
+      "source": {
+        "title": "MSX Resource Center — Sakhr AX-350",
+        "url": "https://www.msx.org/wiki/Sakhr_AX-350",
+        "publisher": "MSX Resource Center",
+        "source_type": "reference",
+        "access_date": "2026-11-25"
+      },
+      "evidence": "Scheda del modello https://www.msx.org/wiki/Sakhr_AX-350; dati fattuali sintetizzati in italiano. Le ipotesi restano esplicite.",
+      "configurations": [
+        {
+          "variant_name": "Scheda tecnica",
+          "specifications": [
+            {
+              "component_type": "CPU",
+              "component_name": null,
+              "property_name": "Modello",
+              "numeric_value": null,
+              "text_value": "Zilog Z80A",
+              "unit": null,
+              "source": {
+                "title": "MSX Resource Center — Sakhr AX-350",
+                "url": "https://www.msx.org/wiki/Sakhr_AX-350",
+                "publisher": "MSX Resource Center",
+                "source_type": "reference",
+                "access_date": "2026-11-25"
+              },
+              "evidence": "Tabella e sezioni Specifications/Connections del modello: Modello — Zilog Z80A"
+            },
+            {
+              "component_type": "RAM",
+              "component_name": null,
+              "property_name": "Capacità",
+              "numeric_value": 128,
+              "text_value": null,
+              "unit": "KB",
+              "source": {
+                "title": "MSX Resource Center — Sakhr AX-350",
+                "url": "https://www.msx.org/wiki/Sakhr_AX-350",
+                "publisher": "MSX Resource Center",
+                "source_type": "reference",
+                "access_date": "2026-11-25"
+              },
+              "evidence": "RAM: 128kB"
+            },
+            {
+              "component_type": "Video",
+              "component_name": null,
+              "property_name": "Memoria video",
+              "numeric_value": 128,
+              "text_value": null,
+              "unit": "KB",
+              "source": {
+                "title": "MSX Resource Center — Sakhr AX-350",
+                "url": "https://www.msx.org/wiki/Sakhr_AX-350",
+                "publisher": "MSX Resource Center",
+                "source_type": "reference",
+                "access_date": "2026-11-25"
+              },
+              "evidence": "VRAM: 128kB"
+            },
+            {
+              "component_type": "Video",
+              "component_name": null,
+              "property_name": "Controller",
+              "numeric_value": null,
+              "text_value": "Yamaha V9938",
+              "unit": null,
+              "source": {
+                "title": "MSX Resource Center — Sakhr AX-350",
+                "url": "https://www.msx.org/wiki/Sakhr_AX-350",
+                "publisher": "MSX Resource Center",
+                "source_type": "reference",
+                "access_date": "2026-11-25"
+              },
+              "evidence": "Tabella e sezioni Specifications/Connections del modello: Controller — Yamaha V9938"
+            },
+            {
+              "component_type": "Audio",
+              "component_name": null,
+              "property_name": "Chip audio",
+              "numeric_value": null,
+              "text_value": "YM2149 integrato nel Yamaha S1985",
+              "unit": null,
+              "source": {
+                "title": "MSX Resource Center — Sakhr AX-350",
+                "url": "https://www.msx.org/wiki/Sakhr_AX-350",
+                "publisher": "MSX Resource Center",
+                "source_type": "reference",
+                "access_date": "2026-11-25"
+              },
+              "evidence": "Tabella e sezioni Specifications/Connections del modello: Chip audio — YM2149 integrato nel Yamaha S1985"
+            },
+            {
+              "component_type": "Sistema",
+              "component_name": null,
+              "property_name": "Chipset",
+              "numeric_value": null,
+              "text_value": "Yamaha S1985",
+              "unit": null,
+              "source": {
+                "title": "MSX Resource Center — Sakhr AX-350",
+                "url": "https://www.msx.org/wiki/Sakhr_AX-350",
+                "publisher": "MSX Resource Center",
+                "source_type": "reference",
+                "access_date": "2026-11-25"
+              },
+              "evidence": "Tabella e sezioni Specifications/Connections del modello: Chipset — Yamaha S1985"
+            },
+            {
+              "component_type": "Sistema",
+              "component_name": null,
+              "property_name": "Standard",
+              "numeric_value": null,
+              "text_value": "MSX2",
+              "unit": null,
+              "source": {
+                "title": "MSX Resource Center — Sakhr AX-350",
+                "url": "https://www.msx.org/wiki/Sakhr_AX-350",
+                "publisher": "MSX Resource Center",
+                "source_type": "reference",
+                "access_date": "2026-11-25"
+              },
+              "evidence": "Tabella e sezioni Specifications/Connections del modello: Standard — MSX2"
+            },
+            {
+              "component_type": "Tastiera",
+              "component_name": null,
+              "property_name": "Disposizione",
+              "numeric_value": null,
+              "text_value": "QWERTY/arabo",
+              "unit": null,
+              "source": {
+                "title": "MSX Resource Center — Sakhr AX-350",
+                "url": "https://www.msx.org/wiki/Sakhr_AX-350",
+                "publisher": "MSX Resource Center",
+                "source_type": "reference",
+                "access_date": "2026-11-25"
+              },
+              "evidence": "Tabella e sezioni Specifications/Connections del modello: Disposizione — QWERTY/arabo"
+            },
+            {
+              "component_type": "Espansione",
+              "component_name": null,
+              "property_name": "Slot cartucce",
+              "numeric_value": 2,
+              "text_value": null,
+              "unit": null,
+              "source": {
+                "title": "MSX Resource Center — Sakhr AX-350",
+                "url": "https://www.msx.org/wiki/Sakhr_AX-350",
+                "publisher": "MSX Resource Center",
+                "source_type": "reference",
+                "access_date": "2026-11-25"
+              },
+              "evidence": "Tabella e sezioni Specifications/Connections del modello: Slot cartucce — 2"
+            },
+            {
+              "component_type": "Memorizzazione",
+              "component_name": null,
+              "property_name": "Supporti",
+              "numeric_value": null,
+              "text_value": "Cartucce MSX; floppy DD da 3,5 pollici, 720 KB",
+              "unit": null,
+              "source": {
+                "title": "MSX Resource Center — Sakhr AX-350",
+                "url": "https://www.msx.org/wiki/Sakhr_AX-350",
+                "publisher": "MSX Resource Center",
+                "source_type": "reference",
+                "access_date": "2026-11-25"
+              },
+              "evidence": "Tabella e sezioni Specifications/Connections del modello: Supporti — Cartucce MSX; floppy DD da 3,5 pollici, 720 KB"
+            },
+            {
+              "component_type": "Interfacce",
+              "component_name": null,
+              "property_name": "Collegamenti",
+              "numeric_value": null,
+              "text_value": "RF; video composito; RGB; cassette; parallela Centronics; 2 porte joystick; connettore per seconda unità floppy",
+              "unit": null,
+              "source": {
+                "title": "MSX Resource Center — Sakhr AX-350",
+                "url": "https://www.msx.org/wiki/Sakhr_AX-350",
+                "publisher": "MSX Resource Center",
+                "source_type": "reference",
+                "access_date": "2026-11-25"
+              },
+              "evidence": "Tabella e sezioni Specifications/Connections del modello: Collegamenti — RF; video composito; RGB; cassette; parallela Centronics; 2 porte joystick; connettore per seconda unità floppy"
+            },
+            {
+              "component_type": "Memorizzazione",
+              "component_name": null,
+              "property_name": "Unità floppy integrate",
+              "numeric_value": 1,
+              "text_value": null,
+              "unit": null,
+              "source": {
+                "title": "MSX Resource Center — Sakhr AX-350",
+                "url": "https://www.msx.org/wiki/Sakhr_AX-350",
+                "publisher": "MSX Resource Center",
+                "source_type": "reference",
+                "access_date": "2026-11-25"
+              },
+              "evidence": "Tabella e sezioni Specifications/Connections del modello: Unità floppy integrate — 1"
+            },
+            {
+              "component_type": "Memorizzazione",
+              "component_name": null,
+              "property_name": "Capacità per floppy DD",
+              "numeric_value": 720,
+              "text_value": null,
+              "unit": "KB",
+              "source": {
+                "title": "MSX Resource Center — Sakhr AX-350",
+                "url": "https://www.msx.org/wiki/Sakhr_AX-350",
+                "publisher": "MSX Resource Center",
+                "source_type": "reference",
+                "access_date": "2026-11-25"
+              },
+              "evidence": "Tabella e sezioni Specifications/Connections del modello: Capacità per floppy DD — 720"
+            },
+            {
+              "component_type": "Memorizzazione",
+              "component_name": null,
+              "property_name": "Controller floppy",
+              "numeric_value": null,
+              "text_value": "Fujitsu MB8877A",
+              "unit": null,
+              "source": {
+                "title": "MSX Resource Center — Sakhr AX-350",
+                "url": "https://www.msx.org/wiki/Sakhr_AX-350",
+                "publisher": "MSX Resource Center",
+                "source_type": "reference",
+                "access_date": "2026-11-25"
+              },
+              "evidence": "Tabella e sezioni Specifications/Connections del modello: Controller floppy — Fujitsu MB8877A"
+            },
+            {
+              "component_type": "ROM",
+              "component_name": null,
+              "property_name": "Capacità del chip ROM",
+              "numeric_value": 512,
+              "text_value": null,
+              "unit": "KB",
+              "source": {
+                "title": "MSX Resource Center — Sakhr AX-350",
+                "url": "https://www.msx.org/wiki/Sakhr_AX-350",
+                "publisher": "MSX Resource Center",
+                "source_type": "reference",
+                "access_date": "2026-11-25"
+              },
+              "evidence": "Chip ROM da 512kB; la fonte distingue la regione effettivamente popolata e lo spazio vuoto. Non è dichiarata una ROM utile di 512 KB."
+            },
+            {
+              "component_type": "RAM",
+              "component_name": null,
+              "property_name": "Opzioni di memoria",
+              "numeric_value": null,
+              "text_value": "Espansione documentata a 256 KB con modifica hardware; non dotazione di base",
+              "unit": null,
+              "source": {
+                "title": "MSX Resource Center — Sakhr AX-350",
+                "url": "https://www.msx.org/wiki/Sakhr_AX-350",
+                "publisher": "MSX Resource Center",
+                "source_type": "reference",
+                "access_date": "2026-11-25"
+              },
+              "evidence": "Tabella e sezioni Specifications/Connections del modello: Opzioni di memoria — Espansione documentata a 256 KB con modifica hardware; non dotazione di base"
+            }
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "fact_type": "Localizzazione e software",
+          "statement": "Firmware arabo con videoscrittura, calendario e grafica; applicazioni e lingue variano secondo il modello e l’allestimento.",
+          "source": {
+            "title": "MSX Resource Center — Sakhr AX-350",
+            "url": "https://www.msx.org/wiki/Sakhr_AX-350",
+            "publisher": "MSX Resource Center",
+            "source_type": "reference",
+            "access_date": "2026-11-25"
+          },
+          "evidence": "Sezione Firmware della scheda del modello."
+        },
+        {
+          "fact_type": "Identificazione della revisione",
+          "statement": "Il frontale AX350 non distingue sempre AX-350 da AX-350II: controllare etichetta inferiore e firmware. La fonte considera ancora ipotetico lo status di prototipo dei rari AX-350 originari.",
+          "source": {
+            "title": "MSX Resource Center — Sakhr AX-350",
+            "url": "https://www.msx.org/wiki/Sakhr_AX-350",
+            "publisher": "MSX Resource Center",
+            "source_type": "reference",
+            "access_date": "2026-11-25"
+          },
+          "evidence": "Description/Computer: molti AX350 sono etichettati AX-350II; “Probably ... prototypes”."
+        }
+      ],
+      "description": "L’AX-350 del 1987 portò lo standard MSX2 nella gamma Sakhr localizzata da Al Alamiah, su una piattaforma Yamaha affine a YIS-604/128 e CX7M/128. Comprendeva floppy integrato e programmi in arabo. L’identificazione della revisione richiede attenzione: numerosi esemplari recano AX350 sul frontale ma AX-350II sull’etichetta inferiore; la fonte documenta differenze di firmware e considera non ancora certa la natura dei pochi AX-350 originari."
+    },
+    {
+      "manufacturer": "Sakhr",
+      "model_name": "AX-350 II",
+      "source": {
+        "title": "MSX Resource Center — Sakhr AX-350II",
+        "url": "https://www.msx.org/wiki/Sakhr_AX-350II",
+        "publisher": "MSX Resource Center",
+        "source_type": "reference",
+        "access_date": "2026-11-25"
+      },
+      "evidence": "Scheda del modello https://www.msx.org/wiki/Sakhr_AX-350II; dati fattuali sintetizzati in italiano. Le ipotesi restano esplicite.",
+      "configurations": [
+        {
+          "variant_name": "Scheda tecnica",
+          "specifications": [
+            {
+              "component_type": "CPU",
+              "component_name": null,
+              "property_name": "Modello",
+              "numeric_value": null,
+              "text_value": "Zilog Z80A",
+              "unit": null,
+              "source": {
+                "title": "MSX Resource Center — Sakhr AX-350II",
+                "url": "https://www.msx.org/wiki/Sakhr_AX-350II",
+                "publisher": "MSX Resource Center",
+                "source_type": "reference",
+                "access_date": "2026-11-25"
+              },
+              "evidence": "Tabella e sezioni Specifications/Connections del modello: Modello — Zilog Z80A"
+            },
+            {
+              "component_type": "RAM",
+              "component_name": null,
+              "property_name": "Capacità",
+              "numeric_value": 128,
+              "text_value": null,
+              "unit": "KB",
+              "source": {
+                "title": "MSX Resource Center — Sakhr AX-350II",
+                "url": "https://www.msx.org/wiki/Sakhr_AX-350II",
+                "publisher": "MSX Resource Center",
+                "source_type": "reference",
+                "access_date": "2026-11-25"
+              },
+              "evidence": "RAM: 128kB"
+            },
+            {
+              "component_type": "Video",
+              "component_name": null,
+              "property_name": "Memoria video",
+              "numeric_value": 128,
+              "text_value": null,
+              "unit": "KB",
+              "source": {
+                "title": "MSX Resource Center — Sakhr AX-350II",
+                "url": "https://www.msx.org/wiki/Sakhr_AX-350II",
+                "publisher": "MSX Resource Center",
+                "source_type": "reference",
+                "access_date": "2026-11-25"
+              },
+              "evidence": "VRAM: 128kB"
+            },
+            {
+              "component_type": "Video",
+              "component_name": null,
+              "property_name": "Controller",
+              "numeric_value": null,
+              "text_value": "Yamaha V9938",
+              "unit": null,
+              "source": {
+                "title": "MSX Resource Center — Sakhr AX-350II",
+                "url": "https://www.msx.org/wiki/Sakhr_AX-350II",
+                "publisher": "MSX Resource Center",
+                "source_type": "reference",
+                "access_date": "2026-11-25"
+              },
+              "evidence": "Tabella e sezioni Specifications/Connections del modello: Controller — Yamaha V9938"
+            },
+            {
+              "component_type": "Audio",
+              "component_name": null,
+              "property_name": "Chip audio",
+              "numeric_value": null,
+              "text_value": "YM2149 integrato nel Yamaha S1985",
+              "unit": null,
+              "source": {
+                "title": "MSX Resource Center — Sakhr AX-350II",
+                "url": "https://www.msx.org/wiki/Sakhr_AX-350II",
+                "publisher": "MSX Resource Center",
+                "source_type": "reference",
+                "access_date": "2026-11-25"
+              },
+              "evidence": "Tabella e sezioni Specifications/Connections del modello: Chip audio — YM2149 integrato nel Yamaha S1985"
+            },
+            {
+              "component_type": "Sistema",
+              "component_name": null,
+              "property_name": "Chipset",
+              "numeric_value": null,
+              "text_value": "Yamaha S1985",
+              "unit": null,
+              "source": {
+                "title": "MSX Resource Center — Sakhr AX-350II",
+                "url": "https://www.msx.org/wiki/Sakhr_AX-350II",
+                "publisher": "MSX Resource Center",
+                "source_type": "reference",
+                "access_date": "2026-11-25"
+              },
+              "evidence": "Tabella e sezioni Specifications/Connections del modello: Chipset — Yamaha S1985"
+            },
+            {
+              "component_type": "Sistema",
+              "component_name": null,
+              "property_name": "Standard",
+              "numeric_value": null,
+              "text_value": "MSX2",
+              "unit": null,
+              "source": {
+                "title": "MSX Resource Center — Sakhr AX-350II",
+                "url": "https://www.msx.org/wiki/Sakhr_AX-350II",
+                "publisher": "MSX Resource Center",
+                "source_type": "reference",
+                "access_date": "2026-11-25"
+              },
+              "evidence": "Tabella e sezioni Specifications/Connections del modello: Standard — MSX2"
+            },
+            {
+              "component_type": "Tastiera",
+              "component_name": null,
+              "property_name": "Disposizione",
+              "numeric_value": null,
+              "text_value": "QWERTY/arabo",
+              "unit": null,
+              "source": {
+                "title": "MSX Resource Center — Sakhr AX-350II",
+                "url": "https://www.msx.org/wiki/Sakhr_AX-350II",
+                "publisher": "MSX Resource Center",
+                "source_type": "reference",
+                "access_date": "2026-11-25"
+              },
+              "evidence": "Tabella e sezioni Specifications/Connections del modello: Disposizione — QWERTY/arabo"
+            },
+            {
+              "component_type": "Espansione",
+              "component_name": null,
+              "property_name": "Slot cartucce",
+              "numeric_value": 2,
+              "text_value": null,
+              "unit": null,
+              "source": {
+                "title": "MSX Resource Center — Sakhr AX-350II",
+                "url": "https://www.msx.org/wiki/Sakhr_AX-350II",
+                "publisher": "MSX Resource Center",
+                "source_type": "reference",
+                "access_date": "2026-11-25"
+              },
+              "evidence": "Tabella e sezioni Specifications/Connections del modello: Slot cartucce — 2"
+            },
+            {
+              "component_type": "Memorizzazione",
+              "component_name": null,
+              "property_name": "Supporti",
+              "numeric_value": null,
+              "text_value": "Cartucce MSX; floppy DD da 3,5 pollici, 720 KB",
+              "unit": null,
+              "source": {
+                "title": "MSX Resource Center — Sakhr AX-350II",
+                "url": "https://www.msx.org/wiki/Sakhr_AX-350II",
+                "publisher": "MSX Resource Center",
+                "source_type": "reference",
+                "access_date": "2026-11-25"
+              },
+              "evidence": "Tabella e sezioni Specifications/Connections del modello: Supporti — Cartucce MSX; floppy DD da 3,5 pollici, 720 KB"
+            },
+            {
+              "component_type": "Interfacce",
+              "component_name": null,
+              "property_name": "Collegamenti",
+              "numeric_value": null,
+              "text_value": "RF; video composito; RGB; cassette; parallela Centronics; 2 porte joystick; connettore per seconda unità floppy",
+              "unit": null,
+              "source": {
+                "title": "MSX Resource Center — Sakhr AX-350II",
+                "url": "https://www.msx.org/wiki/Sakhr_AX-350II",
+                "publisher": "MSX Resource Center",
+                "source_type": "reference",
+                "access_date": "2026-11-25"
+              },
+              "evidence": "Tabella e sezioni Specifications/Connections del modello: Collegamenti — RF; video composito; RGB; cassette; parallela Centronics; 2 porte joystick; connettore per seconda unità floppy"
+            },
+            {
+              "component_type": "Memorizzazione",
+              "component_name": null,
+              "property_name": "Unità floppy integrate",
+              "numeric_value": 1,
+              "text_value": null,
+              "unit": null,
+              "source": {
+                "title": "MSX Resource Center — Sakhr AX-350II",
+                "url": "https://www.msx.org/wiki/Sakhr_AX-350II",
+                "publisher": "MSX Resource Center",
+                "source_type": "reference",
+                "access_date": "2026-11-25"
+              },
+              "evidence": "Tabella e sezioni Specifications/Connections del modello: Unità floppy integrate — 1"
+            },
+            {
+              "component_type": "Memorizzazione",
+              "component_name": null,
+              "property_name": "Capacità per floppy DD",
+              "numeric_value": 720,
+              "text_value": null,
+              "unit": "KB",
+              "source": {
+                "title": "MSX Resource Center — Sakhr AX-350II",
+                "url": "https://www.msx.org/wiki/Sakhr_AX-350II",
+                "publisher": "MSX Resource Center",
+                "source_type": "reference",
+                "access_date": "2026-11-25"
+              },
+              "evidence": "Tabella e sezioni Specifications/Connections del modello: Capacità per floppy DD — 720"
+            },
+            {
+              "component_type": "Memorizzazione",
+              "component_name": null,
+              "property_name": "Controller floppy",
+              "numeric_value": null,
+              "text_value": "Fujitsu MB8877A",
+              "unit": null,
+              "source": {
+                "title": "MSX Resource Center — Sakhr AX-350II",
+                "url": "https://www.msx.org/wiki/Sakhr_AX-350II",
+                "publisher": "MSX Resource Center",
+                "source_type": "reference",
+                "access_date": "2026-11-25"
+              },
+              "evidence": "Tabella e sezioni Specifications/Connections del modello: Controller floppy — Fujitsu MB8877A"
+            },
+            {
+              "component_type": "ROM",
+              "component_name": null,
+              "property_name": "Capacità del chip ROM",
+              "numeric_value": 512,
+              "text_value": null,
+              "unit": "KB",
+              "source": {
+                "title": "MSX Resource Center — Sakhr AX-350II",
+                "url": "https://www.msx.org/wiki/Sakhr_AX-350II",
+                "publisher": "MSX Resource Center",
+                "source_type": "reference",
+                "access_date": "2026-11-25"
+              },
+              "evidence": "Chip ROM da 512kB; la fonte distingue la regione effettivamente popolata e lo spazio vuoto. Non è dichiarata una ROM utile di 512 KB."
+            },
+            {
+              "component_type": "RAM",
+              "component_name": null,
+              "property_name": "Opzioni di memoria",
+              "numeric_value": null,
+              "text_value": "Espansione documentata a 256 KB con modifica hardware; non dotazione di base",
+              "unit": null,
+              "source": {
+                "title": "MSX Resource Center — Sakhr AX-350II",
+                "url": "https://www.msx.org/wiki/Sakhr_AX-350II",
+                "publisher": "MSX Resource Center",
+                "source_type": "reference",
+                "access_date": "2026-11-25"
+              },
+              "evidence": "Tabella e sezioni Specifications/Connections del modello: Opzioni di memoria — Espansione documentata a 256 KB con modifica hardware; non dotazione di base"
+            }
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "fact_type": "Localizzazione e software",
+          "statement": "Firmware arabo con videoscrittura, calendario e grafica; applicazioni e lingue variano secondo il modello e l’allestimento.",
+          "source": {
+            "title": "MSX Resource Center — Sakhr AX-350II",
+            "url": "https://www.msx.org/wiki/Sakhr_AX-350II",
+            "publisher": "MSX Resource Center",
+            "source_type": "reference",
+            "access_date": "2026-11-25"
+          },
+          "evidence": "Sezione Firmware della scheda del modello."
+        }
+      ]
+    },
+    {
+      "manufacturer": "Sakhr",
+      "model_name": "AX-350 II F",
+      "source": {
+        "title": "MSX Resource Center — Sakhr AX-350II",
+        "url": "https://www.msx.org/wiki/Sakhr_AX-350II",
+        "publisher": "MSX Resource Center",
+        "source_type": "reference",
+        "access_date": "2026-11-25"
+      },
+      "evidence": "Scheda del modello https://www.msx.org/wiki/Sakhr_AX-350II; dati fattuali sintetizzati in italiano. Le ipotesi restano esplicite.",
+      "configurations": [
+        {
+          "variant_name": "Scheda tecnica",
+          "specifications": [
+            {
+              "component_type": "CPU",
+              "component_name": null,
+              "property_name": "Modello",
+              "numeric_value": null,
+              "text_value": "Zilog Z80A",
+              "unit": null,
+              "source": {
+                "title": "MSX Resource Center — Sakhr AX-350II",
+                "url": "https://www.msx.org/wiki/Sakhr_AX-350II",
+                "publisher": "MSX Resource Center",
+                "source_type": "reference",
+                "access_date": "2026-11-25"
+              },
+              "evidence": "Tabella e sezioni Specifications/Connections del modello: Modello — Zilog Z80A"
+            },
+            {
+              "component_type": "RAM",
+              "component_name": null,
+              "property_name": "Capacità",
+              "numeric_value": 128,
+              "text_value": null,
+              "unit": "KB",
+              "source": {
+                "title": "MSX Resource Center — Sakhr AX-350II",
+                "url": "https://www.msx.org/wiki/Sakhr_AX-350II",
+                "publisher": "MSX Resource Center",
+                "source_type": "reference",
+                "access_date": "2026-11-25"
+              },
+              "evidence": "RAM: 128kB"
+            },
+            {
+              "component_type": "Video",
+              "component_name": null,
+              "property_name": "Memoria video",
+              "numeric_value": 128,
+              "text_value": null,
+              "unit": "KB",
+              "source": {
+                "title": "MSX Resource Center — Sakhr AX-350II",
+                "url": "https://www.msx.org/wiki/Sakhr_AX-350II",
+                "publisher": "MSX Resource Center",
+                "source_type": "reference",
+                "access_date": "2026-11-25"
+              },
+              "evidence": "VRAM: 128kB"
+            },
+            {
+              "component_type": "Video",
+              "component_name": null,
+              "property_name": "Controller",
+              "numeric_value": null,
+              "text_value": "Yamaha V9938",
+              "unit": null,
+              "source": {
+                "title": "MSX Resource Center — Sakhr AX-350II",
+                "url": "https://www.msx.org/wiki/Sakhr_AX-350II",
+                "publisher": "MSX Resource Center",
+                "source_type": "reference",
+                "access_date": "2026-11-25"
+              },
+              "evidence": "Tabella e sezioni Specifications/Connections del modello: Controller — Yamaha V9938"
+            },
+            {
+              "component_type": "Audio",
+              "component_name": null,
+              "property_name": "Chip audio",
+              "numeric_value": null,
+              "text_value": "YM2149 integrato nel Yamaha S1985",
+              "unit": null,
+              "source": {
+                "title": "MSX Resource Center — Sakhr AX-350II",
+                "url": "https://www.msx.org/wiki/Sakhr_AX-350II",
+                "publisher": "MSX Resource Center",
+                "source_type": "reference",
+                "access_date": "2026-11-25"
+              },
+              "evidence": "Tabella e sezioni Specifications/Connections del modello: Chip audio — YM2149 integrato nel Yamaha S1985"
+            },
+            {
+              "component_type": "Sistema",
+              "component_name": null,
+              "property_name": "Chipset",
+              "numeric_value": null,
+              "text_value": "Yamaha S1985",
+              "unit": null,
+              "source": {
+                "title": "MSX Resource Center — Sakhr AX-350II",
+                "url": "https://www.msx.org/wiki/Sakhr_AX-350II",
+                "publisher": "MSX Resource Center",
+                "source_type": "reference",
+                "access_date": "2026-11-25"
+              },
+              "evidence": "Tabella e sezioni Specifications/Connections del modello: Chipset — Yamaha S1985"
+            },
+            {
+              "component_type": "Sistema",
+              "component_name": null,
+              "property_name": "Standard",
+              "numeric_value": null,
+              "text_value": "MSX2",
+              "unit": null,
+              "source": {
+                "title": "MSX Resource Center — Sakhr AX-350II",
+                "url": "https://www.msx.org/wiki/Sakhr_AX-350II",
+                "publisher": "MSX Resource Center",
+                "source_type": "reference",
+                "access_date": "2026-11-25"
+              },
+              "evidence": "Tabella e sezioni Specifications/Connections del modello: Standard — MSX2"
+            },
+            {
+              "component_type": "Tastiera",
+              "component_name": null,
+              "property_name": "Disposizione",
+              "numeric_value": null,
+              "text_value": "AZERTY/arabo",
+              "unit": null,
+              "source": {
+                "title": "MSX Resource Center — Sakhr AX-350II",
+                "url": "https://www.msx.org/wiki/Sakhr_AX-350II",
+                "publisher": "MSX Resource Center",
+                "source_type": "reference",
+                "access_date": "2026-11-25"
+              },
+              "evidence": "Tabella e sezioni Specifications/Connections del modello: Disposizione — AZERTY/arabo"
+            },
+            {
+              "component_type": "Espansione",
+              "component_name": null,
+              "property_name": "Slot cartucce",
+              "numeric_value": 2,
+              "text_value": null,
+              "unit": null,
+              "source": {
+                "title": "MSX Resource Center — Sakhr AX-350II",
+                "url": "https://www.msx.org/wiki/Sakhr_AX-350II",
+                "publisher": "MSX Resource Center",
+                "source_type": "reference",
+                "access_date": "2026-11-25"
+              },
+              "evidence": "Tabella e sezioni Specifications/Connections del modello: Slot cartucce — 2"
+            },
+            {
+              "component_type": "Memorizzazione",
+              "component_name": null,
+              "property_name": "Supporti",
+              "numeric_value": null,
+              "text_value": "Cartucce MSX; floppy DD da 3,5 pollici, 720 KB",
+              "unit": null,
+              "source": {
+                "title": "MSX Resource Center — Sakhr AX-350II",
+                "url": "https://www.msx.org/wiki/Sakhr_AX-350II",
+                "publisher": "MSX Resource Center",
+                "source_type": "reference",
+                "access_date": "2026-11-25"
+              },
+              "evidence": "Tabella e sezioni Specifications/Connections del modello: Supporti — Cartucce MSX; floppy DD da 3,5 pollici, 720 KB"
+            },
+            {
+              "component_type": "Interfacce",
+              "component_name": null,
+              "property_name": "Collegamenti",
+              "numeric_value": null,
+              "text_value": "RF; video composito; RGB; cassette; parallela Centronics; 2 porte joystick; connettore per seconda unità floppy",
+              "unit": null,
+              "source": {
+                "title": "MSX Resource Center — Sakhr AX-350II",
+                "url": "https://www.msx.org/wiki/Sakhr_AX-350II",
+                "publisher": "MSX Resource Center",
+                "source_type": "reference",
+                "access_date": "2026-11-25"
+              },
+              "evidence": "Tabella e sezioni Specifications/Connections del modello: Collegamenti — RF; video composito; RGB; cassette; parallela Centronics; 2 porte joystick; connettore per seconda unità floppy"
+            },
+            {
+              "component_type": "Memorizzazione",
+              "component_name": null,
+              "property_name": "Unità floppy integrate",
+              "numeric_value": 1,
+              "text_value": null,
+              "unit": null,
+              "source": {
+                "title": "MSX Resource Center — Sakhr AX-350II",
+                "url": "https://www.msx.org/wiki/Sakhr_AX-350II",
+                "publisher": "MSX Resource Center",
+                "source_type": "reference",
+                "access_date": "2026-11-25"
+              },
+              "evidence": "Tabella e sezioni Specifications/Connections del modello: Unità floppy integrate — 1"
+            },
+            {
+              "component_type": "Memorizzazione",
+              "component_name": null,
+              "property_name": "Capacità per floppy DD",
+              "numeric_value": 720,
+              "text_value": null,
+              "unit": "KB",
+              "source": {
+                "title": "MSX Resource Center — Sakhr AX-350II",
+                "url": "https://www.msx.org/wiki/Sakhr_AX-350II",
+                "publisher": "MSX Resource Center",
+                "source_type": "reference",
+                "access_date": "2026-11-25"
+              },
+              "evidence": "Tabella e sezioni Specifications/Connections del modello: Capacità per floppy DD — 720"
+            },
+            {
+              "component_type": "Memorizzazione",
+              "component_name": null,
+              "property_name": "Controller floppy",
+              "numeric_value": null,
+              "text_value": "Fujitsu MB8877A",
+              "unit": null,
+              "source": {
+                "title": "MSX Resource Center — Sakhr AX-350II",
+                "url": "https://www.msx.org/wiki/Sakhr_AX-350II",
+                "publisher": "MSX Resource Center",
+                "source_type": "reference",
+                "access_date": "2026-11-25"
+              },
+              "evidence": "Tabella e sezioni Specifications/Connections del modello: Controller floppy — Fujitsu MB8877A"
+            },
+            {
+              "component_type": "ROM",
+              "component_name": null,
+              "property_name": "Capacità del chip ROM",
+              "numeric_value": 512,
+              "text_value": null,
+              "unit": "KB",
+              "source": {
+                "title": "MSX Resource Center — Sakhr AX-350II",
+                "url": "https://www.msx.org/wiki/Sakhr_AX-350II",
+                "publisher": "MSX Resource Center",
+                "source_type": "reference",
+                "access_date": "2026-11-25"
+              },
+              "evidence": "Chip ROM da 512kB; la fonte distingue la regione effettivamente popolata e lo spazio vuoto. Non è dichiarata una ROM utile di 512 KB."
+            },
+            {
+              "component_type": "RAM",
+              "component_name": null,
+              "property_name": "Opzioni di memoria",
+              "numeric_value": null,
+              "text_value": "Espansione documentata a 256 KB con modifica hardware; non dotazione di base",
+              "unit": null,
+              "source": {
+                "title": "MSX Resource Center — Sakhr AX-350II",
+                "url": "https://www.msx.org/wiki/Sakhr_AX-350II",
+                "publisher": "MSX Resource Center",
+                "source_type": "reference",
+                "access_date": "2026-11-25"
+              },
+              "evidence": "Tabella e sezioni Specifications/Connections del modello: Opzioni di memoria — Espansione documentata a 256 KB con modifica hardware; non dotazione di base"
+            }
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "fact_type": "Localizzazione e software",
+          "statement": "Firmware arabo con videoscrittura arabo-francese, The Painter e calendario.",
+          "source": {
+            "title": "MSX Resource Center — Sakhr AX-350II",
+            "url": "https://www.msx.org/wiki/Sakhr_AX-350II",
+            "publisher": "MSX Resource Center",
+            "source_type": "reference",
+            "access_date": "2026-11-25"
+          },
+          "evidence": "Sezione Firmware della scheda del modello."
+        }
+      ]
+    },
+    {
+      "manufacturer": "Sakhr",
+      "model_name": "AX-370",
+      "source": {
+        "title": "MSX Resource Center — Sakhr AX-370",
+        "url": "https://www.msx.org/wiki/Sakhr_AX-370",
+        "publisher": "MSX Resource Center",
+        "source_type": "reference",
+        "access_date": "2026-11-25"
+      },
+      "evidence": "Scheda del modello https://www.msx.org/wiki/Sakhr_AX-370; dati fattuali sintetizzati in italiano. Le ipotesi restano esplicite.",
+      "configurations": [
+        {
+          "variant_name": "Scheda tecnica",
+          "specifications": [
+            {
+              "component_type": "CPU",
+              "component_name": null,
+              "property_name": "Modello",
+              "numeric_value": null,
+              "text_value": "Z80A integrato nel Toshiba T9769B",
+              "unit": null,
+              "source": {
+                "title": "MSX Resource Center — Sakhr AX-370",
+                "url": "https://www.msx.org/wiki/Sakhr_AX-370",
+                "publisher": "MSX Resource Center",
+                "source_type": "reference",
+                "access_date": "2026-11-25"
+              },
+              "evidence": "Tabella e sezioni Specifications/Connections del modello: Modello — Z80A integrato nel Toshiba T9769B"
+            },
+            {
+              "component_type": "RAM",
+              "component_name": null,
+              "property_name": "Capacità",
+              "numeric_value": 128,
+              "text_value": null,
+              "unit": "KB",
+              "source": {
+                "title": "MSX Resource Center — Sakhr AX-370",
+                "url": "https://www.msx.org/wiki/Sakhr_AX-370",
+                "publisher": "MSX Resource Center",
+                "source_type": "reference",
+                "access_date": "2026-11-25"
+              },
+              "evidence": "RAM: 128kB"
+            },
+            {
+              "component_type": "Video",
+              "component_name": null,
+              "property_name": "Memoria video",
+              "numeric_value": 128,
+              "text_value": null,
+              "unit": "KB",
+              "source": {
+                "title": "MSX Resource Center — Sakhr AX-370",
+                "url": "https://www.msx.org/wiki/Sakhr_AX-370",
+                "publisher": "MSX Resource Center",
+                "source_type": "reference",
+                "access_date": "2026-11-25"
+              },
+              "evidence": "VRAM: 128kB"
+            },
+            {
+              "component_type": "Video",
+              "component_name": null,
+              "property_name": "Controller",
+              "numeric_value": null,
+              "text_value": "Yamaha V9958",
+              "unit": null,
+              "source": {
+                "title": "MSX Resource Center — Sakhr AX-370",
+                "url": "https://www.msx.org/wiki/Sakhr_AX-370",
+                "publisher": "MSX Resource Center",
+                "source_type": "reference",
+                "access_date": "2026-11-25"
+              },
+              "evidence": "Tabella e sezioni Specifications/Connections del modello: Controller — Yamaha V9958"
+            },
+            {
+              "component_type": "Audio",
+              "component_name": null,
+              "property_name": "Chip audio",
+              "numeric_value": null,
+              "text_value": "PSG compatibile AY-3-8910 integrato nel Toshiba T9769B",
+              "unit": null,
+              "source": {
+                "title": "MSX Resource Center — Sakhr AX-370",
+                "url": "https://www.msx.org/wiki/Sakhr_AX-370",
+                "publisher": "MSX Resource Center",
+                "source_type": "reference",
+                "access_date": "2026-11-25"
+              },
+              "evidence": "Tabella e sezioni Specifications/Connections del modello: Chip audio — PSG compatibile AY-3-8910 integrato nel Toshiba T9769B"
+            },
+            {
+              "component_type": "Sistema",
+              "component_name": null,
+              "property_name": "Chipset",
+              "numeric_value": null,
+              "text_value": "Toshiba T9769B",
+              "unit": null,
+              "source": {
+                "title": "MSX Resource Center — Sakhr AX-370",
+                "url": "https://www.msx.org/wiki/Sakhr_AX-370",
+                "publisher": "MSX Resource Center",
+                "source_type": "reference",
+                "access_date": "2026-11-25"
+              },
+              "evidence": "Tabella e sezioni Specifications/Connections del modello: Chipset — Toshiba T9769B"
+            },
+            {
+              "component_type": "Sistema",
+              "component_name": null,
+              "property_name": "Standard",
+              "numeric_value": null,
+              "text_value": "MSX2 con VDP V9958",
+              "unit": null,
+              "source": {
+                "title": "MSX Resource Center — Sakhr AX-370",
+                "url": "https://www.msx.org/wiki/Sakhr_AX-370",
+                "publisher": "MSX Resource Center",
+                "source_type": "reference",
+                "access_date": "2026-11-25"
+              },
+              "evidence": "Tabella e sezioni Specifications/Connections del modello: Standard — MSX2 con VDP V9958"
+            },
+            {
+              "component_type": "Tastiera",
+              "component_name": null,
+              "property_name": "Disposizione",
+              "numeric_value": null,
+              "text_value": "QWERTY/arabo con tastierino numerico",
+              "unit": null,
+              "source": {
+                "title": "MSX Resource Center — Sakhr AX-370",
+                "url": "https://www.msx.org/wiki/Sakhr_AX-370",
+                "publisher": "MSX Resource Center",
+                "source_type": "reference",
+                "access_date": "2026-11-25"
+              },
+              "evidence": "Tabella e sezioni Specifications/Connections del modello: Disposizione — QWERTY/arabo con tastierino numerico"
+            },
+            {
+              "component_type": "Espansione",
+              "component_name": null,
+              "property_name": "Slot cartucce",
+              "numeric_value": 2,
+              "text_value": null,
+              "unit": null,
+              "source": {
+                "title": "MSX Resource Center — Sakhr AX-370",
+                "url": "https://www.msx.org/wiki/Sakhr_AX-370",
+                "publisher": "MSX Resource Center",
+                "source_type": "reference",
+                "access_date": "2026-11-25"
+              },
+              "evidence": "Tabella e sezioni Specifications/Connections del modello: Slot cartucce — 2"
+            },
+            {
+              "component_type": "Memorizzazione",
+              "component_name": null,
+              "property_name": "Supporti",
+              "numeric_value": null,
+              "text_value": "Cartucce MSX; floppy DD da 3,5 pollici, 720 KB",
+              "unit": null,
+              "source": {
+                "title": "MSX Resource Center — Sakhr AX-370",
+                "url": "https://www.msx.org/wiki/Sakhr_AX-370",
+                "publisher": "MSX Resource Center",
+                "source_type": "reference",
+                "access_date": "2026-11-25"
+              },
+              "evidence": "Tabella e sezioni Specifications/Connections del modello: Supporti — Cartucce MSX; floppy DD da 3,5 pollici, 720 KB"
+            },
+            {
+              "component_type": "Interfacce",
+              "component_name": null,
+              "property_name": "Collegamenti",
+              "numeric_value": null,
+              "text_value": "RF; video composito; RGB; cassette; parallela Centronics; 2 porte joystick",
+              "unit": null,
+              "source": {
+                "title": "MSX Resource Center — Sakhr AX-370",
+                "url": "https://www.msx.org/wiki/Sakhr_AX-370",
+                "publisher": "MSX Resource Center",
+                "source_type": "reference",
+                "access_date": "2026-11-25"
+              },
+              "evidence": "Tabella e sezioni Specifications/Connections del modello: Collegamenti — RF; video composito; RGB; cassette; parallela Centronics; 2 porte joystick"
+            },
+            {
+              "component_type": "Memorizzazione",
+              "component_name": null,
+              "property_name": "Unità floppy integrate",
+              "numeric_value": 1,
+              "text_value": null,
+              "unit": null,
+              "source": {
+                "title": "MSX Resource Center — Sakhr AX-370",
+                "url": "https://www.msx.org/wiki/Sakhr_AX-370",
+                "publisher": "MSX Resource Center",
+                "source_type": "reference",
+                "access_date": "2026-11-25"
+              },
+              "evidence": "Tabella e sezioni Specifications/Connections del modello: Unità floppy integrate — 1"
+            },
+            {
+              "component_type": "Memorizzazione",
+              "component_name": null,
+              "property_name": "Capacità per floppy DD",
+              "numeric_value": 720,
+              "text_value": null,
+              "unit": "KB",
+              "source": {
+                "title": "MSX Resource Center — Sakhr AX-370",
+                "url": "https://www.msx.org/wiki/Sakhr_AX-370",
+                "publisher": "MSX Resource Center",
+                "source_type": "reference",
+                "access_date": "2026-11-25"
+              },
+              "evidence": "Tabella e sezioni Specifications/Connections del modello: Capacità per floppy DD — 720"
+            }
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "fact_type": "Localizzazione e software",
+          "statement": "Firmware arabo con videoscrittura, calendario e grafica; applicazioni e lingue variano secondo il modello e l’allestimento.",
+          "source": {
+            "title": "MSX Resource Center — Sakhr AX-370",
+            "url": "https://www.msx.org/wiki/Sakhr_AX-370",
+            "publisher": "MSX Resource Center",
+            "source_type": "reference",
+            "access_date": "2026-11-25"
+          },
+          "evidence": "Sezione Firmware della scheda del modello."
+        },
+        {
+          "fact_type": "Compatibilità video",
+          "statement": "Firmware MSX2 e VDP V9958: alcune funzioni video MSX2+ rimangono accessibili da codice macchina. Non è dichiarato un MSX2+ completo.",
+          "source": {
+            "title": "MSX Resource Center — Sakhr AX-370",
+            "url": "https://www.msx.org/wiki/Sakhr_AX-370",
+            "publisher": "MSX Resource Center",
+            "source_type": "reference",
+            "access_date": "2026-11-25"
+          },
+          "evidence": "Description: MSX2 ROMs, V9958, SCREEN 10 to 12 and horizontal scrolling."
+        }
+      ]
+    },
+    {
+      "manufacturer": "Sakhr",
+      "model_name": "AX-500",
+      "source": {
+        "title": "MSX Resource Center — Sakhr AX-500",
+        "url": "https://www.msx.org/wiki/Sakhr_AX-500",
+        "publisher": "MSX Resource Center",
+        "source_type": "reference",
+        "access_date": "2026-11-25"
+      },
+      "evidence": "Scheda del modello https://www.msx.org/wiki/Sakhr_AX-500; dati fattuali sintetizzati in italiano. Le ipotesi restano esplicite.",
+      "configurations": [
+        {
+          "variant_name": "Scheda tecnica",
+          "specifications": [
+            {
+              "component_type": "CPU",
+              "component_name": null,
+              "property_name": "Modello",
+              "numeric_value": null,
+              "text_value": "Sharp LH0080A (Z80A)",
+              "unit": null,
+              "source": {
+                "title": "MSX Resource Center — Sakhr AX-500",
+                "url": "https://www.msx.org/wiki/Sakhr_AX-500",
+                "publisher": "MSX Resource Center",
+                "source_type": "reference",
+                "access_date": "2026-11-25"
+              },
+              "evidence": "Tabella e sezioni Specifications/Connections del modello: Modello — Sharp LH0080A (Z80A)"
+            },
+            {
+              "component_type": "RAM",
+              "component_name": null,
+              "property_name": "Capacità",
+              "numeric_value": 256,
+              "text_value": null,
+              "unit": "KB",
+              "source": {
+                "title": "MSX Resource Center — Sakhr AX-500",
+                "url": "https://www.msx.org/wiki/Sakhr_AX-500",
+                "publisher": "MSX Resource Center",
+                "source_type": "reference",
+                "access_date": "2026-11-25"
+              },
+              "evidence": "RAM: 256kB"
+            },
+            {
+              "component_type": "Video",
+              "component_name": null,
+              "property_name": "Memoria video",
+              "numeric_value": 128,
+              "text_value": null,
+              "unit": "KB",
+              "source": {
+                "title": "MSX Resource Center — Sakhr AX-500",
+                "url": "https://www.msx.org/wiki/Sakhr_AX-500",
+                "publisher": "MSX Resource Center",
+                "source_type": "reference",
+                "access_date": "2026-11-25"
+              },
+              "evidence": "VRAM: 128kB"
+            },
+            {
+              "component_type": "Video",
+              "component_name": null,
+              "property_name": "Controller",
+              "numeric_value": null,
+              "text_value": "Yamaha V9938",
+              "unit": null,
+              "source": {
+                "title": "MSX Resource Center — Sakhr AX-500",
+                "url": "https://www.msx.org/wiki/Sakhr_AX-500",
+                "publisher": "MSX Resource Center",
+                "source_type": "reference",
+                "access_date": "2026-11-25"
+              },
+              "evidence": "Tabella e sezioni Specifications/Connections del modello: Controller — Yamaha V9938"
+            },
+            {
+              "component_type": "Audio",
+              "component_name": null,
+              "property_name": "Chip audio",
+              "numeric_value": null,
+              "text_value": "YM2149 integrato nel Yamaha S1985",
+              "unit": null,
+              "source": {
+                "title": "MSX Resource Center — Sakhr AX-500",
+                "url": "https://www.msx.org/wiki/Sakhr_AX-500",
+                "publisher": "MSX Resource Center",
+                "source_type": "reference",
+                "access_date": "2026-11-25"
+              },
+              "evidence": "Tabella e sezioni Specifications/Connections del modello: Chip audio — YM2149 integrato nel Yamaha S1985"
+            },
+            {
+              "component_type": "Sistema",
+              "component_name": null,
+              "property_name": "Chipset",
+              "numeric_value": null,
+              "text_value": "Yamaha S1985",
+              "unit": null,
+              "source": {
+                "title": "MSX Resource Center — Sakhr AX-500",
+                "url": "https://www.msx.org/wiki/Sakhr_AX-500",
+                "publisher": "MSX Resource Center",
+                "source_type": "reference",
+                "access_date": "2026-11-25"
+              },
+              "evidence": "Tabella e sezioni Specifications/Connections del modello: Chipset — Yamaha S1985"
+            },
+            {
+              "component_type": "Sistema",
+              "component_name": null,
+              "property_name": "Standard",
+              "numeric_value": null,
+              "text_value": "MSX2",
+              "unit": null,
+              "source": {
+                "title": "MSX Resource Center — Sakhr AX-500",
+                "url": "https://www.msx.org/wiki/Sakhr_AX-500",
+                "publisher": "MSX Resource Center",
+                "source_type": "reference",
+                "access_date": "2026-11-25"
+              },
+              "evidence": "Tabella e sezioni Specifications/Connections del modello: Standard — MSX2"
+            },
+            {
+              "component_type": "Tastiera",
+              "component_name": null,
+              "property_name": "Disposizione",
+              "numeric_value": null,
+              "text_value": "QWERTY/arabo con tastierino numerico; tastiera separata",
+              "unit": null,
+              "source": {
+                "title": "MSX Resource Center — Sakhr AX-500",
+                "url": "https://www.msx.org/wiki/Sakhr_AX-500",
+                "publisher": "MSX Resource Center",
+                "source_type": "reference",
+                "access_date": "2026-11-25"
+              },
+              "evidence": "Tabella e sezioni Specifications/Connections del modello: Disposizione — QWERTY/arabo con tastierino numerico; tastiera separata"
+            },
+            {
+              "component_type": "Espansione",
+              "component_name": null,
+              "property_name": "Slot cartucce",
+              "numeric_value": 2,
+              "text_value": null,
+              "unit": null,
+              "source": {
+                "title": "MSX Resource Center — Sakhr AX-500",
+                "url": "https://www.msx.org/wiki/Sakhr_AX-500",
+                "publisher": "MSX Resource Center",
+                "source_type": "reference",
+                "access_date": "2026-11-25"
+              },
+              "evidence": "Tabella e sezioni Specifications/Connections del modello: Slot cartucce — 2"
+            },
+            {
+              "component_type": "Memorizzazione",
+              "component_name": null,
+              "property_name": "Supporti",
+              "numeric_value": null,
+              "text_value": "Cartucce MSX; 2 unità floppy DD da 3,5 pollici, 720 KB ciascuna",
+              "unit": null,
+              "source": {
+                "title": "MSX Resource Center — Sakhr AX-500",
+                "url": "https://www.msx.org/wiki/Sakhr_AX-500",
+                "publisher": "MSX Resource Center",
+                "source_type": "reference",
+                "access_date": "2026-11-25"
+              },
+              "evidence": "Tabella e sezioni Specifications/Connections del modello: Supporti — Cartucce MSX; 2 unità floppy DD da 3,5 pollici, 720 KB ciascuna"
+            },
+            {
+              "component_type": "Interfacce",
+              "component_name": null,
+              "property_name": "Collegamenti",
+              "numeric_value": null,
+              "text_value": "Video composito; RGB; cassette; parallela Centronics; 2 porte joystick; tastiera esterna; slot Yamaha a 60 pin",
+              "unit": null,
+              "source": {
+                "title": "MSX Resource Center — Sakhr AX-500",
+                "url": "https://www.msx.org/wiki/Sakhr_AX-500",
+                "publisher": "MSX Resource Center",
+                "source_type": "reference",
+                "access_date": "2026-11-25"
+              },
+              "evidence": "Tabella e sezioni Specifications/Connections del modello: Collegamenti — Video composito; RGB; cassette; parallela Centronics; 2 porte joystick; tastiera esterna; slot Yamaha a 60 pin"
+            },
+            {
+              "component_type": "Memorizzazione",
+              "component_name": null,
+              "property_name": "Unità floppy integrate",
+              "numeric_value": 2,
+              "text_value": null,
+              "unit": null,
+              "source": {
+                "title": "MSX Resource Center — Sakhr AX-500",
+                "url": "https://www.msx.org/wiki/Sakhr_AX-500",
+                "publisher": "MSX Resource Center",
+                "source_type": "reference",
+                "access_date": "2026-11-25"
+              },
+              "evidence": "Tabella e sezioni Specifications/Connections del modello: Unità floppy integrate — 2"
+            },
+            {
+              "component_type": "Memorizzazione",
+              "component_name": null,
+              "property_name": "Capacità per floppy DD",
+              "numeric_value": 720,
+              "text_value": null,
+              "unit": "KB",
+              "source": {
+                "title": "MSX Resource Center — Sakhr AX-500",
+                "url": "https://www.msx.org/wiki/Sakhr_AX-500",
+                "publisher": "MSX Resource Center",
+                "source_type": "reference",
+                "access_date": "2026-11-25"
+              },
+              "evidence": "Tabella e sezioni Specifications/Connections del modello: Capacità per floppy DD — 720"
+            }
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "fact_type": "Localizzazione e software",
+          "statement": "Firmware arabo con videoscrittura, calendario e grafica; applicazioni e lingue variano secondo il modello e l’allestimento.",
+          "source": {
+            "title": "MSX Resource Center — Sakhr AX-500",
+            "url": "https://www.msx.org/wiki/Sakhr_AX-500",
+            "publisher": "MSX Resource Center",
+            "source_type": "reference",
+            "access_date": "2026-11-25"
+          },
+          "evidence": "Sezione Firmware della scheda del modello."
+        },
+        {
+          "fact_type": "Origine e dotazione",
+          "statement": "Deriva dallo Yamaha YIS-805/256. Conserva tastiera separata, due floppy e l’applicazione Sakhr Files; RS-232C, RF e bus di espansione dello Yamaha originario sono rimossi.",
+          "source": {
+            "title": "MSX Resource Center — Sakhr AX-500",
+            "url": "https://www.msx.org/wiki/Sakhr_AX-500",
+            "publisher": "MSX Resource Center",
+            "source_type": "reference",
+            "access_date": "2026-11-25"
+          },
+          "evidence": "Description/Computer, Extras, Firmware."
+        }
+      ]
+    }
+  ],
+  "corrections": [
+    {
+      "manufacturer": "Sakhr",
+      "model_name": "AX-150",
+      "before": {
+        "component_type": "CPU",
+        "component_name": null,
+        "property_name": "Modello",
+        "numeric_value": null,
+        "text_value": "Zilog Z80",
+        "unit": null
+      },
+      "after": {
+        "component_type": "CPU",
+        "component_name": null,
+        "property_name": "Modello",
+        "numeric_value": null,
+        "text_value": "Sharp LH0080A (Z80A)",
+        "unit": null
+      },
+      "source": {
+        "title": "MSX Resource Center — Sakhr AX-150",
+        "url": "https://www.msx.org/wiki/Sakhr_AX-150",
+        "publisher": "MSX Resource Center",
+        "source_type": "reference",
+        "access_date": "2026-11-25"
+      },
+      "evidence": "Specifications e tabella del modello identificano CPU e generatore sonoro integrato. La geometria raster legacy non è una risoluzione grafica documentata e viene ritirata, conservandola nell’audit, senza inventare modi video."
+    },
+    {
+      "manufacturer": "Sakhr",
+      "model_name": "AX-150",
+      "before": {
+        "component_type": "Video",
+        "component_name": "screen",
+        "property_name": "Risoluzione",
+        "numeric_value": null,
+        "text_value": "280 × 216 pixel",
+        "unit": null
+      },
+      "after": null,
+      "source": {
+        "title": "MSX Resource Center — Sakhr AX-150",
+        "url": "https://www.msx.org/wiki/Sakhr_AX-150",
+        "publisher": "MSX Resource Center",
+        "source_type": "reference",
+        "access_date": "2026-11-25"
+      },
+      "evidence": "Specifications e tabella del modello identificano CPU e generatore sonoro integrato. La geometria raster legacy non è una risoluzione grafica documentata e viene ritirata, conservandola nell’audit, senza inventare modi video."
+    },
+    {
+      "manufacturer": "Sakhr",
+      "model_name": "AX-150",
+      "before": {
+        "component_type": "Audio",
+        "component_name": null,
+        "property_name": "Chip audio",
+        "numeric_value": null,
+        "text_value": "YM2149 SSG",
+        "unit": null
+      },
+      "after": {
+        "component_type": "Audio",
+        "component_name": null,
+        "property_name": "Chip audio",
+        "numeric_value": null,
+        "text_value": "YM2149 integrato nel Yamaha S3527",
+        "unit": null
+      },
+      "source": {
+        "title": "MSX Resource Center — Sakhr AX-150",
+        "url": "https://www.msx.org/wiki/Sakhr_AX-150",
+        "publisher": "MSX Resource Center",
+        "source_type": "reference",
+        "access_date": "2026-11-25"
+      },
+      "evidence": "Specifications e tabella del modello identificano CPU e generatore sonoro integrato. La geometria raster legacy non è una risoluzione grafica documentata e viene ritirata, conservandola nell’audit, senza inventare modi video."
+    },
+    {
+      "manufacturer": "Sakhr",
+      "model_name": "AX-170",
+      "before": {
+        "component_type": "CPU",
+        "component_name": null,
+        "property_name": "Modello",
+        "numeric_value": null,
+        "text_value": "Zilog Z80",
+        "unit": null
+      },
+      "after": {
+        "component_type": "CPU",
+        "component_name": null,
+        "property_name": "Modello",
+        "numeric_value": null,
+        "text_value": "Z80A integrato nel Toshiba T7937/T7937A",
+        "unit": null
+      },
+      "source": {
+        "title": "MSX Resource Center — Sakhr AX-170",
+        "url": "https://www.msx.org/wiki/Sakhr_AX-170",
+        "publisher": "MSX Resource Center",
+        "source_type": "reference",
+        "access_date": "2026-11-25"
+      },
+      "evidence": "Specifications e tabella del modello identificano CPU e generatore sonoro integrato. La geometria raster legacy non è una risoluzione grafica documentata e viene ritirata, conservandola nell’audit, senza inventare modi video."
+    },
+    {
+      "manufacturer": "Sakhr",
+      "model_name": "AX-170",
+      "before": {
+        "component_type": "Video",
+        "component_name": "screen",
+        "property_name": "Risoluzione",
+        "numeric_value": null,
+        "text_value": "280 × 216 pixel",
+        "unit": null
+      },
+      "after": null,
+      "source": {
+        "title": "MSX Resource Center — Sakhr AX-170",
+        "url": "https://www.msx.org/wiki/Sakhr_AX-170",
+        "publisher": "MSX Resource Center",
+        "source_type": "reference",
+        "access_date": "2026-11-25"
+      },
+      "evidence": "Specifications e tabella del modello identificano CPU e generatore sonoro integrato. La geometria raster legacy non è una risoluzione grafica documentata e viene ritirata, conservandola nell’audit, senza inventare modi video."
+    },
+    {
+      "manufacturer": "Sakhr",
+      "model_name": "AX-170",
+      "before": {
+        "component_type": "Audio",
+        "component_name": null,
+        "property_name": "Chip audio",
+        "numeric_value": null,
+        "text_value": "AY-3-8910A PSG",
+        "unit": null
+      },
+      "after": {
+        "component_type": "Audio",
+        "component_name": null,
+        "property_name": "Chip audio",
+        "numeric_value": null,
+        "text_value": "PSG compatibile AY-3-8910 integrato nel Toshiba T7937/T7937A",
+        "unit": null
+      },
+      "source": {
+        "title": "MSX Resource Center — Sakhr AX-170",
+        "url": "https://www.msx.org/wiki/Sakhr_AX-170",
+        "publisher": "MSX Resource Center",
+        "source_type": "reference",
+        "access_date": "2026-11-25"
+      },
+      "evidence": "Specifications e tabella del modello identificano CPU e generatore sonoro integrato. La geometria raster legacy non è una risoluzione grafica documentata e viene ritirata, conservandola nell’audit, senza inventare modi video."
+    },
+    {
+      "manufacturer": "Sakhr",
+      "model_name": "AX-200",
+      "before": {
+        "component_type": "CPU",
+        "component_name": null,
+        "property_name": "Modello",
+        "numeric_value": null,
+        "text_value": "Zilog Z80",
+        "unit": null
+      },
+      "after": {
+        "component_type": "CPU",
+        "component_name": null,
+        "property_name": "Modello",
+        "numeric_value": null,
+        "text_value": "Sharp LH0080A (Z80A)",
+        "unit": null
+      },
+      "source": {
+        "title": "MSX Resource Center — Sakhr AX-200",
+        "url": "https://www.msx.org/wiki/Sakhr_AX-200",
+        "publisher": "MSX Resource Center",
+        "source_type": "reference",
+        "access_date": "2026-11-25"
+      },
+      "evidence": "Specifications e tabella del modello identificano CPU e generatore sonoro integrato. La geometria raster legacy non è una risoluzione grafica documentata e viene ritirata, conservandola nell’audit, senza inventare modi video."
+    },
+    {
+      "manufacturer": "Sakhr",
+      "model_name": "AX-200",
+      "before": {
+        "component_type": "Video",
+        "component_name": "screen",
+        "property_name": "Risoluzione",
+        "numeric_value": null,
+        "text_value": "543 × 567 pixel",
+        "unit": null
+      },
+      "after": null,
+      "source": {
+        "title": "MSX Resource Center — Sakhr AX-200",
+        "url": "https://www.msx.org/wiki/Sakhr_AX-200",
+        "publisher": "MSX Resource Center",
+        "source_type": "reference",
+        "access_date": "2026-11-25"
+      },
+      "evidence": "Specifications e tabella del modello identificano CPU e generatore sonoro integrato. La geometria raster legacy non è una risoluzione grafica documentata e viene ritirata, conservandola nell’audit, senza inventare modi video."
+    },
+    {
+      "manufacturer": "Sakhr",
+      "model_name": "AX-200",
+      "before": {
+        "component_type": "Audio",
+        "component_name": null,
+        "property_name": "Chip audio",
+        "numeric_value": null,
+        "text_value": "YM2149 SSG",
+        "unit": null
+      },
+      "after": {
+        "component_type": "Audio",
+        "component_name": null,
+        "property_name": "Chip audio",
+        "numeric_value": null,
+        "text_value": "PSG integrato nel Yamaha S3527",
+        "unit": null
+      },
+      "source": {
+        "title": "MSX Resource Center — Sakhr AX-200",
+        "url": "https://www.msx.org/wiki/Sakhr_AX-200",
+        "publisher": "MSX Resource Center",
+        "source_type": "reference",
+        "access_date": "2026-11-25"
+      },
+      "evidence": "Specifications e tabella del modello identificano CPU e generatore sonoro integrato. La geometria raster legacy non è una risoluzione grafica documentata e viene ritirata, conservandola nell’audit, senza inventare modi video."
+    },
+    {
+      "manufacturer": "Sakhr",
+      "model_name": "AX-200M",
+      "before": {
+        "component_type": "CPU",
+        "component_name": null,
+        "property_name": "Modello",
+        "numeric_value": null,
+        "text_value": "Zilog Z80",
+        "unit": null
+      },
+      "after": {
+        "component_type": "CPU",
+        "component_name": null,
+        "property_name": "Modello",
+        "numeric_value": null,
+        "text_value": "Sharp LH0080A (Z80A)",
+        "unit": null
+      },
+      "source": {
+        "title": "MSX Resource Center — Sakhr AX-200",
+        "url": "https://www.msx.org/wiki/Sakhr_AX-200",
+        "publisher": "MSX Resource Center",
+        "source_type": "reference",
+        "access_date": "2026-11-25"
+      },
+      "evidence": "Specifications e tabella del modello identificano CPU e generatore sonoro integrato. La geometria raster legacy non è una risoluzione grafica documentata e viene ritirata, conservandola nell’audit, senza inventare modi video."
+    },
+    {
+      "manufacturer": "Sakhr",
+      "model_name": "AX-200M",
+      "before": {
+        "component_type": "Video",
+        "component_name": "screen",
+        "property_name": "Risoluzione",
+        "numeric_value": null,
+        "text_value": "543 × 567 pixel",
+        "unit": null
+      },
+      "after": null,
+      "source": {
+        "title": "MSX Resource Center — Sakhr AX-200",
+        "url": "https://www.msx.org/wiki/Sakhr_AX-200",
+        "publisher": "MSX Resource Center",
+        "source_type": "reference",
+        "access_date": "2026-11-25"
+      },
+      "evidence": "Specifications e tabella del modello identificano CPU e generatore sonoro integrato. La geometria raster legacy non è una risoluzione grafica documentata e viene ritirata, conservandola nell’audit, senza inventare modi video."
+    },
+    {
+      "manufacturer": "Sakhr",
+      "model_name": "AX-200M",
+      "before": {
+        "component_type": "Audio",
+        "component_name": null,
+        "property_name": "Chip audio",
+        "numeric_value": null,
+        "text_value": "YM2149 SSG; YM2164 OPP",
+        "unit": null
+      },
+      "after": {
+        "component_type": "Audio",
+        "component_name": null,
+        "property_name": "Chip audio",
+        "numeric_value": null,
+        "text_value": "PSG integrato nel Yamaha S3527",
+        "unit": null
+      },
+      "source": {
+        "title": "MSX Resource Center — Sakhr AX-200",
+        "url": "https://www.msx.org/wiki/Sakhr_AX-200",
+        "publisher": "MSX Resource Center",
+        "source_type": "reference",
+        "access_date": "2026-11-25"
+      },
+      "evidence": "Specifications e tabella del modello identificano CPU e generatore sonoro integrato. La geometria raster legacy non è una risoluzione grafica documentata e viene ritirata, conservandola nell’audit, senza inventare modi video."
+    },
+    {
+      "manufacturer": "Sakhr",
+      "model_name": "AX-230",
+      "before": {
+        "component_type": "CPU",
+        "component_name": null,
+        "property_name": "Modello",
+        "numeric_value": null,
+        "text_value": "Zilog Z80",
+        "unit": null
+      },
+      "after": {
+        "component_type": "CPU",
+        "component_name": null,
+        "property_name": "Modello",
+        "numeric_value": null,
+        "text_value": "Z80A integrato nel Toshiba T7937A",
+        "unit": null
+      },
+      "source": {
+        "title": "MSX Resource Center — Sakhr AX-230",
+        "url": "https://www.msx.org/wiki/Sakhr_AX-230",
+        "publisher": "MSX Resource Center",
+        "source_type": "reference",
+        "access_date": "2026-11-25"
+      },
+      "evidence": "Specifications e tabella del modello identificano CPU e generatore sonoro integrato. La geometria raster legacy non è una risoluzione grafica documentata e viene ritirata, conservandola nell’audit, senza inventare modi video."
+    },
+    {
+      "manufacturer": "Sakhr",
+      "model_name": "AX-230",
+      "before": {
+        "component_type": "Video",
+        "component_name": "screen",
+        "property_name": "Risoluzione",
+        "numeric_value": null,
+        "text_value": "280 × 216 pixel",
+        "unit": null
+      },
+      "after": null,
+      "source": {
+        "title": "MSX Resource Center — Sakhr AX-230",
+        "url": "https://www.msx.org/wiki/Sakhr_AX-230",
+        "publisher": "MSX Resource Center",
+        "source_type": "reference",
+        "access_date": "2026-11-25"
+      },
+      "evidence": "Specifications e tabella del modello identificano CPU e generatore sonoro integrato. La geometria raster legacy non è una risoluzione grafica documentata e viene ritirata, conservandola nell’audit, senza inventare modi video."
+    },
+    {
+      "manufacturer": "Sakhr",
+      "model_name": "AX-230",
+      "before": {
+        "component_type": "Audio",
+        "component_name": null,
+        "property_name": "Chip audio",
+        "numeric_value": null,
+        "text_value": "AY-3-8910A PSG",
+        "unit": null
+      },
+      "after": {
+        "component_type": "Audio",
+        "component_name": null,
+        "property_name": "Chip audio",
+        "numeric_value": null,
+        "text_value": "PSG compatibile AY-3-8910 integrato nel Toshiba T7937A",
+        "unit": null
+      },
+      "source": {
+        "title": "MSX Resource Center — Sakhr AX-230",
+        "url": "https://www.msx.org/wiki/Sakhr_AX-230",
+        "publisher": "MSX Resource Center",
+        "source_type": "reference",
+        "access_date": "2026-11-25"
+      },
+      "evidence": "Specifications e tabella del modello identificano CPU e generatore sonoro integrato. La geometria raster legacy non è una risoluzione grafica documentata e viene ritirata, conservandola nell’audit, senza inventare modi video."
+    },
+    {
+      "manufacturer": "Sakhr",
+      "model_name": "AX-350",
+      "before": {
+        "component_type": "CPU",
+        "component_name": null,
+        "property_name": "Modello",
+        "numeric_value": null,
+        "text_value": "Zilog Z80",
+        "unit": null
+      },
+      "after": {
+        "component_type": "CPU",
+        "component_name": null,
+        "property_name": "Modello",
+        "numeric_value": null,
+        "text_value": "Zilog Z80A",
+        "unit": null
+      },
+      "source": {
+        "title": "MSX Resource Center — Sakhr AX-350",
+        "url": "https://www.msx.org/wiki/Sakhr_AX-350",
+        "publisher": "MSX Resource Center",
+        "source_type": "reference",
+        "access_date": "2026-11-25"
+      },
+      "evidence": "Specifications e tabella del modello identificano CPU e generatore sonoro integrato. La geometria raster legacy non è una risoluzione grafica documentata e viene ritirata, conservandola nell’audit, senza inventare modi video."
+    },
+    {
+      "manufacturer": "Sakhr",
+      "model_name": "AX-350",
+      "before": {
+        "component_type": "Video",
+        "component_name": "screen",
+        "property_name": "Risoluzione",
+        "numeric_value": null,
+        "text_value": "543 × 567 pixel",
+        "unit": null
+      },
+      "after": null,
+      "source": {
+        "title": "MSX Resource Center — Sakhr AX-350",
+        "url": "https://www.msx.org/wiki/Sakhr_AX-350",
+        "publisher": "MSX Resource Center",
+        "source_type": "reference",
+        "access_date": "2026-11-25"
+      },
+      "evidence": "Specifications e tabella del modello identificano CPU e generatore sonoro integrato. La geometria raster legacy non è una risoluzione grafica documentata e viene ritirata, conservandola nell’audit, senza inventare modi video."
+    },
+    {
+      "manufacturer": "Sakhr",
+      "model_name": "AX-350",
+      "before": {
+        "component_type": "Audio",
+        "component_name": null,
+        "property_name": "Chip audio",
+        "numeric_value": null,
+        "text_value": "YM2149 SSG",
+        "unit": null
+      },
+      "after": {
+        "component_type": "Audio",
+        "component_name": null,
+        "property_name": "Chip audio",
+        "numeric_value": null,
+        "text_value": "YM2149 integrato nel Yamaha S1985",
+        "unit": null
+      },
+      "source": {
+        "title": "MSX Resource Center — Sakhr AX-350",
+        "url": "https://www.msx.org/wiki/Sakhr_AX-350",
+        "publisher": "MSX Resource Center",
+        "source_type": "reference",
+        "access_date": "2026-11-25"
+      },
+      "evidence": "Specifications e tabella del modello identificano CPU e generatore sonoro integrato. La geometria raster legacy non è una risoluzione grafica documentata e viene ritirata, conservandola nell’audit, senza inventare modi video."
+    },
+    {
+      "manufacturer": "Sakhr",
+      "model_name": "AX-350 II",
+      "before": {
+        "component_type": "CPU",
+        "component_name": null,
+        "property_name": "Modello",
+        "numeric_value": null,
+        "text_value": "Zilog Z80",
+        "unit": null
+      },
+      "after": {
+        "component_type": "CPU",
+        "component_name": null,
+        "property_name": "Modello",
+        "numeric_value": null,
+        "text_value": "Zilog Z80A",
+        "unit": null
+      },
+      "source": {
+        "title": "MSX Resource Center — Sakhr AX-350II",
+        "url": "https://www.msx.org/wiki/Sakhr_AX-350II",
+        "publisher": "MSX Resource Center",
+        "source_type": "reference",
+        "access_date": "2026-11-25"
+      },
+      "evidence": "Specifications e tabella del modello identificano CPU e generatore sonoro integrato. La geometria raster legacy non è una risoluzione grafica documentata e viene ritirata, conservandola nell’audit, senza inventare modi video."
+    },
+    {
+      "manufacturer": "Sakhr",
+      "model_name": "AX-350 II",
+      "before": {
+        "component_type": "Video",
+        "component_name": "screen",
+        "property_name": "Risoluzione",
+        "numeric_value": null,
+        "text_value": "543 × 567 pixel",
+        "unit": null
+      },
+      "after": null,
+      "source": {
+        "title": "MSX Resource Center — Sakhr AX-350II",
+        "url": "https://www.msx.org/wiki/Sakhr_AX-350II",
+        "publisher": "MSX Resource Center",
+        "source_type": "reference",
+        "access_date": "2026-11-25"
+      },
+      "evidence": "Specifications e tabella del modello identificano CPU e generatore sonoro integrato. La geometria raster legacy non è una risoluzione grafica documentata e viene ritirata, conservandola nell’audit, senza inventare modi video."
+    },
+    {
+      "manufacturer": "Sakhr",
+      "model_name": "AX-350 II",
+      "before": {
+        "component_type": "Audio",
+        "component_name": null,
+        "property_name": "Chip audio",
+        "numeric_value": null,
+        "text_value": "YM2149 SSG",
+        "unit": null
+      },
+      "after": {
+        "component_type": "Audio",
+        "component_name": null,
+        "property_name": "Chip audio",
+        "numeric_value": null,
+        "text_value": "YM2149 integrato nel Yamaha S1985",
+        "unit": null
+      },
+      "source": {
+        "title": "MSX Resource Center — Sakhr AX-350II",
+        "url": "https://www.msx.org/wiki/Sakhr_AX-350II",
+        "publisher": "MSX Resource Center",
+        "source_type": "reference",
+        "access_date": "2026-11-25"
+      },
+      "evidence": "Specifications e tabella del modello identificano CPU e generatore sonoro integrato. La geometria raster legacy non è una risoluzione grafica documentata e viene ritirata, conservandola nell’audit, senza inventare modi video."
+    },
+    {
+      "manufacturer": "Sakhr",
+      "model_name": "AX-350 II F",
+      "before": {
+        "component_type": "CPU",
+        "component_name": null,
+        "property_name": "Modello",
+        "numeric_value": null,
+        "text_value": "Zilog Z80",
+        "unit": null
+      },
+      "after": {
+        "component_type": "CPU",
+        "component_name": null,
+        "property_name": "Modello",
+        "numeric_value": null,
+        "text_value": "Zilog Z80A",
+        "unit": null
+      },
+      "source": {
+        "title": "MSX Resource Center — Sakhr AX-350II",
+        "url": "https://www.msx.org/wiki/Sakhr_AX-350II",
+        "publisher": "MSX Resource Center",
+        "source_type": "reference",
+        "access_date": "2026-11-25"
+      },
+      "evidence": "Specifications e tabella del modello identificano CPU e generatore sonoro integrato. La geometria raster legacy non è una risoluzione grafica documentata e viene ritirata, conservandola nell’audit, senza inventare modi video."
+    },
+    {
+      "manufacturer": "Sakhr",
+      "model_name": "AX-350 II F",
+      "before": {
+        "component_type": "Video",
+        "component_name": "screen",
+        "property_name": "Risoluzione",
+        "numeric_value": null,
+        "text_value": "543 × 567 pixel",
+        "unit": null
+      },
+      "after": null,
+      "source": {
+        "title": "MSX Resource Center — Sakhr AX-350II",
+        "url": "https://www.msx.org/wiki/Sakhr_AX-350II",
+        "publisher": "MSX Resource Center",
+        "source_type": "reference",
+        "access_date": "2026-11-25"
+      },
+      "evidence": "Specifications e tabella del modello identificano CPU e generatore sonoro integrato. La geometria raster legacy non è una risoluzione grafica documentata e viene ritirata, conservandola nell’audit, senza inventare modi video."
+    },
+    {
+      "manufacturer": "Sakhr",
+      "model_name": "AX-350 II F",
+      "before": {
+        "component_type": "Audio",
+        "component_name": null,
+        "property_name": "Chip audio",
+        "numeric_value": null,
+        "text_value": "YM2149 SSG",
+        "unit": null
+      },
+      "after": {
+        "component_type": "Audio",
+        "component_name": null,
+        "property_name": "Chip audio",
+        "numeric_value": null,
+        "text_value": "YM2149 integrato nel Yamaha S1985",
+        "unit": null
+      },
+      "source": {
+        "title": "MSX Resource Center — Sakhr AX-350II",
+        "url": "https://www.msx.org/wiki/Sakhr_AX-350II",
+        "publisher": "MSX Resource Center",
+        "source_type": "reference",
+        "access_date": "2026-11-25"
+      },
+      "evidence": "Specifications e tabella del modello identificano CPU e generatore sonoro integrato. La geometria raster legacy non è una risoluzione grafica documentata e viene ritirata, conservandola nell’audit, senza inventare modi video."
+    },
+    {
+      "manufacturer": "Sakhr",
+      "model_name": "AX-370",
+      "before": {
+        "component_type": "CPU",
+        "component_name": null,
+        "property_name": "Modello",
+        "numeric_value": null,
+        "text_value": "Zilog Z80",
+        "unit": null
+      },
+      "after": {
+        "component_type": "CPU",
+        "component_name": null,
+        "property_name": "Modello",
+        "numeric_value": null,
+        "text_value": "Z80A integrato nel Toshiba T9769B",
+        "unit": null
+      },
+      "source": {
+        "title": "MSX Resource Center — Sakhr AX-370",
+        "url": "https://www.msx.org/wiki/Sakhr_AX-370",
+        "publisher": "MSX Resource Center",
+        "source_type": "reference",
+        "access_date": "2026-11-25"
+      },
+      "evidence": "Specifications e tabella del modello identificano CPU e generatore sonoro integrato. La geometria raster legacy non è una risoluzione grafica documentata e viene ritirata, conservandola nell’audit, senza inventare modi video."
+    },
+    {
+      "manufacturer": "Sakhr",
+      "model_name": "AX-370",
+      "before": {
+        "component_type": "Video",
+        "component_name": "screen",
+        "property_name": "Risoluzione",
+        "numeric_value": null,
+        "text_value": "543 × 567 pixel",
+        "unit": null
+      },
+      "after": null,
+      "source": {
+        "title": "MSX Resource Center — Sakhr AX-370",
+        "url": "https://www.msx.org/wiki/Sakhr_AX-370",
+        "publisher": "MSX Resource Center",
+        "source_type": "reference",
+        "access_date": "2026-11-25"
+      },
+      "evidence": "Specifications e tabella del modello identificano CPU e generatore sonoro integrato. La geometria raster legacy non è una risoluzione grafica documentata e viene ritirata, conservandola nell’audit, senza inventare modi video."
+    },
+    {
+      "manufacturer": "Sakhr",
+      "model_name": "AX-370",
+      "before": {
+        "component_type": "Audio",
+        "component_name": null,
+        "property_name": "Chip audio",
+        "numeric_value": null,
+        "text_value": "AY-3-8910A PSG",
+        "unit": null
+      },
+      "after": {
+        "component_type": "Audio",
+        "component_name": null,
+        "property_name": "Chip audio",
+        "numeric_value": null,
+        "text_value": "PSG compatibile AY-3-8910 integrato nel Toshiba T9769B",
+        "unit": null
+      },
+      "source": {
+        "title": "MSX Resource Center — Sakhr AX-370",
+        "url": "https://www.msx.org/wiki/Sakhr_AX-370",
+        "publisher": "MSX Resource Center",
+        "source_type": "reference",
+        "access_date": "2026-11-25"
+      },
+      "evidence": "Specifications e tabella del modello identificano CPU e generatore sonoro integrato. La geometria raster legacy non è una risoluzione grafica documentata e viene ritirata, conservandola nell’audit, senza inventare modi video."
+    },
+    {
+      "manufacturer": "Sakhr",
+      "model_name": "AX-500",
+      "before": {
+        "component_type": "CPU",
+        "component_name": null,
+        "property_name": "Modello",
+        "numeric_value": null,
+        "text_value": "Zilog Z80",
+        "unit": null
+      },
+      "after": {
+        "component_type": "CPU",
+        "component_name": null,
+        "property_name": "Modello",
+        "numeric_value": null,
+        "text_value": "Sharp LH0080A (Z80A)",
+        "unit": null
+      },
+      "source": {
+        "title": "MSX Resource Center — Sakhr AX-500",
+        "url": "https://www.msx.org/wiki/Sakhr_AX-500",
+        "publisher": "MSX Resource Center",
+        "source_type": "reference",
+        "access_date": "2026-11-25"
+      },
+      "evidence": "Specifications e tabella del modello identificano CPU e generatore sonoro integrato. La geometria raster legacy non è una risoluzione grafica documentata e viene ritirata, conservandola nell’audit, senza inventare modi video."
+    },
+    {
+      "manufacturer": "Sakhr",
+      "model_name": "AX-500",
+      "before": {
+        "component_type": "Video",
+        "component_name": "screen",
+        "property_name": "Risoluzione",
+        "numeric_value": null,
+        "text_value": "543 × 567 pixel",
+        "unit": null
+      },
+      "after": null,
+      "source": {
+        "title": "MSX Resource Center — Sakhr AX-500",
+        "url": "https://www.msx.org/wiki/Sakhr_AX-500",
+        "publisher": "MSX Resource Center",
+        "source_type": "reference",
+        "access_date": "2026-11-25"
+      },
+      "evidence": "Specifications e tabella del modello identificano CPU e generatore sonoro integrato. La geometria raster legacy non è una risoluzione grafica documentata e viene ritirata, conservandola nell’audit, senza inventare modi video."
+    },
+    {
+      "manufacturer": "Sakhr",
+      "model_name": "AX-500",
+      "before": {
+        "component_type": "Audio",
+        "component_name": null,
+        "property_name": "Chip audio",
+        "numeric_value": null,
+        "text_value": "YM2149 SSG",
+        "unit": null
+      },
+      "after": {
+        "component_type": "Audio",
+        "component_name": null,
+        "property_name": "Chip audio",
+        "numeric_value": null,
+        "text_value": "YM2149 integrato nel Yamaha S1985",
+        "unit": null
+      },
+      "source": {
+        "title": "MSX Resource Center — Sakhr AX-500",
+        "url": "https://www.msx.org/wiki/Sakhr_AX-500",
+        "publisher": "MSX Resource Center",
+        "source_type": "reference",
+        "access_date": "2026-11-25"
+      },
+      "evidence": "Specifications e tabella del modello identificano CPU e generatore sonoro integrato. La geometria raster legacy non è una risoluzione grafica documentata e viene ritirata, conservandola nell’audit, senza inventare modi video."
+    }
+  ],
+  "renames": [],
+  "photos": {
+    "Sakhr|AX-150": [
+      {
+        "image_url": "https://www.msx.org/wiki/images/e/e4/Ax150e.jpg",
+        "caption": "Sakhr AX-150 — fotografia nella galleria del modello",
+        "author": "Fotografo non documentato; file caricato da Mars2000you su MSX Resource Center",
+        "license_name": "Diritti riservati; licenza di riutilizzo non documentata",
+        "license_url": "https://www.msx.org/node/3",
+        "source_url": "https://www.msx.org/wiki/File:Ax150e.jpg",
+        "permission_basis": "Collegamento remoto all’originale per consultazione personale locale. Crediti e pagina del file conservati; il caricatore non viene automaticamente identificato come fotografo. Nessuna licenza libera dichiarata."
+      }
+    ],
+    "Sakhr|AX-170": [
+      {
+        "image_url": "https://www.msx.org/wiki/images/b/b6/Sakhr_AX-170.jpg",
+        "caption": "Sakhr AX-170 — fotografia nella galleria del modello",
+        "author": "Fotografo non documentato; file caricato da Gdx su MSX Resource Center",
+        "license_name": "Diritti riservati; licenza di riutilizzo non documentata",
+        "license_url": "https://www.msx.org/node/3",
+        "source_url": "https://www.msx.org/wiki/File:Sakhr_AX-170.jpg",
+        "permission_basis": "Collegamento remoto all’originale per consultazione personale locale. Crediti e pagina del file conservati; il caricatore non viene automaticamente identificato come fotografo. Nessuna licenza libera dichiarata."
+      }
+    ],
+    "Sakhr|AX-200": [
+      {
+        "image_url": "https://www.msx.org/wiki/images/9/91/Ax200b.jpg",
+        "caption": "Sakhr AX-200 — esemplare AX-200M della famiglia, con modulo musicale",
+        "author": "Fotografo non documentato; file caricato da Gdx, Mars2000you su MSX Resource Center",
+        "license_name": "Diritti riservati; licenza di riutilizzo non documentata",
+        "license_url": "https://www.msx.org/node/3",
+        "source_url": "https://www.msx.org/wiki/File:Ax200b.jpg",
+        "permission_basis": "Collegamento remoto all’originale per consultazione personale locale. Crediti e pagina del file conservati; il caricatore non viene automaticamente identificato come fotografo. Nessuna licenza libera dichiarata."
+      }
+    ],
+    "Sakhr|AX-200M": [
+      {
+        "image_url": "https://www.msx.org/wiki/images/9/91/Ax200b.jpg",
+        "caption": "Sakhr AX-200M — fotografia nella galleria del modello",
+        "author": "Fotografo non documentato; file caricato da Gdx, Mars2000you su MSX Resource Center",
+        "license_name": "Diritti riservati; licenza di riutilizzo non documentata",
+        "license_url": "https://www.msx.org/node/3",
+        "source_url": "https://www.msx.org/wiki/File:Ax200b.jpg",
+        "permission_basis": "Collegamento remoto all’originale per consultazione personale locale. Crediti e pagina del file conservati; il caricatore non viene automaticamente identificato come fotografo. Nessuna licenza libera dichiarata."
+      }
+    ],
+    "Sakhr|AX-230": [
+      {
+        "image_url": "https://www.msx.org/wiki/images/3/3d/Ax230c.jpg",
+        "caption": "Sakhr AX-230 — fotografia nella galleria del modello",
+        "author": "Fotografo non documentato; file caricato da Mars2000you su MSX Resource Center",
+        "license_name": "Diritti riservati; licenza di riutilizzo non documentata",
+        "license_url": "https://www.msx.org/node/3",
+        "source_url": "https://www.msx.org/wiki/File:Ax230c.jpg",
+        "permission_basis": "Collegamento remoto all’originale per consultazione personale locale. Crediti e pagina del file conservati; il caricatore non viene automaticamente identificato come fotografo. Nessuna licenza libera dichiarata."
+      }
+    ],
+    "Sakhr|AX-350": [
+      {
+        "image_url": "https://www.msx.org/wiki/images/9/99/Ax350d.jpg",
+        "caption": "Sakhr AX-350 — identificazione secondo la galleria; il frontale non certifica la revisione del firmware",
+        "author": "Fotografo non documentato; file caricato da Mars2000you su MSX Resource Center",
+        "license_name": "Diritti riservati; licenza di riutilizzo non documentata",
+        "license_url": "https://www.msx.org/node/3",
+        "source_url": "https://www.msx.org/wiki/File:Ax350d.jpg",
+        "permission_basis": "Collegamento remoto all’originale per consultazione personale locale. Crediti e pagina del file conservati; il caricatore non viene automaticamente identificato come fotografo. Nessuna licenza libera dichiarata."
+      }
+    ],
+    "Sakhr|AX-350 II": [
+      {
+        "image_url": "https://www.msx.org/wiki/images/2/21/Ax350iii.jpg",
+        "caption": "Sakhr AX-350 II — fotografia nella galleria del modello",
+        "author": "Fotografo non documentato; file caricato da Gdx, Mars2000you su MSX Resource Center",
+        "license_name": "Diritti riservati; licenza di riutilizzo non documentata",
+        "license_url": "https://www.msx.org/node/3",
+        "source_url": "https://www.msx.org/wiki/File:Ax350iii.jpg",
+        "permission_basis": "Collegamento remoto all’originale per consultazione personale locale. Crediti e pagina del file conservati; il caricatore non viene automaticamente identificato come fotografo. Nessuna licenza libera dichiarata."
+      }
+    ],
+    "Sakhr|AX-350 II F": [
+      {
+        "image_url": "https://www.msx.org/wiki/images/5/52/Ax350iia.jpg",
+        "caption": "Sakhr AX-350 II F — fotografia nella galleria del modello",
+        "author": "Fotografo non documentato; file caricato da Mars2000you su MSX Resource Center",
+        "license_name": "Diritti riservati; licenza di riutilizzo non documentata",
+        "license_url": "https://www.msx.org/node/3",
+        "source_url": "https://www.msx.org/wiki/File:Ax350iia.jpg",
+        "permission_basis": "Collegamento remoto all’originale per consultazione personale locale. Crediti e pagina del file conservati; il caricatore non viene automaticamente identificato come fotografo. Nessuna licenza libera dichiarata."
+      }
+    ],
+    "Sakhr|AX-370": [
+      {
+        "image_url": "https://www.msx.org/wiki/images/d/d4/Ax370a.jpg",
+        "caption": "Sakhr AX-370 — fotografia nella galleria del modello",
+        "author": "Fotografo non documentato; file caricato da Mars2000you su MSX Resource Center",
+        "license_name": "Diritti riservati; licenza di riutilizzo non documentata",
+        "license_url": "https://www.msx.org/node/3",
+        "source_url": "https://www.msx.org/wiki/File:Ax370a.jpg",
+        "permission_basis": "Collegamento remoto all’originale per consultazione personale locale. Crediti e pagina del file conservati; il caricatore non viene automaticamente identificato come fotografo. Nessuna licenza libera dichiarata."
+      }
+    ],
+    "Sakhr|AX-500": [
+      {
+        "image_url": "https://www.msx.org/wiki/images/1/11/Ax500a.jpg",
+        "caption": "Sakhr AX-500 — fotografia nella galleria del modello",
+        "author": "Fotografo non documentato; file caricato da Mars2000you su MSX Resource Center",
+        "license_name": "Diritti riservati; licenza di riutilizzo non documentata",
+        "license_url": "https://www.msx.org/node/3",
+        "source_url": "https://www.msx.org/wiki/File:Ax500a.jpg",
+        "permission_basis": "Collegamento remoto all’originale per consultazione personale locale. Crediti e pagina del file conservati; il caricatore non viene automaticamente identificato come fotografo. Nessuna licenza libera dichiarata."
+      }
+    ]
+  },
+  "research": {
+    "category": "https://www.msx.org/wiki/Category:Sakhr/Al_Alamiah",
+    "text_access_date": "2026-11-25",
+    "image_access_date": "2026-12-03",
+    "method": "Lettura mirata delle otto pagine dei modelli, tabelle, specifiche, connessioni e didascalie; dieci schede HHE già presenti. Distinte le varianti arabo-inglesi e arabo-francesi, il modulo musicale e le revisioni di firmware.",
+    "limits": [
+      "Nessun prezzo di lancio disponibile nelle tabelle: commercializzazioni e prezzi esistenti conservati.",
+      "Le date 1986/1987/1988 sono usate nel contesto descrittivo, senza creare altre commercializzazioni. Il periodo 1986–1993 dell’AX-230 non viene trasformato in una data di lancio precisa.",
+      "Le mappe degli slot segnalate come ipotesi e le voci con punto interrogativo non sono importate come fatti certi.",
+      "Il VDP dell’AX-150 è descritto a 10,6 MHz: non è la frequenza della CPU. Le frequenze CPU esistenti non vengono modificate né sostenute con questa misura.",
+      "L’AX-200 riceve una foto di famiglia che identifica esplicitamente l’esemplare AX-200M. Le due schede esistenti rimangono distinte.",
+      "Le foto dell’AX-350 seguono la didascalia della galleria: il solo frontale non certifica la revisione del firmware.",
+      "Foto: diritti riservati, autore non sempre documentato; il caricatore non è automaticamente il fotografo. Collegamenti remoti per consultazione personale locale; nessuna licenza libera o autorizzazione alla ripubblicazione inventata.",
+      "I modelli AH-200, AX-100, AX-330, AX-660, AX-990 e AX-170 (TH) della categoria non sono aggiunti: questo supplemento completa soltanto il catalogo esistente."
+    ],
+    "image_checks": [
+      {
+        "model_name": "AX-150",
+        "page": "https://www.msx.org/wiki/Sakhr_AX-150",
+        "label": "Sakhr AX-150",
+        "url": "https://www.msx.org/wiki/images/e/e4/Ax150e.jpg",
+        "file_page": "https://www.msx.org/wiki/File:Ax150e.jpg",
+        "http": 200,
+        "dimensions": [
+          1600,
+          900
+        ],
+        "sha256": "c2020b45c289cbc91110c49c60f6dce06be2ea9c71dbd79a11439b1a8ac42183",
+        "bytes": 213466,
+        "uploaders": [
+          "Mars2000you"
+        ],
+        "file_history": "Date/Time Thumbnail Dimensions User Comment current 21:32, 30 May 2021 1,600×900 (208 KB) Mars2000you ( Talk | contribs ) (Sakhr AX-150) 10:55, 21 February 2018 960×647 (109 KB) Mars2000you ( Talk | contribs ) (Sakhr AX-150 )"
+      },
+      {
+        "model_name": "AX-170",
+        "page": "https://www.msx.org/wiki/Sakhr_AX-170",
+        "label": "Sakhr AX-170",
+        "url": "https://www.msx.org/wiki/images/b/b6/Sakhr_AX-170.jpg",
+        "file_page": "https://www.msx.org/wiki/File:Sakhr_AX-170.jpg",
+        "http": 200,
+        "dimensions": [
+          1600,
+          900
+        ],
+        "sha256": "54f1cfbbade05d331c7a5b8f7a92d828d78f9efcfa62a580f62d5c7563e026fd",
+        "bytes": 222515,
+        "uploaders": [
+          "Gdx"
+        ],
+        "file_history": "Date/Time Thumbnail Dimensions User Comment current 01:52, 28 December 2021 1,600×900 (217 KB) Gdx ( Talk | contribs ) (Sakhr AX-170) 09:21, 14 June 2018 1,600×900 (216 KB) Gdx ( Talk | contribs ) (MSX1 Personal Computer AX170 (Sanyo)) 08:36, 21 October 2015 975×588 (144 KB) Gdx ( Talk | contribs ) (MSX1 Personal Computer AX170 (Sanyo))"
+      },
+      {
+        "model_name": "AX-200",
+        "page": "https://www.msx.org/wiki/Sakhr_AX-200",
+        "label": "Sakhr AX-200M",
+        "url": "https://www.msx.org/wiki/images/9/91/Ax200b.jpg",
+        "file_page": "https://www.msx.org/wiki/File:Ax200b.jpg",
+        "http": 200,
+        "dimensions": [
+          3936,
+          2786
+        ],
+        "sha256": "dd753850639c957490b66ff6b2fa409bd53d9c6ed36ea4bdd59247697c03220b",
+        "bytes": 1891245,
+        "uploaders": [
+          "Gdx",
+          "Mars2000you"
+        ],
+        "file_history": "Date/Time Thumbnail Dimensions User Comment current 11:39, 26 December 2021 3,936×2,786 (1.8 MB) Gdx ( Talk | contribs ) (Sakhr AX-200) 19:01, 30 May 2021 4,015×2,575 (1.64 MB) Mars2000you ( Talk | contribs ) (Sakhr AX-200)"
+      },
+      {
+        "model_name": "AX-200M",
+        "page": "https://www.msx.org/wiki/Sakhr_AX-200",
+        "label": "Sakhr AX-200M",
+        "url": "https://www.msx.org/wiki/images/9/91/Ax200b.jpg",
+        "file_page": "https://www.msx.org/wiki/File:Ax200b.jpg",
+        "http": 200,
+        "dimensions": [
+          3936,
+          2786
+        ],
+        "sha256": "dd753850639c957490b66ff6b2fa409bd53d9c6ed36ea4bdd59247697c03220b",
+        "bytes": 1891245,
+        "uploaders": [
+          "Gdx",
+          "Mars2000you"
+        ],
+        "file_history": "Date/Time Thumbnail Dimensions User Comment current 11:39, 26 December 2021 3,936×2,786 (1.8 MB) Gdx ( Talk | contribs ) (Sakhr AX-200) 19:01, 30 May 2021 4,015×2,575 (1.64 MB) Mars2000you ( Talk | contribs ) (Sakhr AX-200)"
+      },
+      {
+        "model_name": "AX-230",
+        "page": "https://www.msx.org/wiki/Sakhr_AX-230",
+        "label": "Sakhr AX-230 blue",
+        "url": "https://www.msx.org/wiki/images/3/3d/Ax230c.jpg",
+        "file_page": "https://www.msx.org/wiki/File:Ax230c.jpg",
+        "http": 200,
+        "dimensions": [
+          1920,
+          1440
+        ],
+        "sha256": "4de5fde6baaafbcb2a1541600521b9209f5233cabb4730a95721a8a1b9bd0ecc",
+        "bytes": 112644,
+        "uploaders": [
+          "Mars2000you"
+        ],
+        "file_history": "Date/Time Thumbnail Dimensions User Comment current 22:01, 14 January 2016 1,920×1,440 (325 KB) Mars2000you ( Talk | contribs ) (Sakr AX-230 blue)"
+      },
+      {
+        "model_name": "AX-350",
+        "page": "https://www.msx.org/wiki/Sakhr_AX-350",
+        "label": "Sakhr AX-350",
+        "url": "https://www.msx.org/wiki/images/9/99/Ax350d.jpg",
+        "file_page": "https://www.msx.org/wiki/File:Ax350d.jpg",
+        "http": 200,
+        "dimensions": [
+          1583,
+          1039
+        ],
+        "sha256": "a1862908ba179e3312be6348fd6783eb58f10ee7e2a97323f2f3ec15f278e028",
+        "bytes": 631764,
+        "uploaders": [
+          "Mars2000you"
+        ],
+        "file_history": "Date/Time Thumbnail Dimensions User Comment current 12:29, 5 June 2021 1,583×1,039 (617 KB) Mars2000you ( Talk | contribs ) (Sakhr AX-350) 12:23, 5 June 2021 1,593×1,083 (607 KB) Mars2000you ( Talk | contribs ) (Sakhr AX-350)"
+      },
+      {
+        "model_name": "AX-350 II",
+        "page": "https://www.msx.org/wiki/Sakhr_AX-350II",
+        "label": "Sakhr AX-350II",
+        "url": "https://www.msx.org/wiki/images/2/21/Ax350iii.jpg",
+        "file_page": "https://www.msx.org/wiki/File:Ax350iii.jpg",
+        "http": 200,
+        "dimensions": [
+          3725,
+          2925
+        ],
+        "sha256": "2ddc42b60f6f9ed452de2e610bf7e74699581c5b011ea6c56811cb672e3b2885",
+        "bytes": 1795705,
+        "uploaders": [
+          "Gdx",
+          "Mars2000you"
+        ],
+        "file_history": "Date/Time Thumbnail Dimensions User Comment current 09:31, 6 June 2021 3,725×2,925 (1.71 MB) Gdx ( Talk | contribs ) (Sakhr AX-350II) 00:22, 5 June 2021 3,751×2,681 (1.64 MB) Mars2000you ( Talk | contribs ) (Sakhr AX-350II)"
+      },
+      {
+        "model_name": "AX-350 II F",
+        "page": "https://www.msx.org/wiki/Sakhr_AX-350II",
+        "label": "Sakhr AX-350IIF",
+        "url": "https://www.msx.org/wiki/images/5/52/Ax350iia.jpg",
+        "file_page": "https://www.msx.org/wiki/File:Ax350iia.jpg",
+        "http": 200,
+        "dimensions": [
+          2048,
+          1152
+        ],
+        "sha256": "9c35ce3e58fdc19d32cedd6d8377c585ba6105a9d0f9911b984a7d75c4ecd556",
+        "bytes": 226898,
+        "uploaders": [
+          "Mars2000you"
+        ],
+        "file_history": "Date/Time Thumbnail Dimensions User Comment current 17:48, 14 January 2016 2,048×1,152 (323 KB) Mars2000you ( Talk | contribs ) (Sakhr AX-350II)"
+      },
+      {
+        "model_name": "AX-370",
+        "page": "https://www.msx.org/wiki/Sakhr_AX-370",
+        "label": "Sakhr AX-370",
+        "url": "https://www.msx.org/wiki/images/d/d4/Ax370a.jpg",
+        "file_page": "https://www.msx.org/wiki/File:Ax370a.jpg",
+        "http": 200,
+        "dimensions": [
+          1581,
+          1141
+        ],
+        "sha256": "fbac685d36315d4448abbb333f61baedaba22a3eb03ee6b0067a0bddb24fdee8",
+        "bytes": 493627,
+        "uploaders": [
+          "Mars2000you"
+        ],
+        "file_history": "Date/Time Thumbnail Dimensions User Comment current 14:12, 29 July 2023 1,581×1,141 (482 KB) Mars2000you ( Talk | contribs ) (Sakhr AX-370) 23:55, 22 January 2016 2,046×1,126 (310 KB) Mars2000you ( Talk | contribs ) (Sakhr AX-370)"
+      },
+      {
+        "model_name": "AX-500",
+        "page": "https://www.msx.org/wiki/Sakhr_AX-500",
+        "label": "Sakhr AX-500",
+        "url": "https://www.msx.org/wiki/images/1/11/Ax500a.jpg",
+        "file_page": "https://www.msx.org/wiki/File:Ax500a.jpg",
+        "http": 200,
+        "dimensions": [
+          1665,
+          1483
+        ],
+        "sha256": "988639865e807c78cda572cd39384e6b78da89af7c360451890d43d64c5dd76b",
+        "bytes": 258391,
+        "uploaders": [
+          "Mars2000you"
+        ],
+        "file_history": "Date/Time Thumbnail Dimensions User Comment current 19:30, 14 January 2016 1,665×1,483 (253 KB) Mars2000you ( Talk | contribs ) (Sakhr AX-500)"
+      }
+    ]
+  }
+}

@@ -154,18 +154,21 @@ def same_photo(image, proposal):
     return bool(existing and existing == commons_file(proposal['source_url']))
 
 
-def apply(db, path=PACKAGE):
-    try: return _apply(db, path)
+def apply(db, path=PACKAGE, *, prepare_package=prepare, entity=ENTITY, source_factory=source):
+    try: return _apply(db, path, prepare_package=prepare_package, entity=entity, source_factory=source_factory)
     except Exception:
         db.rollback()
         raise
 
 
-def _apply(db, path):
+def _apply(db, path, *, prepare_package=prepare, entity=ENTITY, source_factory=source):
+    # Explicit supplements share transactional writes and protection rules; each
+    # supplies its own validated scope and existing/new model policy.
+    source = source_factory
     catalog_lock(db)
-    data, checksum, selected, skipped = prepare(db, path)
+    data, checksum, selected, skipped = prepare_package(db, path)
     if any(a.snapshot.get('checksum') == checksum for a in db.scalars(
-            select(CatalogReconciliation).where(CatalogReconciliation.entity == ENTITY))):
+            select(CatalogReconciliation).where(CatalogReconciliation.entity == entity))):
         db.rollback()
         return {'version': data['version'], 'already_applied': True, 'created': 0, 'updated': 0}
     report = dict(version=data['version'], checksum=checksum, created=0, updated=0,
@@ -177,7 +180,7 @@ def _apply(db, path):
         return report
     specs_before = db.scalar(select(func.count()).select_from(Specification))
     job = stage(db, 'manual', Path(path).name, 'json', Path(path).read_bytes(),
-        records=[r for r, _ in selected], options={'upload': True, ENTITY: data['version']}, commit=False)
+        records=[r for r, _ in selected], options={'upload': True, entity: data['version']}, commit=False)
     audit, attributions = [], []
     for row, (record, c) in zip(job.rows, selected):
         if row.status == 'invalid': raise ValueError('Riga non valida: nessuna modifica salvata.')
@@ -323,7 +326,7 @@ def _apply(db, path):
     db.flush()
     report['import_job_id'] = job.id
     report['claims'] = dict(Counter(c.status for r in job.rows for c in r.claims))
-    reconciliation = CatalogReconciliation(entity=ENTITY, source_id=0, target_id=0,
+    reconciliation = CatalogReconciliation(entity=entity, source_id=0, target_id=0,
         note='Ricerca per modello; rettifiche legacy puntuali, nuove asserzioni pending, fotografie con condizioni documentate.',
         snapshot={**report, 'changes': audit, 'description_attributions': attributions, 'research': data['research']})
     db.add(reconciliation)
