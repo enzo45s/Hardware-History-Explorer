@@ -33,6 +33,12 @@ principali. Dopo l'applicazione, gli originali accorpati restano nell'audit
 e la precedente copia consolidata non viene più mantenuta. La normalizzazione
 necessaria alle modifiche e alle importazioni rimane automatica.
 
+La [normalizzazione fisica dei modelli CPU](docs/CPU_NORMALIZATION.md) separa
+frequenze, regioni, compatibilità e processori opzionali dal campo «CPU · Modello».
+Si applica al database esistente con `python -m app.cpu_cleanup --apply`
+nel container API; conserva fonti e originali e normalizza anche le scritture
+successive. L'esecuzione senza `--apply` mostra soltanto l'anteprima.
+
 La [normalizzazione della commercializzazione](docs/RELEASE_SUMMARIES.md) distingue
 le date documentate dagli anni di riferimento delle varianti e accorpa date e
 prezzi compatibili. Negli archivi già puliti, un aggiornamento delle regole

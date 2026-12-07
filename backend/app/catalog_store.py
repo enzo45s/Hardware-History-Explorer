@@ -198,11 +198,17 @@ def refresh_pending(db, *, commit=True, force=False, locked=False):
     if db.scalar(select(CatalogDirty.computer_id).limit(1)) is None:
         return {'updated': 0, 'processed': 0}
     from .catalog_cleanup import physical_mode, refresh_clean
-    if physical_mode(db):
-        return refresh_clean(db, commit=commit, locked=locked)
     from .admin import catalog_lock
     if not locked:
         catalog_lock(db)
+    # Opt-in, audited correction of primary CPU assertions. It runs on writes
+    # before either storage mode rebuilds its catalog; never in a display path.
+    from .cpu_cleanup import enabled as cpu_enabled, write_pending as clean_cpu
+    if cpu_enabled(db):
+        ids = list(db.scalars(select(CatalogDirty.computer_id).order_by(CatalogDirty.computer_id)))
+        clean_cpu(db, ids)
+    if physical_mode(db):
+        return refresh_clean(db, commit=commit, locked=True)
     updated = processed = 0
     while True:
         stmt = select(CatalogDirty).order_by(CatalogDirty.computer_id).limit(100)
