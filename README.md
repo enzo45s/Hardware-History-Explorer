@@ -39,6 +39,12 @@ Si applica al database esistente con `python -m app.cpu_cleanup --apply`
 nel container API; conserva fonti e originali e normalizza anche le scritture
 successive. L'esecuzione senza `--apply` mostra soltanto l'anteprima.
 
+La [selezione di un unico clock CPU](docs/CLOCK_NORMALIZATION.md) rettifica
+anche le frequenze nelle tabelle principali: mantiene il mercato documentato
+del modello, con preferenza USA/NTSC negli altri casi, e archivia le alternative.
+Si applica con `python -m app.clock_cleanup --apply` nel container API.
+I rapporti nel confronto indicano esplicitamente i due sistemi e i loro valori.
+
 La [normalizzazione della commercializzazione](docs/RELEASE_SUMMARIES.md) distingue
 le date documentate dagli anni di riferimento delle varianti e accorpa date e
 prezzi compatibili. Negli archivi già puliti, un aggiornamento delle regole

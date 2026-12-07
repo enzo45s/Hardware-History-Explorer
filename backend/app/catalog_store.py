@@ -207,6 +207,10 @@ def refresh_pending(db, *, commit=True, force=False, locked=False):
     if cpu_enabled(db):
         ids = list(db.scalars(select(CatalogDirty.computer_id).order_by(CatalogDirty.computer_id)))
         clean_cpu(db, ids)
+    from .clock_cleanup import enabled as clock_enabled, write_pending as clean_clocks
+    if clock_enabled(db):
+        ids = list(db.scalars(select(CatalogDirty.computer_id).order_by(CatalogDirty.computer_id)))
+        clean_clocks(db, ids)
     if physical_mode(db):
         return refresh_clean(db, commit=commit, locked=True)
     updated = processed = 0

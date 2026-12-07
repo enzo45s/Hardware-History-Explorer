@@ -426,6 +426,14 @@ function priceRatio(ratio) {
   if (rounded === 1 && ratio !== 1) return 'circa ' + new Intl.NumberFormat('it-IT', { maximumSignificantDigits: 17 }).format(ratio);
   return (near(ratio, rounded) ? '' : 'circa ') + fmt(rounded);
 }
+function metricDifference(metric, min, max, lows, highs) {
+  const high = joined(highs.map(c=>c.label)), low = joined(lows.map(c=>c.label));
+  const difference = showQuantity({...max,amount:max.amount-min.amount});
+  const ratio = max.amount/min.amount;
+  if(Number.isFinite(ratio)&&ratio>=1.2)
+    return `La ${metric.label} di ${high} (${showQuantity(max)}) è ${ratioText(ratio)} quella di ${low} (${showQuantity(min)}), con una differenza di ${difference}.`;
+  return `Differenza di ${metric.label} tra ${high} (${showQuantity(max)}) e ${low} (${showQuantity(min)}): ${difference}.`;
+}
 function numericObservation(rule, all, metric) {
   const known = all.filter(c => c.metrics[metric.id]);
   const comparable = groups(known,c => c.metrics[metric.id].domain).find(([, rows]) => rows.length >= 2)?.[1];
@@ -436,9 +444,7 @@ function numericObservation(rule, all, metric) {
   let text;
   if (near(min.amount,max.amount)) text = `${scope(comparable,all.length)}, ${joined(comparable.map(c => c.label))} riportano la stessa ${metric.label}: ${showQuantity(max)}.`;
   else {
-    text = `${scope(comparable,all.length)}, la ${metric.label} maggiore è ${showQuantity(max)} per ${joined(highs.map(c => c.label))}; la minore è ${showQuantity(min)} per ${joined(lows.map(c => c.label))}. Differenza: ${showQuantity({...max,amount:max.amount-min.amount})}`;
-    if (Number.isFinite(max.amount/min.amount) && max.amount/min.amount >= 1.2) text += `; il valore maggiore è ${ratioText(max.amount/min.amount)} quello di ${joined(lows.map(c => c.label))}`;
-    text += '.';
+    text = `${scope(comparable,all.length)}, la ${metric.label} maggiore è ${showQuantity(max)} per ${joined(highs.map(c => c.label))}; la minore è ${showQuantity(min)} per ${joined(lows.map(c => c.label))}. ` + metricDifference(metric,min,max,lows,highs);
     if (metric.id === 'clock') text += ' La frequenza, da sola, non misura le prestazioni tra architetture diverse.';
   }
   const other = all.filter(c=>!comparable.includes(c)&&c.contexts[metric.id]);
@@ -446,9 +452,7 @@ function numericObservation(rule, all, metric) {
   const notes=[];
   if(near(min.amount,max.amount))notes.push('I sistemi con quantità confrontabili riportano lo stesso valore.');
   else {
-    let difference=`Differenza: ${showQuantity({...max,amount:max.amount-min.amount})}`;
-    if(Number.isFinite(max.amount/min.amount)&&max.amount/min.amount>=1.2)difference+=`; il valore maggiore è ${ratioText(max.amount/min.amount)} quello di ${joined(lows.map(c=>c.label))}`;
-    notes.push(difference+'.');
+    notes.push(metricDifference(metric,min,max,lows,highs));
   }
   if(metric.id==='clock')notes.push('La frequenza, da sola, non misura le prestazioni tra architetture diverse.');
   const layout=systemList(metric.label[0].toLocaleUpperCase('it')+metric.label.slice(1),[...comparable,...other],c=>{

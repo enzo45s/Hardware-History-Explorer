@@ -14,12 +14,22 @@ function priced(id, amount, {currency='USD',context='configurazione base',status
 const text = (result,id) => result.observations.find(o=>o.ruleId===id)?.text || '';
 const observation = (result,id) => result.observations.find(o=>o.ruleId===id);
 
+test('clock ratio note explicitly names both systems, values and difference',()=>{
+  const a=machine(1,{model_name:'Amstrad PPC640'}),b=machine(2,{model_name:'BBC Micro Model B'});
+  a.configurations[0].specifications=[spec('CPU','Frequenza',8,'MHz')];
+  b.configurations[0].specifications=[spec('CPU','Frequenza',2,'MHz')];
+  const o=observation(run([a,b]),'technical.clock');
+  assert.match(o.layout.notes[0],/Amstrad PPC640.*8 MHz.*4 volte.*BBC Micro Model B.*2 MHz.*6 MHz/);
+  assert.match(o.text,/Amstrad PPC640.*8 MHz.*4 volte.*BBC Micro Model B.*2 MHz.*6 MHz/s);
+  assert(o.layout.notes.some(n=>n.includes('non misura le prestazioni')));
+});
+
 test('two systems: historical range, sourced RAM/clock and recognized CPU families; no mutation or AI',()=>{
   const input=[machine(1),machine(2)],before=structuredClone(input),old=globalThis.fetch;
   globalThis.fetch=()=>assert.fail('The engine must never fetch');
   try {
     const result=run(input);
-    assert.match(text(result,'technical.ram'),/256 KB.*128 KB.*128 KB.*2 volte/s);
+    assert.match(text(result,'technical.ram'),/256 KB.*128 KB.*2 volte.*128 KB/s);
     assert.match(text(result,'history.chronology'),/1981.*1982.*1 anno di calendario/s);
     assert.match(text(result,'technical.cpu'),/x86/);assert.match(text(result,'technical.cpu'),/Z80/);
     assert.match(text(result,'technical.clock'),/non misura le prestazioni/);

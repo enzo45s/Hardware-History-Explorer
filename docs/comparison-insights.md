@@ -38,6 +38,13 @@ e fonti disponibili. I risultati sono ordinati per priorità e ID, deduplicati
 per argomento/testo e limitati a 12: al massimo 8 tecnici, 2 storici e 3 economici.
 Il limite interno è configurabile fino a 16. Non è previsto un minimo artificiale.
 
+I rapporti numerici indicano entrambi i sistemi estremi, le rispettive quantità
+e la differenza: per esempio «La frequenza di clock riportata di Amstrad PPC640
+(8 MHz) è 4 volte quella di BBC Micro Model B (2 MHz), con una differenza di
+6 MHz». Il confronto non sceglie frequenze da stringhe alternative: la
+[rettifica del clock nel database](CLOCK_NORMALIZATION.md) produce un valore
+numerico nelle tabelle principali, condiviso anche da editor e assistente.
+
 - **Cronologia documentata:** prime commercializzazioni supportate, anni estremi,
   pareggi e intervallo temporale. Non deduce successioni, influenza o generazioni.
 - **Anni del catalogo:** quando le date documentate non coprono i sistemi,

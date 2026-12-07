@@ -18,7 +18,8 @@ _RULES = ('catalog_memory.py', 'catalog_store.py', 'catalog_cleanup.py', 'techni
           'configuration_display.py', 'catalog_display.py', 'variant_context.py', 'source_policy.py',
           'importing/vocabulary.py', 'importing/regional_names.py', 'importing/identity.py',
           'importing/normalize.py', 'ram_values.py', 'catalog_identity.py', 'geography.py', 'catalog_names.py',
-          'commercial_dates.py','importing/data/commercial-dates-v1.json', 'cpu_names.py', 'cpu_cleanup.py')
+          'commercial_dates.py','importing/data/commercial-dates-v1.json', 'cpu_names.py', 'cpu_cleanup.py',
+          'clock_values.py', 'clock_cleanup.py', 'importing/data/clock-selections-v1.json')
 VERSION = 'hhe-catalog-v1.' + hashlib.sha256(b''.join((_ROOT / p).read_bytes() for p in _RULES)).hexdigest()[:16]
 
 

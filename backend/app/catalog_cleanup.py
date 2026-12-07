@@ -344,12 +344,12 @@ def refresh_clean(db, *,commit=True,locked=False):
 
 def history(db, cid):
     cutoff=db.scalar(select(ArchiveReset.reconciliation_cutoff).order_by(ArchiveReset.id.desc()).limit(1)) or 0
-    latest=db.scalar(select(func.max(CatalogReconciliation.id)).where(CatalogReconciliation.entity=='physical_cleanup')) or 0
+    latest=db.scalar(select(func.max(CatalogReconciliation.id)).where(CatalogReconciliation.entity.in_(['physical_cleanup','clock_cleanup']))) or 0
     marker=(cutoff,latest)
     cached=db.info.get('hhe_physical_history')
     if cached is None or cached[0]!=marker:
         index={}
-        for audit in db.scalars(select(CatalogReconciliation).where(CatalogReconciliation.entity=='physical_cleanup',CatalogReconciliation.id>cutoff).order_by(CatalogReconciliation.id.desc())):
+        for audit in db.scalars(select(CatalogReconciliation).where(CatalogReconciliation.entity.in_(['physical_cleanup','clock_cleanup']),CatalogReconciliation.id>cutoff).order_by(CatalogReconciliation.id.desc())):
             for row in audit.snapshot.get('computers',[]):index.setdefault(row['computer_id'],[]).append(row)
         cached=(marker,index);db.info['hhe_physical_history']=cached
     yield from cached[1].get(cid,[])
