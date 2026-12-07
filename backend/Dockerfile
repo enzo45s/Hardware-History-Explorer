@@ -8,4 +8,5 @@ RUN --mount=type=secret,id=proxy_ca \
 COPY app ./app
 COPY migrations ./migrations
 COPY catalog ./catalog
+COPY licenses ./licenses
 CMD ["uvicorn", "app.main:app", "--host", "0.0.0.0", "--port", "8000"]

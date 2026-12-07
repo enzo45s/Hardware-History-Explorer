@@ -1,17 +1,52 @@
 {
   "date": "2026-12-07",
   "production_catalog": {
-    "required_source": "Database locale del proprietario sul Mac",
-    "status": "In attesa del pacchetto esportato dal proprietario",
-    "published": false,
-    "cloud_test_catalog_committed": false
+    "source": "Database locale del proprietario sul Mac",
+    "status": "Pacchetto ricevuto, verificato e incluso nel branch della PR 3",
+    "release": "catalog-20261207-172345-c132def5",
+    "archive_sha256": "45d9c23bcdfc708d870628708fd509674b02487b8974582a4eefcd0c79171d52",
+    "cloud_test_catalog_committed": false,
+    "counts": {
+      "categories": 14,
+      "manufacturers": 161,
+      "markets": 19,
+      "sources": 7496,
+      "computers": 1102,
+      "manufacturer_sources": 350,
+      "computer_aliases": 135,
+      "computer_category": 1105,
+      "computer_images": 890,
+      "computer_sources": 5515,
+      "configurations": 1149,
+      "facts": 1039,
+      "releases": 1127,
+      "reviews": 0,
+      "sales": 0,
+      "fact_sources": 1039,
+      "release_sources": 1878,
+      "review_sources": 0,
+      "sale_sources": 0,
+      "specifications": 9029,
+      "specification_sources": 11289
+    }
   },
   "checks": {
-    "backend_sqlite_full": {"passed": 846, "skipped": 4},
-    "backend_publication_final_sqlite": {"passed": 11},
-    "backend_postgresql_publication_and_regressions": {"passed": 32},
-    "tool_unit_tests": {"passed": 13},
-    "frontend_tests": {"passed": 91},
+    "backend_sqlite_full": {
+      "passed": 846,
+      "skipped": 4
+    },
+    "backend_publication_final_sqlite": {
+      "passed": 11
+    },
+    "backend_postgresql_publication_and_regressions": {
+      "passed": 32
+    },
+    "tool_unit_tests": {
+      "passed": 13
+    },
+    "frontend_tests": {
+      "passed": 91
+    },
     "frontend_build": "passed",
     "docker_compose_configuration": "passed",
     "docker_api_build": "passed",
@@ -42,12 +77,62 @@
       "Hash, percorsi e URL non validi rifiutati",
       "Rollback di dati e nuove fotografie in caso di errore",
       "Pacchetti precedenti mai sovrascritti"
-    ]
+    ],
+    "owner_catalog_postgresql": {
+      "release": "catalog-20261207-172345-c132def5",
+      "counts": {
+        "categories": 14,
+        "manufacturers": 161,
+        "markets": 19,
+        "sources": 7496,
+        "computers": 1102,
+        "manufacturer_sources": 350,
+        "computer_aliases": 135,
+        "computer_category": 1105,
+        "computer_images": 890,
+        "computer_sources": 5515,
+        "configurations": 1149,
+        "facts": 1039,
+        "releases": 1127,
+        "reviews": 0,
+        "sales": 0,
+        "fact_sources": 1039,
+        "release_sources": 1878,
+        "review_sources": 0,
+        "sale_sources": 0,
+        "specifications": 9029,
+        "specification_sources": 11289
+      },
+      "all_public_rows_equal_to_bundle": true,
+      "api_details_verified": 1102,
+      "local_media_verified": 5,
+      "startup_cycles": 2,
+      "idempotent": true,
+      "private_import_jobs": 0,
+      "postgresql_sequences": "passed",
+      "image_credits_missing": 32
+    },
+    "full_archive_transfer": "passed: synthetic isolated projects, safety recovery, invalid dump rollback, empty archive preserved",
+    "owner_catalog_sqlite_tests": {
+      "passed": 12
+    },
+    "owner_catalog_postgresql_tests": {
+      "passed": 12
+    },
+    "owner_catalog_docker_compose": {
+      "status": "passed",
+      "startup": "automatic from image on empty PostgreSQL",
+      "frontend_http": 200,
+      "api_http": 200,
+      "systems": 1102,
+      "manufacturers": 161,
+      "local_media_verified": 5
+    }
   },
   "limitations": [
-    "Il database locale effettivo non è accessibile da questo ambiente: atteso ZIP del proprietario.",
-    "Prova PowerShell eseguita in Linux Docker; esecuzione nativa su macOS e Windows non effettuata.",
+    "32 immagini presentano autore o licenza incompleti: valori originali conservati senza inventare autorizzazioni.",
     "Le immagini esterne restano URL e richiedono rete e disponibilità del sito originale.",
+    "L’export locale è stato ricevuto come ZIP; il database PostgreSQL del Mac non è accessibile direttamente dal cloud.",
     "La compilazione Vite segnala un bundle superiore alla soglia consigliata; build riuscita."
   ]
 }

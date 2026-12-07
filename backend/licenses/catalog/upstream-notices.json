@@ -1,0 +1,1458 @@
+{
+  "recovered_from_repository_revision": "fc7b9f8",
+  "notice": "Only public copyright/license notices retained from retired source metadata. No original datasets or import jobs.",
+  "files": [
+    {
+      "url": "https://github.com/littlebyteorg/appledb/blob/5fb98e557f544b7ed783e7855e78c9db9d05ee57/deviceFiles/Macintosh/Macintosh 128K.json",
+      "path": "deviceFiles/Macintosh/Macintosh 128K.json",
+      "sha256": "fa7a821d4b4cef08ecc344206f7e7afeb645d481940fe52293bffda70a500cb5",
+      "notice": "MIT — Copyright (c) 2022 emiyl"
+    },
+    {
+      "url": "https://github.com/littlebyteorg/appledb/blob/5fb98e557f544b7ed783e7855e78c9db9d05ee57/deviceFiles/Macintosh/Macintosh 512K.json",
+      "path": "deviceFiles/Macintosh/Macintosh 512K.json",
+      "sha256": "fbf03e98628c98fac067682178eecf5cc65fa96306d43ef02c044d501b8ea4ab",
+      "notice": "MIT — Copyright (c) 2022 emiyl"
+    },
+    {
+      "url": "https://github.com/littlebyteorg/appledb/blob/5fb98e557f544b7ed783e7855e78c9db9d05ee57/deviceFiles/Macintosh/Macintosh 512Ke.json",
+      "path": "deviceFiles/Macintosh/Macintosh 512Ke.json",
+      "sha256": "f6b504519caa9de26c17b4fd2741802a4b451b07c72340d1ab6c12c4db5716f5",
+      "notice": "MIT — Copyright (c) 2022 emiyl"
+    },
+    {
+      "url": "https://github.com/littlebyteorg/appledb/blob/5fb98e557f544b7ed783e7855e78c9db9d05ee57/deviceFiles/Macintosh/Macintosh Centris 610.json",
+      "path": "deviceFiles/Macintosh/Macintosh Centris 610.json",
+      "sha256": "991ceeee1498dc3d8a2f36b57d52f12cc2b4572e318a2be640e22485d2990876",
+      "notice": "MIT — Copyright (c) 2022 emiyl"
+    },
+    {
+      "url": "https://github.com/littlebyteorg/appledb/blob/5fb98e557f544b7ed783e7855e78c9db9d05ee57/deviceFiles/Macintosh/Macintosh Centris 650.json",
+      "path": "deviceFiles/Macintosh/Macintosh Centris 650.json",
+      "sha256": "8af1247fe99ca96f353b2cd5a144397362a5f5687178098c381839a349f31762",
+      "notice": "MIT — Copyright (c) 2022 emiyl"
+    },
+    {
+      "url": "https://github.com/littlebyteorg/appledb/blob/5fb98e557f544b7ed783e7855e78c9db9d05ee57/deviceFiles/Macintosh/Macintosh Classic II.json",
+      "path": "deviceFiles/Macintosh/Macintosh Classic II.json",
+      "sha256": "2f14191b93edd2400b1f9a181d1a7d087f0afe372815fdbf5735dd9b978eb74f",
+      "notice": "MIT — Copyright (c) 2022 emiyl"
+    },
+    {
+      "url": "https://github.com/littlebyteorg/appledb/blob/5fb98e557f544b7ed783e7855e78c9db9d05ee57/deviceFiles/Macintosh/Macintosh Classic.json",
+      "path": "deviceFiles/Macintosh/Macintosh Classic.json",
+      "sha256": "6a800b0db97921c8d2b09ff8beed9f6d5b3470bf27f2e555f08108062751f97b",
+      "notice": "MIT — Copyright (c) 2022 emiyl"
+    },
+    {
+      "url": "https://github.com/littlebyteorg/appledb/blob/5fb98e557f544b7ed783e7855e78c9db9d05ee57/deviceFiles/Macintosh/Macintosh Color Classic.json",
+      "path": "deviceFiles/Macintosh/Macintosh Color Classic.json",
+      "sha256": "51fc88b1a927cba1ffbaad6ecf1f13a30737733f41bdd5f4d6a3129bd0067976",
+      "notice": "MIT — Copyright (c) 2022 emiyl"
+    },
+    {
+      "url": "https://github.com/littlebyteorg/appledb/blob/5fb98e557f544b7ed783e7855e78c9db9d05ee57/deviceFiles/Macintosh/Macintosh II.json",
+      "path": "deviceFiles/Macintosh/Macintosh II.json",
+      "sha256": "89813c44aaf5df6ce6ad19ba43476de1e39eeb2305037f5dfc4e29af17b6d80c",
+      "notice": "MIT — Copyright (c) 2022 emiyl"
+    },
+    {
+      "url": "https://github.com/littlebyteorg/appledb/blob/5fb98e557f544b7ed783e7855e78c9db9d05ee57/deviceFiles/Macintosh/Macintosh IIci.json",
+      "path": "deviceFiles/Macintosh/Macintosh IIci.json",
+      "sha256": "168af67a72fc391d801a20b39a71af41e6da29d36658a5aa66dbf15858e152c7",
+      "notice": "MIT — Copyright (c) 2022 emiyl"
+    },
+    {
+      "url": "https://github.com/littlebyteorg/appledb/blob/5fb98e557f544b7ed783e7855e78c9db9d05ee57/deviceFiles/Macintosh/Macintosh IIcx.json",
+      "path": "deviceFiles/Macintosh/Macintosh IIcx.json",
+      "sha256": "2a0f4ec54f6c09f0a43622533c805738ea47db4552c42816027242be7dc8486e",
+      "notice": "MIT — Copyright (c) 2022 emiyl"
+    },
+    {
+      "url": "https://github.com/littlebyteorg/appledb/blob/5fb98e557f544b7ed783e7855e78c9db9d05ee57/deviceFiles/Macintosh/Macintosh IIfx.json",
+      "path": "deviceFiles/Macintosh/Macintosh IIfx.json",
+      "sha256": "7ab9be52c1cef7cc8df7ca6f4584fbc187cfbe8c635d1dc7f48ee45dfcf1a6d1",
+      "notice": "MIT — Copyright (c) 2022 emiyl"
+    },
+    {
+      "url": "https://github.com/littlebyteorg/appledb/blob/5fb98e557f544b7ed783e7855e78c9db9d05ee57/deviceFiles/Macintosh/Macintosh IIsi.json",
+      "path": "deviceFiles/Macintosh/Macintosh IIsi.json",
+      "sha256": "f15944816d8e12f7bd6ed4392266e32869ca45382397a2c4404dbf8fcfcfb8fc",
+      "notice": "MIT — Copyright (c) 2022 emiyl"
+    },
+    {
+      "url": "https://github.com/littlebyteorg/appledb/blob/5fb98e557f544b7ed783e7855e78c9db9d05ee57/deviceFiles/Macintosh/Macintosh IIvi.json",
+      "path": "deviceFiles/Macintosh/Macintosh IIvi.json",
+      "sha256": "7b6fe6df548165ebd9c97caa3dc62853ddeee6e26a25e3c98f26a0921a282bfc",
+      "notice": "MIT — Copyright (c) 2022 emiyl"
+    },
+    {
+      "url": "https://github.com/littlebyteorg/appledb/blob/5fb98e557f544b7ed783e7855e78c9db9d05ee57/deviceFiles/Macintosh/Macintosh IIvx.json",
+      "path": "deviceFiles/Macintosh/Macintosh IIvx.json",
+      "sha256": "480f3df4f961ba478b3734ea52011d41f2593c8075e845b1d3cadfca17da495e",
+      "notice": "MIT — Copyright (c) 2022 emiyl"
+    },
+    {
+      "url": "https://github.com/littlebyteorg/appledb/blob/5fb98e557f544b7ed783e7855e78c9db9d05ee57/deviceFiles/Macintosh/Macintosh IIx.json",
+      "path": "deviceFiles/Macintosh/Macintosh IIx.json",
+      "sha256": "a86711c7e955943a329ee7dc5505f5f1734e838743cbd416002f214fb9222b65",
+      "notice": "MIT — Copyright (c) 2022 emiyl"
+    },
+    {
+      "url": "https://github.com/littlebyteorg/appledb/blob/5fb98e557f544b7ed783e7855e78c9db9d05ee57/deviceFiles/Macintosh/Macintosh LC 520.json",
+      "path": "deviceFiles/Macintosh/Macintosh LC 520.json",
+      "sha256": "fc1ea0ff9a17bacd5435ac16e2858600df3ee975caff57e2a3905bac7102ff95",
+      "notice": "MIT — Copyright (c) 2022 emiyl"
+    },
+    {
+      "url": "https://github.com/littlebyteorg/appledb/blob/5fb98e557f544b7ed783e7855e78c9db9d05ee57/deviceFiles/Macintosh/Macintosh LC 550.json",
+      "path": "deviceFiles/Macintosh/Macintosh LC 550.json",
+      "sha256": "183ab0aba34520bc41d4c5163fe01a603e8602dad3026944d8e7f5d1d94bc98a",
+      "notice": "MIT — Copyright (c) 2022 emiyl"
+    },
+    {
+      "url": "https://github.com/littlebyteorg/appledb/blob/5fb98e557f544b7ed783e7855e78c9db9d05ee57/deviceFiles/Macintosh/Macintosh LC II.json",
+      "path": "deviceFiles/Macintosh/Macintosh LC II.json",
+      "sha256": "449d8dc85c12f7781877790f6ffbe8f1c5c88e9ed655d9d17d2dbb153e7ac127",
+      "notice": "MIT — Copyright (c) 2022 emiyl"
+    },
+    {
+      "url": "https://github.com/littlebyteorg/appledb/blob/5fb98e557f544b7ed783e7855e78c9db9d05ee57/deviceFiles/Macintosh/Macintosh LC III+.json",
+      "path": "deviceFiles/Macintosh/Macintosh LC III+.json",
+      "sha256": "ca5ec50e5777edfefa721ac25600c56cab3f704eef6e78cb3c19488900bd9990",
+      "notice": "MIT — Copyright (c) 2022 emiyl"
+    },
+    {
+      "url": "https://github.com/littlebyteorg/appledb/blob/5fb98e557f544b7ed783e7855e78c9db9d05ee57/deviceFiles/Macintosh/Macintosh LC III.json",
+      "path": "deviceFiles/Macintosh/Macintosh LC III.json",
+      "sha256": "a675cb46f192d8934f1ec48c1277803544169e07ff78d6f00d23081037b9e490",
+      "notice": "MIT — Copyright (c) 2022 emiyl"
+    },
+    {
+      "url": "https://github.com/littlebyteorg/appledb/blob/5fb98e557f544b7ed783e7855e78c9db9d05ee57/deviceFiles/Macintosh/Macintosh LC.json",
+      "path": "deviceFiles/Macintosh/Macintosh LC.json",
+      "sha256": "b3cbb9e19a8d3477d1159ee4733c9dea07155e03f976419707a233234827d8af",
+      "notice": "MIT — Copyright (c) 2022 emiyl"
+    },
+    {
+      "url": "https://github.com/littlebyteorg/appledb/blob/5fb98e557f544b7ed783e7855e78c9db9d05ee57/deviceFiles/Macintosh/Macintosh Plus.json",
+      "path": "deviceFiles/Macintosh/Macintosh Plus.json",
+      "sha256": "0bdba6a2ff95785fe4cfa5d716eded474fea4aa3367cdf41f791bff3bdb692cf",
+      "notice": "MIT — Copyright (c) 2022 emiyl"
+    },
+    {
+      "url": "https://github.com/littlebyteorg/appledb/blob/5fb98e557f544b7ed783e7855e78c9db9d05ee57/deviceFiles/Macintosh/Macintosh Quadra 605.json",
+      "path": "deviceFiles/Macintosh/Macintosh Quadra 605.json",
+      "sha256": "bb5a3cc4d3ad81f6d104ac900522c28efba3e229085abe89f516d290b7b842ba",
+      "notice": "MIT — Copyright (c) 2022 emiyl"
+    },
+    {
+      "url": "https://github.com/littlebyteorg/appledb/blob/5fb98e557f544b7ed783e7855e78c9db9d05ee57/deviceFiles/Macintosh/Macintosh Quadra 610.json",
+      "path": "deviceFiles/Macintosh/Macintosh Quadra 610.json",
+      "sha256": "ebb77f489e2e8512c914130c58f91eacb8e604e826974390ac6b2a3fcfa9b4d3",
+      "notice": "MIT — Copyright (c) 2022 emiyl"
+    },
+    {
+      "url": "https://github.com/littlebyteorg/appledb/blob/5fb98e557f544b7ed783e7855e78c9db9d05ee57/deviceFiles/Macintosh/Macintosh Quadra 630.json",
+      "path": "deviceFiles/Macintosh/Macintosh Quadra 630.json",
+      "sha256": "14a05b9a19e92ebea1bac222cf30267f7ce6e3a06e299a35fd41560c24aef45b",
+      "notice": "MIT — Copyright (c) 2022 emiyl"
+    },
+    {
+      "url": "https://github.com/littlebyteorg/appledb/blob/5fb98e557f544b7ed783e7855e78c9db9d05ee57/deviceFiles/Macintosh/Macintosh Quadra 650.json",
+      "path": "deviceFiles/Macintosh/Macintosh Quadra 650.json",
+      "sha256": "ef9d34eb787df2c8d8a0cdf2e715a5436826101e55f0c5bd201d475f4b3d02ee",
+      "notice": "MIT — Copyright (c) 2022 emiyl"
+    },
+    {
+      "url": "https://github.com/littlebyteorg/appledb/blob/5fb98e557f544b7ed783e7855e78c9db9d05ee57/deviceFiles/Macintosh/Macintosh Quadra 700.json",
+      "path": "deviceFiles/Macintosh/Macintosh Quadra 700.json",
+      "sha256": "b35b4c710b26202d36bf6291ffa0820a9f05ed128fd5f52f7602bbadab0b5c17",
+      "notice": "MIT — Copyright (c) 2022 emiyl"
+    },
+    {
+      "url": "https://github.com/littlebyteorg/appledb/blob/5fb98e557f544b7ed783e7855e78c9db9d05ee57/deviceFiles/Macintosh/Macintosh Quadra 800.json",
+      "path": "deviceFiles/Macintosh/Macintosh Quadra 800.json",
+      "sha256": "76d2c5eadcea0a4848c7f54efdfeb57bb128b3848ce3923c9712144258a28e18",
+      "notice": "MIT — Copyright (c) 2022 emiyl"
+    },
+    {
+      "url": "https://github.com/littlebyteorg/appledb/blob/5fb98e557f544b7ed783e7855e78c9db9d05ee57/deviceFiles/Macintosh/Macintosh Quadra 900.json",
+      "path": "deviceFiles/Macintosh/Macintosh Quadra 900.json",
+      "sha256": "f477e5d37ab4b5e78b27fee74f9a37d8ae952f42059f4752e712517f2a9b1d14",
+      "notice": "MIT — Copyright (c) 2022 emiyl"
+    },
+    {
+      "url": "https://github.com/littlebyteorg/appledb/blob/5fb98e557f544b7ed783e7855e78c9db9d05ee57/deviceFiles/Macintosh/Macintosh Quadra 950.json",
+      "path": "deviceFiles/Macintosh/Macintosh Quadra 950.json",
+      "sha256": "443b97140ba7935c6cb986e8d0069ce3b0c5ce32fd133c9c47010e63ca1c4eb9",
+      "notice": "MIT — Copyright (c) 2022 emiyl"
+    },
+    {
+      "url": "https://github.com/littlebyteorg/appledb/blob/5fb98e557f544b7ed783e7855e78c9db9d05ee57/deviceFiles/Macintosh/Macintosh SE-30.json",
+      "path": "deviceFiles/Macintosh/Macintosh SE-30.json",
+      "sha256": "5d8b9492d77c64b47f53f661331cd7f216ae2a61f68df83cf5505a34a62d874e",
+      "notice": "MIT — Copyright (c) 2022 emiyl"
+    },
+    {
+      "url": "https://github.com/littlebyteorg/appledb/blob/5fb98e557f544b7ed783e7855e78c9db9d05ee57/deviceFiles/Macintosh/Macintosh SE.json",
+      "path": "deviceFiles/Macintosh/Macintosh SE.json",
+      "sha256": "a571c11e4af58065df98abb30522f725113f2bbc0b41af02936865ffb0630672",
+      "notice": "MIT — Copyright (c) 2022 emiyl"
+    },
+    {
+      "url": "https://github.com/littlebyteorg/appledb/blob/5fb98e557f544b7ed783e7855e78c9db9d05ee57/deviceFiles/Macintosh/Macintosh TV.json",
+      "path": "deviceFiles/Macintosh/Macintosh TV.json",
+      "sha256": "e18b10ebe6268e196344ba2b188e47e38a4e114d3833c1a64dda01c0a9cfb18c",
+      "notice": "MIT — Copyright (c) 2022 emiyl"
+    },
+    {
+      "url": "https://github.com/littlebyteorg/appledb/blob/5fb98e557f544b7ed783e7855e78c9db9d05ee57/deviceFiles/Macintosh/Macintosh XL.json",
+      "path": "deviceFiles/Macintosh/Macintosh XL.json",
+      "sha256": "f5396f8c090fcf0f91b096ec71f6e6a7db364e4e85a5cb770da286be65267ec6",
+      "notice": "MIT — Copyright (c) 2022 emiyl"
+    },
+    {
+      "url": "https://github.com/mamedev/mame/blob/758c8a169a44f0ce3abfd28e8b5c44cc49148eba/src/mame/acorn/aa310.cpp",
+      "path": "src/mame/acorn/aa310.cpp",
+      "sha256": "a88af2eb6a70a3dc584fd2c870a6e9ae03c1b01e65db72d94a0aab020b5fde3d",
+      "notice": "// license:LGPL-2.1+\n// copyright-holders:Angelo Salese, R. Belmont, Juergen Buchmueller, Nigel Barnes"
+    },
+    {
+      "url": "https://github.com/mamedev/mame/blob/758c8a169a44f0ce3abfd28e8b5c44cc49148eba/src/mame/acorn/accomm.cpp",
+      "path": "src/mame/acorn/accomm.cpp",
+      "sha256": "c1803c5e4493a09563ea88c9d9181e139a12065b1df4baff545ac997f5c73256",
+      "notice": "// license:BSD-3-Clause\n// copyright-holders:R. Belmont, Nigel Barnes"
+    },
+    {
+      "url": "https://github.com/mamedev/mame/blob/758c8a169a44f0ce3abfd28e8b5c44cc49148eba/src/mame/acorn/acrnsys.cpp",
+      "path": "src/mame/acorn/acrnsys.cpp",
+      "sha256": "2b02b65b6b04e88053f9ea05b5752bc3646fab00e540bdf55062f71e9e72c198",
+      "notice": "// license:BSD-3-Clause\n// copyright-holders:Nigel Barnes"
+    },
+    {
+      "url": "https://github.com/mamedev/mame/blob/758c8a169a44f0ce3abfd28e8b5c44cc49148eba/src/mame/acorn/acrnsys1.cpp",
+      "path": "src/mame/acorn/acrnsys1.cpp",
+      "sha256": "971abb20f898cb40e2d8fad43e16267c91bf97c247489314d57f62820591778c",
+      "notice": "// license:BSD-3-Clause\n// copyright-holders:Dirk Best, Robbbert"
+    },
+    {
+      "url": "https://github.com/mamedev/mame/blob/758c8a169a44f0ce3abfd28e8b5c44cc49148eba/src/mame/acorn/atom.cpp",
+      "path": "src/mame/acorn/atom.cpp",
+      "sha256": "3838749bc7a114b73fee535fea231092a797049f705586c9b2fc6c31149dbf4e",
+      "notice": "// license:BSD-3-Clause\n// copyright-holders:Nathan Woods"
+    },
+    {
+      "url": "https://github.com/mamedev/mame/blob/758c8a169a44f0ce3abfd28e8b5c44cc49148eba/src/mame/acorn/bbc.cpp",
+      "path": "src/mame/acorn/bbc.cpp",
+      "sha256": "4c7c534eccb4f2130b3bb166b23b56d91c8fe61a6e2425a740c7ade8732534d8",
+      "notice": "// license:BSD-3-Clause\n// copyright-holders:Gordon Jefferyes, Nigel Barnes"
+    },
+    {
+      "url": "https://github.com/mamedev/mame/blob/758c8a169a44f0ce3abfd28e8b5c44cc49148eba/src/mame/acorn/electron.cpp",
+      "path": "src/mame/acorn/electron.cpp",
+      "sha256": "d79b37383107d865dfcd3ff5a31d5a62844d079a0e895a4ac4dd08baf2a23fa5",
+      "notice": "// license:BSD-3-Clause\n// copyright-holders:Wilbert Pol, Nigel Barnes"
+    },
+    {
+      "url": "https://github.com/mamedev/mame/blob/758c8a169a44f0ce3abfd28e8b5c44cc49148eba/src/mame/acorn/riscpc.cpp",
+      "path": "src/mame/acorn/riscpc.cpp",
+      "sha256": "a1a7f46580bc14e9a91554062aa6863a62a3879fad919c2cf1281d1f3d96e3c4",
+      "notice": "// license: BSD-3-Clause\n// copyright-holders: Angelo Salese"
+    },
+    {
+      "url": "https://github.com/mamedev/mame/blob/758c8a169a44f0ce3abfd28e8b5c44cc49148eba/src/mame/acorn/z88.cpp",
+      "path": "src/mame/acorn/z88.cpp",
+      "sha256": "b1415e721672de64271dcc3a8fbc622736b67581646d1386ecfd5354d81d8189",
+      "notice": "// license:GPL-2.0+\n// copyright-holders:Kevin Thacker,Sandro Ronco"
+    },
+    {
+      "url": "https://github.com/mamedev/mame/blob/758c8a169a44f0ce3abfd28e8b5c44cc49148eba/src/mame/amiga/amiga.cpp",
+      "path": "src/mame/amiga/amiga.cpp",
+      "sha256": "cb638bbdc9f8490419934517c75569227320c8c6120f1e53cb577ab3aba458d8",
+      "notice": "// license:GPL-2.0+\n// copyright-holders:Dirk Best"
+    },
+    {
+      "url": "https://github.com/mamedev/mame/blob/758c8a169a44f0ce3abfd28e8b5c44cc49148eba/src/mame/amstrad/amstr_pc.cpp",
+      "path": "src/mame/amstrad/amstr_pc.cpp",
+      "sha256": "7bff7c9ea9cb6489f715c35f16299ab5d798bba5e9bc4796891f166c6fc955c7",
+      "notice": "// license:BSD-3-Clause\n// copyright-holders:Wilbert Pol"
+    },
+    {
+      "url": "https://github.com/mamedev/mame/blob/758c8a169a44f0ce3abfd28e8b5c44cc49148eba/src/mame/amstrad/amstrad.cpp",
+      "path": "src/mame/amstrad/amstrad.cpp",
+      "sha256": "2f89f83cb67da391c19dc63c647ab1a0a04d02b92d331bb4e3343bc52593c970",
+      "notice": "// license:GPL-2.0+\n// copyright-holders:Kevin Thacker, Barry Rodewald"
+    },
+    {
+      "url": "https://github.com/mamedev/mame/blob/758c8a169a44f0ce3abfd28e8b5c44cc49148eba/src/mame/amstrad/nc.cpp",
+      "path": "src/mame/amstrad/nc.cpp",
+      "sha256": "8acacca19efd1458f0f0e41b5c19b61ffc1b238abe03ea302e24f4059b2da8cc",
+      "notice": "// license: GPL-2.0+\n// copyright-holders: Wilbert Pol, Kevin Thacker, Dirk Best"
+    },
+    {
+      "url": "https://github.com/mamedev/mame/blob/758c8a169a44f0ce3abfd28e8b5c44cc49148eba/src/mame/amstrad/pc1512.cpp",
+      "path": "src/mame/amstrad/pc1512.cpp",
+      "sha256": "0739ad85efe99c31bf0d8c8b86e6e37ee3d98d704cde85be94703dd51b2ec2b0",
+      "notice": "// license:BSD-3-Clause\n// copyright-holders:Curt Coder"
+    },
+    {
+      "url": "https://github.com/mamedev/mame/blob/758c8a169a44f0ce3abfd28e8b5c44cc49148eba/src/mame/amstrad/pcw.cpp",
+      "path": "src/mame/amstrad/pcw.cpp",
+      "sha256": "fbf9c4ee81f215b20d03954945dd3bc9d54fb5beaf1164005829d80fe32d2989",
+      "notice": "// license:GPL-2.0+\n// copyright-holders:Kevin Thacker"
+    },
+    {
+      "url": "https://github.com/mamedev/mame/blob/758c8a169a44f0ce3abfd28e8b5c44cc49148eba/src/mame/amstrad/pcw16.cpp",
+      "path": "src/mame/amstrad/pcw16.cpp",
+      "sha256": "7ea7466f5238ae98a89ec3da24b768e367a7e078705de0d6e3921ca5ac896eed",
+      "notice": "// license:GPL-2.0+\n// copyright-holders:Kevin Thacker"
+    },
+    {
+      "url": "https://github.com/mamedev/mame/blob/758c8a169a44f0ce3abfd28e8b5c44cc49148eba/src/mame/amstrad/pda600.cpp",
+      "path": "src/mame/amstrad/pda600.cpp",
+      "sha256": "b7f64608ad391c7e06f5239774c34cc37d7057411954911755bd31c157ec11c8",
+      "notice": "// license:BSD-3-Clause\n// copyright-holders:Sandro Ronco"
+    },
+    {
+      "url": "https://github.com/mamedev/mame/blob/758c8a169a44f0ce3abfd28e8b5c44cc49148eba/src/mame/apple/apple1.cpp",
+      "path": "src/mame/apple/apple1.cpp",
+      "sha256": "9642563d5200987672793987d05302133c205e8af9f36cf6a2020fe3a1593554",
+      "notice": "// license:BSD-3-Clause\n// copyright-holders:R. Belmont"
+    },
+    {
+      "url": "https://github.com/mamedev/mame/blob/758c8a169a44f0ce3abfd28e8b5c44cc49148eba/src/mame/apple/apple2.cpp",
+      "path": "src/mame/apple/apple2.cpp",
+      "sha256": "bf956561a32464a6f00479b0719c3b2cf864ef73507c488e3171c92308d9929e",
+      "notice": "// license:BSD-3-Clause\n// copyright-holders:R. Belmont"
+    },
+    {
+      "url": "https://github.com/mamedev/mame/blob/758c8a169a44f0ce3abfd28e8b5c44cc49148eba/src/mame/apple/apple2e.cpp",
+      "path": "src/mame/apple/apple2e.cpp",
+      "sha256": "5614323685405d29c9c08bb8d86d264a0ddcdf7b040f356f24231ea8c2263e70",
+      "notice": "// license:BSD-3-Clause\n// copyright-holders:R. Belmont"
+    },
+    {
+      "url": "https://github.com/mamedev/mame/blob/758c8a169a44f0ce3abfd28e8b5c44cc49148eba/src/mame/apple/apple2gs.cpp",
+      "path": "src/mame/apple/apple2gs.cpp",
+      "sha256": "cfa850ec36ad28a19a195b7d36c60baf1be8b2c45cb7911d533dc7780adaff9d",
+      "notice": "// license:BSD-3-Clause\n// copyright-holders:R. Belmont"
+    },
+    {
+      "url": "https://github.com/mamedev/mame/blob/758c8a169a44f0ce3abfd28e8b5c44cc49148eba/src/mame/apple/apple3.cpp",
+      "path": "src/mame/apple/apple3.cpp",
+      "sha256": "abc487d07c0e7046592d2ff704265e293409a78c23dfde23211fc3426497071c",
+      "notice": "// license:BSD-3-Clause\n// copyright-holders:Nathan Woods,R. Belmont"
+    },
+    {
+      "url": "https://github.com/mamedev/mame/blob/758c8a169a44f0ce3abfd28e8b5c44cc49148eba/src/mame/apple/lisa.cpp",
+      "path": "src/mame/apple/lisa.cpp",
+      "sha256": "f0ea95803fe7a133fb33f9552b4e118704bb2c2fc380b18a87f7af0d547a9bcf",
+      "notice": "// license:GPL-2.0+\n// copyright-holders:Raphael Nabet"
+    },
+    {
+      "url": "https://github.com/mamedev/mame/blob/758c8a169a44f0ce3abfd28e8b5c44cc49148eba/src/mame/apple/mac128.cpp",
+      "path": "src/mame/apple/mac128.cpp",
+      "sha256": "857c2210cabbfcbb051c4069873efacafc363fab84f14636f1d20ef8b24a4bf9",
+      "notice": "// license:BSD-3-Clause\n// copyright-holders: R. Belmont, O. Galibert"
+    },
+    {
+      "url": "https://github.com/mamedev/mame/blob/758c8a169a44f0ce3abfd28e8b5c44cc49148eba/src/mame/apple/macii.cpp",
+      "path": "src/mame/apple/macii.cpp",
+      "sha256": "bf24d6476a68f9efaa334e5520ab704c2886621bfc7ccf61416b69995998b91e",
+      "notice": "// license:BSD-3-Clause\n// copyright-holders: Nathan Woods, Raphael Nabet, R. Belmont, O. Galibert"
+    },
+    {
+      "url": "https://github.com/mamedev/mame/blob/758c8a169a44f0ce3abfd28e8b5c44cc49148eba/src/mame/apple/maciici.cpp",
+      "path": "src/mame/apple/maciici.cpp",
+      "sha256": "f722c45767ee7d436329bd7b6868eaed7449bc03f2c17f38fbd8ec959aebd76f",
+      "notice": "// license:BSD-3-Clause\n// copyright-holders:R. Belmont"
+    },
+    {
+      "url": "https://github.com/mamedev/mame/blob/758c8a169a44f0ce3abfd28e8b5c44cc49148eba/src/mame/apple/maciifx.cpp",
+      "path": "src/mame/apple/maciifx.cpp",
+      "sha256": "2638daed844cd7aac2dfcac1b843ef1270f568a3b8ae41813b79e7541ff7fc43",
+      "notice": "// license:BSD-3-Clause\n// copyright-holders:R. Belmont"
+    },
+    {
+      "url": "https://github.com/mamedev/mame/blob/758c8a169a44f0ce3abfd28e8b5c44cc49148eba/src/mame/apple/maciivx.cpp",
+      "path": "src/mame/apple/maciivx.cpp",
+      "sha256": "62a4dcb74e70331c0c9384221244ffeee44d7a4ab48944a50d56db5db9ed8931",
+      "notice": "// license:BSD-3-Clause\n// copyright-holders:R. Belmont"
+    },
+    {
+      "url": "https://github.com/mamedev/mame/blob/758c8a169a44f0ce3abfd28e8b5c44cc49148eba/src/mame/apple/maclc.cpp",
+      "path": "src/mame/apple/maclc.cpp",
+      "sha256": "81f410e375444f8ec0e552248e1e87425eb0f8136be1ee46c585e63758210ad9",
+      "notice": "// license:BSD-3-Clause\n// copyright-holders:R. Belmont"
+    },
+    {
+      "url": "https://github.com/mamedev/mame/blob/758c8a169a44f0ce3abfd28e8b5c44cc49148eba/src/mame/apple/maclc3.cpp",
+      "path": "src/mame/apple/maclc3.cpp",
+      "sha256": "6a221583635c151dece3b1c3c2b1353cccb22bfe042a8893cc75f95528121c15",
+      "notice": "// license:BSD-3-Clause\n// copyright-holders:R. Belmont"
+    },
+    {
+      "url": "https://github.com/mamedev/mame/blob/758c8a169a44f0ce3abfd28e8b5c44cc49148eba/src/mame/apple/macpdm.cpp",
+      "path": "src/mame/apple/macpdm.cpp",
+      "sha256": "1f3d0469197d3620e2d9bb2faa0ac97abd6b5b96d7d0055c2c6c66779682e7e3",
+      "notice": "// license:BSD-3-Clause\n// copyright-holders:R. Belmont, O. Galibert"
+    },
+    {
+      "url": "https://github.com/mamedev/mame/blob/758c8a169a44f0ce3abfd28e8b5c44cc49148eba/src/mame/apple/macprtb.cpp",
+      "path": "src/mame/apple/macprtb.cpp",
+      "sha256": "1f5bf439ca64455938a22b40f594981025b4a57d0eb59e175f0e99fc1edc6e36",
+      "notice": "// license:BSD-3-Clause\n// copyright-holders:R. Belmont"
+    },
+    {
+      "url": "https://github.com/mamedev/mame/blob/758c8a169a44f0ce3abfd28e8b5c44cc49148eba/src/mame/apple/macpwrbk030.cpp",
+      "path": "src/mame/apple/macpwrbk030.cpp",
+      "sha256": "b731b04c25e6738e83a44d028cf077a7a7ca94cfc4f3e04f0cf1d55196ad374b",
+      "notice": "// license:BSD-3-Clause\n// copyright-holders:R. Belmont"
+    },
+    {
+      "url": "https://github.com/mamedev/mame/blob/758c8a169a44f0ce3abfd28e8b5c44cc49148eba/src/mame/apple/macpwrbkmsc.cpp",
+      "path": "src/mame/apple/macpwrbkmsc.cpp",
+      "sha256": "0c948c7e7cd6f3d5eb183fab085e588a5026d5952a9713bd50e9834b73e42ef1",
+      "notice": "// license:BSD-3-Clause\n// copyright-holders:R. Belmont"
+    },
+    {
+      "url": "https://github.com/mamedev/mame/blob/758c8a169a44f0ce3abfd28e8b5c44cc49148eba/src/mame/apple/macquadra605.cpp",
+      "path": "src/mame/apple/macquadra605.cpp",
+      "sha256": "5a996b30ad8f492c4dc2632e39112b0f26224faec5cd33b08970c7ab1cd598d3",
+      "notice": "// copyright-holders:R. Belmont\n// license:BSD-3-Clause"
+    },
+    {
+      "url": "https://github.com/mamedev/mame/blob/758c8a169a44f0ce3abfd28e8b5c44cc49148eba/src/mame/apple/macquadra630.cpp",
+      "path": "src/mame/apple/macquadra630.cpp",
+      "sha256": "fc3892e7cb4f8d2c1a79521e85a82c37b71fdfd8704f0caa16fa99fa279228df",
+      "notice": "// license:BSD-3-Clause\n// copyright-holders:R. Belmont"
+    },
+    {
+      "url": "https://github.com/mamedev/mame/blob/758c8a169a44f0ce3abfd28e8b5c44cc49148eba/src/mame/apple/macquadra700.cpp",
+      "path": "src/mame/apple/macquadra700.cpp",
+      "sha256": "c49d718eee61dc0cbde570d630e1226ec2d1407060a9950689f182ac661f69ac",
+      "notice": "// license:BSD-3-Clause\n// copyright-holders:R. Belmont"
+    },
+    {
+      "url": "https://github.com/mamedev/mame/blob/758c8a169a44f0ce3abfd28e8b5c44cc49148eba/src/mame/apple/macquadra800.cpp",
+      "path": "src/mame/apple/macquadra800.cpp",
+      "sha256": "0a2416c2f1e734d5d6e508f827dd63c338694dbd6416ee160cbb7c9eef0087e1",
+      "notice": "// license:BSD-3-Clause\n// copyright-holders:R. Belmont"
+    },
+    {
+      "url": "https://github.com/mamedev/mame/blob/758c8a169a44f0ce3abfd28e8b5c44cc49148eba/src/mame/apple/powermacg3.cpp",
+      "path": "src/mame/apple/powermacg3.cpp",
+      "sha256": "8a9a5649adf5eeab5b8355c42f9c23507e0767f763da371a7937e8e814f1dcad",
+      "notice": "// license:BSD-3-Clause\n// copyright-holders:R. Belmont"
+    },
+    {
+      "url": "https://github.com/mamedev/mame/blob/758c8a169a44f0ce3abfd28e8b5c44cc49148eba/src/mame/apple/tk2000.cpp",
+      "path": "src/mame/apple/tk2000.cpp",
+      "sha256": "9f8604c923f6e4e8e2d840dc100994f87b3b516ad73737b4395b2b0b37d740c0",
+      "notice": "// license:BSD-3-Clause\n// copyright-holders:R. Belmont, M. Capdeville"
+    },
+    {
+      "url": "https://github.com/mamedev/mame/blob/758c8a169a44f0ce3abfd28e8b5c44cc49148eba/src/mame/atari/atari400.cpp",
+      "path": "src/mame/atari/atari400.cpp",
+      "sha256": "f20162e56272abf910603b432c06850f1aaa462492c6e1a75a4b8eab8ad36940",
+      "notice": "// license:GPL-2.0+\n// copyright-holders:Juergen Buchmueller, Angelo Salese"
+    },
+    {
+      "url": "https://github.com/mamedev/mame/blob/758c8a169a44f0ce3abfd28e8b5c44cc49148eba/src/mame/atari/atarist.cpp",
+      "path": "src/mame/atari/atarist.cpp",
+      "sha256": "611f3fb72f3c2ae0c84be341b231a7d31b47db716358dbd01237a850cee3f447",
+      "notice": "// license:BSD-3-Clause\n// copyright-holders:Curt Coder, Olivier Galibert"
+    },
+    {
+      "url": "https://github.com/mamedev/mame/blob/758c8a169a44f0ce3abfd28e8b5c44cc49148eba/src/mame/atari/pofo.cpp",
+      "path": "src/mame/atari/pofo.cpp",
+      "sha256": "34f6768ff76fe7a88d6cc5c790f662d172e554cd969cdb9c78701b8ef004530a",
+      "notice": "// license:BSD-3-Clause\n// copyright-holders:Curt Coder"
+    },
+    {
+      "url": "https://github.com/mamedev/mame/blob/758c8a169a44f0ce3abfd28e8b5c44cc49148eba/src/mame/camputers/camplynx.cpp",
+      "path": "src/mame/camputers/camplynx.cpp",
+      "sha256": "909f674c4f4e4cf2b154be0fddbb8314f8380d8f225a1912e80e13c5c159eb27",
+      "notice": "// license:BSD-3-Clause\n// copyright-holders:Robbbert"
+    },
+    {
+      "url": "https://github.com/mamedev/mame/blob/758c8a169a44f0ce3abfd28e8b5c44cc49148eba/src/mame/commodore/c128.cpp",
+      "path": "src/mame/commodore/c128.cpp",
+      "sha256": "620477d13a5bf27c905dfd0484deefc6342e23a11cd14fcebb6b77653297b336",
+      "notice": "// license:BSD-3-Clause\n// copyright-holders:Curt Coder"
+    },
+    {
+      "url": "https://github.com/mamedev/mame/blob/758c8a169a44f0ce3abfd28e8b5c44cc49148eba/src/mame/commodore/c64.cpp",
+      "path": "src/mame/commodore/c64.cpp",
+      "sha256": "7f14e6a0dea09b09a87bf941caa4325b5dfb76126ddad691238dc97f551a163c",
+      "notice": "// license:BSD-3-Clause\n// copyright-holders:Curt Coder"
+    },
+    {
+      "url": "https://github.com/mamedev/mame/blob/758c8a169a44f0ce3abfd28e8b5c44cc49148eba/src/mame/commodore/cbm2.cpp",
+      "path": "src/mame/commodore/cbm2.cpp",
+      "sha256": "8356834a126af8bc431dede20568488936b7b5e1dfb6cf8120a52bfe6452200f",
+      "notice": "// license:BSD-3-Clause\n// copyright-holders:Curt Coder"
+    },
+    {
+      "url": "https://github.com/mamedev/mame/blob/758c8a169a44f0ce3abfd28e8b5c44cc49148eba/src/mame/commodore/kim1.cpp",
+      "path": "src/mame/commodore/kim1.cpp",
+      "sha256": "f96d42a6261e5ddc26789accdd8411e66b7902da4409f58ef9dcf9dedbe47341",
+      "notice": "// license:GPL-2.0+\n// copyright-holders:Juergen Buchmueller"
+    },
+    {
+      "url": "https://github.com/mamedev/mame/blob/758c8a169a44f0ce3abfd28e8b5c44cc49148eba/src/mame/commodore/pet.cpp",
+      "path": "src/mame/commodore/pet.cpp",
+      "sha256": "a97283fc343c5ff0d1619dd65c4e933b1ab328a8d0526a87d3984427a3a619ef",
+      "notice": "// license:BSD-3-Clause\n// copyright-holders:Curt Coder"
+    },
+    {
+      "url": "https://github.com/mamedev/mame/blob/758c8a169a44f0ce3abfd28e8b5c44cc49148eba/src/mame/commodore/plus4.cpp",
+      "path": "src/mame/commodore/plus4.cpp",
+      "sha256": "e643ed66dd98760635ff70c91763ed590496d6a5081625bdd9be30253723ce70",
+      "notice": "// license:BSD-3-Clause\n// copyright-holders:Curt Coder"
+    },
+    {
+      "url": "https://github.com/mamedev/mame/blob/758c8a169a44f0ce3abfd28e8b5c44cc49148eba/src/mame/commodore/vic10.cpp",
+      "path": "src/mame/commodore/vic10.cpp",
+      "sha256": "4cd8a4bde093f4df7415752066c898fe95c984198b47f680d30558554dc4a646",
+      "notice": "// license:BSD-3-Clause\n// copyright-holders:Curt Coder"
+    },
+    {
+      "url": "https://github.com/mamedev/mame/blob/758c8a169a44f0ce3abfd28e8b5c44cc49148eba/src/mame/commodore/vic20.cpp",
+      "path": "src/mame/commodore/vic20.cpp",
+      "sha256": "15e2cd65c17675297e03bf930cd01db91da41962f8c4fb2085ddb2ca318257d2",
+      "notice": "// license:BSD-3-Clause\n// copyright-holders:Curt Coder"
+    },
+    {
+      "url": "https://github.com/mamedev/mame/blob/758c8a169a44f0ce3abfd28e8b5c44cc49148eba/src/mame/dec/decmate2.cpp",
+      "path": "src/mame/dec/decmate2.cpp",
+      "sha256": "234eacc3fde9bc0a025ac36419351c9bcbc4edbe2da7ad7453ca1f8c5e8fedbc",
+      "notice": "// license:BSD-3-Clause\n// copyright-holders:AJR"
+    },
+    {
+      "url": "https://github.com/mamedev/mame/blob/758c8a169a44f0ce3abfd28e8b5c44cc49148eba/src/mame/dec/jensen.cpp",
+      "path": "src/mame/dec/jensen.cpp",
+      "sha256": "c9f53a54e95126dca1fad33d568877231db7c4018484cd5fd1a0db7c5352d707",
+      "notice": "// license:BSD-3-Clause\n// copyright-holders:Patrick Mackinlay"
+    },
+    {
+      "url": "https://github.com/mamedev/mame/blob/758c8a169a44f0ce3abfd28e8b5c44cc49148eba/src/mame/dec/kn01.cpp",
+      "path": "src/mame/dec/kn01.cpp",
+      "sha256": "ea7bcd04f575188c5873a2e1ebd54a9e6e04e085be8225f5b3ccd35995d0fb3a",
+      "notice": "// license:BSD-3-Clause\n// copyright-holders:R. Belmont"
+    },
+    {
+      "url": "https://github.com/mamedev/mame/blob/758c8a169a44f0ce3abfd28e8b5c44cc49148eba/src/mame/dec/kn02.cpp",
+      "path": "src/mame/dec/kn02.cpp",
+      "sha256": "7b2563b3ff4fecc329aa52c0061d27aa37c8a29b546e22e223591f4345353250",
+      "notice": "// license:BSD-3-Clause\n// copyright-holders:R. Belmont"
+    },
+    {
+      "url": "https://github.com/mamedev/mame/blob/758c8a169a44f0ce3abfd28e8b5c44cc49148eba/src/mame/dec/pdp1.cpp",
+      "path": "src/mame/dec/pdp1.cpp",
+      "sha256": "680ae0aec8dced92a821bc8b88a5a614a9ca36b49cb05c17a94e07e1eaec31e2",
+      "notice": "// license:GPL-2.0+\n// copyright-holders:Raphael Nabet"
+    },
+    {
+      "url": "https://github.com/mamedev/mame/blob/758c8a169a44f0ce3abfd28e8b5c44cc49148eba/src/mame/dec/pdp11.cpp",
+      "path": "src/mame/dec/pdp11.cpp",
+      "sha256": "0e932b76550d97dc4d84f2085e56ba95f1123e333065393877496ac4063ab734",
+      "notice": "// license:BSD-3-Clause\n// copyright-holders:Miodrag Milanovic"
+    },
+    {
+      "url": "https://github.com/mamedev/mame/blob/758c8a169a44f0ce3abfd28e8b5c44cc49148eba/src/mame/dec/rainbow.cpp",
+      "path": "src/mame/dec/rainbow.cpp",
+      "sha256": "f77e35347ef3bedaa310aabb5473fce98b8929ac9077dc4fcd1e55f548b22d62",
+      "notice": "// license:GPL-2.0+\n// copyright-holders:Miodrag Milanovic,Karl-Ludwig Deisenhofer"
+    },
+    {
+      "url": "https://github.com/mamedev/mame/blob/758c8a169a44f0ce3abfd28e8b5c44cc49148eba/src/mame/dec/uvax1.cpp",
+      "path": "src/mame/dec/uvax1.cpp",
+      "sha256": "bf775f24958e923394f7aefb17be0f6d83580f3064db1e5ea0d4d08c5721445c",
+      "notice": "// license:BSD-3-Clause\n// copyright-holders:AJR"
+    },
+    {
+      "url": "https://github.com/mamedev/mame/blob/758c8a169a44f0ce3abfd28e8b5c44cc49148eba/src/mame/dec/uvax2.cpp",
+      "path": "src/mame/dec/uvax2.cpp",
+      "sha256": "b917a593ff2f2099592a053a585d5d3cc61a29dc53c177b29cccbcb730642d51",
+      "notice": "// license:BSD-3-Clause\n// copyright-holders:AJR"
+    },
+    {
+      "url": "https://github.com/mamedev/mame/blob/758c8a169a44f0ce3abfd28e8b5c44cc49148eba/src/mame/dec/uvax3.cpp",
+      "path": "src/mame/dec/uvax3.cpp",
+      "sha256": "df1fc85b44d10f65f6afc91ff85774d269e31e512c466b1dc529bd3dc1c1966a",
+      "notice": "// license:BSD-3-Clause\n// copyright-holders:AJR"
+    },
+    {
+      "url": "https://github.com/mamedev/mame/blob/758c8a169a44f0ce3abfd28e8b5c44cc49148eba/src/mame/dec/uvax3100.cpp",
+      "path": "src/mame/dec/uvax3100.cpp",
+      "sha256": "60e9b9b0d06a8b946c14c80ecf166f0fd1fb9a8cbaabddec8ec6a31e72afc49a",
+      "notice": "// license:BSD-3-Clause\n// copyright-holders:"
+    },
+    {
+      "url": "https://github.com/mamedev/mame/blob/758c8a169a44f0ce3abfd28e8b5c44cc49148eba/src/mame/dec/vax11.cpp",
+      "path": "src/mame/dec/vax11.cpp",
+      "sha256": "cb62fdf63af1880b15faed1e4c7c3349e5287108d3e58ef281695d21eb711357",
+      "notice": "// license:BSD-3-Clause\n// copyright-holders:Miodrag Milanovic"
+    },
+    {
+      "url": "https://github.com/mamedev/mame/blob/758c8a169a44f0ce3abfd28e8b5c44cc49148eba/src/mame/enterprise/ep64.cpp",
+      "path": "src/mame/enterprise/ep64.cpp",
+      "sha256": "253e75cfc2b485768d025f674b84cbe11975066bccd1f3bb0444752bb849eda1",
+      "notice": "// license:BSD-3-Clause\n// copyright-holders:Curt Coder"
+    },
+    {
+      "url": "https://github.com/mamedev/mame/blob/758c8a169a44f0ce3abfd28e8b5c44cc49148eba/src/mame/epson/hx20.cpp",
+      "path": "src/mame/epson/hx20.cpp",
+      "sha256": "e38946b826fa9ee7f9fbf049739b68184c9ecf2663e9f1f1ca9782a1a3cbe800",
+      "notice": "// license:BSD-3-Clause\n// copyright-holders:Curt Coder"
+    },
+    {
+      "url": "https://github.com/mamedev/mame/blob/758c8a169a44f0ce3abfd28e8b5c44cc49148eba/src/mame/epson/px4.cpp",
+      "path": "src/mame/epson/px4.cpp",
+      "sha256": "f08708f02fedc59c0d927a2bb611e40961c262bd16a3751dfa59c571ee4279fa",
+      "notice": "// license:GPL-2.0+\n// copyright-holders:Dirk Best"
+    },
+    {
+      "url": "https://github.com/mamedev/mame/blob/758c8a169a44f0ce3abfd28e8b5c44cc49148eba/src/mame/epson/px8.cpp",
+      "path": "src/mame/epson/px8.cpp",
+      "sha256": "827116d71c6a599e64b32eb1e68aae8b753c2c965bb4fb74f421abf92fbd9a72",
+      "notice": "// license:GPL-2.0+\n// copyright-holders:Curt Coder,Dirk Best"
+    },
+    {
+      "url": "https://github.com/mamedev/mame/blob/758c8a169a44f0ce3abfd28e8b5c44cc49148eba/src/mame/epson/qx10.cpp",
+      "path": "src/mame/epson/qx10.cpp",
+      "sha256": "d5610c5dc106a1ed50d341661da924c17abdfd39b3cf24a78053d4e12eca4eac",
+      "notice": "// license:BSD-3-Clause\n// copyright-holders:Mariusz Wojcieszek, Angelo Salese, Brian Johnson"
+    },
+    {
+      "url": "https://github.com/mamedev/mame/blob/758c8a169a44f0ce3abfd28e8b5c44cc49148eba/src/mame/fujitsu/fm7.cpp",
+      "path": "src/mame/fujitsu/fm7.cpp",
+      "sha256": "7520d94391bf5bf8afe4ee2dfc490183998a484adb95bdd1540fccfa3694547e",
+      "notice": "// license:BSD-3-Clause\n// copyright-holders:Barry Rodewald"
+    },
+    {
+      "url": "https://github.com/mamedev/mame/blob/758c8a169a44f0ce3abfd28e8b5c44cc49148eba/src/mame/fujitsu/fmtowns.cpp",
+      "path": "src/mame/fujitsu/fmtowns.cpp",
+      "sha256": "2daf41a5f36f6e026896968062e42826110cefde37508f312a98ef7684e8b08a",
+      "notice": "// license:BSD-3-Clause\n// copyright-holders:Barry Rodewald"
+    },
+    {
+      "url": "https://github.com/mamedev/mame/blob/758c8a169a44f0ce3abfd28e8b5c44cc49148eba/src/mame/fujitsu/secoinsa20.cpp",
+      "path": "src/mame/fujitsu/secoinsa20.cpp",
+      "sha256": "db8319693234dceebc489ff31952aca0ca4639e34002c63f5e4c9f08bcd806b3",
+      "notice": "// license:BSD-3-Clause\n// copyright-holders:"
+    },
+    {
+      "url": "https://github.com/mamedev/mame/blob/758c8a169a44f0ce3abfd28e8b5c44cc49148eba/src/mame/heathzenith/h8.cpp",
+      "path": "src/mame/heathzenith/h8.cpp",
+      "sha256": "9db5f999de7bfbba7d1dbeeeaef809a2a443c7afac18bd0496ef779d247aa4e3",
+      "notice": "// license:BSD-3-Clause\n// copyright-holders:Robbbert"
+    },
+    {
+      "url": "https://github.com/mamedev/mame/blob/758c8a169a44f0ce3abfd28e8b5c44cc49148eba/src/mame/heathzenith/h89.cpp",
+      "path": "src/mame/heathzenith/h89.cpp",
+      "sha256": "ff34e4820429b6e044089f5724f2663fb21fae614e71686f6f7308d436897c95",
+      "notice": "// license:BSD-3-Clause\n// copyright-holders:Sandro Ronco, Mark Garlanger"
+    },
+    {
+      "url": "https://github.com/mamedev/mame/blob/758c8a169a44f0ce3abfd28e8b5c44cc49148eba/src/mame/heathzenith/z100.cpp",
+      "path": "src/mame/heathzenith/z100.cpp",
+      "sha256": "6c372a5701a707f6cd40aebb5c99cdf1ad9335e29643bc10a4c58359bc4fcccd",
+      "notice": "// license:BSD-3-Clause\n// copyright-holders:Angelo Salese, AJR"
+    },
+    {
+      "url": "https://github.com/mamedev/mame/blob/758c8a169a44f0ce3abfd28e8b5c44cc49148eba/src/mame/hp/hp2100.cpp",
+      "path": "src/mame/hp/hp2100.cpp",
+      "sha256": "7965c074b4123e32167281c95414babeb0597049dcceec5e89c43c6774c642f2",
+      "notice": "// license:BSD-3-Clause\n// copyright-holders:"
+    },
+    {
+      "url": "https://github.com/mamedev/mame/blob/758c8a169a44f0ce3abfd28e8b5c44cc49148eba/src/mame/hp/hp80.cpp",
+      "path": "src/mame/hp/hp80.cpp",
+      "sha256": "9f84fb4ba8eb28b6e0682f68207b5ca64ccad42c870cffb2652b721127ce3772",
+      "notice": "// license:BSD-3-Clause\n// copyright-holders:F. Ulivi"
+    },
+    {
+      "url": "https://github.com/mamedev/mame/blob/758c8a169a44f0ce3abfd28e8b5c44cc49148eba/src/mame/hp/hp95lx.cpp",
+      "path": "src/mame/hp/hp95lx.cpp",
+      "sha256": "abc51355f4cd166e572eb1309cd27a5a5c7ca7cbb464709fa59dbf855bb70d0f",
+      "notice": "// license:BSD-3-Clause\n// copyright-holders:Sergey Svishchev"
+    },
+    {
+      "url": "https://github.com/mamedev/mame/blob/758c8a169a44f0ce3abfd28e8b5c44cc49148eba/src/mame/hp/hp9825.cpp",
+      "path": "src/mame/hp/hp9825.cpp",
+      "sha256": "815ea5fca2505c94b92ec5c63efe4b790b6644848f01baa141d4340e0eb697df",
+      "notice": "// license:BSD-3-Clause\n// copyright-holders:F. Ulivi"
+    },
+    {
+      "url": "https://github.com/mamedev/mame/blob/758c8a169a44f0ce3abfd28e8b5c44cc49148eba/src/mame/hp/hp9845.cpp",
+      "path": "src/mame/hp/hp9845.cpp",
+      "sha256": "3d7da2d79379bbceab98c27da63414b0486ce77511cee82c1577000f9a69f8e5",
+      "notice": "// license:BSD-3-Clause\n// copyright-holders:Curt Coder, F. Ulivi, Ansgar Kueckes"
+    },
+    {
+      "url": "https://github.com/mamedev/mame/blob/758c8a169a44f0ce3abfd28e8b5c44cc49148eba/src/mame/hp/hp98x6.cpp",
+      "path": "src/mame/hp/hp98x6.cpp",
+      "sha256": "72d01b6fc92400f2e15c05509f59fca0f5b1650f725543de1fe46a443e07efc8",
+      "notice": "// license:BSD-3-Clause\n// copyright-holders:F. Ulivi"
+    },
+    {
+      "url": "https://github.com/mamedev/mame/blob/758c8a169a44f0ce3abfd28e8b5c44cc49148eba/src/mame/hp/hp9k.cpp",
+      "path": "src/mame/hp/hp9k.cpp",
+      "sha256": "c970000dbea2cb641b29c4c4cecc5801c1255c4b24ae57f1337449d1ce40b375",
+      "notice": "// license:BSD-3-Clause\n// copyright-holders:Gabriele D'Antona, F. Ulivi"
+    },
+    {
+      "url": "https://github.com/mamedev/mame/blob/758c8a169a44f0ce3abfd28e8b5c44cc49148eba/src/mame/hp/hp9k_3xx.cpp",
+      "path": "src/mame/hp/hp9k_3xx.cpp",
+      "sha256": "6f135b99aadb1955610d2ca151524a981a4756f5ca0a4f7a0285adc1c73ad7be",
+      "notice": "// license:BSD-3-Clause\n// copyright-holders:R. Belmont"
+    },
+    {
+      "url": "https://github.com/mamedev/mame/blob/758c8a169a44f0ce3abfd28e8b5c44cc49148eba/src/mame/hp/hp_ipc.cpp",
+      "path": "src/mame/hp/hp_ipc.cpp",
+      "sha256": "241582aa78818a142d2e9b0159d0efe9a711180a02b08365d9a670bf48efec1c",
+      "notice": "// license:BSD-3-Clause\n// copyright-holders:Sergey Svishchev"
+    },
+    {
+      "url": "https://github.com/mamedev/mame/blob/758c8a169a44f0ce3abfd28e8b5c44cc49148eba/src/mame/hp/jornada.cpp",
+      "path": "src/mame/hp/jornada.cpp",
+      "sha256": "970a61c9f27c2e899324e2bfbf73166cc140ff67f86796f7d00ef4eb5e58c230",
+      "notice": "// license:BSD-3-Clause\n// copyright-holders:Ryan Holtz"
+    },
+    {
+      "url": "https://github.com/mamedev/mame/blob/758c8a169a44f0ce3abfd28e8b5c44cc49148eba/src/mame/ibm/ibm5100.cpp",
+      "path": "src/mame/ibm/ibm5100.cpp",
+      "sha256": "47b0824d867b8ddbdb9dbc9176c564a00085c7670222afe568baa8d46b9a9c59",
+      "notice": "// license:BSD-3-Clause\n// copyright-holders:Patrick Mackinlay"
+    },
+    {
+      "url": "https://github.com/mamedev/mame/blob/758c8a169a44f0ce3abfd28e8b5c44cc49148eba/src/mame/ibm/ibm5550.cpp",
+      "path": "src/mame/ibm/ibm5550.cpp",
+      "sha256": "b75c4121480a6ac04c54f0f4102b0ceda23c2885f1317ad18cabe1789cbb9a67",
+      "notice": "// license:BSD-3-Clause\n// copyright-holders: Angelo Salese"
+    },
+    {
+      "url": "https://github.com/mamedev/mame/blob/758c8a169a44f0ce3abfd28e8b5c44cc49148eba/src/mame/ibm/ibm6580.cpp",
+      "path": "src/mame/ibm/ibm6580.cpp",
+      "sha256": "5b0f080610402646234571b1ffd7100b3cda18735cd6e4c29a68bbc87e72be50",
+      "notice": "// license:BSD-3-Clause\n// copyright-holders:Sergey Svishchev"
+    },
+    {
+      "url": "https://github.com/mamedev/mame/blob/758c8a169a44f0ce3abfd28e8b5c44cc49148eba/src/mame/ibm/rs6000_type7xxx.cpp",
+      "path": "src/mame/ibm/rs6000_type7xxx.cpp",
+      "sha256": "c4936460f3df27aaa149dde465d964807c65c7d2f34722240f75ae16f270309d",
+      "notice": "// license:BSD-3-Clause\n// copyright-holders:R. Belmont"
+    },
+    {
+      "url": "https://github.com/mamedev/mame/blob/758c8a169a44f0ce3abfd28e8b5c44cc49148eba/src/mame/ibm/rtpc.cpp",
+      "path": "src/mame/ibm/rtpc.cpp",
+      "sha256": "4fcfb2bc9bcde36adf5d5352a9773338f2febdb0ba0795a1f16d83d20a599da0",
+      "notice": "// license:BSD-3-Clause\n// copyright-holders:Patrick Mackinlay"
+    },
+    {
+      "url": "https://github.com/mamedev/mame/blob/758c8a169a44f0ce3abfd28e8b5c44cc49148eba/src/mame/ibm/thinkpad600.cpp",
+      "path": "src/mame/ibm/thinkpad600.cpp",
+      "sha256": "10b7ea87b3c978a079279ef040608216f568785052073d127474aa5c3a69f3f1",
+      "notice": "// license:BSD-3-Clause\n// copyright-holders: Angelo Salese"
+    },
+    {
+      "url": "https://github.com/mamedev/mame/blob/758c8a169a44f0ce3abfd28e8b5c44cc49148eba/src/mame/ibm/thinkpad8xx.cpp",
+      "path": "src/mame/ibm/thinkpad8xx.cpp",
+      "sha256": "9d4ef24d003c6d8923e21580add3b14dae7efceed19756c168b3c527d7a09088",
+      "notice": "// license:BSD-3-Clause\n// copyright-holders:"
+    },
+    {
+      "url": "https://github.com/mamedev/mame/blob/758c8a169a44f0ce3abfd28e8b5c44cc49148eba/src/mame/kaypro/kaypro.cpp",
+      "path": "src/mame/kaypro/kaypro.cpp",
+      "sha256": "1ff6bd41571c4a24d56f60994803bfb4583b92440cc9039b6faf38937bc72a6f",
+      "notice": "// license:BSD-3-Clause\n// copyright-holders:Robbbert"
+    },
+    {
+      "url": "https://github.com/mamedev/mame/blob/758c8a169a44f0ce3abfd28e8b5c44cc49148eba/src/mame/memotech/mtx.cpp",
+      "path": "src/mame/memotech/mtx.cpp",
+      "sha256": "97bf2bce4414ade19c8afdd39369bde7a0ac33a7989872965ae31306c11810d5",
+      "notice": "// license:BSD-3-Clause\n// copyright-holders:Lee Ward, Dirk Best, Curt Coder"
+    },
+    {
+      "url": "https://github.com/mamedev/mame/blob/758c8a169a44f0ce3abfd28e8b5c44cc49148eba/src/mame/mits/altair.cpp",
+      "path": "src/mame/mits/altair.cpp",
+      "sha256": "82801bbb9f598e0a80103dedcae72531b19004c74ca2cb241cad078e737fa284",
+      "notice": "// license:BSD-3-Clause\n// copyright-holders:Miodrag Milanovic, Robbbert"
+    },
+    {
+      "url": "https://github.com/mamedev/mame/blob/758c8a169a44f0ce3abfd28e8b5c44cc49148eba/src/mame/mits/mits680b.cpp",
+      "path": "src/mame/mits/mits680b.cpp",
+      "sha256": "22efb0fec474e2fa717447bd8256111561245f446bc4d8c05bfb25b693102398",
+      "notice": "// license:BSD-3-Clause\n// copyright-holders:Miodrag Milanovic, Robbbert"
+    },
+    {
+      "url": "https://github.com/mamedev/mame/blob/758c8a169a44f0ce3abfd28e8b5c44cc49148eba/src/mame/morrow/microdec.cpp",
+      "path": "src/mame/morrow/microdec.cpp",
+      "sha256": "5cf953ce3792c2eb9bf7aa5c0ecb98c58db1810c8f216451da352fa84608991d",
+      "notice": "// license:BSD-3-Clause\n// copyright-holders:Miodrag Milanovic, Robbbert"
+    },
+    {
+      "url": "https://github.com/mamedev/mame/blob/758c8a169a44f0ce3abfd28e8b5c44cc49148eba/src/mame/morrow/mpz80.cpp",
+      "path": "src/mame/morrow/mpz80.cpp",
+      "sha256": "94c3377759e357072944d0b4cfad976f198a54797d61e80bac739337a0914e4d",
+      "notice": "// license:BSD-3-Clause\n// copyright-holders:Curt Coder"
+    },
+    {
+      "url": "https://github.com/mamedev/mame/blob/758c8a169a44f0ce3abfd28e8b5c44cc49148eba/src/mame/morrow/tricep.cpp",
+      "path": "src/mame/morrow/tricep.cpp",
+      "sha256": "26ebc9cc452cf4712d62947c10fc186a01b91e23b449d036ae195f3325d1b0ef",
+      "notice": "// license:BSD-3-Clause\n// copyright-holders:Miodrag Milanovic"
+    },
+    {
+      "url": "https://github.com/mamedev/mame/blob/758c8a169a44f0ce3abfd28e8b5c44cc49148eba/src/mame/msx/msx1.cpp",
+      "path": "src/mame/msx/msx1.cpp",
+      "sha256": "72a32a16be60d356674978cdae79cf7fdfe06103325a2ced7b04808e282f77e8",
+      "notice": "// license:BSD-3-Clause\n// copyright-holders:Wilbert Pol"
+    },
+    {
+      "url": "https://github.com/mamedev/mame/blob/758c8a169a44f0ce3abfd28e8b5c44cc49148eba/src/mame/msx/msx1_bruc100.cpp",
+      "path": "src/mame/msx/msx1_bruc100.cpp",
+      "sha256": "cebca43b6269410fd24ae65bbe3005d295f3d2a6ec05dc95415d9e8e910d7ad6",
+      "notice": "// license:BSD-3-Clause\n// copyright-holders:Wilbert Pol"
+    },
+    {
+      "url": "https://github.com/mamedev/mame/blob/758c8a169a44f0ce3abfd28e8b5c44cc49148eba/src/mame/msx/msx1_v9938.cpp",
+      "path": "src/mame/msx/msx1_v9938.cpp",
+      "sha256": "c9a84245b217f7ec129b5d9925c7c4fae6fe620a2ca74ee548f34242b3b19076",
+      "notice": "// license:BSD-3-Clause\n// copyright-holders:Wilbert Pol"
+    },
+    {
+      "url": "https://github.com/mamedev/mame/blob/758c8a169a44f0ce3abfd28e8b5c44cc49148eba/src/mame/msx/msx2.cpp",
+      "path": "src/mame/msx/msx2.cpp",
+      "sha256": "bb19ab5074322cf951b84a77646122ae6769e8b1a7db1b9eef7ce72bb91f47c8",
+      "notice": "// license:BSD-3-Clause\n// copyright-holders:Wilbert Pol"
+    },
+    {
+      "url": "https://github.com/mamedev/mame/blob/758c8a169a44f0ce3abfd28e8b5c44cc49148eba/src/mame/msx/msx2p.cpp",
+      "path": "src/mame/msx/msx2p.cpp",
+      "sha256": "94e81ecea4479be0734243df270796e470018664fc02e0d0dcafad18a48ac3cb",
+      "notice": "// license:BSD-3-Clause\n// copyright-holders:Wilbert Pol"
+    },
+    {
+      "url": "https://github.com/mamedev/mame/blob/758c8a169a44f0ce3abfd28e8b5c44cc49148eba/src/mame/msx/msxtr.cpp",
+      "path": "src/mame/msx/msxtr.cpp",
+      "sha256": "843980f46066ea8bd2fc66d3810e679d75f4433497965f3efe650bd872211bdb",
+      "notice": "// license:BSD-3-Clause\n// copyright-holders:Wilbert Pol"
+    },
+    {
+      "url": "https://github.com/mamedev/mame/blob/758c8a169a44f0ce3abfd28e8b5c44cc49148eba/src/mame/nascom/nascom1.cpp",
+      "path": "src/mame/nascom/nascom1.cpp",
+      "sha256": "9a775cc1f5e1190e4d65cf9c1f9cf8ad4a9f8e1c5307c9c6225257c1c5af01d7",
+      "notice": "// license:GPL-2.0+\n// copyright-holders:Dirk Best,Paul Danials"
+    },
+    {
+      "url": "https://github.com/mamedev/mame/blob/758c8a169a44f0ce3abfd28e8b5c44cc49148eba/src/mame/nec/apc.cpp",
+      "path": "src/mame/nec/apc.cpp",
+      "sha256": "5e5a6aca2dada379b2e22a7c906be74f4ef6c30acc8814e871cdd80ff2703263",
+      "notice": "// license:LGPL-2.1+\n// copyright-holders:Angelo Salese"
+    },
+    {
+      "url": "https://github.com/mamedev/mame/blob/758c8a169a44f0ce3abfd28e8b5c44cc49148eba/src/mame/nec/bungo.cpp",
+      "path": "src/mame/nec/bungo.cpp",
+      "sha256": "35537d1e1314098256dc4d12b2cc8f3bba240888f0115e8f0d0c33df920a0258",
+      "notice": "// license:BSD-3-Clause\n// copyright-holders:Angelo Salese"
+    },
+    {
+      "url": "https://github.com/mamedev/mame/blob/758c8a169a44f0ce3abfd28e8b5c44cc49148eba/src/mame/nec/pc100.cpp",
+      "path": "src/mame/nec/pc100.cpp",
+      "sha256": "f3e8b8ae51163e7c9a2abdf6e00833c718c6401d6216a7c507f5fa80d23a0e69",
+      "notice": "// license:BSD-3-Clause\n// copyright-holders:Angelo Salese"
+    },
+    {
+      "url": "https://github.com/mamedev/mame/blob/758c8a169a44f0ce3abfd28e8b5c44cc49148eba/src/mame/nec/pc6001.cpp",
+      "path": "src/mame/nec/pc6001.cpp",
+      "sha256": "23810de11183fbe2c2f9ec1b273ff96e88e32edf81dd2d1417562e3acff47538",
+      "notice": "// license:BSD-3-Clause\n// copyright-holders:Angelo Salese"
+    },
+    {
+      "url": "https://github.com/mamedev/mame/blob/758c8a169a44f0ce3abfd28e8b5c44cc49148eba/src/mame/nec/pc8001.cpp",
+      "path": "src/mame/nec/pc8001.cpp",
+      "sha256": "2ed8c80997cc83e2907144384058d98abfbabebe0a15db6611199bb9fbd18df1",
+      "notice": "// license:BSD-3-Clause\n// copyright-holders:Curt Coder, Angelo Salese"
+    },
+    {
+      "url": "https://github.com/mamedev/mame/blob/758c8a169a44f0ce3abfd28e8b5c44cc49148eba/src/mame/nec/pc8801.cpp",
+      "path": "src/mame/nec/pc8801.cpp",
+      "sha256": "7e840c855b0eaac726e91af7252ea96404383419b3d6fce35099b7b1e7fe017f",
+      "notice": "// license:BSD-3-Clause\n// copyright-holders: Angelo Salese"
+    },
+    {
+      "url": "https://github.com/mamedev/mame/blob/758c8a169a44f0ce3abfd28e8b5c44cc49148eba/src/mame/nec/pc88va.cpp",
+      "path": "src/mame/nec/pc88va.cpp",
+      "sha256": "3022dbd991afe184b8f0a0e7b16587a9b281db8d3dbcfa113bc1ade28581ef7a",
+      "notice": "// license:BSD-3-Clause\n// copyright-holders:Angelo Salese"
+    },
+    {
+      "url": "https://github.com/mamedev/mame/blob/758c8a169a44f0ce3abfd28e8b5c44cc49148eba/src/mame/nec/pc9801.cpp",
+      "path": "src/mame/nec/pc9801.cpp",
+      "sha256": "37207593e8f64b09748eda3b20b03f80a6e8b35daa96fd210e0306d7bf6ba70a",
+      "notice": "// license:BSD-3-Clause\n// copyright-holders:Angelo Salese,Carl"
+    },
+    {
+      "url": "https://github.com/mamedev/mame/blob/758c8a169a44f0ce3abfd28e8b5c44cc49148eba/src/mame/nec/pc9801_epson.cpp",
+      "path": "src/mame/nec/pc9801_epson.cpp",
+      "sha256": "81b23c7bc6a1912c1b26b7983529ebd50f4f8254409f81195d2fdfa03a5bf99c",
+      "notice": "// license:BSD-3-Clause\n// copyright-holders:Angelo Salese,Carl"
+    },
+    {
+      "url": "https://github.com/mamedev/mame/blob/758c8a169a44f0ce3abfd28e8b5c44cc49148eba/src/mame/nec/pc9821.cpp",
+      "path": "src/mame/nec/pc9821.cpp",
+      "sha256": "bf7a7a415a6bdcfdf16d2a13212a1158fbdaeb7cb249ae3bc25bb256ac474da9",
+      "notice": "// license:BSD-3-Clause\n// copyright-holders:Angelo Salese,Carl"
+    },
+    {
+      "url": "https://github.com/mamedev/mame/blob/758c8a169a44f0ce3abfd28e8b5c44cc49148eba/src/mame/nec/pc98ha.cpp",
+      "path": "src/mame/nec/pc98ha.cpp",
+      "sha256": "6a7eb03ec96f70f139a9369ab3840185f1aeda9544659d6755a3ac641c725912",
+      "notice": "// license:BSD-3-Clause\n// copyright-holders:Angelo Salese"
+    },
+    {
+      "url": "https://github.com/mamedev/mame/blob/758c8a169a44f0ce3abfd28e8b5c44cc49148eba/src/mame/nec/tk80bs.cpp",
+      "path": "src/mame/nec/tk80bs.cpp",
+      "sha256": "c05c90231e11f30f719838d47a61db210343fe51a6f666d0ea4d52e249ab2093",
+      "notice": "// license:BSD-3-Clause\n// copyright-holders:Angelo Salese, Robbbert"
+    },
+    {
+      "url": "https://github.com/mamedev/mame/blob/758c8a169a44f0ce3abfd28e8b5c44cc49148eba/src/mame/next/next.cpp",
+      "path": "src/mame/next/next.cpp",
+      "sha256": "84d9efaa1a0003c11df0692ae30a009e273b59885d22b357f3e5e38ba48689bf",
+      "notice": "// license:BSD-3-Clause\n// copyright-holders:Olivier Galibert"
+    },
+    {
+      "url": "https://github.com/mamedev/mame/blob/758c8a169a44f0ce3abfd28e8b5c44cc49148eba/src/mame/olivetti/m20.cpp",
+      "path": "src/mame/olivetti/m20.cpp",
+      "sha256": "29cd4bb2faa9f0421416c827caabb0e359195e80aa1acfaeb74226dac6611c2a",
+      "notice": "// license:BSD-3-Clause\n// copyright-holders:Christian Grossler"
+    },
+    {
+      "url": "https://github.com/mamedev/mame/blob/758c8a169a44f0ce3abfd28e8b5c44cc49148eba/src/mame/olivetti/m24.cpp",
+      "path": "src/mame/olivetti/m24.cpp",
+      "sha256": "abb0200d53230601cb922025959db814d4f02dd13a2718527916e77dc521c9a3",
+      "notice": "// license:BSD-3-Clause\n// copyright-holders:Carl"
+    },
+    {
+      "url": "https://github.com/mamedev/mame/blob/758c8a169a44f0ce3abfd28e8b5c44cc49148eba/src/mame/olivetti/olivpc1.cpp",
+      "path": "src/mame/olivetti/olivpc1.cpp",
+      "sha256": "f1c2f3a2b6c78de4e2bff1236fde6ca5a406d88da59f26f048cf80b314201794",
+      "notice": "// license:BSD-3-Clause\n// copyright-holders:Carl, rfka01"
+    },
+    {
+      "url": "https://github.com/mamedev/mame/blob/758c8a169a44f0ce3abfd28e8b5c44cc49148eba/src/mame/osborne/osbexec.cpp",
+      "path": "src/mame/osborne/osbexec.cpp",
+      "sha256": "67705508437caf3dc70777b2277221ec1286b7789e9eeb66001ad978828ca4ad",
+      "notice": "// license:BSD-3-Clause\n// copyright-holders:Wilbert Pol"
+    },
+    {
+      "url": "https://github.com/mamedev/mame/blob/758c8a169a44f0ce3abfd28e8b5c44cc49148eba/src/mame/osborne/osborne1.cpp",
+      "path": "src/mame/osborne/osborne1.cpp",
+      "sha256": "efecf57b1166226a3891315a9b73042a59940e5730219ccde5aec678255dc6de",
+      "notice": "// license:BSD-3-Clause\n// copyright-holders:Wilbert Pol, Vas Crabb"
+    },
+    {
+      "url": "https://github.com/mamedev/mame/blob/758c8a169a44f0ce3abfd28e8b5c44cc49148eba/src/mame/osborne/vixen.cpp",
+      "path": "src/mame/osborne/vixen.cpp",
+      "sha256": "04cbbed6dcfa4b204d53732505be9b2d818c37001a751a3a9ae7d1117085298c",
+      "notice": "// license:BSD-3-Clause\n// copyright-holders:Curt Coder, Robbbert"
+    },
+    {
+      "url": "https://github.com/mamedev/mame/blob/758c8a169a44f0ce3abfd28e8b5c44cc49148eba/src/mame/pc/compc.cpp",
+      "path": "src/mame/pc/compc.cpp",
+      "sha256": "294bae7453c344addfe7568b513d08bf15c0c8712970ee4cb31043747f4c8d08",
+      "notice": "// license:BSD-3-Clause\n// copyright-holders:Carl"
+    },
+    {
+      "url": "https://github.com/mamedev/mame/blob/758c8a169a44f0ce3abfd28e8b5c44cc49148eba/src/mame/pc/europc.cpp",
+      "path": "src/mame/pc/europc.cpp",
+      "sha256": "8f93054b0ba54158f5edde98369ff01985c83c34ba3ebe59db560dc278d3be5a",
+      "notice": "// license:BSD-3-Clause\n// copyright-holders:Wilbert Pol"
+    },
+    {
+      "url": "https://github.com/mamedev/mame/blob/758c8a169a44f0ce3abfd28e8b5c44cc49148eba/src/mame/pc/ibmpc.cpp",
+      "path": "src/mame/pc/ibmpc.cpp",
+      "sha256": "2071a94bfd8284cb88ca7f0c473f8efd4222b4134a019f086fb25f2118c9d23f",
+      "notice": "// license:BSD-3-Clause\n// copyright-holders:Wilbert Pol, Miodrag Milanovic"
+    },
+    {
+      "url": "https://github.com/mamedev/mame/blob/758c8a169a44f0ce3abfd28e8b5c44cc49148eba/src/mame/pc/ibmpcjr.cpp",
+      "path": "src/mame/pc/ibmpcjr.cpp",
+      "sha256": "71f5248c321f1c7af6ec4a9caf5798539206e52f9faf1a3288fa79f4c43c095e",
+      "notice": "// license:BSD-3-Clause\n// copyright-holders:Wilbert Pol"
+    },
+    {
+      "url": "https://github.com/mamedev/mame/blob/758c8a169a44f0ce3abfd28e8b5c44cc49148eba/src/mame/pc/pc.cpp",
+      "path": "src/mame/pc/pc.cpp",
+      "sha256": "2e83d163ce2e2fe43973d47acf866966417ee5b86ce1666e100c858c874e1456",
+      "notice": "// license:BSD-3-Clause\n// copyright-holders:Wilbert Pol, Miodrag Milanovic"
+    },
+    {
+      "url": "https://github.com/mamedev/mame/blob/758c8a169a44f0ce3abfd28e8b5c44cc49148eba/src/mame/pc/ps2.cpp",
+      "path": "src/mame/pc/ps2.cpp",
+      "sha256": "46eb6221bf5ff25a38946bdfbe012f9f5060c0d19f309bc7f77f56d903d37cc0",
+      "notice": "// license:BSD-3-Clause\n// copyright-holders:Wilbert Pol, Miodrag Milanovic, Carl"
+    },
+    {
+      "url": "https://github.com/mamedev/mame/blob/758c8a169a44f0ce3abfd28e8b5c44cc49148eba/src/mame/pc/tandy1t.cpp",
+      "path": "src/mame/pc/tandy1t.cpp",
+      "sha256": "75a41d8e8c522e10a08508af2dbb8bb674aa6cf3775314192923dc2aec7b8358",
+      "notice": "// license:BSD-3-Clause\n// copyright-holders:Wilbert Pol"
+    },
+    {
+      "url": "https://github.com/mamedev/mame/blob/758c8a169a44f0ce3abfd28e8b5c44cc49148eba/src/mame/pc/tosh1000.cpp",
+      "path": "src/mame/pc/tosh1000.cpp",
+      "sha256": "cc3ad4d2f990cb3152496fa9c246c9b53391ab01e8e1c5d7c0b30688a0670254",
+      "notice": "// license:BSD-3-Clause\n// copyright-holders:Sergey Svishchev"
+    },
+    {
+      "url": "https://github.com/mamedev/mame/blob/758c8a169a44f0ce3abfd28e8b5c44cc49148eba/src/mame/philips/p2000t.cpp",
+      "path": "src/mame/philips/p2000t.cpp",
+      "sha256": "ef369dd87aaac1c4b37444e715a9041ae8cc5c27a32cb075b75dbcf30eb58892",
+      "notice": "// license:BSD-3-Clause\n// copyright-holders:Paul Daniels"
+    },
+    {
+      "url": "https://github.com/mamedev/mame/blob/758c8a169a44f0ce3abfd28e8b5c44cc49148eba/src/mame/philips/vg5k.cpp",
+      "path": "src/mame/philips/vg5k.cpp",
+      "sha256": "b6fe55032785b66f46ad935ffe4e629bf626c49109f3769a2f41941b71fc0599",
+      "notice": "// license:BSD-3-Clause\n// copyright-holders:Sandro Ronco"
+    },
+    {
+      "url": "https://github.com/mamedev/mame/blob/758c8a169a44f0ce3abfd28e8b5c44cc49148eba/src/mame/philips/yes.cpp",
+      "path": "src/mame/philips/yes.cpp",
+      "sha256": "567396e95ca1e90114f878e21475e5462aefebe79313f2ba03c5d38bbbb54ba7",
+      "notice": "// license:BSD-3-Clause\n// copyright-holders:Carl"
+    },
+    {
+      "url": "https://github.com/mamedev/mame/blob/758c8a169a44f0ce3abfd28e8b5c44cc49148eba/src/mame/sanyo/mbc200.cpp",
+      "path": "src/mame/sanyo/mbc200.cpp",
+      "sha256": "d1f417132854a788c0b76dba283237b3dc2fa8d117f892f7ed75e887becb9f3d",
+      "notice": "// license:BSD-3-Clause\n// copyright-holders:Miodrag Milanovic, Robbbert"
+    },
+    {
+      "url": "https://github.com/mamedev/mame/blob/758c8a169a44f0ce3abfd28e8b5c44cc49148eba/src/mame/sanyo/mbc55x.cpp",
+      "path": "src/mame/sanyo/mbc55x.cpp",
+      "sha256": "50e0408b49f372f07f06f95b3ced079b70600faea09524dbab5ce205fa7754cd",
+      "notice": "// license:BSD-3-Clause\n// copyright-holders:Phill Harvey-Smith"
+    },
+    {
+      "url": "https://github.com/mamedev/mame/blob/758c8a169a44f0ce3abfd28e8b5c44cc49148eba/src/mame/sanyo/phc20.cpp",
+      "path": "src/mame/sanyo/phc20.cpp",
+      "sha256": "fb4260989b5996f8d67998e1ca281c9dc2ce92b766b0fd3637697e6de724f73e",
+      "notice": "// license:BSD-3-Clause\n// copyright-holders:Nigel Barnes"
+    },
+    {
+      "url": "https://github.com/mamedev/mame/blob/758c8a169a44f0ce3abfd28e8b5c44cc49148eba/src/mame/sanyo/phc25.cpp",
+      "path": "src/mame/sanyo/phc25.cpp",
+      "sha256": "0f75576e8cea6e5f294c31cea06541d47c0ea4c7490d613ade17c32c09b43618",
+      "notice": "// license:BSD-3-Clause\n// copyright-holders:Curt Coder, Robbbert"
+    },
+    {
+      "url": "https://github.com/mamedev/mame/blob/758c8a169a44f0ce3abfd28e8b5c44cc49148eba/src/mame/sgi/crimson.cpp",
+      "path": "src/mame/sgi/crimson.cpp",
+      "sha256": "97db4c642d8827255d1134aed075261a3e31c54d916142e02d807caf498c1d89",
+      "notice": "// license:BSD-3-Clause\n// copyright-holders:Ryan Holtz"
+    },
+    {
+      "url": "https://github.com/mamedev/mame/blob/758c8a169a44f0ce3abfd28e8b5c44cc49148eba/src/mame/sgi/indy_indigo2.cpp",
+      "path": "src/mame/sgi/indy_indigo2.cpp",
+      "sha256": "b1d1c8194905202fe4fa8de97a5e7f01441531a1ff86e6fb3f75de789e94da30",
+      "notice": "// license:BSD-3-Clause\n// copyright-holders:Ryan Holtz"
+    },
+    {
+      "url": "https://github.com/mamedev/mame/blob/758c8a169a44f0ce3abfd28e8b5c44cc49148eba/src/mame/sgi/ip12.cpp",
+      "path": "src/mame/sgi/ip12.cpp",
+      "sha256": "2125e7e3a63469edd1df58bb0f2392a491dcb30f9546a0705328f67e1901f63b",
+      "notice": "// license:BSD-3-Clause\n// copyright-holders:Patrick Mackinlay"
+    },
+    {
+      "url": "https://github.com/mamedev/mame/blob/758c8a169a44f0ce3abfd28e8b5c44cc49148eba/src/mame/sgi/ip20.cpp",
+      "path": "src/mame/sgi/ip20.cpp",
+      "sha256": "4965875142e0645432753d85eb5f25af699525161991254abce5de80a98e2219",
+      "notice": "// license:BSD-3-Clause\n// copyright-holders:Patrick Mackinlay"
+    },
+    {
+      "url": "https://github.com/mamedev/mame/blob/758c8a169a44f0ce3abfd28e8b5c44cc49148eba/src/mame/sgi/ip6.cpp",
+      "path": "src/mame/sgi/ip6.cpp",
+      "sha256": "209192310c7d1aafe7aa170959dacec75b0ed7cc7d2168c4ef8f9f83dd5b993b",
+      "notice": "// license:BSD-3-Clause\n// copyright-holders:Patrick Mackinlay"
+    },
+    {
+      "url": "https://github.com/mamedev/mame/blob/758c8a169a44f0ce3abfd28e8b5c44cc49148eba/src/mame/sgi/iris3130.cpp",
+      "path": "src/mame/sgi/iris3130.cpp",
+      "sha256": "d1f0088779e433720715f535415598c839f196ee19d3f2baa3e91fffc3d6e408",
+      "notice": "// license:BSD-3-Clause\n// copyright-holders:Ryan Holtz"
+    },
+    {
+      "url": "https://github.com/mamedev/mame/blob/758c8a169a44f0ce3abfd28e8b5c44cc49148eba/src/mame/sgi/o2.cpp",
+      "path": "src/mame/sgi/o2.cpp",
+      "sha256": "d7e083282128c710b1cd5adaf33f9b036be9f5d290864c8bd8d15dc97be37d03",
+      "notice": "// license:BSD-3-Clause\n// copyright-holders:Ryan Holtz"
+    },
+    {
+      "url": "https://github.com/mamedev/mame/blob/758c8a169a44f0ce3abfd28e8b5c44cc49148eba/src/mame/sgi/octane.cpp",
+      "path": "src/mame/sgi/octane.cpp",
+      "sha256": "e794d97b11df1f85d13d34b6c3db1cadb5a4d7d3b2cdc8828187bdb1a9709da4",
+      "notice": "// license:BSD-3-Clause\n// copyright-holders:Ryan Holtz"
+    },
+    {
+      "url": "https://github.com/mamedev/mame/blob/758c8a169a44f0ce3abfd28e8b5c44cc49148eba/src/mame/sgi/tt.cpp",
+      "path": "src/mame/sgi/tt.cpp",
+      "sha256": "a05bba07fb16ba3d33ec11a90d8f508eedae3863d0e440c03bcfbb99c6cc07bf",
+      "notice": "// license:BSD-3-Clause\n// copyright-holders:Patrick Mackinlay"
+    },
+    {
+      "url": "https://github.com/mamedev/mame/blob/758c8a169a44f0ce3abfd28e8b5c44cc49148eba/src/mame/sharp/mz2000.cpp",
+      "path": "src/mame/sharp/mz2000.cpp",
+      "sha256": "f4d62c3967147b46a3003de0d6f5cef9fc96988a43b5f29d2e956d5780a79b36",
+      "notice": "// license:BSD-3-Clause\n// copyright-holders:Angelo Salese"
+    },
+    {
+      "url": "https://github.com/mamedev/mame/blob/758c8a169a44f0ce3abfd28e8b5c44cc49148eba/src/mame/sharp/mz2500.cpp",
+      "path": "src/mame/sharp/mz2500.cpp",
+      "sha256": "a6b9c1518351de0e0be2725580db69cf71c0f9632a46db00be10f19be463e4a7",
+      "notice": "// license:BSD-3-Clause\n// copyright-holders:Angelo Salese"
+    },
+    {
+      "url": "https://github.com/mamedev/mame/blob/758c8a169a44f0ce3abfd28e8b5c44cc49148eba/src/mame/sharp/mz3500.cpp",
+      "path": "src/mame/sharp/mz3500.cpp",
+      "sha256": "ba92f1e72d752e3d71a0957fe570326e146a6dcf4328d0e16aa9e4d7be2faa6c",
+      "notice": "// license:BSD-3-Clause\n// copyright-holders:Angelo Salese"
+    },
+    {
+      "url": "https://github.com/mamedev/mame/blob/758c8a169a44f0ce3abfd28e8b5c44cc49148eba/src/mame/sharp/mz6500.cpp",
+      "path": "src/mame/sharp/mz6500.cpp",
+      "sha256": "0ee5f3e6e62fe48dac2048e14df1f2d3d09053a453528e0339910bfe98728769",
+      "notice": "// license:BSD-3-Clause\n// copyright-holders:Robbbert"
+    },
+    {
+      "url": "https://github.com/mamedev/mame/blob/758c8a169a44f0ce3abfd28e8b5c44cc49148eba/src/mame/sharp/mz700.cpp",
+      "path": "src/mame/sharp/mz700.cpp",
+      "sha256": "35ad40f5c215140a576b62ab4b268b079c74b2565b2228b5da4d87f0ceffee70",
+      "notice": "// license:GPL-2.0+\n// copyright-holders:Juergen Buchmueller, Dirk Best"
+    },
+    {
+      "url": "https://github.com/mamedev/mame/blob/758c8a169a44f0ce3abfd28e8b5c44cc49148eba/src/mame/sharp/mz80.cpp",
+      "path": "src/mame/sharp/mz80.cpp",
+      "sha256": "07ec6e90474133d6bd1b7a47ecf984a13c628ccebd24405e6a1fef2f49364912",
+      "notice": "// license:BSD-3-Clause\n// copyright-holders:Miodrag Milanovic"
+    },
+    {
+      "url": "https://github.com/mamedev/mame/blob/758c8a169a44f0ce3abfd28e8b5c44cc49148eba/src/mame/sharp/pc1500.cpp",
+      "path": "src/mame/sharp/pc1500.cpp",
+      "sha256": "639ad4267493acb4e13adc2421598ec588dba2844d18215303bdaf1884403cd3",
+      "notice": "// license:BSD-3-Clause\n// copyright-holders:Sandro Ronco"
+    },
+    {
+      "url": "https://github.com/mamedev/mame/blob/758c8a169a44f0ce3abfd28e8b5c44cc49148eba/src/mame/sharp/pce220.cpp",
+      "path": "src/mame/sharp/pce220.cpp",
+      "sha256": "f5600f1acf84cd868cc20ea10a8f3ca9a76da15308a3c591ca7749f182f553f7",
+      "notice": "// license:BSD-3-Clause\n// copyright-holders:Angelo Salese, Sandro Ronco"
+    },
+    {
+      "url": "https://github.com/mamedev/mame/blob/758c8a169a44f0ce3abfd28e8b5c44cc49148eba/src/mame/sharp/pocketc.cpp",
+      "path": "src/mame/sharp/pocketc.cpp",
+      "sha256": "8ecc709c4cf950a027afd7e84d0c4ea896c509bd0d48848ec0c13a59aaab9df1",
+      "notice": "// license:GPL-2.0+\n// copyright-holders:Peter Trauner"
+    },
+    {
+      "url": "https://github.com/mamedev/mame/blob/758c8a169a44f0ce3abfd28e8b5c44cc49148eba/src/mame/sharp/x1.cpp",
+      "path": "src/mame/sharp/x1.cpp",
+      "sha256": "915549095aed2a04c10ef653b95386826535e874a94b403410cf8c17d6a632ca",
+      "notice": "// license:LGPL-2.1+\n// copyright-holders: Angelo Salese, Barry Rodewald"
+    },
+    {
+      "url": "https://github.com/mamedev/mame/blob/758c8a169a44f0ce3abfd28e8b5c44cc49148eba/src/mame/sharp/x1twin.cpp",
+      "path": "src/mame/sharp/x1twin.cpp",
+      "sha256": "4f2086c15893e3c4050197b431ca7adfab937a9b527e15c7ab1989cafe423f92",
+      "notice": "// license:LGPL-2.1+\n// copyright-holders:Angelo Salese"
+    },
+    {
+      "url": "https://github.com/mamedev/mame/blob/758c8a169a44f0ce3abfd28e8b5c44cc49148eba/src/mame/sharp/x68k.cpp",
+      "path": "src/mame/sharp/x68k.cpp",
+      "sha256": "67670733858bd6a612c6c1dfec728523a94238f17f7d977b94064ae712fdd782",
+      "notice": "// license:BSD-3-Clause\n// copyright-holders:Barry Rodewald,Carl"
+    },
+    {
+      "url": "https://github.com/mamedev/mame/blob/758c8a169a44f0ce3abfd28e8b5c44cc49148eba/src/mame/sharp/zaurus.cpp",
+      "path": "src/mame/sharp/zaurus.cpp",
+      "sha256": "19923b1f943871bae81524dc484342a34023bd46cba13263cc824d7a7c4527dd",
+      "notice": "// license:BSD-3-Clause\n// copyright-holders:Angelo Salese, Ryan Holtz"
+    },
+    {
+      "url": "https://github.com/mamedev/mame/blob/758c8a169a44f0ce3abfd28e8b5c44cc49148eba/src/mame/sinclair/atm.cpp",
+      "path": "src/mame/sinclair/atm.cpp",
+      "sha256": "daa05fbf19f986c71403c79581f8836816c49bf2b7fcb6b1a6c6bb5ee974177e",
+      "notice": "// license:BSD-3-Clause\n// copyright-holders:Miodrag Milanovic"
+    },
+    {
+      "url": "https://github.com/mamedev/mame/blob/758c8a169a44f0ce3abfd28e8b5c44cc49148eba/src/mame/sinclair/elwro800.cpp",
+      "path": "src/mame/sinclair/elwro800.cpp",
+      "sha256": "27e9e0a6fad95f47b7d946792c45180b35546f77cc5a2d3fad4d3b0749558d77",
+      "notice": "// license:BSD-3-Clause\n// copyright-holders:Mariusz Wojcieszek"
+    },
+    {
+      "url": "https://github.com/mamedev/mame/blob/758c8a169a44f0ce3abfd28e8b5c44cc49148eba/src/mame/sinclair/pentagon.cpp",
+      "path": "src/mame/sinclair/pentagon.cpp",
+      "sha256": "9f2c015a273be2862845b5b15432b17509af14277eecc14a07e7715709a62bdb",
+      "notice": "// license:BSD-3-Clause\n// copyright-holders:Miodrag Milanovic, MetalliC"
+    },
+    {
+      "url": "https://github.com/mamedev/mame/blob/758c8a169a44f0ce3abfd28e8b5c44cc49148eba/src/mame/sinclair/ql.cpp",
+      "path": "src/mame/sinclair/ql.cpp",
+      "sha256": "87d5406c2e3a220d096c77f4c95c3a5e536e8fe1eb365d39bd6d20a83496507d",
+      "notice": "// license:BSD-3-Clause\n// copyright-holders:Curt Coder, Phill Harvey-Smith"
+    },
+    {
+      "url": "https://github.com/mamedev/mame/blob/758c8a169a44f0ce3abfd28e8b5c44cc49148eba/src/mame/sinclair/scorpion.cpp",
+      "path": "src/mame/sinclair/scorpion.cpp",
+      "sha256": "1ad93d27dfea680b251720b4b0e4fe5926122d78c041037ac42381336be0cfd9",
+      "notice": "// license:BSD-3-Clause\n// copyright-holders:Miodrag Milanovic"
+    },
+    {
+      "url": "https://github.com/mamedev/mame/blob/758c8a169a44f0ce3abfd28e8b5c44cc49148eba/src/mame/sinclair/spec128.cpp",
+      "path": "src/mame/sinclair/spec128.cpp",
+      "sha256": "0021b92e4ce41e7f47194e7cd175d1bb174c216b19a2422baba484a63967d2dc",
+      "notice": "// license:GPL-2.0+\n// copyright-holders:Kevin Thacker"
+    },
+    {
+      "url": "https://github.com/mamedev/mame/blob/758c8a169a44f0ce3abfd28e8b5c44cc49148eba/src/mame/sinclair/specpls3.cpp",
+      "path": "src/mame/sinclair/specpls3.cpp",
+      "sha256": "88d492b661aece4f91325216ffd64514623e4aa35862a99ceeef042c85a11e21",
+      "notice": "// license:GPL-2.0+\n// copyright-holders:Kevin Thacker"
+    },
+    {
+      "url": "https://github.com/mamedev/mame/blob/758c8a169a44f0ce3abfd28e8b5c44cc49148eba/src/mame/sinclair/spectrum.cpp",
+      "path": "src/mame/sinclair/spectrum.cpp",
+      "sha256": "8a3eb8ef2845056f3b6abc4f9a81166c96a9931ce97c4300dd27a8a5ad89ee3e",
+      "notice": "// license:GPL-2.0+\n// copyright-holders:Kevin Thacker"
+    },
+    {
+      "url": "https://github.com/mamedev/mame/blob/758c8a169a44f0ce3abfd28e8b5c44cc49148eba/src/mame/sinclair/sprinter.cpp",
+      "path": "src/mame/sinclair/sprinter.cpp",
+      "sha256": "ce828f7cfbbf44735096fca3062a6c3bd618bedb893dd3242cf249b6638b59dd",
+      "notice": "// license:BSD-3-Clause\n// copyright-holders:Andrei I. Holub"
+    },
+    {
+      "url": "https://github.com/mamedev/mame/blob/758c8a169a44f0ce3abfd28e8b5c44cc49148eba/src/mame/sinclair/timex.cpp",
+      "path": "src/mame/sinclair/timex.cpp",
+      "sha256": "193fbb9b7879a52f032c016b2633ebb1b993c11a94b07893d8bfdd1abf80255a",
+      "notice": "// license:GPL-2.0+\n// copyright-holders:Kevin Thacker"
+    },
+    {
+      "url": "https://github.com/mamedev/mame/blob/758c8a169a44f0ce3abfd28e8b5c44cc49148eba/src/mame/sinclair/zx.cpp",
+      "path": "src/mame/sinclair/zx.cpp",
+      "sha256": "544e49ae5aa6c64bb7aa36df1e4aa5536b8bbfc9915350ddf21813ee86ebc5e1",
+      "notice": "// license:GPL-2.0+\n// copyright-holders: Olivier Galibert, Juergen Buchmueller, Krzysztof Strzecha, Robbbert"
+    },
+    {
+      "url": "https://github.com/mamedev/mame/blob/758c8a169a44f0ce3abfd28e8b5c44cc49148eba/src/mame/sony/news_38xx.cpp",
+      "path": "src/mame/sony/news_38xx.cpp",
+      "sha256": "d28f7c5223c72eca23ed5a0d340287dc3980337c5d381f555ce9ec208999f9b5",
+      "notice": "// license:BSD-3-Clause\n// copyright-holders:Patrick Mackinlay"
+    },
+    {
+      "url": "https://github.com/mamedev/mame/blob/758c8a169a44f0ce3abfd28e8b5c44cc49148eba/src/mame/sony/news_68k.cpp",
+      "path": "src/mame/sony/news_68k.cpp",
+      "sha256": "0c3c7ecd4cd5b57386fb47a1f24aff9828b94449fccdacb3c54a72e653bae44c",
+      "notice": "// license:BSD-3-Clause\n// copyright-holders:Patrick Mackinlay"
+    },
+    {
+      "url": "https://github.com/mamedev/mame/blob/758c8a169a44f0ce3abfd28e8b5c44cc49148eba/src/mame/sony/news_68k_iop.cpp",
+      "path": "src/mame/sony/news_68k_iop.cpp",
+      "sha256": "7cbf77faca0be055026d393cd9a508e3a12f1a3c4caa68f795e4e7c7f04d536c",
+      "notice": "// license:BSD-3-Clause\n// copyright-holders:Brice Onken"
+    },
+    {
+      "url": "https://github.com/mamedev/mame/blob/758c8a169a44f0ce3abfd28e8b5c44cc49148eba/src/mame/sony/news_r3k.cpp",
+      "path": "src/mame/sony/news_r3k.cpp",
+      "sha256": "af396cccb8ab18af8742b6ba02038cb1a330e7b0f50dcb888e4986ac2561f470",
+      "notice": "// license:BSD-3-Clause\n// copyright-holders:Patrick Mackinlay"
+    },
+    {
+      "url": "https://github.com/mamedev/mame/blob/758c8a169a44f0ce3abfd28e8b5c44cc49148eba/src/mame/sony/news_r4k.cpp",
+      "path": "src/mame/sony/news_r4k.cpp",
+      "sha256": "be20988b5e3bb9cec34dc1207d3ca6d00b986aaf2140d22276f8fc911e8b98cb",
+      "notice": "// license:BSD-3-Clause\n// copyright-holders:Brice Onken"
+    },
+    {
+      "url": "https://github.com/mamedev/mame/blob/758c8a169a44f0ce3abfd28e8b5c44cc49148eba/src/mame/sony/smc777.cpp",
+      "path": "src/mame/sony/smc777.cpp",
+      "sha256": "fffd4c25c3d904122dfa509e13bdea8f038b3d5e0e593556866ebbc9cb974357",
+      "notice": "// license:LGPL-2.1+\n// copyright-holders:Angelo Salese"
+    },
+    {
+      "url": "https://github.com/mamedev/mame/blob/758c8a169a44f0ce3abfd28e8b5c44cc49148eba/src/mame/sord/m5.cpp",
+      "path": "src/mame/sord/m5.cpp",
+      "sha256": "efdad43a867ba9e37f4a675c8ba29f6d364a935305513b1c2dbba7f34409484d",
+      "notice": "// license:BSD-3-Clause\n// copyright-holders:Curt Coder, Ales Dlabac"
+    },
+    {
+      "url": "https://github.com/mamedev/mame/blob/758c8a169a44f0ce3abfd28e8b5c44cc49148eba/src/mame/sun/sun1.cpp",
+      "path": "src/mame/sun/sun1.cpp",
+      "sha256": "565af60292efee5a57ffb6228f7999efe58b70ade14108b804b10f19a7b562b8",
+      "notice": "// license:BSD-3-Clause\n// copyright-holders:Miodrag Milanovic"
+    },
+    {
+      "url": "https://github.com/mamedev/mame/blob/758c8a169a44f0ce3abfd28e8b5c44cc49148eba/src/mame/sun/sun2.cpp",
+      "path": "src/mame/sun/sun2.cpp",
+      "sha256": "ad5389fab933303a5ac16d3e13fb193de84206b74188b2370826d589b3806c8e",
+      "notice": "// license:BSD-3-Clause\n// copyright-holders:Miodrag Milanovic, R. Belmont"
+    },
+    {
+      "url": "https://github.com/mamedev/mame/blob/758c8a169a44f0ce3abfd28e8b5c44cc49148eba/src/mame/sun/sun3.cpp",
+      "path": "src/mame/sun/sun3.cpp",
+      "sha256": "5746048a5ca998bacd47ee8905095a05478ab6e8e89f4ec778833545b96ed847",
+      "notice": "// license:BSD-3-Clause\n// copyright-holders:Miodrag Milanovic, R. Belmont"
+    },
+    {
+      "url": "https://github.com/mamedev/mame/blob/758c8a169a44f0ce3abfd28e8b5c44cc49148eba/src/mame/sun/sun3x.cpp",
+      "path": "src/mame/sun/sun3x.cpp",
+      "sha256": "a0316ec2f69df415ca5924520e277facbbc38922b1ce57e619b526238343885a",
+      "notice": "// license:BSD-3-Clause\n// copyright-holders:Miodrag Milanovic, R. Belmont"
+    },
+    {
+      "url": "https://github.com/mamedev/mame/blob/758c8a169a44f0ce3abfd28e8b5c44cc49148eba/src/mame/sun/sun4.cpp",
+      "path": "src/mame/sun/sun4.cpp",
+      "sha256": "e16482963b4511c963ff32958c3edb01e3d83408e60b4a571e299ad77653cd71",
+      "notice": "// license:BSD-3-Clause\n// copyright-holders:Miodrag Milanovic, R. Belmont, Ryan Holtz"
+    },
+    {
+      "url": "https://github.com/mamedev/mame/blob/758c8a169a44f0ce3abfd28e8b5c44cc49148eba/src/mame/sun/ultra45.cpp",
+      "path": "src/mame/sun/ultra45.cpp",
+      "sha256": "bdbab7716318739803be7db264a6224290ba48cfb2a189373cd80031fc0b2dae",
+      "notice": "// license:BSD-3-Clause\n// copyright-holders:"
+    },
+    {
+      "url": "https://github.com/mamedev/mame/blob/758c8a169a44f0ce3abfd28e8b5c44cc49148eba/src/mame/svi/svi318.cpp",
+      "path": "src/mame/svi/svi318.cpp",
+      "sha256": "4f83e12db663bd5484e1a9a8ad947919cc7ae9f6dd1584e94d418cc657d67ce2",
+      "notice": "// license: GPL-2.0+\n// copyright-holders: Dirk Best"
+    },
+    {
+      "url": "https://github.com/mamedev/mame/blob/758c8a169a44f0ce3abfd28e8b5c44cc49148eba/src/mame/tangerine/hhtiger.cpp",
+      "path": "src/mame/tangerine/hhtiger.cpp",
+      "sha256": "243ac69d7dda1f276cef9b07745ba5d3e409b0bad2a7078bc3fb2f230a85149d",
+      "notice": "// license:BSD-3-Clause\n// copyright-holders:Nigel Barnes"
+    },
+    {
+      "url": "https://github.com/mamedev/mame/blob/758c8a169a44f0ce3abfd28e8b5c44cc49148eba/src/mame/tangerine/microtan.cpp",
+      "path": "src/mame/tangerine/microtan.cpp",
+      "sha256": "496cafa88322bded08d34e53718a24d202581e7647264e27e1d841524f8c64e5",
+      "notice": "// license:GPL-2.0+\n// copyright-holders:Juergen Buchmueller,Nigel Barnes"
+    },
+    {
+      "url": "https://github.com/mamedev/mame/blob/758c8a169a44f0ce3abfd28e8b5c44cc49148eba/src/mame/tangerine/oric.cpp",
+      "path": "src/mame/tangerine/oric.cpp",
+      "sha256": "4e08cc3889b15af1c181c6cbf8fa92fd1c87fc8657a3ed538659854f33a0c36d",
+      "notice": "// license:BSD-3-Clause\n// copyright-holders:Olivier Galibert"
+    },
+    {
+      "url": "https://github.com/mamedev/mame/blob/758c8a169a44f0ce3abfd28e8b5c44cc49148eba/src/mame/tatung/einstein.cpp",
+      "path": "src/mame/tatung/einstein.cpp",
+      "sha256": "1a32c9c2ac8ab21c8af093c6afd87088de347909a5dde75dec14154367ed2485",
+      "notice": "// license: GPL-2.0+\n// copyright-holders: Kevin Thacker, Dirk Best, Phill Harvey-Smith, Nigel Barnes"
+    },
+    {
+      "url": "https://github.com/mamedev/mame/blob/758c8a169a44f0ce3abfd28e8b5c44cc49148eba/src/mame/thomson/thomson.cpp",
+      "path": "src/mame/thomson/thomson.cpp",
+      "sha256": "888caace06b27c96dae613efee76bef003317327272335d0f9d215ba92e539ad",
+      "notice": "// license:BSD-3-Clause\n// copyright-holders:Antoine Mine"
+    },
+    {
+      "url": "https://github.com/mamedev/mame/blob/758c8a169a44f0ce3abfd28e8b5c44cc49148eba/src/mame/toshiba/paso1600.cpp",
+      "path": "src/mame/toshiba/paso1600.cpp",
+      "sha256": "989962cbf6e4a11b831e5b54feea3be8ba61fe0bd3037df9f6c41700515f3231",
+      "notice": "// license:BSD-3-Clause\n// copyright-holders:Angelo Salese"
+    },
+    {
+      "url": "https://github.com/mamedev/mame/blob/758c8a169a44f0ce3abfd28e8b5c44cc49148eba/src/mame/toshiba/pasopia.cpp",
+      "path": "src/mame/toshiba/pasopia.cpp",
+      "sha256": "1c57718f0239a0d443298903156b751e945b528e307c3f31b9bde24e9a58864d",
+      "notice": "// license:BSD-3-Clause\n// copyright-holders:Angelo Salese, AJR"
+    },
+    {
+      "url": "https://github.com/mamedev/mame/blob/758c8a169a44f0ce3abfd28e8b5c44cc49148eba/src/mame/toshiba/pasopia7.cpp",
+      "path": "src/mame/toshiba/pasopia7.cpp",
+      "sha256": "f690d8429a8fc43eadac1cf816475a6569f77d63daa5847340eeee29d46f5453",
+      "notice": "// license:BSD-3-Clause\n// copyright-holders:Angelo Salese"
+    },
+    {
+      "url": "https://github.com/mamedev/mame/blob/758c8a169a44f0ce3abfd28e8b5c44cc49148eba/src/mame/trs/coco12.cpp",
+      "path": "src/mame/trs/coco12.cpp",
+      "sha256": "7197b8233ea8e36c6333e48ea43a4a72df9d8d324f23f29bc6ef9ea3894dcdd1",
+      "notice": "// license:BSD-3-Clause\n// copyright-holders:Nathan Woods"
+    },
+    {
+      "url": "https://github.com/mamedev/mame/blob/758c8a169a44f0ce3abfd28e8b5c44cc49148eba/src/mame/trs/coco3.cpp",
+      "path": "src/mame/trs/coco3.cpp",
+      "sha256": "64811d3fb0a3b30828ca89755a771042c1c0af0063f24c2bd11fcea7afc72fd5",
+      "notice": "// license:BSD-3-Clause\n// copyright-holders:Nathan Woods"
+    },
+    {
+      "url": "https://github.com/mamedev/mame/blob/758c8a169a44f0ce3abfd28e8b5c44cc49148eba/src/mame/trs/dragon.cpp",
+      "path": "src/mame/trs/dragon.cpp",
+      "sha256": "a7450913267f2e5871956d3be463cff3a93e9b8cb936362e52404a50fb9fb2ba",
+      "notice": "// license:BSD-3-Clause\n// copyright-holders:Nathan Woods"
+    },
+    {
+      "url": "https://github.com/mamedev/mame/blob/758c8a169a44f0ce3abfd28e8b5c44cc49148eba/src/mame/trs/lnw80.cpp",
+      "path": "src/mame/trs/lnw80.cpp",
+      "sha256": "7151f1b282c70dad8b6f6814ba273a8f0dd856a4d1a88056958977e6162ecafc",
+      "notice": "// license:BSD-3-Clause\n// copyright-holders:Robbbert"
+    },
+    {
+      "url": "https://github.com/mamedev/mame/blob/758c8a169a44f0ce3abfd28e8b5c44cc49148eba/src/mame/trs/max80.cpp",
+      "path": "src/mame/trs/max80.cpp",
+      "sha256": "3aa0242b4e11a1f88bc5ddf7f43b429cafb526d73b70c2e3a7abe547fdadc584",
+      "notice": "// license:BSD-3-Clause\n// copyright-holders:Robbbert"
+    },
+    {
+      "url": "https://github.com/mamedev/mame/blob/758c8a169a44f0ce3abfd28e8b5c44cc49148eba/src/mame/trs/mc10.cpp",
+      "path": "src/mame/trs/mc10.cpp",
+      "sha256": "bf44dfb55c09bcd019593d98329d3c177b5c9bbdca2f51f008f127e5feeb410b",
+      "notice": "// license:BSD-3-Clause\n// copyright-holders:Nathan Woods, Dirk Best, tim lindner"
+    },
+    {
+      "url": "https://github.com/mamedev/mame/blob/758c8a169a44f0ce3abfd28e8b5c44cc49148eba/src/mame/trs/meritum.cpp",
+      "path": "src/mame/trs/meritum.cpp",
+      "sha256": "dcf5f8f61b9f86ea9ff39320c237be2d05429db4af16ece61a7327530781a48f",
+      "notice": "// license:BSD-3-Clause\n// copyright-holders:Robbbert"
+    },
+    {
+      "url": "https://github.com/mamedev/mame/blob/758c8a169a44f0ce3abfd28e8b5c44cc49148eba/src/mame/trs/radionic.cpp",
+      "path": "src/mame/trs/radionic.cpp",
+      "sha256": "8bf38338324ef6602597fce6c86f694a67ecb0206605ec98bac4604bc25901af",
+      "notice": "// license:BSD-3-Clause\n// copyright-holders:Robbbert"
+    },
+    {
+      "url": "https://github.com/mamedev/mame/blob/758c8a169a44f0ce3abfd28e8b5c44cc49148eba/src/mame/trs/tandy2k.cpp",
+      "path": "src/mame/trs/tandy2k.cpp",
+      "sha256": "414435d9f854fc861d37dd6c69e668adde54fb8af3909da4bf382a83157feb57",
+      "notice": "// license:BSD-3-Clause\n// copyright-holders:Curt Coder"
+    },
+    {
+      "url": "https://github.com/mamedev/mame/blob/758c8a169a44f0ce3abfd28e8b5c44cc49148eba/src/mame/trs/trs80.cpp",
+      "path": "src/mame/trs/trs80.cpp",
+      "sha256": "5d17fc4f349b1841d3bc697bd308fbf6e5c6c3886a7e8b1e48f6f4b61575d594",
+      "notice": "// license:BSD-3-Clause\n// copyright-holders:Juergen Buchmueller, Robbbert"
+    },
+    {
+      "url": "https://github.com/mamedev/mame/blob/758c8a169a44f0ce3abfd28e8b5c44cc49148eba/src/mame/trs/trs80m2.cpp",
+      "path": "src/mame/trs/trs80m2.cpp",
+      "sha256": "f130f8260a33d36479e3ea8d50cd825c9cb760d923f5a2627a43f5b043b2fcaf",
+      "notice": "// license:BSD-3-Clause\n// copyright-holders:Curt Coder"
+    },
+    {
+      "url": "https://github.com/mamedev/mame/blob/758c8a169a44f0ce3abfd28e8b5c44cc49148eba/src/mame/trs/trs80m3.cpp",
+      "path": "src/mame/trs/trs80m3.cpp",
+      "sha256": "406fa77749f08dfdd96e4cff0668e663d47e8c750fcedcbb53f65845268f12d5",
+      "notice": "// license:BSD-3-Clause\n// copyright-holders:Robbbert"
+    }
+  ]
+}

@@ -21,6 +21,17 @@ _spec=importlib.util.spec_from_file_location('public_export',Path(__file__).reso
 publisher=importlib.util.module_from_spec(_spec);_spec.loader.exec_module(publisher)
 
 
+def test_distributed_catalog_files_and_schema_are_valid():
+    # CI runs with automatic loading disabled; still validate the real release
+    # bytes so a corrupt gzip/photo or stale schema cannot ship unnoticed.
+    from app.catalog_bundle import DEFAULT_PATH
+    manifest,payload,rows=read_bundle(DEFAULT_PATH)
+    assert rows['computers'] and rows['manufacturers'] and rows['sources']
+    computer_ids={row['id'] for row in rows['computers']}
+    assert all(row['computer_id'] in computer_ids for row in rows['computer_images'])
+    assert all(credit['computer_id'] in computer_ids for credit in payload['description_attributions'])
+
+
 @pytest.fixture(autouse=True)
 def no_demo(monkeypatch):
     monkeypatch.setattr(importlib.import_module('app.main'),'seed',lambda db:None)

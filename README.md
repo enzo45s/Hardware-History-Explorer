@@ -25,12 +25,11 @@ Aprire **http://localhost:8080**. Documentazione API:
 volumi se diverso da `hhe-import-test`; `docker compose ls -a` elenca le istanze.
 I servizi restano associati all'interfaccia locale.
 
-Se la versione scaricata include il [catalogo pubblico](docs/PUBLIC_CATALOG.md),
-il primo avvio con volumi nuovi lo carica automaticamente: sistemi, produttori,
-specifiche, prezzi, fonti e fotografie locali. In assenza del pacchetto parte
-vuota: è possibile ripristinare un backup o importare da Amministrazione.
-Il pacchetto del database locale del proprietario è ancora da acquisire;
-la copia cloud usata nei test non viene distribuita come catalogo.
+Questa versione include il [catalogo pubblico](docs/PUBLIC_CATALOG.md) esportato
+dal database locale del proprietario sul Mac: **1.102 sistemi, 161 produttori,
+9.029 specifiche e 7.496 fonti**. Il primo avvio con volumi nuovi lo carica
+automaticamente, con prezzi, attribuzioni e 5 fotografie locali. Le 885
+immagini esterne restano collegamenti alle rispettive fonti.
 Aggiornare il codice su un'istanza esistente conserva i dati:
 **non occorre reimportare il database né rieseguire popolamenti**.
 Un archivio esistente, anche svuotato intenzionalmente, non viene sovrascritto

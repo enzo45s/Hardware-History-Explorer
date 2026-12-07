@@ -1,0 +1,29 @@
+# Attribuzioni e licenze del catalogo
+
+Il catalogo conserva le citazioni, gli autori, le licenze e gli URL delle
+immagini nei propri record. Le dichiarazioni esplicite delle fonti sono
+conservate anche in `catalog/manifest.json`. I materiali di terzi mantengono le
+proprie condizioni: questi file non concedono una licenza unica al database,
+alle fotografie o al codice dell'applicazione.
+
+Questa cartella conserva i soli avvisi pubblici di copyright e i testi di
+licenza presenti nei metadati dei pacchetti storici, recuperati dalla revisione
+`fc7b9f8` prima del loro ritiro. Non contiene vecchi popolamenti, manuali,
+originali delle importazioni, ROM o codice dei sistemi documentati.
+
+- `upstream-notices.json`: 242 avvisi con URL, percorso, hash e titolari
+  dichiarati delle fonti utilizzate, inclusi i dati AppleDB.
+- `BSD-3-Clause.txt`, `GPL-2.0-or-later.txt`, `LGPL-2.1-or-later.txt` e
+  `MAME-COPYING.txt`: testi conservati dai metadati della base documentale
+  MAME 0.276, revisione `758c8a169a44f0ce3abfd28e8b5c44cc49148eba`.
+- `AppleDB-MIT.txt`: MIT, Copyright (c) 2022 emiyl; dati AppleDB alla revisione
+  `5fb98e557f544b7ed783e7855e78c9db9d05ee57`.
+
+Le descrizioni con licenza Creative Commons conservano l'attribuzione e il
+collegamento alla licenza nelle schede. I permessi specifici dichiarati per
+altre fonti restano dichiarazioni circoscritte a quelle fonti. Le 32 immagini
+con autore o licenza incompleti sono segnalate nel resoconto di verifica:
+nessuna autorizzazione aggiuntiva viene dedotta dai dati mancanti.
+
+Il Dockerfile include questa cartella in `/code/licenses/catalog`, così gli
+avvisi accompagnano anche la distribuzione dell'immagine API.

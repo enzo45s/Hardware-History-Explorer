@@ -3,9 +3,21 @@
 HHE può distribuire su GitHub un'istantanea del catalogo già compilato. Al
 primo avvio l'API la installa nelle tabelle PostgreSQL esistenti, con gli stessi
 identificativi e collegamenti. Non serve rieseguire le ricerche o i popolamenti
-storici. La versione corrente contiene lo strumento e il caricatore; **il
-pacchetto effettivo del proprietario deve ancora essere esportato dal suo Mac**.
-I dati cloud usati per i test non vengono pubblicati.
+storici. La versione corrente include il pacchetto
+`catalog-20261207-172345-c132def5`, esportato dal database locale del proprietario
+sul Mac il 7 dicembre 2026: **1.102 sistemi, 161 produttori, 9.029 specifiche,
+1.127 record di commercializzazione e 7.496 fonti**. Include 5 immagini locali
+e 885 immagini esterne collegate. I dati cloud usati per i test non vengono
+pubblicati.
+
+Il caricamento è stato verificato su PostgreSQL con controllo di tutti i
+record e delle 1.102 schede API, delle 5 immagini locali e di due avvii
+consecutivi. Il [resoconto](public-catalog-verification-2026-12-07.json) riporta
+anche le 32 immagini con autore o licenza incompleti, mantenuti come nel
+database originale. Non si presume una licenza aperta per quelle immagini.
+I testi di licenza e gli avvisi di copyright recuperati dai metadati storici
+si trovano in [backend/licenses/catalog](../backend/licenses/catalog/README.md)
+e sono inclusi nell'immagine Docker, senza ripristinare i vecchi popolamenti.
 
 ## Esportazione dal Mac
 
@@ -80,7 +92,8 @@ contiene lo storico necessario a ripristinare il proprio ambiente di lavoro.
 
 ## Integrazione e rilascio
 
-Dopo la verifica del candidato locale, estrarre **soltanto** i contenuti della
+Per un aggiornamento successivo, dopo la verifica del candidato locale,
+estrarre **soltanto** i contenuti della
 cartella ZIP `catalog/` in `backend/catalog/`, conservando il README esistente:
 
 ```text
