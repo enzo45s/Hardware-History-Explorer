@@ -1,35 +1,35 @@
 {
   "format": "hhe-public-catalog-v1",
-  "release": "catalog-20261207-172345-c132def5",
-  "created_at": "2026-12-07T16:23:54.915848+00:00",
+  "release": "catalog-20261207-spectrum-v1",
+  "created_at": "2026-12-07T17:16:06.010534+00:00",
   "schema_sha256": "9114244c041c454ff92d0d71aa42c24aa36e7bc919e68b440451a0e77532462e",
   "counts": {
     "categories": 14,
     "manufacturers": 161,
     "markets": 19,
-    "sources": 7496,
-    "computers": 1102,
+    "sources": 7502,
+    "computers": 1103,
     "manufacturer_sources": 350,
     "computer_aliases": 135,
-    "computer_category": 1105,
-    "computer_images": 890,
-    "computer_sources": 5515,
-    "configurations": 1149,
-    "facts": 1039,
-    "releases": 1127,
+    "computer_category": 1106,
+    "computer_images": 889,
+    "computer_sources": 5521,
+    "configurations": 1150,
+    "facts": 1042,
+    "releases": 1128,
     "reviews": 0,
     "sales": 0,
-    "fact_sources": 1039,
-    "release_sources": 1878,
+    "fact_sources": 1042,
+    "release_sources": 1884,
     "review_sources": 0,
     "sale_sources": 0,
-    "specifications": 9029,
-    "specification_sources": 11289
+    "specifications": 9047,
+    "specification_sources": 11311
   },
   "files": {
     "catalog.json.gz": {
-      "size": 638879,
-      "sha256": "775df370d0f686799c3fbdfd6c0212999d0dea07136a2f55501c1ff9063494f5"
+      "size": 640189,
+      "sha256": "9f77f72a0632edd52bfc2bcc0b5487bcea45920e3094e535fe987a043985e1e1"
     },
     "media/21b3e8ac57854f71977c63d5a69f9bff.webp": {
       "size": 97288,
@@ -53,7 +53,7 @@
     }
   },
   "local_media_files": 5,
-  "external_images": 885,
+  "external_images": 884,
   "image_credits_missing": [
     40,
     550,
@@ -1886,10 +1886,6 @@
       "statement": "GPL-2.0+; copyright e testi di licenza conservati nel blocco _metadata del lotto."
     },
     {
-      "source_id": 547,
-      "statement": "GPL-2.0+; copyright e testi di licenza conservati nel blocco _metadata del lotto."
-    },
-    {
       "source_id": 548,
       "statement": "GPL-2.0+; copyright e testi di licenza conservati nel blocco _metadata del lotto."
     },
@@ -1923,10 +1919,6 @@
     },
     {
       "source_id": 556,
-      "statement": "GPL-2.0+; copyright e testi di licenza conservati nel blocco _metadata del lotto."
-    },
-    {
-      "source_id": 557,
       "statement": "GPL-2.0+; copyright e testi di licenza conservati nel blocco _metadata del lotto."
     },
     {

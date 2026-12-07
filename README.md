@@ -26,8 +26,9 @@ volumi se diverso da `hhe-import-test`; `docker compose ls -a` elenca le istanze
 I servizi restano associati all'interfaccia locale.
 
 Questa versione include il [catalogo pubblico](docs/PUBLIC_CATALOG.md) esportato
-dal database locale del proprietario sul Mac: **1.102 sistemi, 161 produttori,
-9.029 specifiche e 7.496 fonti**. Il primo avvio con volumi nuovi lo carica
+dal database locale del proprietario sul Mac e completato con la ricerca
+[Spectrum](docs/datasets/spectrum-2026-12/README.md): **1.103 sistemi, 161 produttori,
+9.047 specifiche e 7.502 fonti**. Il primo avvio con volumi nuovi lo carica
 automaticamente, con prezzi, attribuzioni e 5 fotografie locali. Le 885
 immagini esterne restano collegamenti alle rispettive fonti.
 Aggiornare il codice su un'istanza esistente conserva i dati:

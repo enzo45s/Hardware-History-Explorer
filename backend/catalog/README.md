@@ -1,8 +1,9 @@
 # Catalogo distribuito
 
-Pacchetto `catalog-20261207-172345-c132def5`, esportato dal database locale del
-proprietario sul Mac e verificato il 7 dicembre 2026. Contiene 1.102 sistemi,
-161 produttori, 9.029 specifiche e 7.496 fonti, con 5 immagini locali e 885
+Pacchetto `catalog-20261207-spectrum-v1`, derivato dall'export locale del
+proprietario `catalog-20261207-172345-c132def5` e dall'aggiornamento documentato
+dei tre Spectrum, verificato il 7 dicembre 2026. Contiene 1.103 sistemi,
+161 produttori, 9.047 specifiche e 7.502 fonti, con 5 immagini locali e 885
 immagini esterne collegate. Nessun dato del catalogo cloud di test è incluso.
 
 In assenza del manifest l'applicazione parte vuota. Quando il pacchetto è
