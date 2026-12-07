@@ -57,6 +57,14 @@ function fixture(id) {
   await region.getByRole('heading',{name:'Differenze tecniche',exact:true}).waitFor();
   await region.getByRole('heading',{name:'Confronto economico',exact:true}).waitFor();
   assert.match(await region.innerText(),/64 KB.*2 volte/s);assert.match(await region.innerText(),/100% del prezzo minimo/);
+  // Every per-system summary is a real list, with notes outside its items.
+  for(const id of ['technical.ram','technical.cpu','history.chronology','economic.nominal']) {
+   const summary=region.locator(`[data-rule-id="${id}"]`);
+   assert.equal(await summary.locator('h4').count(),1);
+   assert.equal(await summary.locator('.comparison-insight-systems > li').count(),2,id);
+   assert.equal(await summary.locator('.comparison-insight-systems > li > strong').count(),2,id);
+   assert.equal(await summary.locator('li .comparison-insight-note').count(),0);
+  }
   // Table first, considerations beneath it; unchanged table row behavior.
   assert(await page.getByRole('table').evaluate((table)=>table.compareDocumentPosition(document.querySelector('.comparison-insights'))&Node.DOCUMENT_POSITION_FOLLOWING));
   const before=await region.innerText();
@@ -72,7 +80,7 @@ function fixture(id) {
   // A normal catalog revision refresh supplies the existing table payload, not a new insights endpoint.
   models[1].configurations.push({id:21,variant_name:'Espansa',specifications:[spec('RAM','Capacità',512,'KiB'),spec('CPU','Frequenza',2,'MHz'),spec('CPU','Modello','Zilog Z80'),spec('Sistema operativo','Nome','CP/M 2.2')]});
   revision++;await page.getByRole('combobox',{name:'Configurazione di Museo test B'}).waitFor({timeout:15000});
-  assert(!/la RAM riportata maggiore/.test(await region.innerText()));
+  assert.equal(await region.locator('[data-rule-id="technical.ram"]').count(),0);
   const compareRequests=requests.filter(u=>u.startsWith('/api/compare')).length;
   await page.getByRole('combobox',{name:'Configurazione di Museo test B'}).selectOption('20');
   await page.waitForFunction(()=>document.querySelector('.comparison-insights')?.textContent.includes('128 KB'));
@@ -88,7 +96,7 @@ function fixture(id) {
   await add(4);await add(5);
   await page.getByRole('columnheader',{name:/Museo test E/}).waitFor();
   assert(await page.getByRole('combobox',{name:'Cerca un sistema da aggiungere'}).isDisabled());
-  assert(await region.locator('.comparison-insights-groups li').count()<=12,'At most twelve observations; sources remain collapsed.');
+  assert(await region.locator('.comparison-insight').count()<=12,'At most twelve observations; system bullets are not observations.');
   for(const id of [3,4,5])await page.getByRole('button',{name:'Rimuovi '+models[id-1].model_name+' dal confronto',exact:true}).click();
   await page.waitForFunction(()=>document.querySelectorAll('.comparison thead th').length===3);
   empty=true;revision++;
@@ -104,7 +112,15 @@ function fixture(id) {
   await page.waitForFunction(()=>document.querySelector('.comparison-insights')?.textContent.includes('78,69%'));
   const richer=await region.innerText();
   for(const value of ['Memoria RAM','ARM','Motorola 68000','Grafica e schermo','Audio','Archiviazione','Collegamenti','Kickstart','649 GBP','1063,19 USD','799 USD','1,6382'])assert(richer.includes(value),value);
-  assert(await region.locator('.comparison-insights-technical li').count()>=6);
+  assert(await region.locator('.comparison-insights-technical .comparison-insight').count()>=6);
+  const memory=region.locator('[data-rule-id="technical.context.ram"]');
+  assert.equal(await memory.locator('.comparison-insight-systems > li').count(),3);
+  assert.deepEqual(await memory.locator('li > strong').allTextContents(),['«Amiga 500»','«BBC A3000»','«ST»']);
+  assert.match(await memory.locator('.comparison-insight-note').innerText(),/Le configurazioni di riferimento/);
+  for(const id of ['technical.cpu','technical.context.video','economic.reported','economic.historical','history.catalog-years']) {
+   const summary=region.locator(`[data-rule-id="${id}"]`);
+   assert.equal(await summary.locator('.comparison-insight-systems > li').count(),3,id);
+  }
   for(const mode of ['Tema: Chiaro','Tema: Fosfori verdi']) {
    await page.getByRole('button',{name:mode,exact:true}).click();
    for(const width of [320,390,768,1440]) {
@@ -117,7 +133,7 @@ function fixture(id) {
   assert.deepEqual(errors,[]);assert.deepEqual(writes,[]);
   assert(!requests.some(u=>/assistant|openai|insights/.test(u)));
   assert(!external.some(u=>/openai|anthropic|generativelanguage/.test(u)));
-  console.log('PASS comparative insights: synthetic 2–5 systems and real BBC A3000/Amiga 500/Atari ST payloads, historical FX, rich technical profiles, variants, live updates, empty state, unchanged limit/table, sources and both themes at 320/390/768/1440px; no writes, AI or new insight requests.');
+  console.log('PASS comparative insights: per-system bullet lists and separate notes across history, technical and economic summaries; synthetic 2–5 systems and real BBC A3000/Amiga 500/Atari ST payloads, historical FX, variants, live updates, empty state, unchanged limit/table, sources and both themes at 320/390/768/1440px; no writes, AI or new insight requests.');
   fs.writeFileSync(path.join(output,'requests.json'),JSON.stringify({requests,externalRequestsBlocked:external,writes,errors},null,2));
  } catch(e) {await page.screenshot({path:path.join(output,'failure.png'),fullPage:true}).catch(()=>{});throw e;}
  finally{await browser.close();}

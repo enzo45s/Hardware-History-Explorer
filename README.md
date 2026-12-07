@@ -671,6 +671,8 @@ grafica, audio, supporti, software e porte. Utilizza anche le caratteristiche
 censite senza una citazione pubblica per campo, senza dichiararle nuovamente
 verificate. Varianti e valori di riferimento vengono descritti senza promuoverli
 a dotazione di base o usarli arbitrariamente nei rapporti numerici.
+Ogni riepilogo presenta un titolo e un elenco puntato con una voce per sistema;
+le note comuni e le conclusioni sono separate in fondo all'elenco.
 
 I prezzi originali restano visibili anche quando le offerte non sono identiche.
 Il confronto storico degli importi ammette mercati e dotazioni differenti,

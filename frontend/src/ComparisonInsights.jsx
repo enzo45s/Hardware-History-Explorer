@@ -16,7 +16,14 @@ export default function ComparisonInsights({ computers, configurations }) {
         const Icon = icons[category.id];
         return <section key={category.id} className={'comparison-insights-' + category.id} aria-label={category.title}>
           <h3><Icon size={18} aria-hidden="true" />{category.title}</h3>
-          <ul>{category.observations.map(item => <li key={item.id}>{item.text}</li>)}</ul>
+          <div className="comparison-insights-observations">{category.observations.map(item => <article className="comparison-insight" data-rule-id={item.ruleId} key={item.id}>
+            <h4>{item.layout.title}</h4>
+            {item.layout.intro && <p className="comparison-insight-scope">{item.layout.intro}</p>}
+            {!!item.layout.items.length && <ul className="comparison-insight-systems">{item.layout.items.map(system => <li key={system.computerId}>
+              <strong>{system.label}</strong> — {system.text}
+            </li>)}</ul>}
+            {item.layout.notes.map((note,index)=><p className="comparison-insight-note" key={index}>{note}</p>)}
+          </article>)}</div>
         </section>;
       })}</div>}
     {!!result.sources.length && <details className="comparison-insights-sources"><summary>Fonti dei dati utilizzati ({result.sources.length})</summary>

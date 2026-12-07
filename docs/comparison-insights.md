@@ -179,6 +179,17 @@ strategie d'inflazione richiedono veri indici storici e test dedicati.
 
 ## Interfaccia e file
 
+Ogni riepilogo storico, tecnico o economico ha un titolo e un **elenco puntato
+con una voce per sistema**. Avvertenze, rapporti numerici e note comuni sono
+paragrafi separati dopo l'elenco. I messaggi generali senza dati individuali
+restano note, senza creare voci artificiali.
+
+Il motore restituisce `layout` con `title`, `intro`, `items`
+(`computerId`, `label`, `text`) e `notes`. Le voci nascono dai dati strutturati:
+non si suddivide il testo in base a punti, virgole o nomi dei computer.
+Il campo `text` originale resta disponibile per deduplicazione e compatibilità.
+I calcoli e le qualificazioni dei dati non cambiano con l'impaginazione.
+
 - `frontend/src/comparison-insights.js`: normalizzazione, regole, ordinamento e
   deduplicazione delle osservazioni.
 - `historical-exchange.js` e `historical-exchange-data.js` nella stessa directory:
@@ -217,6 +228,10 @@ Risultati dell'aggiornamento:
 - Controllo in sola lettura sulla copia cloud di **1159 sistemi**, suddivisi in
   232 gruppi da massimo 5: contenuti tecnici in 232 gruppi, economici in 178,
   conversioni storiche in 39. Risultati invariati invertendo ogni selezione.
+- Impaginazione a elenchi verificata nel browser per cronologia, produttori,
+  CPU, memoria, grafica e prezzi, in entrambi i temi e alle quattro larghezze.
+  Un confronto prima/dopo su 232 gruppi conferma testi originali, fonti,
+  selezione delle osservazioni e calcoli invariati.
 
 Quest'ultimo controllo misura la copertura delle regole, non una nuova verifica
 storica di tutte le specifiche. Nessun dato del catalogo viene modificato.
