@@ -2,6 +2,7 @@
 import { displayConfigurations, displaySpecification, displayConfigurationName } from './catalog-display.js';
 import { selectedConfiguration } from './comparison-specs.js';
 import { memorySpecifications, memoryText } from './ram-display.js';
+import { historicalUsd } from './historical-exchange.js';
 
 export const CATEGORIES = [
   { id: 'history', title: 'Evoluzione storica' },
@@ -18,7 +19,7 @@ const near = (a, b) => a === b || (!Number.isSafeInteger(a) || !Number.isSafeInt
   && Math.abs(a-b) <= Math.min(1e-9, Math.max(Math.abs(a),Math.abs(b)) * Number.EPSILON * 4);
 const unique = values => [...new Set(values)];
 const joined = values => values.length <= 1 ? values[0] || '' : values.slice(0, -1).join(', ') + ' e ' + values.at(-1);
-const blocked = value => /^(?:conflicting|conflict|ambiguous|unknown|rejected)$/.test(value || '');
+const blocked = value => /^(?:conflicting|conflict|disputed|ambiguous|unknown|rejected)$/.test(value || '');
 const reference = value => /riferimento|reference|predefinita/.test(key(value));
 function sources(values = []) {
   const map = new Map();
@@ -69,7 +70,7 @@ function quantity(value, kind) {
 }
 function showQuantity(q) {
   if (q.domain === 'Hz') {
-    const scale = [['GHz',1e9],['MHz',1e6],['kHz',1e3],['Hz',1]].find(([, f]) => q.amount >= f);
+    const scale = [['GHz',1e9],['MHz',1e6],['kHz',1e3],['Hz',1]].find(([, f]) => q.amount >= f) || ['Hz',1];
     return fmt(q.amount / scale[1]) + ' ' + scale[0];
   }
   if (q.domain === 'bytes') {
@@ -83,7 +84,9 @@ function showQuantity(q) {
   return fmt(q.amount) + ' ' + q.unit;
 }
 function supported(spec) {
-  return !blocked(spec.verification_status) && !blocked(spec.resolution_state) && !spec.estimated && sources(spec.sources).length > 0;
+  // Catalog assertions remain usable when their original bibliography is hidden.
+  // Displaying an assertion does not promote it to a historically verified fact.
+  return !blocked(spec.verification_status) && !blocked(spec.resolution_state) && !spec.estimated;
 }
 function scalar(spec, kind) {
   const v = displaySpecification(spec);
@@ -108,7 +111,8 @@ function commonQuantity(configs, metric) {
   const values = [];
   for (const cfg of configs) {
     const originals = cfg.specifications || [];
-    if (originals.filter(s => metric.matches(displaySpecification(s))).some(s => !supported(s))) return null;
+    if (originals.filter(s => metric.matches(displaySpecification(s))).some(s => !supported(s) || s.resolution_state === 'reference'
+      || (s.memory_notes || []).some(n=>/^(?:valore di riferimento|quantità diverse|capacità non quantificata)/i.test(n)))) return null;
     const specs = memorySpecifications(originals).filter(s => metric.matches(displaySpecification(s)));
     if (!specs.length) return null;
     const quantities = specs.map(s => scalar(s, metric.kind));
@@ -142,6 +146,7 @@ function cpuFamily(model) {
     if (/^(?:(?:mos(?: technology)?|commodore)\s+)?65(?:02|10|10t|c02|c12|sc12)$/.test(n)) return '6502';
     if (/^(?:motorola\s+)?(?:mc)?68(?:000|008|010|020|030|040|060|ec020|lc040)$/.test(n)) return 'Motorola 68000';
     if (/^(?:intel\s+)?8080[a-z]?$/.test(n)) return 'Intel 8080';
+    if (/^(?:acorn\s+)?arm(?:[\s-]?(?:[1-9]\d*|cortex[\s-]?[amr]\d+))?$/.test(n)) return 'ARM';
     return null;
   });
   return families.every(Boolean) && new Set(families).size === 1 ? families[0] : null;
@@ -294,6 +299,86 @@ function priceOffers(computer, chosen, configs) {
   return offers;
 }
 
+const technicalContexts = [
+  { id: 'ram', label: 'Memoria RAM e possibilità di espansione', priority: 99, matches: v => v.component_type === 'RAM' },
+  { id: 'clock', label: 'Frequenze riportate', priority: 82, matches: v => v.component_type === 'CPU' && /frequenza|clock/.test(key(v.property_name)) },
+  { id: 'cpu', label: 'Processori e architetture', priority: 85, matches: v => v.component_type === 'CPU' && !/frequenza|clock/.test(key(v.property_name)) },
+  { id: 'video', label: 'Grafica e schermo', priority: 84, matches: v => ['video','grafica','schermo'].includes(key(v.component_type)) },
+  { id: 'audio', label: 'Audio', priority: 78, matches: v => /^(?:audio|suono)$/.test(key(v.component_type)) },
+  { id: 'storage', label: 'Archiviazione e supporti', priority: 80, matches: v => /^(?:storage|archiviazione|hdd|disco rigido|floppy|nastro)$/.test(key(v.component_type)) },
+  { id: 'software', label: 'Sistemi operativi e software', priority: 77, matches: v => /^(?:sistema operativo|os|software)$/.test(key(v.component_type)) },
+  { id: 'ports', label: 'Collegamenti ed espandibilità', priority: 73, matches: v => /^(?:interfacce|porte|espansione|bus)$/.test(key(v.component_type)) },
+  { id: 'rom', label: 'ROM e firmware', priority: 68, matches: v => /^(?:rom|firmware)$/.test(key(v.component_type)) }
+];
+function technicalContext(configs, context) {
+  const rows = [];
+  for (const cfg of configs) {
+    const entries = [];
+    // Keep each assertion's own reference/conflict status; a legacy RAM display
+    // merge can otherwise discard that qualification while combining sources.
+    for (const s of cfg.specifications || []) {
+      const v = displaySpecification(s);
+      if (!context.matches(v) || !supported(s)) continue;
+      if(v.numeric_value != null && finiteNumber(v.numeric_value) == null)continue;
+      const value = s.memory_values ? memoryText(s.memory_values)
+        : v.numeric_value != null && finiteNumber(v.numeric_value) != null ? fmt(finiteNumber(v.numeric_value)) + (v.unit ? ' ' + v.unit : '')
+        : clean(v.text_value) + (v.unit && !clean(v.text_value).includes(v.unit) ? ' ' + v.unit : '');
+      if (!value || /^(?:non documentata|non disponibile|unknown|n\/a)$/i.test(value)) continue;
+      const isReference = s.resolution_state === 'reference' || reference(v.property_name)
+        || (s.memory_notes || []).some(n => /^valore di riferimento/i.test(n));
+      const label = context.id === 'ram' ? /opzioni|espans|massim|limite/i.test(v.property_name) ? v.property_name : isReference ? 'configurazione di riferimento' : 'RAM riportata' : v.property_name;
+      entries.push({ text: label + ': ' + value.replace(/\b(KiB|MiB|GiB)\b/g, u => ({KiB:'KB',MiB:'MB',GiB:'GB'}[u])), sources: s.sources || [] });
+    }
+    const distinct = [...new Map(entries.map(e => [e.text,e])).values()];
+    if (distinct.length) rows.push({ name: clean(displayConfigurationName(cfg)) || 'Configurazione',
+      text: distinct.map(e => e.text).join('; '), sources: distinct.flatMap(e => e.sources) });
+  }
+  if (!rows.length) return null;
+  const same = unique(rows.map(r => r.text)).length === 1;
+  const text = same ? rows[0].text : rows.map(r => r.name + ' — ' + r.text).join(' | ');
+  return { text, sources: sources(rows.flatMap(r => r.sources)), partial: rows.length < configs.length, variants: !same };
+}
+function catalogYear(computer) {
+  const rows = (computer.display_releases ?? computer.releases ?? []).filter(r => historicalDate(r.release_date) && !blocked(r.verification_status) && !blocked(r.resolution_state) && !r.estimated);
+  if (!rows.length) return null;
+  if(groups(rows,r=>key(market(r.market))).some(([,entries])=>unique(entries.map(r=>historicalDate(r.release_date).year)).length>1))return null;
+  const first = [...rows].sort((a,b) => order(a.release_date,b.release_date))[0];
+  const kind = first.date_evidence?.kind || (first.date_scope === 'reference' ? 'reference' : 'catalog');
+  return { year: historicalDate(first.release_date).year,
+    kind: kind === 'documented_production' ? 'produzione' : kind === 'documented_presentation' ? 'presentazione' : kind === 'reference' ? 'riferimento del modello' : 'anno riportato',
+    sources: dateSources(first) };
+}
+function registeredPrices(computer, chosen) {
+  const values = [];
+  for (const r of computer.display_releases ?? computer.releases ?? []) {
+    const amount = finiteNumber(r.price), currency = currencyCode(r.currency);
+    if (!(amount > 0) || !currency || r.estimated || blocked(r.verification_status) || blocked(r.resolution_state) || !matchesVariant(r,chosen)) continue;
+    const linked = (computer.facts || []).filter(f => key(f.type || f.fact_type) === 'contesto del prezzo'
+      && !blocked(f.verification_status) && !f.estimated && (f.sources || []).some(s => (r.sources || []).some(o => s.id != null && s.id === o.id || s.url && s.url === o.url)))
+      .map(f => ({ fields: factFields(f), sources: f.sources || [] }))
+      .filter(f => finiteNumber(f.fields.get('prezzo al lancio')) === amount && clean(f.fields.get('valuta')).toUpperCase() === currency);
+    const uncertain = /stimato|indicativo|incerto/.test(key(r.price_type)) || linked.some(f => /stimato|incerto|variante diversa|famiglia|non verificato/.test(key(f.fields.get('stato ricerca'))) || /^bassa/.test(key(f.fields.get('affidabilità fonte'))));
+    const contexts = unique(linked.map(f => clean(f.fields.get('configurazione cui si riferisce'))).filter(Boolean));
+    const years = unique(linked.map(f => historicalDate(f.fields.get('anno lancio'))?.year).filter(Boolean));
+    const dates = dateSources(r), priceIds = r.field_sources?.price;
+    const priceSources = sources((r.sources || []).filter(s => !priceIds || priceIds.includes(s.id)));
+    const dated = historicalDate(r.release_date) && r.date_scope !== 'reference' && r.date_scope !== 'model'
+      && !reference(r.date_evidence?.kind) && (!r.date_evidence?.kind || ['documented','documented_launch'].includes(r.date_evidence.kind))
+      && dates.some(d => priceSources.some(s => s.url ? s.url === d.url : s.title === d.title));
+    const fallback = catalogYear(computer);
+    const year = dated ? historicalDate(r.release_date).year : years.length === 1 ? years[0] : years.length > 1 ? null : fallback?.year;
+    const yearBasis = dated ? 'anno dell’offerta' : years.length === 1 ? 'anno di lancio indicato nella ricerca prezzi' : 'anno di riferimento del modello';
+    const country = unique(linked.map(f => market(f.fields.get('mercato / paese'))).filter(Boolean));
+    const unscopedSelection = Boolean(chosen && !r.model_variant && displayConfigurations(computer).length > 1);
+    values.push({ amount,currency,year,yearBasis,uncertain,unscopedSelection, variant: r.model_variant || null,
+      market: country.length === 1 ? country[0] : market(r.market), context: contexts.join(' / '),
+      nature: clean(r.price_type) || 'prezzo riportato', sources: sources([...(r.sources || []),...linked.flatMap(f => f.sources)]),
+      usd: uncertain ? null : historicalUsd(amount,currency,year) });
+  }
+  return [...new Map(values.map(v => [JSON.stringify([v.amount,v.currency,v.year,v.market,v.variant,v.context,v.nature]),v])).values()]
+    .sort((a,b) => order(a.currency,b.currency) || (a.year ?? Infinity)-(b.year ?? Infinity) || a.amount-b.amount || order(a.context,b.context));
+}
+
 export function normalizeComparison(computers, configurations = {}) {
   const seen = new Set();
   configurations ||= {};
@@ -307,8 +392,9 @@ export function normalizeComparison(computers, configurations = {}) {
     }
     return { id: c.id, name: clean(c.model_name) || 'Sistema senza nome', maker: clean(c.manufacturer), makerId: c.manufacturer_id,
       categories: unique((c.categories || []).map(clean).filter(v => v && key(v) !== 'calcolatore')).sort(order),
-      launch: launch(c, chosen), metrics: Object.fromEntries(metrics.map(m => [m.id, commonQuantity(active,m)])),
-      descriptors, family: family(active), offers: priceOffers(c,chosen,configs) };
+      launch: launch(c, chosen), catalogYear: catalogYear(c), metrics: Object.fromEntries(metrics.map(m => [m.id, commonQuantity(active,m)])),
+      contexts: Object.fromEntries(technicalContexts.map(t => [t.id, technicalContext(active,t)])),
+      registeredPrices: registeredPrices(c,chosen), descriptors, family: family(active), offers: priceOffers(c,chosen,configs) };
   }).sort((a, b) => order(a.name,b.name) || order(a.id,b.id)).map((c, _, all) => ({ ...c,
     label: '«' + (all.some(other => other.id !== c.id && other.name === c.name) && c.maker ? c.name + ' (' + c.maker + ')' : c.name) + '»' }));
 }
@@ -351,7 +437,9 @@ function numericObservation(rule, all, metric) {
     text += '.';
     if (metric.id === 'clock') text += ' La frequenza, da sola, non misura le prestazioni tra architetture diverse.';
   }
-  return [observation(rule,comparable,all,text,comparable.flatMap(c => c.metrics[metric.id].sources))];
+  const other = all.filter(c=>!comparable.includes(c)&&c.contexts[metric.id]);
+  if(other.length)text+=' Altri valori riportati, esclusi da questi rapporti: '+other.map(c=>c.label+' — '+c.contexts[metric.id].text).join('; ')+'.';
+  return [observation(rule,comparable,all,text,[...comparable.flatMap(c => c.metrics[metric.id].sources),...other.flatMap(c=>c.contexts[metric.id].sources)])];
 }
 function descriptorObservation(rule, all, field, label) {
   const known = all.filter(c => c.descriptors.has(field));
@@ -374,7 +462,24 @@ function economicGroups(all) {
   }).map(row => ({ ...row.computer, offer: { ...row.offers[0], year: row.offers.find(o => o.year)?.year || null, sources: sources(row.offers.flatMap(o=>o.sources)) } })) })).filter(g => g.rows.length >= 2)
     .sort((a,b) => b.rows.length-a.rows.length || order(a.group,b.group));
 }
+function historicalPriceRows(all) {
+  const single=all.filter(c=>c.registeredPrices.length===1&&!c.registeredPrices[0].uncertain&&!c.registeredPrices[0].unscopedSelection)
+    .map(c=>({...c,registered:c.registeredPrices[0]}));
+  const originalCurrency=unique(single.map(c=>c.registered.currency)).length===1;
+  const rows=single.filter(c=>originalCurrency||c.registered.usd);
+  const sameCurrency=unique(rows.map(c=>c.registered.currency)).length===1;
+  return {sameCurrency,rows:rows.map(c=>({...c,amount:sameCurrency?c.registered.amount:c.registered.usd.amount}))};
+}
 const rules = [
+  {id:'history.catalog-years',topic:'history.chronology',category:'history',priority:98,requires:['catalog release years with their scope'],
+    applies:all=>all.filter(c=>c.catalogYear).length>=2 && all.some(c=>c.catalogYear&&!c.launch),
+    generate(all){
+      const known=all.filter(c=>c.catalogYear), years=known.map(c=>c.catalogYear.year), span=Math.max(...years)-Math.min(...years);
+      const text=`Anni registrati nel catalogo: ${known.map(c=>c.label+' — '+c.catalogYear.year+' ('+c.catalogYear.kind+')').join('; ')}. `
+        + (span ? `L’intervallo tra questi anni è di ${span} ${span===1?'anno':'anni'}. ` : 'Gli anni indicati coincidono. ')
+        + 'Gli anni di riferimento non attestano una data esatta di lancio.';
+      return [observation(this,known,all,text,known.flatMap(c=>c.catalogYear.sources))];
+    }},
   { id: 'history.chronology', category: 'history', priority: 97, requires: ['sourced release_date', 'date_evidence'], applies: all => all.filter(c => c.launch).length >= 2,
     generate(all) {
       const known=all.filter(c=>c.launch), sorted=[...known].sort((a,b)=>a.launch.year-b.launch.year || order(a.id,b.id));
@@ -400,17 +505,28 @@ const rules = [
         : `${scope(known,all.length)}, le classificazioni del catalogo differiscono: ${sets.map(([,cs])=>joined(cs.map(c=>c.label))+' — '+cs[0].categories.join(' / ')).join('; ')}.`;
       return [observation(this,known,all,text)];
     } },
-  ...metrics.map(metric=>({id:'technical.'+metric.id,category:'technical',priority:metric.priority,requires:['sourced single '+metric.id,'same quantity domain in all active configurations'],applies:all=>all.filter(c=>c.metrics[metric.id]).length>=2,generate(all){return numericObservation(this,all,metric);}})),
-  {id:'technical.cpu',category:'technical',priority:86,requires:['sourced CPU model or recognized CPU family'],applies:all=>all.filter(c=>c.family||c.descriptors.has('CPU:Modello')).length>=2,
+  ...metrics.map(metric=>({id:'technical.'+metric.id,category:'technical',priority:metric.priority,requires:['single reported '+metric.id,'same quantity domain in all active configurations'],applies:all=>all.filter(c=>c.metrics[metric.id]).length>=2,generate(all){return numericObservation(this,all,metric);}})),
+  ...technicalContexts.map(context=>({id:'technical.context.'+context.id,topic:'technical.'+(context.id==='software'?'os':context.id),category:'technical',priority:context.priority,
+    requires:['reported catalog characteristics, retaining variants and qualifications'],applies:all=>all.some(c=>c.contexts[context.id]),
+    generate(all){
+      const known=all.filter(c=>c.contexts[context.id]);
+      let text=`${context.label}: ${known.map(c=>c.label+' — '+c.contexts[context.id].text+(c.contexts[context.id].partial?' (dato presente solo in parte delle configurazioni)':'')).join('. ')}.`;
+      if(context.id==='ram'&&known.some(c=>/riferimento/.test(c.contexts.ram.text)))text+=' Le configurazioni di riferimento e le espansioni restano distinte dalla dotazione di base.';
+      if(context.id==='clock')text+=' Le frequenze alternative sono riportate senza sceglierne una arbitrariamente; il clock da solo non misura le prestazioni.';
+      if(known.length<all.length)text+=` Per ${all.length-known.length} ${all.length-known.length===1?'sistema il dato non è disponibile':'sistemi il dato non è disponibile'} nel catalogo.`;
+      return [observation(this,known,all,text,known.flatMap(c=>c.contexts[context.id].sources))];
+    }})),
+  {id:'technical.cpu',category:'technical',priority:86,requires:['reported CPU model or recognized CPU family'],applies:all=>all.filter(c=>c.family||c.descriptors.has('CPU:Modello')).length>=2,
     generate(all){
       const known=all.filter(c=>c.family),sets=groups(known,c=>c.family.text);
       const models=all.filter(c=>c.descriptors.has('CPU:Modello'));
       if(models.length>=2&&models.length>=known.length&&groups(models,c=>key(c.descriptors.get('CPU:Modello').text)).length===1) return descriptorObservation(this,all,'CPU:Modello','lo stesso modello di CPU');
       if(known.length<2)return descriptorObservation(this,all,'CPU:Modello','CPU');
-      const text=`${scope(known,all.length)}, le famiglie dei processori riportati sono: ${sets.map(([label,cs])=>joined(cs.map(c=>c.label))+' — '+label).join('; ')}.`;
+      const text=`${scope(known,all.length)}, le famiglie dei processori riportati sono: ${sets.map(([label,cs])=>joined(cs.map(c=>c.label))+' — '+label).join('; ')}.`
+        + (models.length ? ' Modelli CPU: '+models.map(c=>c.label+' — '+c.descriptors.get('CPU:Modello').text).join('; ')+'.' : '');
       return [observation(this,known,all,text,known.flatMap(c=>c.family.sources))];
     }},
-  ...[['architecture','CPU:Architettura','architetture',68],['os','Sistema operativo:Nome','indicazioni sul sistema operativo',67],['video','Video:Modalità testo','modalità video testuali',63],['resolution','Video:Risoluzione','risoluzioni video',62],['screen','Video:Schermo','caratteristiche dello schermo',61]].map(([id,field,label,priority])=>({id:'technical.'+id,topic:id==='resolution'||id==='screen'?'technical.video':'technical.'+id,category:'technical',priority,requires:['same sourced descriptor in all active configurations'],applies:all=>all.filter(c=>c.descriptors.has(field)).length>=2,generate(all){return descriptorObservation(this,all,field,label);}})),
+  ...[['architecture','CPU:Architettura','architetture',68],['os','Sistema operativo:Nome','indicazioni sul sistema operativo',67],['video','Video:Modalità testo','modalità video testuali',63],['resolution','Video:Risoluzione','risoluzioni video',62],['screen','Video:Schermo','caratteristiche dello schermo',61]].map(([id,field,label,priority])=>({id:'technical.'+id,topic:id==='resolution'||id==='screen'?'technical.video':'technical.'+id,category:'technical',priority,requires:['same reported descriptor in all active configurations'],applies:all=>all.filter(c=>c.descriptors.has(field)).length>=2,generate(all){return descriptorObservation(this,all,field,label);}})),
   {id:'technical.units',category:'technical',priority:52,requires:['multiple incompatible quantity domains'],applies:all=>all.filter(c=>c.metrics.ram).length>=2,
     generate(all){
       const known=all.filter(c=>c.metrics.ram),domains=unique(known.map(c=>c.metrics.ram.domain));
@@ -431,11 +547,44 @@ const rules = [
       if(rows.some(c=>!c.offer.year))text+=' La data del prezzo non è accertata per tutte queste offerte.';
       return [observation(this,rows,all,text,rows.flatMap(c=>c.offer.sources))];
     }},
-  {id:'economic.limits',category:'economic',priority:60,requires:['at least two registered prices'],applies:(_all,raw)=>raw.filter(c=>(c.display_releases??c.releases??[]).some(r=>finiteNumber(r.price)>0&&currencyCode(r.currency))).length>=2,
-    generate(all,raw){
-      const currencies=unique(raw.flatMap(c=>(c.display_releases??c.releases??[]).filter(r=>finiteNumber(r.price)>0&&currencyCode(r.currency)).map(r=>currencyCode(r.currency)))).sort(order);
+  {id:'economic.reported',category:'economic',priority:104,requires:['positive registered prices and currencies'],
+    applies:all=>all.some(c=>c.registeredPrices.length) && (!economicGroups(all).length || unique(all.flatMap(c=>c.registeredPrices.map(p=>p.currency))).length>1),
+    generate(all){
+      const known=all.filter(c=>c.registeredPrices.length);
+      const text='Prezzi nominali riportati: '+known.map(c=>c.label+' — '+c.registeredPrices.map(p=>{
+        const equivalent=p.currency!=='USD'&&p.usd ? ` ≈ ${fmt(p.usd.amount)} USD al cambio medio ${p.year}` : '';
+        return `${fmt(p.amount)} ${p.currency}${equivalent}${p.market?' · '+p.market:''}${p.year?' · '+p.year+' ('+p.yearBasis+')':''}${p.context?' · '+p.context:''}${p.variant?' · variante '+p.variant:''}${p.unscopedSelection?' (allestimento del prezzo non collegato alla configurazione scelta)':''}${p.uncertain?' (ricerca incerta, esclusa dai rapporti)':''}`;
+      }).join(' / ')).join('. ')+'.';
+      return [observation(this,known,all,text,known.flatMap(c=>c.registeredPrices.flatMap(p=>[...p.sources,...(p.usd?.source?[p.usd.source]:[])])))];
+    }},
+  {id:'economic.historical',category:'economic',priority:103,requires:['one unambiguous reported price per system','same currency or documented annual historical exchange rate'],
+    applies:all=>!economicGroups(all).length || unique(all.flatMap(c=>c.registeredPrices.map(p=>p.currency))).length>1,
+    generate(all){
+      const {sameCurrency,rows}=historicalPriceRows(all);
+      if(rows.length<2)return [];
+      const currency=sameCurrency?rows[0].registered.currency:'USD', sorted=[...rows].sort((a,b)=>a.amount-b.amount||order(a.id,b.id));
+      const low=sorted[0],high=sorted.at(-1),lows=sorted.filter(c=>near(c.amount,low.amount)),highs=sorted.filter(c=>near(c.amount,high.amount));
+      if(!Number.isFinite(high.amount/low.amount)||!Number.isFinite((high.amount-low.amount)/low.amount*100))return [];
+      let text=`${scope(rows,all.length)}, confronto degli importi nominali ${sameCurrency?'in '+currency:'espressi in USD con cambi storici medi annuali'}: `;
+      text+=near(low.amount,high.amount)?`${joined(rows.map(c=>c.label))} riportano importi uguali (${fmt(low.amount)} ${currency}).`
+        :`importo minore ${fmt(low.amount)} ${currency} (${joined(lows.map(c=>c.label))}), maggiore ${fmt(high.amount)} ${currency} (${joined(highs.map(c=>c.label))}). Differenza ${fmt(high.amount-low.amount)} ${currency}, ${fmt((high.amount-low.amount)/low.amount*100)}% rispetto all’importo minore; rapporto ${priceRatio(high.amount/low.amount)}:1.`;
+      text+=' È un confronto storico degli importi: mercati, tasse e dotazioni possono differire; non stabilisce quale computer fosse più conveniente. Nessuna correzione per l’inflazione.';
+      if(!sameCurrency){
+        const converted=rows.filter(c=>c.registered.currency!=='USD');
+        text+=' Cambi usati: '+converted.map(c=>{
+          const p=c.registered,u=p.usd;
+          const rate=new Intl.NumberFormat('it-IT',{maximumFractionDigits:8}).format(u.rate);
+          return `${c.label}: ${u.direction==='usd_per_unit'?'1 '+p.currency+' = '+rate+' USD':'1 USD = '+rate+' '+p.currency} (${p.year}, ${p.yearBasis}${u.method==='mean_of_12_months'?'; media delle 12 medie mensili':''})`;
+        }).join('; ')+'. Le conversioni sono indicative: il cambio medio annuo non è quello del giorno di acquisto.';
+      }
+      return [observation(this,rows,all,text,rows.flatMap(c=>[...c.registered.sources,...(c.registered.usd?.source?[c.registered.usd.source]:[])]))];
+    }},
+  {id:'economic.limits',category:'economic',priority:60,requires:['at least two registered prices'],applies:all=>all.filter(c=>c.registeredPrices.length).length>=2,
+    generate(all){
+      if(historicalPriceRows(all).rows.length>=2)return [];
+      const currencies=unique(all.flatMap(c=>c.registeredPrices.map(p=>p.currency))).sort(order);
       const comparable=economicGroups(all).length>0;
-      if(currencies.length>1)return [observation(this,all,all,`I prezzi nominali disponibili sono espressi in valute differenti (${joined(currencies)}): nessun confronto diretto tra valute e nessuna conversione con cambi attuali.`)];
+      if(currencies.length>1)return [observation(this,all,all,`Gli importi originali in ${joined(currencies)} sono riportati sopra. Per alcuni mancano un anno univoco o il cambio storico nella serie locale: non è possibile convertirli tutti in una valuta comune.`)];
       if(comparable)return [];
       return [observation(this,all,all,`Sono presenti importi nominali in ${currencies[0]}, ma i dati non documentano un gruppo di offerte al lancio confrontabili per configurazione, mercato, natura del prezzo e trattamento fiscale. Il confronto numerico è omesso.`)];
     }}
@@ -443,7 +592,7 @@ const rules = [
 export const COMPARISON_RULES = rules.map(({id,category,requires,priority})=>Object.freeze({id,category,requires,priority}));
 
 /** Future inflation strategies must provide real historical indices; v1 accepts only nominal prices. */
-export function comparisonInsights(computers, configurations = {}, { limit = 8, priceBasis = 'nominal' } = {}) {
+export function comparisonInsights(computers, configurations = {}, { limit = 12, priceBasis = 'nominal' } = {}) {
   if(priceBasis!=='nominal')throw new RangeError('Sono disponibili solo prezzi nominali; mancano indici storici di inflazione.');
   computers = Array.isArray(computers) ? computers : [];
   const all=normalizeComparison(computers,configurations);
@@ -451,10 +600,10 @@ export function comparisonInsights(computers, configurations = {}, { limit = 8, 
   const candidates=rules.flatMap(rule=>rule.applies(all,computers)?rule.generate(all,computers):[])
     .sort((a,b)=>b.priority-a.priority||order(a.id,b.id));
   const topics=new Set(),texts=new Set(),counts=new Map(),observations=[];
-  const maximum=Number.isInteger(limit)?Math.max(0,Math.min(limit,8)):8;
+  const maximum=Number.isInteger(limit)?Math.max(0,Math.min(limit,16)):12;
   for(const candidate of candidates){
     if(observations.length>=maximum)break;
-    if(topics.has(candidate.topic)||texts.has(candidate.text)||(counts.get(candidate.category)||0)>=(candidate.category==='technical'?4:3))continue;
+    if(topics.has(candidate.topic)||texts.has(candidate.text)||(counts.get(candidate.category)||0)>=(candidate.category==='technical'?8:candidate.category==='history'?2:3))continue;
     topics.add(candidate.topic);texts.add(candidate.text);counts.set(candidate.category,(counts.get(candidate.category)||0)+1);observations.push(candidate);
   }
   return {observations,categories:CATEGORIES.map(c=>({...c,observations:observations.filter(o=>o.category===c.id)})).filter(c=>c.observations.length),sources:sources(observations.flatMap(o=>o.sources))};

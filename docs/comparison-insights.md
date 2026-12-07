@@ -1,218 +1,231 @@
 # Considerazioni comparative
 
-La pagina **Confronta**, da 2 a 5 computer, mostra automaticamente una sezione
-sotto la tabella. Calcola fino a **8 osservazioni** in italiano, raggruppate in
-Evoluzione storica, Differenze tecniche e Confronto economico. Non forza un minimo:
-con dati insufficienti mostra meno frasi o un messaggio discreto.
+In **Confronta**, selezionando da 2 a 5 computer, HHE genera fino a **12
+osservazioni** in italiano, raggruppate in Evoluzione storica, Differenze
+tecniche e Confronto economico. Sono regole deterministiche eseguite nel browser
+sul payload già caricato dalla tabella. Non usano AI, non accedono alla rete,
+non modificano il database e non cambiano il limite di selezione.
 
-Il motore non importa il client API, non usa modelli AI, non accede alla rete,
-non modifica dati e non introduce dipendenze. L'assistente storico rimane
-indipendente. Non vengono richiamate automaticamente le sue risposte.
+## Dati e qualificazioni
 
-## Architettura e dati effettivi
+Il primo motore ometteva le caratteristiche senza una citazione pubblica per
+campo, i valori alternativi e i prezzi senza un contesto completo dell'offerta.
+Nel catalogo attuale questo nascondeva anche informazioni presenti nelle schede,
+specialmente dopo la rimozione delle fonti interne. Ora una caratteristica
+censita resta descrivibile anche senza una citazione visibile. Non viene
+promossa a dato verificato e le fonti effettivamente disponibili restano
+consultabili in fondo al pannello.
 
-- `frontend/src/comparison-insights.js`: funzioni pure `normalizeComparison` e
-  `comparisonInsights`, più il registro descrittivo `COMPARISON_RULES`.
-- `frontend/src/ComparisonInsights.jsx`: presentazione, icone già in lucide-react,
-  temi ereditati e unica bibliografia richiudibile delle osservazioni generate.
-- `frontend/src/comparison-insights.css`: stili limitati alla nuova sezione.
-- `ComparisonTable.jsx` passa la risposta **già ottenuta** da `/api/compare` e la
-  scelta delle configurazioni al componente; la tabella conserva il comportamento
-  precedente. Nessun endpoint, schema, importer o dato storico è cambiato.
-
-Vengono riutilizzati `displayConfigurations`, `displaySpecification`,
-`selectedConfiguration`, `memorySpecifications` e `memoryText`. Le celle di testo
-aggregate della tabella **non** vengono reinterpretate come numeri.
-
-Campi letti dalla risposta attuale:
-
-| Entità API | Campi e impiego |
+| Entità API esistente | Campi utilizzati |
 | --- | --- |
-| Computer | `id`, `model_name`, `manufacturer`, `manufacturer_id`, `categories` per identità e classificazioni censite |
-| Configurazione | `display_configurations` o `configurations`, `id`, `configuration_ids`, `variant_name`, `display_name`, `model_variant` e `specifications` per delimitare l'allestimento |
+| Computer | `id`, `model_name`, `manufacturer`, `manufacturer_id`, `categories` |
+| Configurazione | `display_configurations`/`configurations`, `id`, `configuration_ids`, `variant_name`, `display_name`, `model_variant`, `display_model_variant`, `specifications` |
 | Specifica | `component_type`, `component_name`, `property_name`, `numeric_value`, `text_value`, `unit`, `normalized`, `display`, `sources` |
-| Qualificazioni tecniche | `catalog_metric`, `resolution_state`, `memory_values`, `memory_notes`, `verification_status`, `estimated` quando trasmesse; riferimento, conflitto o quantità ambigue non diventano RAM installata |
-| Commercializzazione | `display_releases` o `releases`; `release_date`, `date_evidence`, `date_scope`, `date_sources`, `field_sources`, `price`, `currency`, `price_type`, `market`, `model_variant`, `price_countries`, `original_markets`, `sources` |
-| Note prezzi | `facts` con `type`/`fact_type` «Contesto del prezzo», `statement` e `sources`: i campi strutturati già importati, non ricerca libera nella descrizione del computer |
+| Qualificazioni | `catalog_metric`, `resolution_state`, `memory_values`, `memory_notes`, `verification_status`, `estimated` quando presenti |
+| Commercializzazione | `display_releases`/`releases`, `release_date`, `date_scope`, `date_evidence`, `date_sources`, `field_sources`, `price`, `currency`, `price_type`, `market`, `model_variant`, paesi originali e `sources` |
+| Contesto prezzi | `facts` del tipo «Contesto del prezzo»: campi strutturati del foglio già importato, fra cui importo, valuta, anno di lancio, mercato, configurazione, affidabilità e stato ricerca |
 
-Un dato quantitativo o una data devono avere una citazione bibliografica associata.
-Una fonte non significa verifica umana: i testi parlano di valori **riportati** o
-**dichiarati**. Nessuna decisione viene scritta come `verified`. Un riferimento
-bibliografico può non avere URL; solo link HTTP(S) senza credenziali sono resi
-cliccabili. Produttori e categorie descrivono le classificazioni già nel catalogo,
-senza attribuire a quelle etichette una nuova validazione storica.
+Le funzioni `displayConfigurations`, `displaySpecification`,
+`selectedConfiguration`, `memorySpecifications` e `memoryText` sono riutilizzate.
+Le celle aggregate della tabella non vengono reinterpretate come numeri.
+Non vengono aggiunti endpoint, migrazioni o importatori del catalogo.
 
-## Regole (16)
+## Regole e selezione
 
-Ogni regola definisce identificativo, categoria, dati necessari, priorità,
-condizione di applicabilità e generatore. Le osservazioni includono ambito,
-identificativi dei computer coinvolti e fonti. I candidati sono ordinati per
-priorità e identificativo, poi eliminati per argomento/testo ripetuto e limitati
-complessivamente a 8 (al massimo 4 tecnici e 3 per ciascuna altra categoria).
+Il registro `COMPARISON_RULES` espone identificativo, categoria, prerequisiti e
+priorità delle **28 regole**. Ogni osservazione riporta ambito, computer coinvolti
+e fonti disponibili. I risultati sono ordinati per priorità e ID, deduplicati
+per argomento/testo e limitati a 12: al massimo 8 tecnici, 2 storici e 3 economici.
+Il limite interno è configurabile fino a 16. Non è previsto un minimo artificiale.
 
-| Identificativo | Condizione e risultato |
-| --- | --- |
-| `history.chronology` | Almeno due date di commercializzazione supportate: anni estremi, eventuali pareggi, intervallo in **anni di calendario**. Se l'anno è uguale non deduce una generazione comune |
-| `history.manufacturers` | Produttore condiviso, maggioranza o produttori differenti; identità aziendale del catalogo, senza fusioni per somiglianza del nome |
-| `history.categories` | Classificazioni condivise/differenti; esclude l'etichetta generica «Calcolatore» |
-| `technical.ram` | Unica quantità principale documentata; estremi, differenza e rapporto significativo, senza usare opzioni o massimi |
-| `technical.clock` | Frequenza CPU scalare; Hz/kHz/MHz/GHz convertibili. Ricorda che il clock non misura da solo le prestazioni fra architetture |
-| `technical.rom` | Capacità ROM, separata da RAM e memoria video |
-| `technical.disk` | Capacità scalare esplicitamente attribuita a un disco rigido; non confronto con floppy, nastri o capacità generiche di natura ignota |
-| `technical.cpu` | Modello condiviso o famiglie riconosciute con dizionario ristretto (x86, Z80, 6502, Motorola 68000, Intel 8080). Le famiglie sconosciute non diventano «altre architetture» |
-| `technical.architecture` | Architetture esplicitamente riportate nelle specifiche CPU |
-| `technical.os` | Indicazioni letterali sui sistemi operativi, senza dedurre compatibilità |
-| `technical.video` | Modalità testuali documentate |
-| `technical.resolution` | Risoluzioni video documentate |
-| `technical.screen` | Caratteristiche letterali dello schermo; queste tre regole video condividono un argomento per evitare frasi ridondanti |
-| `technical.units` | Messaggio se le convenzioni di memoria non consentono conversioni sicure |
-| `economic.nominal` | Estremi, pareggi, differenza, percentuale con base esplicita e rapporto per il gruppo di offerte confrontabili più ampio |
-| `economic.limits` | Valute differenti o impossibilità di dimostrare la confrontabilità; nessuna conversione o graduatoria inventata |
+- **Cronologia documentata:** prime commercializzazioni supportate, anni estremi,
+  pareggi e intervallo temporale. Non deduce successioni, influenza o generazioni.
+- **Anni del catalogo:** quando le date documentate non coprono i sistemi,
+  espone anche gli anni di riferimento, presentazione o produzione, distinguendoli
+  da una data di lancio. Anni incompatibili per lo stesso mercato non vengono
+  selezionati arbitrariamente.
+- **Produttori e categorie:** classificazioni censite; hanno priorità inferiore
+  alle differenze tecniche e ai prezzi.
+- **Quantità tecniche:** RAM, ROM, frequenza CPU e dischi rigidi con valori
+  scalari compatibili. Estremi, differenze e rapporti si riferiscono soltanto
+  al sottoinsieme effettivamente confrontabile, con pareggi espliciti.
+- **Profili tecnici:** RAM ed espansioni, CPU e architetture, clock alternativi,
+  grafica/schermo, audio, supporti, sistemi operativi/software, porte/bus,
+  ROM/firmware. Espone anche dati di un solo sistema, indicando che mancano
+  negli altri. Le configurazioni diverse conservano nome e contenuto.
+- **CPU:** modelli letterali e famiglie riconosciute (x86, Z80, 6502, Motorola
+  68000, Intel 8080, ARM). Una famiglia sconosciuta non diventa un'architettura
+  inventata. Frequenza maggiore non significa prestazioni maggiori.
+- **Economia:** confronto rigoroso di offerte omogenee, panoramica degli
+  importi originali, confronto storico più ampio ed eventuali limiti dei dati.
 
-A parità di dati e opzioni, risultati e ordine sono deterministici. Anche la
-permutazione dell'ordine dei computer selezionati non cambia le osservazioni.
-Non viene generata ogni coppia possibile. Con valori parziali, ogni graduatoria
-specifica ad esempio «Tra i 3 sistemi con dati confrontabili su 5 selezionati».
-I pareggi elencano tutti i modelli coinvolti.
+Stessi dati e configurazioni producono sempre lo stesso risultato, anche
+invertendo l'ordine dei computer. Non viene generata ogni coppia possibile.
 
-## Configurazioni, numeri e unità
+### Memoria, numeri e varianti
 
-La configurazione scelta usa la stessa risoluzione di ID/alias della tabella.
-Con «Tutte le configurazioni», una quantità è confrontabile solo se è presente,
-supportata e uguale in **tutti** gli allestimenti. Assenza non significa zero.
-Range, liste alternative, ruoli di memoria separati, fonti discordanti, massimi,
-valori di riferimento e capacità video non vengono promossi a RAM di base.
+Le quantità principali usate nei rapporti devono essere scalari e coerenti in
+tutte le configurazioni attive. I riferimenti, le capacità massime, la memoria
+video, i range e le opzioni non diventano RAM installata. Vengono però descritti
+nel profilo RAM: per esempio «configurazione di riferimento: 1 MB; opzioni:
+512 KB / 1024 KB». Una stringa come «512 KB (esp. 1 MB)» resta tale: non viene
+sostituita arbitrariamente con 1 MB.
 
-Per la memoria sono convertibili B/KiB/MiB/GiB quando la quantità è esatta.
-La formattazione segue il catalogo: le etichette storiche visibili restano KB/MB.
-I KB/MB/GB originali senza convenzione accertata sono **unità opache**: numeri
-nella stessa unità possono essere confrontati, ma non viene supposto che
-1024 KB siano 1 MB, né che si tratti necessariamente di multipli SI. Questo
-preserva le decisioni già prese nella normalizzazione del database.
+Con una selezione esplicita viene usata la stessa risoluzione di ID/alias della
+tabella. Con tutte le configurazioni vengono riportate le differenze invece di
+scartare l'intero argomento. Le qualificazioni restano legate alle singole
+asserzioni anche nei payload dei server precedenti.
 
-Il parser accetta valori numerici finiti e scalari testuali non ambigui, anche
-`2,5`, `1 024,5`, `1.024,5` e `1,024.5`. Un testo come `1,024` o `1.024`, senza
-una convenzione nota, può significare decimali o migliaia e viene escluso.
-Non estrae un numero arbitrario da «16–64 KB», «due floppy + HDD» o una descrizione
-libera. Prezzi nulli, vuoti, booleani, zero, negativi o non finiti sono esclusi.
+B/KiB/MiB/GiB consentono conversioni esatte; le etichette visibili seguono il
+catalogo (KB/MB). I KB/MB originali senza convenzione accertata non vengono
+convertiti arbitrariamente in byte. Hz/kHz/MHz/GHz sono convertibili.
+Il parser numerico accetta formati scalari non ambigui e rifiuta booleani,
+null, valori non finiti o separatori ambigui come `1,024`. Valore assente non
+significa zero; uno zero esplicitamente documentato rimane distinto dall'assenza.
+Asserzioni respinte, discordanti, ambigue o stimate non alimentano le graduatorie.
 
-Per la cronologia non usa ciecamente `year`/`first_release` dell'overview:
-potrebbero contenere un anno di riferimento. Esclude date dichiarate come
-riferimenti, produzione, presentazione o semplice presenza in un opuscolo;
-usa le prime commercializzazioni documentate nel payload. Anni incompatibili
-per lo stesso mercato/allestimento impediscono la frase. Disponibilità regionali
-esplicitamente distinte possono invece avere anni differenti. Non deduce
-successione, influenza, interoperabilità o potenza.
+## Confronti economici
 
-## Come funziona il confronto economico
+### Offerte omogenee
 
-Un importo e una valuta da soli **non** bastano. Il motore richiede:
+La regola `economic.nominal` conserva il confronto più rigoroso: stessa valuta,
+mercato, natura, composizione e trattamento fiscale dell'offerta, con fonte e
+contesto collegati. Non assimila un kit a un computer assemblato, un prezzo base
+a un pacchetto con monitor o una configurazione espansa alla base. Usa il gruppo
+omogeneo più ampio, esplicitandone la copertura sul totale selezionato.
 
-1. Importo positivo, valuta ISO riconosciuta (incluse valute storiche come ITL,
-   DEM, FRF) e fonte associata. Nessun cambio attuale o storico viene applicato.
-2. Natura di lancio esplicita. Per «prezzo riportato», deve esserci una nota
-   strutturata di ricerca che dichiari un prezzo di lancio, con **stesso importo,
-   stessa valuta e fonte collegata**. La parola «verificato» nello stato della
-   ricerca non viene scambiata per una verifica HHE.
-3. Contesto d'offerta documentato: base/sola unità, kit o assemblato e indicazioni
-   esplicite su monitor, stampante o altre periferiche. «Configurazione completa»
-   senza contenuto sufficiente non identifica un'offerta confrontabile.
-4. Stessa valuta, mercato/paese documentato, composizione, trattamento fiscale
-   dichiarato (o non specificato per entrambe) e natura del prezzo. Un listino
-   di lancio non è assimilato automaticamente a un prezzo generico.
-5. Coerenza con la configurazione selezionata e gli eventuali vincoli
-   `model_variant`. Senza una scelta, prezzi di più allestimenti non sono
-   mescolati. Se un computer ha più importi contrastanti per lo stesso gruppo,
-   non viene scelto arbitrariamente il più conveniente.
+### Prezzi censiti e confronto storico
 
-Le note vengono lette solo dai campi dell'importatore esistente: «Prezzo al
-lancio», «Valuta», «Mercato / Paese», «Configurazione cui si riferisce»,
-«Stato ricerca», «Affidabilità fonte» e «Note». Indicazioni esplicite di stima,
-variante diversa o incertezza impediscono una graduatoria. La mancanza di indicazioni sulle periferiche resta distinta
-dalla loro esclusione esplicita; le configurazioni base con periferiche non
-precisate sono indicate come tali. Non si tenta di
-interpretare con NLP o AI tutta la prosa delle fonti. Il riconoscimento del
-contenuto dell'offerta è volutamente ristretto: formulazioni non riconosciute
-producono un'omissione prudente.
+La mancanza di un contesto completo **non nasconde più gli importi**.
+`economic.reported` mostra prezzi, valuta, mercato, contesto e anno disponibile,
+oltre all'eventuale equivalente nominale in USD.
 
-Si seleziona il gruppo confrontabile più ampio; nei pareggi decide la chiave
-stabile del gruppo. «Minimo» e «massimo» si riferiscono solo a quel gruppo,
-non a sistemi senza prezzi. Esempio: 100 USD contro 125 USD → differenza 25 USD,
-**25% rispetto al prezzo minimo di 100 USD**, rapporto 1,25:1. Prezzi uguali
-producono una sola frase. Non vengono stimati qualità/prezzo o potere d'acquisto.
+`economic.historical` confronta gli **importi censiti**, anche di mercati e offerte
+diversi, senza dichiarare equivalenti i prodotti o stabilirne la convenienza.
+Richiede un unico prezzo non incerto per computer nel contesto attivo:
 
-Tutti gli importi sono indicati come **nominali, non corretti per l'inflazione**.
-Le date delle offerte sono mostrate solo se sostenute dai dati della relativa
-commercializzazione. Una data del modello (`date_scope=model`) e «Anno lancio»
-del foglio di ricerca non provano la data di applicazione del prezzo e non
-vengono usati come tali. Se manca la data del prezzo, il testo lo dichiara.
+- Nella stessa valuta confronta direttamente gli importi nominali, anche prima
+  dell'inizio delle serie dei cambi.
+- Con valute differenti converte in USD usando il cambio medio storico dell'anno
+  esplicitato per ciascun importo. Non confronta 649 GBP con 595 USD come se
+  fossero la stessa unità monetaria.
+- Anni usati: data dell'offerta quando supportata; altrimenti anno di lancio
+  della ricerca prezzi collegata; altrimenti anno di riferimento del modello.
+  Il criterio viene scritto nel testo. Un anno del modello non viene dichiarato
+  data documentata di applicazione del prezzo.
+- Offerte multiple incompatibili, stime, ricerche a bassa affidabilità e prezzi
+  non collegati alla variante selezionata restano visibili ma non generano una
+  graduatoria numerica arbitraria.
+- Se manca il cambio per un anno/valuta, mostra l'importo originale. Eventuali
+  estremi del sottoinsieme confrontabile non vengono estesi agli altri sistemi.
 
-Il parametro interno `priceBasis` accetta inizialmente solo `nominal`; altre
-strategie vengono rifiutate. Per introdurre l'inflazione occorreranno veri indici
-storici, relativa provenienza e test separati, non coefficienti preimpostati.
+Minimo, massimo, pareggi, differenza e rapporto hanno sempre una valuta.
+La percentuale è `(massimo − minimo) / minimo × 100`, con il minimo indicato
+come base. Gli importi sono **nominali, senza correzione per l'inflazione**:
+non rappresentano lo stesso potere d'acquisto. Neppure la conversione valutaria
+rende identiche dotazioni, tasse e condizioni commerciali.
 
-## Limiti dovuti ai dati
+### Cambi storici inclusi nell'app
 
-Molte schede hanno «prezzo riportato» senza una descrizione univoca dell'offerta.
-In quei casi la sezione economica spiega perché omette il confronto numerico,
-anche se la scheda contiene un importo. Lo stesso vale per RAM ambigua o priva di
-fonte. Non sono problemi da correggere generando altri dati.
+`historical-exchange-data.js` contiene osservazioni del **Board of Governors
+of the Federal Reserve System (US)**, distribuite da **FRED, Federal Reserve
+Bank of St. Louis**, scaricate il 7 dicembre 2026. Non sono interrogate durante
+il confronto. Ogni serie conserva URL del CSV, fonte, direzione, frequenza,
+data di acquisizione e SHA-256 del CSV originale.
 
-Non vengono applicate automaticamente tutte le somiglianze linguistiche: una
-famiglia CPU sconosciuta, capacità conservate in prosa o un'offerta poco chiara
-restano escluse. Le fonti fotografiche non sostituiscono una fonte tecnica.
+| Valuta | Serie FRED | Periodo incluso | Unità e metodo |
+| --- | --- | --- | --- |
+| GBP | [AEXUSUK](https://fred.stlouisfed.org/series/AEXUSUK) | 1971–2025 | USD per GBP, media annua ufficiale |
+| JPY | [AEXJPUS](https://fred.stlouisfed.org/series/AEXJPUS) | 1971–2025 | JPY per USD, media annua ufficiale |
+| CAD | [AEXCAUS](https://fred.stlouisfed.org/series/AEXCAUS) | 1971–2025 | CAD per USD, media annua ufficiale |
+| CHF | [AEXSZUS](https://fred.stlouisfed.org/series/AEXSZUS) | 1971–2025 | CHF per USD, media annua ufficiale |
+| AUD | [AEXUSAL](https://fred.stlouisfed.org/series/AEXUSAL) | 1971–2025 | USD per AUD, media annua ufficiale |
+| NZD | [AEXUSNZ](https://fred.stlouisfed.org/series/AEXUSNZ) | 1971–2025 | USD per NZD, media annua ufficiale |
+| SEK | [AEXSDUS](https://fred.stlouisfed.org/series/AEXSDUS) | 1971–2025 | SEK per USD, media annua ufficiale |
+| NOK | [AEXNOUS](https://fred.stlouisfed.org/series/AEXNOUS) | 1971–2025 | NOK per USD, media annua ufficiale |
+| DKK | [AEXDNUS](https://fred.stlouisfed.org/series/AEXDNUS) | 1971–2025 | DKK per USD, media annua ufficiale |
+| HKD | [AEXHKUS](https://fred.stlouisfed.org/series/AEXHKUS) | 1981–2025 | HKD per USD, media annua ufficiale |
+| EUR | [AEXUSEU](https://fred.stlouisfed.org/series/AEXUSEU) | 1999–2025 | USD per EUR, media annua ufficiale |
+| DEM | [EXGEUS](https://fred.stlouisfed.org/series/EXGEUS) | 1971–2001 | DEM per USD, media delle 12 medie mensili |
+| ITL | [EXITUS](https://fred.stlouisfed.org/series/EXITUS) | 1971–2001 | ITL per USD, media delle 12 medie mensili |
+| FRF | [EXFRUS](https://fred.stlouisfed.org/series/EXFRUS) | 1971–2001 | FRF per USD, media delle 12 medie mensili |
 
-## Prova e verifica
+Le medie derivate dalle serie mensili sono indicate nel testo. Non vengono
+interpolati anni mancanti, non si usano cambi attuali o coefficienti fittizi.
+I cambi annuali sono un riferimento storico indicativo, non il cambio del giorno
+del lancio o dell'acquisto. Le valute non coperte restano nella valuta originale.
 
-Dalla cartella del repository:
+Esempio sui dati della copia del catalogo: BBC A3000, 649 GBP, anno 1989;
+cambio AEXUSUK 1,6382 USD/GBP → **1063,19 USD**. Amiga 500, 595 USD, anno
+1987; Atari ST, 799 USD, anno 1985. La differenza fra gli importi estremi è
+468,19 USD, 78,69% rispetto a 595 USD, rapporto circa 1,79:1. L'offerta ST
+menziona un monitor monocromatico, quella Amiga lo esclude: il pannello conserva
+questi contesti e non interpreta il rapporto come convenienza relativa.
+
+Il tool esplicito di manutenzione ricostruisce il file da CSV ufficiali:
+
+```bash
+python tools/update_historical_exchange.py --retrieved 2026-12-07 --through-year 2025
+# Oppure, senza rete, usando i CSV già scaricati come AEXUSUK.csv, EXGEUS.csv, ecc.:
+python tools/update_historical_exchange.py --retrieved 2026-12-07 --through-year 2025 --csv-dir /percorso/csv
+```
+
+Il tool valida intestazioni, date, duplicati e quantità positive finite. Per
+una serie mensile accetta soltanto gli anni con tutti e dodici i mesi. Scrive
+l'output solo dopo aver validato tutte le serie. Richiede solo la libreria
+standard Python. L'app non esegue questo comando automaticamente.
+Il parametro `priceBasis` del motore accetta solo `nominal`; eventuali future
+strategie d'inflazione richiedono veri indici storici e test dedicati.
+
+## Interfaccia e file
+
+- `frontend/src/comparison-insights.js`: normalizzazione, regole, ordinamento e
+  deduplicazione delle osservazioni.
+- `historical-exchange.js` e `historical-exchange-data.js` nella stessa directory:
+  conversione nominale locale e dataset tracciato.
+- `ComparisonInsights.jsx` e `comparison-insights.css`: presentazione, temi
+  esistenti, bibliografia e testi tecnici su due colonne (una su mobile).
+- `ComparisonTable.jsx` continua a passare il payload già caricato: selezioni,
+  varianti e revisioni dei dati aggiornano le considerazioni immediatamente.
+
+## Verifica
 
 ```bash
 cd frontend
 npm test
 npm run build
-# Con il frontend già in esecuzione (API sintetiche intercettate da Playwright):
 HHE_BASE_URL=http://127.0.0.1:4173/ npm run test:browser:insights
+# Dalla radice del progetto:
+python -m unittest discover -s tools/tests -v
 ```
 
-Il test browser usa l'applicazione completa e risposte API sintetiche,
-intercettate nel browser: **non scrive su alcun database**. Verifica 2–5 sistemi,
-sottoinsiemi economici/valute, cambi di configurazione senza nuove richieste,
-aggiornamenti di revisione, rimozioni, dati insufficienti, limite invariato e
-assenza di chiamate AI o di un nuovo endpoint per le considerazioni. Controlla
-entrambi i temi e larghezze 320/390/768/1440 px; salva screenshot e traccia delle
-richieste in `frontend/test-results/comparison-insights` (ignorata da Git).
-La CI esegue il test usando il frontend Docker esistente.
+Il browser test intercetta le API con risposte sintetiche e con una fixture
+minimale dei tre payload reali che hanno evidenziato il problema. Non scrive
+su database. Verifica selezione di 2–5 sistemi, varianti, aggiunta/rimozione,
+revisioni, prezzi, fonti, conversioni, assenza di chiamate AI, entrambi i temi e
+320/390/768/1440 px. La fixture conserva soltanto i campi necessari, senza
+fotografie o descrizioni. La CI include già entrambi i gruppi di test.
 
-I test unitari coprono anche ROM/dischi, conversioni e unità ambigue, date
-regionali, riferimenti non di lancio, prezzi invalidi e discordanti,
-configurazioni/accessori/fisco diversi, pareggi, determinismo, deduplicazione,
-valute cessate, righe ripetute e valori mancanti. I test API esistenti di confronto
-restano la verifica del contratto backend, che non è stato modificato.
+Risultati dell'aggiornamento:
 
-Sul Mac è sufficiente aggiornare il branch e ricostruire il frontend:
+- **90 test frontend passati**, di cui 41 dedicati al confronto automatico.
+- Build React riuscita; persiste l'avviso Vite preesistente sul bundle >500 kB.
+- Browser test passato, compreso il caso reale BBC A3000 / Amiga 500 / Atari ST.
+- Dataset dei cambi ricostruito dai CSV scaricati: output identico byte per byte.
+- **13 test dei tool passati**, inclusi 5 nuovi su CSV dei cambi incompleti,
+  duplicati, valori invalidi e anni da escludere.
+- Controllo in sola lettura sulla copia cloud di **1159 sistemi**, suddivisi in
+  232 gruppi da massimo 5: contenuti tecnici in 232 gruppi, economici in 178,
+  conversioni storiche in 39. Risultati invariati invertendo ogni selezione.
+
+Quest'ultimo controllo misura la copertura delle regole, non una nuova verifica
+storica di tutte le specifiche. Nessun dato del catalogo viene modificato.
+
+Sul Mac, dopo l'aggiornamento del branch:
 
 ```bash
 git pull --ff-only
 docker compose -p hhe-import-test up -d --build web
 ```
 
-Ricaricare una volta il frontend aggiornato, poi selezionare almeno due sistemi
-in **Confronta**. Non occorre lanciare importazioni o migrazioni.
-
-## Risultati della verifica di questa implementazione
-
-- `npm test`: **78 test passati**, dei quali **29** dedicati al nuovo motore.
-- `npm run build`: compilazione riuscita; rimane il consueto avviso Vite sul
-  bundle JavaScript oltre 500 kB, non un errore.
-- `npm run test:browser:insights`: passato sull'app completa, con scenari API
-  sintetici e traccia delle richieste; entrambi i temi e quattro larghezze.
-- `pytest backend/tests -k 'comparison or compare' -q`: **15 test passati**
-  del contratto API esistente, su database temporanei isolati.
-- Prova di lettura su due payload reali della copia disponibile (Olivetti A12
-  e Osborne Executive): il motore usa qualificazioni e fonti già trasmesse,
-  senza scritture e senza estrarre numeri dalle descrizioni. La memoria in
-  convenzioni diverse non viene convertita arbitrariamente.
-
-Questi controlli non attestano una nuova verifica storica delle fonti o dei
-prezzi presenti nel database. Nessun servizio AI o database locale dell'utente
-è stato contattato o modificato dal nuovo motore.
+Ricaricare una volta il frontend. Non occorrono importazioni o migrazioni.

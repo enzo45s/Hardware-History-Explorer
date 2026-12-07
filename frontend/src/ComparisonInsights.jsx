@@ -10,11 +10,11 @@ export default function ComparisonInsights({ computers, configurations }) {
   if (computers.length < 2) return null;
   return <section className="panel comparison-insights" aria-labelledby={title}>
     <h2 id={title}>Considerazioni comparative</h2>
-    <p className="comparison-insights-intro">Basate sui dati riportati nelle schede e sulle configurazioni selezionate. Non sono misure delle prestazioni reali.</p>
+    <p className="comparison-insights-intro">Dati delle schede, varianti e contesto storico. I prezzi sono nominali; le eventuali conversioni usano cambi storici annuali. Le caratteristiche riportate non sono misure delle prestazioni reali né una nuova verifica delle fonti.</p>
     {!result.observations.length ? <p className="muted">I dati documentati non sono sufficienti per formulare considerazioni comparative attendibili.</p>
       : <div className="comparison-insights-groups">{result.categories.map(category => {
         const Icon = icons[category.id];
-        return <section key={category.id} aria-label={category.title}>
+        return <section key={category.id} className={'comparison-insights-' + category.id} aria-label={category.title}>
           <h3><Icon size={18} aria-hidden="true" />{category.title}</h3>
           <ul>{category.observations.map(item => <li key={item.id}>{item.text}</li>)}</ul>
         </section>;

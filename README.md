@@ -640,14 +640,23 @@ dell'archivio di prova.
 In **Confronta**, selezionando da 2 a 5 sistemi, sotto la tabella compaiono
 considerazioni storiche, tecniche ed economiche ricavate localmente dai dati
 censiti. Si aggiornano con selezione, configurazione e dati del catalogo.
-Il motore usa regole deterministiche: **nessuna AI, API esterna o costo**.
+Il motore usa regole deterministiche: **nessuna AI, richiesta esterna o costo durante il confronto**.
 
-Mostra fino a 8 osservazioni supportate, senza forzare un minimo. Le quantità
-ambigue o mancanti non diventano valori numerici. I prezzi sono confrontati
-soltanto in gruppi omogenei per valuta, mercato e offerta documentata, sempre
-come importi nominali, senza correzioni per l'inflazione o cambi valutari.
-Quando il contenuto dell'offerta non è accertabile, omette la graduatoria e lo
-spiega. Database, importer, assistente e limite del confronto restano invariati.
+Mostra fino a 12 osservazioni, incluse RAM ed espansioni, CPU, clock alternativi,
+grafica, audio, supporti, software e porte. Utilizza anche le caratteristiche
+censite senza una citazione pubblica per campo, senza dichiararle nuovamente
+verificate. Varianti e valori di riferimento vengono descritti senza promuoverli
+a dotazione di base o usarli arbitrariamente nei rapporti numerici.
+
+I prezzi originali restano visibili anche quando le offerte non sono identiche.
+Il confronto storico degli importi ammette mercati e dotazioni differenti,
+indicandolo; conserva anche la graduatoria più rigorosa fra offerte omogenee.
+Per valute diverse usa serie **storiche annuali Federal Reserve/FRED incluse
+nell'app**, con anno, fonte e direzione del cambio espliciti. Sono disponibili
+14 valute oltre a USD, prevalentemente dal 1971; copertura e metodo dipendono
+dalla serie. Non usa cambi attuali, non interpola anni mancanti e non corregge
+per l'inflazione. Un anno del modello usato come riferimento è dichiarato come
+tale. Database, importer, assistente e limite di 5 sistemi restano invariati.
 
 [Regole, campi utilizzati, limiti e prove](docs/comparison-insights.md).
 Test dedicati: `cd frontend && npm test` e, con il frontend avviato,

@@ -22,7 +22,7 @@ function fixture(id) {
  const context=await browser.newContext({viewport:{width:1440,height:1000}}),page=await context.newPage();
  const models=Array.from({length:5},(_,i)=>fixture(i+1)),requests=[],errors=[],writes=[],external=[];
  let revision=0,empty=false;
- const current = id => empty ? {...models[id-1],manufacturer:'',manufacturer_id:null,categories:[],releases:[],facts:[],sources:[],configurations:[]} : models[id-1];
+ const current = id => empty ? {...models.find(c=>c.id===id),manufacturer:'',manufacturer_id:null,categories:[],releases:[],facts:[],sources:[],configurations:[]} : models.find(c=>c.id===id);
  page.on('pageerror',e=>errors.push(e.message));
  await context.route('**/*',async route=>{
   const request=route.request(),url=new URL(request.url());
@@ -47,7 +47,7 @@ function fixture(id) {
   const region=page.getByRole('region',{name:'Considerazioni comparative'});
   assert.equal(await region.count(),0);
   async function add(id) {
-   const name=models[id-1].model_name;
+   const name=models.find(c=>c.id===id).model_name;
    await page.getByRole('combobox',{name:'Cerca un sistema da aggiungere'}).fill(name);
    await page.getByRole('option').filter({hasText:name}).click();
   }
@@ -83,11 +83,12 @@ function fixture(id) {
   assert.equal(requests.filter(u=>u.startsWith('/api/compare')).length,compareRequests,'Selecting configurations computes observations locally.');
   await page.getByRole('combobox',{name:'Configurazione di Museo test B'}).selectOption('20');
   await add(3);await page.waitForFunction(()=>document.querySelector('.comparison-insights')?.textContent.includes('2 sistemi con dati confrontabili su 3'));
-  assert.match(await region.innerText(),/GBP e USD/);
+  assert.match(await region.innerText(),/GBP ≈/);
+  assert.match(await region.innerText(),/cambi storici medi annuali/);
   await add(4);await add(5);
   await page.getByRole('columnheader',{name:/Museo test E/}).waitFor();
   assert(await page.getByRole('combobox',{name:'Cerca un sistema da aggiungere'}).isDisabled());
-  assert(await region.locator('.comparison-insights-groups li').count()<=8,'At most eight observations; sources remain collapsed.');
+  assert(await region.locator('.comparison-insights-groups li').count()<=12,'At most twelve observations; sources remain collapsed.');
   for(const id of [3,4,5])await page.getByRole('button',{name:'Rimuovi '+models[id-1].model_name+' dal confronto',exact:true}).click();
   await page.waitForFunction(()=>document.querySelectorAll('.comparison thead th').length===3);
   empty=true;revision++;
@@ -95,10 +96,28 @@ function fixture(id) {
   assert.equal(await region.getByRole('heading',{level:3}).count(),0);
   await page.getByRole('button',{name:'Rimuovi Museo test B dal confronto',exact:true}).click();
   assert.equal(await region.count(),0);
+  await page.getByRole('button',{name:'Rimuovi Museo test A dal confronto',exact:true}).click();
+  // Regression over the real, read-only catalog payload that motivated the richer rules.
+  models.splice(0,models.length,...JSON.parse(fs.readFileSync(path.resolve('tests/fixtures/comparison-real-catalog.json'),'utf8')));
+  empty=false;revision++;
+  for(const id of [68,289,241])await add(id);
+  await page.waitForFunction(()=>document.querySelector('.comparison-insights')?.textContent.includes('78,69%'));
+  const richer=await region.innerText();
+  for(const value of ['Memoria RAM','ARM','Motorola 68000','Grafica e schermo','Audio','Archiviazione','Collegamenti','Kickstart','649 GBP','1063,19 USD','799 USD','1,6382'])assert(richer.includes(value),value);
+  assert(await region.locator('.comparison-insights-technical li').count()>=6);
+  for(const mode of ['Tema: Chiaro','Tema: Fosfori verdi']) {
+   await page.getByRole('button',{name:mode,exact:true}).click();
+   for(const width of [320,390,768,1440]) {
+    await page.setViewportSize({width,height:1000});assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));
+    assert.equal(await region.innerText(),richer);
+    await region.scrollIntoViewIfNeeded();
+    if(width===390||width===1440)await page.screenshot({path:path.join(output,'real-'+(mode.endsWith('verdi')?'dark-':'light-')+width+'.png'),fullPage:true});
+   }
+  }
   assert.deepEqual(errors,[]);assert.deepEqual(writes,[]);
   assert(!requests.some(u=>/assistant|openai|insights/.test(u)));
   assert(!external.some(u=>/openai|anthropic|generativelanguage/.test(u)));
-  console.log('PASS comparative insights: 2–5 systems, grouping/price percentage, variants, live updates, empty state, unchanged limit/table, sources and both themes at 320/390/768/1440px; no writes, AI or new insight requests.');
+  console.log('PASS comparative insights: synthetic 2–5 systems and real BBC A3000/Amiga 500/Atari ST payloads, historical FX, rich technical profiles, variants, live updates, empty state, unchanged limit/table, sources and both themes at 320/390/768/1440px; no writes, AI or new insight requests.');
   fs.writeFileSync(path.join(output,'requests.json'),JSON.stringify({requests,externalRequestsBlocked:external,writes,errors},null,2));
  } catch(e) {await page.screenshot({path:path.join(output,'failure.png'),fullPage:true}).catch(()=>{});throw e;}
  finally{await browser.close();}

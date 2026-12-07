@@ -1,0 +1,1102 @@
+[
+  {
+    "id": 68,
+    "model_name": "BBC A3000",
+    "manufacturer": "Acorn",
+    "manufacturer_id": 25,
+    "categories": [
+      "Home computer"
+    ],
+    "facts": [
+      {
+        "type": "Contesto del prezzo",
+        "statement": "Ricerca da verificare. ID: 22; Produttore: Acorn; Modello: BBC A3000; Anno lancio: 1989; Prezzo al lancio: 649; Valuta: GBP; Mercato / Paese: Regno Unito; Configurazione cui si riferisce: Reported UK base ex VAT; Affidabilità fonte: Media; Stato ricerca: Prezzo con fonte",
+        "sources": [
+          {
+            "id": 6085,
+            "title": "Ricerca prezzi — Acorn BBC A3000",
+            "url": "https://en.wikipedia.org/wiki/Acorn_Archimedes"
+          }
+        ]
+      }
+    ],
+    "display_releases": [
+      {
+        "id": 1179,
+        "market": "Europa",
+        "release_date": "1989",
+        "discontinuation_date": null,
+        "price": 649.0,
+        "currency": "GBP",
+        "price_type": "prezzo riportato",
+        "sources": [
+          {
+            "id": 6085,
+            "title": "Ricerca prezzi — Acorn BBC A3000",
+            "url": "https://en.wikipedia.org/wiki/Acorn_Archimedes"
+          }
+        ],
+        "catalog_clean": true,
+        "date_scope": "market",
+        "date_evidence": {
+          "kind": "documented",
+          "source_ids": [
+            6085
+          ]
+        },
+        "date_sources": [
+          6085
+        ],
+        "release_ids": [
+          1179
+        ],
+        "merged": false,
+        "countries": [
+          "Europa"
+        ],
+        "price_countries": [
+          "Europa"
+        ],
+        "original_markets": [
+          "Europa"
+        ],
+        "field_sources": {
+          "market": [
+            6085
+          ],
+          "release_date": [
+            6085
+          ],
+          "discontinuation_date": [],
+          "price": [
+            6085
+          ],
+          "currency": [
+            6085
+          ],
+          "price_type": [
+            6085
+          ]
+        }
+      }
+    ],
+    "display_configurations": [
+      {
+        "id": 84,
+        "variant_name": "Scheda tecnica",
+        "display_name": "Scheda tecnica",
+        "configuration_ids": [
+          84
+        ],
+        "specifications": [
+          {
+            "id": 214,
+            "component_type": "CPU",
+            "component_name": null,
+            "property_name": "Modello",
+            "numeric_value": null,
+            "text_value": "ARM",
+            "unit": null,
+            "normalized": {
+              "component_type": "CPU",
+              "component_name": null,
+              "property_name": "Modello",
+              "numeric_value": null,
+              "text_value": "ARM",
+              "unit": null
+            },
+            "display": {
+              "component_type": "CPU",
+              "property_name": "Modello"
+            },
+            "sources": [],
+            "catalog_clean": true,
+            "specification_ids": [
+              214
+            ],
+            "verification_status": "pending"
+          },
+          {
+            "id": 215,
+            "component_type": "CPU",
+            "component_name": null,
+            "property_name": "Frequenza",
+            "numeric_value": 8.0,
+            "text_value": null,
+            "unit": "MHz",
+            "normalized": {
+              "component_type": "CPU",
+              "component_name": null,
+              "property_name": "Frequenza",
+              "numeric_value": 8.0,
+              "text_value": null,
+              "unit": "MHz"
+            },
+            "display": {
+              "component_type": "CPU",
+              "property_name": "Frequenza"
+            },
+            "sources": [],
+            "catalog_clean": true,
+            "specification_ids": [
+              215
+            ],
+            "verification_status": "pending"
+          },
+          {
+            "id": 216,
+            "component_type": "RAM",
+            "component_name": null,
+            "property_name": "Capacità",
+            "numeric_value": 1024.0,
+            "text_value": null,
+            "unit": "KiB",
+            "normalized": {
+              "component_type": "RAM",
+              "component_name": null,
+              "property_name": "Capacità",
+              "numeric_value": null,
+              "text_value": "1 MB",
+              "unit": null
+            },
+            "display": {
+              "component_type": "RAM",
+              "property_name": "Capacità"
+            },
+            "sources": [],
+            "catalog_clean": true,
+            "catalog_metric": "ram.capacity",
+            "resolution_state": "reference",
+            "memory_values": [
+              {
+                "number": 1024.0,
+                "unit": "KiB",
+                "text": "",
+                "role": "",
+                "qualifier": "",
+                "bytes": 1048576.0,
+                "shownNumber": 1.0,
+                "shownUnit": "MB",
+                "shownText": "",
+                "identity": "[\"\",\"\",[\"bytes\",1048576]]"
+              }
+            ],
+            "memory_notes": [
+              "Valore di riferimento; dotazione di base non documentata."
+            ],
+            "specification_ids": [
+              216
+            ],
+            "verification_status": "pending"
+          },
+          {
+            "id": 3399,
+            "component_type": "Video",
+            "component_name": "screen",
+            "property_name": "Risoluzione",
+            "numeric_value": null,
+            "text_value": "735 × 292 pixel",
+            "unit": null,
+            "normalized": {
+              "component_type": "Video",
+              "component_name": "screen",
+              "property_name": "Risoluzione",
+              "numeric_value": null,
+              "text_value": "735 × 292 pixel",
+              "unit": null
+            },
+            "display": {
+              "component_type": "Video",
+              "property_name": "Risoluzione"
+            },
+            "sources": [],
+            "catalog_clean": true,
+            "specification_ids": [
+              3399
+            ],
+            "verification_status": "pending"
+          },
+          {
+            "id": 3401,
+            "component_type": "RAM",
+            "component_name": null,
+            "property_name": "Opzioni di memoria",
+            "numeric_value": null,
+            "text_value": "1024 KiB / 2048 KiB",
+            "unit": null,
+            "normalized": {
+              "component_type": "RAM",
+              "component_name": null,
+              "property_name": "Opzioni di memoria",
+              "numeric_value": null,
+              "text_value": "1024 KB / 2048 KB",
+              "unit": null
+            },
+            "display": {
+              "component_type": "RAM",
+              "property_name": "Opzioni di memoria"
+            },
+            "sources": [],
+            "catalog_clean": true,
+            "catalog_metric": "ram.options",
+            "resolution_state": "options",
+            "memory_values": [
+              {
+                "number": null,
+                "unit": "",
+                "text": "1024 KiB / 2048 KiB",
+                "role": "",
+                "qualifier": "",
+                "bytes": null,
+                "shownNumber": null,
+                "shownUnit": "",
+                "shownText": "1024 KB / 2048 KB",
+                "identity": "[\"\",\"\",[null,\"\",\"1024 KiB / 2048 KiB\"]]"
+              }
+            ],
+            "memory_notes": [],
+            "specification_ids": [
+              3401
+            ],
+            "verification_status": "pending"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 241,
+    "model_name": "ST",
+    "manufacturer": "Atari",
+    "manufacturer_id": 37,
+    "categories": [
+      "Home computer"
+    ],
+    "facts": [
+      {
+        "type": "Contesto del prezzo",
+        "statement": "Ricerca da verificare. ID: 189; Produttore: Atari; Modello: ST; Anno lancio: 1985; Prezzo al lancio: 799; Valuta: USD; Mercato / Paese: USA; Configurazione cui si riferisce: Atari ST 520, 512 KB, floppy, mouse, monitor monocromatico; Altri listini / varianti: Con monitor colore: $999; Affidabilità fonte: Media-alta; Stato ricerca: Prezzo con fonte; Note: Prezzo ST prima serie 520ST.",
+        "sources": [
+          {
+            "id": 6192,
+            "title": "Ricerca prezzi — Atari ST",
+            "url": "https://www.pcworld.com/article/490655/history-atari-computers.html"
+          }
+        ]
+      }
+    ],
+    "display_releases": [
+      {
+        "id": 245,
+        "market": "Stati Uniti",
+        "release_date": "1985",
+        "discontinuation_date": null,
+        "price": 799.0,
+        "currency": "USD",
+        "price_type": "prezzo riportato",
+        "sources": [
+          {
+            "id": 6192,
+            "title": "Ricerca prezzi — Atari ST",
+            "url": "https://www.pcworld.com/article/490655/history-atari-computers.html"
+          }
+        ],
+        "catalog_clean": true,
+        "date_scope": "reference",
+        "date_evidence": {
+          "kind": "reference",
+          "source_ids": [
+            1257,
+            1262
+          ],
+          "base": false
+        },
+        "reference_dates": [
+          "1985"
+        ],
+        "reference_note": "Primo anno registrato nei dati disponibili; data di lancio non documentata.",
+        "date_sources": [
+          1257,
+          1262
+        ],
+        "release_ids": [
+          245
+        ],
+        "merged": false,
+        "original_markets": [
+          "Stati Uniti"
+        ],
+        "field_sources": {
+          "market": [
+            6192
+          ],
+          "release_date": [
+            1257,
+            1262
+          ],
+          "discontinuation_date": [],
+          "price": [
+            6192
+          ],
+          "currency": [
+            6192
+          ],
+          "price_type": [
+            6192
+          ]
+        }
+      }
+    ],
+    "display_configurations": [
+      {
+        "id": 291,
+        "variant_name": "Scheda tecnica",
+        "display_name": "Scheda tecnica",
+        "configuration_ids": [
+          291,
+          292,
+          293,
+          294,
+          295,
+          296,
+          297,
+          298
+        ],
+        "specifications": [
+          {
+            "id": 825,
+            "component_type": "CPU",
+            "component_name": "m68000",
+            "property_name": "Modello",
+            "numeric_value": null,
+            "text_value": "Motorola MC68000",
+            "unit": null,
+            "normalized": {
+              "component_type": "CPU",
+              "component_name": "m68000",
+              "property_name": "Modello",
+              "numeric_value": null,
+              "text_value": "Motorola MC68000",
+              "unit": null
+            },
+            "display": {
+              "component_type": "CPU",
+              "property_name": "Modello"
+            },
+            "sources": [],
+            "catalog_clean": true,
+            "specification_ids": [
+              825
+            ],
+            "verification_status": "pending"
+          },
+          {
+            "id": 826,
+            "component_type": "CPU",
+            "component_name": "m68000",
+            "property_name": "Frequenza",
+            "numeric_value": 8.021247,
+            "text_value": null,
+            "unit": "MHz",
+            "normalized": {
+              "component_type": "CPU",
+              "component_name": "m68000",
+              "property_name": "Frequenza",
+              "numeric_value": 8.021247,
+              "text_value": null,
+              "unit": "MHz"
+            },
+            "display": {
+              "component_type": "CPU",
+              "property_name": "Frequenza"
+            },
+            "sources": [],
+            "catalog_clean": true,
+            "specification_ids": [
+              826
+            ],
+            "verification_status": "pending"
+          },
+          {
+            "id": 827,
+            "component_type": "RAM",
+            "component_name": null,
+            "property_name": "Capacità",
+            "numeric_value": 1024.0,
+            "text_value": null,
+            "unit": "KiB",
+            "normalized": {
+              "component_type": "RAM",
+              "component_name": null,
+              "property_name": "Capacità",
+              "numeric_value": null,
+              "text_value": "1 MB",
+              "unit": null
+            },
+            "display": {
+              "component_type": "RAM",
+              "property_name": "Capacità"
+            },
+            "sources": [],
+            "catalog_clean": true,
+            "catalog_metric": "ram.capacity",
+            "resolution_state": "reference",
+            "memory_values": [
+              {
+                "number": 1024.0,
+                "unit": "KiB",
+                "text": "",
+                "role": "",
+                "qualifier": "",
+                "bytes": 1048576.0,
+                "shownNumber": 1.0,
+                "shownUnit": "MB",
+                "shownText": "",
+                "identity": "[\"\",\"\",[\"bytes\",1048576]]"
+              }
+            ],
+            "memory_notes": [
+              "Valore di riferimento; dotazione di base non documentata."
+            ],
+            "specification_ids": [
+              827
+            ],
+            "verification_status": "pending"
+          },
+          {
+            "id": 4235,
+            "component_type": "Video",
+            "component_name": "screen",
+            "property_name": "Risoluzione",
+            "numeric_value": null,
+            "text_value": "844 × 258 pixel",
+            "unit": null,
+            "normalized": {
+              "component_type": "Video",
+              "component_name": "screen",
+              "property_name": "Risoluzione",
+              "numeric_value": null,
+              "text_value": "844 × 258 pixel",
+              "unit": null
+            },
+            "display": {
+              "component_type": "Video",
+              "property_name": "Risoluzione"
+            },
+            "sources": [],
+            "catalog_clean": true,
+            "specification_ids": [
+              4235
+            ],
+            "verification_status": "pending"
+          },
+          {
+            "id": 4237,
+            "component_type": "Audio",
+            "component_name": null,
+            "property_name": "Chip audio",
+            "numeric_value": null,
+            "text_value": "YM2149 SSG",
+            "unit": null,
+            "normalized": {
+              "component_type": "Audio",
+              "component_name": null,
+              "property_name": "Chip audio",
+              "numeric_value": null,
+              "text_value": "YM2149 SSG",
+              "unit": null
+            },
+            "display": {
+              "component_type": "Audio",
+              "property_name": "Chip audio"
+            },
+            "sources": [],
+            "catalog_clean": true,
+            "specification_ids": [
+              4237
+            ],
+            "verification_status": "pending"
+          },
+          {
+            "id": 4238,
+            "component_type": "RAM",
+            "component_name": null,
+            "property_name": "Opzioni di memoria",
+            "numeric_value": null,
+            "text_value": "256 KiB / 512 KiB / 1024 KiB",
+            "unit": null,
+            "normalized": {
+              "component_type": "RAM",
+              "component_name": null,
+              "property_name": "Opzioni di memoria",
+              "numeric_value": null,
+              "text_value": "256 KB / 512 KB / 1024 KB",
+              "unit": null
+            },
+            "display": {
+              "component_type": "RAM",
+              "property_name": "Opzioni di memoria"
+            },
+            "sources": [],
+            "catalog_clean": true,
+            "catalog_metric": "ram.options",
+            "resolution_state": "options",
+            "memory_values": [
+              {
+                "number": null,
+                "unit": "",
+                "text": "256 KiB / 512 KiB / 1024 KiB",
+                "role": "",
+                "qualifier": "",
+                "bytes": null,
+                "shownNumber": null,
+                "shownUnit": "",
+                "shownText": "256 KB / 512 KB / 1024 KB",
+                "identity": "[\"\",\"\",[null,\"\",\"256 KiB / 512 KiB / 1024 KiB\"]]"
+              }
+            ],
+            "memory_notes": [],
+            "specification_ids": [
+              4238
+            ],
+            "verification_status": "pending"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 289,
+    "model_name": "Amiga 500",
+    "manufacturer": "Commodore",
+    "manufacturer_id": 54,
+    "categories": [
+      "Home computer"
+    ],
+    "facts": [
+      {
+        "type": "Contesto del prezzo",
+        "statement": "Ricerca da verificare. ID: 243; Produttore: Commodore; Modello: Amiga 500; Anno lancio: 1987; Prezzo al lancio: 595; Valuta: USD; Mercato / Paese: Stati Uniti; Configurazione cui si riferisce: Without monitor; Affidabilità fonte: Media; Stato ricerca: Prezzo con fonte",
+        "sources": [
+          {
+            "id": 6223,
+            "title": "Ricerca prezzi — Commodore Amiga 500",
+            "url": "https://retroisle.com/commodore/amiga/general.php"
+          }
+        ]
+      }
+    ],
+    "display_releases": [
+      {
+        "id": 289,
+        "market": "Stati Uniti",
+        "release_date": "1987",
+        "discontinuation_date": null,
+        "price": 595.0,
+        "currency": "USD",
+        "price_type": "prezzo riportato",
+        "sources": [
+          {
+            "id": 6223,
+            "title": "Ricerca prezzi — Commodore Amiga 500",
+            "url": "https://retroisle.com/commodore/amiga/general.php"
+          }
+        ],
+        "catalog_clean": true,
+        "date_scope": "reference",
+        "date_evidence": {
+          "kind": "reference",
+          "source_ids": [
+            1584
+          ],
+          "base": false
+        },
+        "reference_dates": [
+          "1987"
+        ],
+        "reference_note": "Primo anno registrato nei dati disponibili; data di lancio non documentata.",
+        "date_sources": [
+          1584
+        ],
+        "release_ids": [
+          289
+        ],
+        "merged": false,
+        "original_markets": [
+          "Stati Uniti"
+        ],
+        "field_sources": {
+          "market": [
+            6223
+          ],
+          "release_date": [
+            1584
+          ],
+          "discontinuation_date": [],
+          "price": [
+            6223
+          ],
+          "currency": [
+            6223
+          ],
+          "price_type": [
+            6223
+          ]
+        }
+      }
+    ],
+    "display_configurations": [
+      {
+        "id": 369,
+        "variant_name": "Scheda tecnica",
+        "display_name": "Scheda tecnica",
+        "configuration_ids": [
+          369,
+          370,
+          1369
+        ],
+        "specifications": [
+          {
+            "id": 1026,
+            "component_type": "CPU",
+            "component_name": null,
+            "property_name": "Modello",
+            "numeric_value": null,
+            "text_value": "Motorola MC68000 / 68000",
+            "unit": null,
+            "normalized": {
+              "component_type": "CPU",
+              "component_name": null,
+              "property_name": "Modello",
+              "numeric_value": null,
+              "text_value": "Motorola MC68000 / 68000",
+              "unit": null
+            },
+            "display": {
+              "component_type": "CPU",
+              "property_name": "Modello"
+            },
+            "sources": [
+              {
+                "id": 5905,
+                "title": "1000bit — Amiga 500",
+                "url": "https://www.1000bit.it/scheda.asp?id=396"
+              }
+            ],
+            "catalog_clean": true,
+            "specification_ids": [
+              1026
+            ],
+            "verification_status": "pending"
+          },
+          {
+            "id": 1027,
+            "component_type": "CPU",
+            "component_name": null,
+            "property_name": "Frequenza",
+            "numeric_value": null,
+            "text_value": "7.09379 MHz / 7.15909 MHz / 7.16 MHz",
+            "unit": null,
+            "normalized": {
+              "component_type": "CPU",
+              "component_name": null,
+              "property_name": "Frequenza",
+              "numeric_value": null,
+              "text_value": "7.09379 MHz / 7.15909 MHz / 7.16 MHz",
+              "unit": null
+            },
+            "display": {
+              "component_type": "CPU",
+              "property_name": "Frequenza"
+            },
+            "sources": [
+              {
+                "id": 5905,
+                "title": "1000bit — Amiga 500",
+                "url": "https://www.1000bit.it/scheda.asp?id=396"
+              }
+            ],
+            "catalog_clean": true,
+            "specification_ids": [
+              1027
+            ],
+            "verification_status": "pending"
+          },
+          {
+            "id": 4494,
+            "component_type": "Video",
+            "component_name": "screen",
+            "property_name": "Risoluzione",
+            "numeric_value": null,
+            "text_value": "724 × 567 pixel / 724 × 483 pixel",
+            "unit": null,
+            "normalized": {
+              "component_type": "Video",
+              "component_name": "screen",
+              "property_name": "Risoluzione",
+              "numeric_value": null,
+              "text_value": "724 × 567 pixel / 724 × 483 pixel",
+              "unit": null
+            },
+            "display": {
+              "component_type": "Video",
+              "property_name": "Risoluzione"
+            },
+            "sources": [],
+            "catalog_clean": true,
+            "specification_ids": [
+              4494
+            ],
+            "verification_status": "pending"
+          },
+          {
+            "id": 4496,
+            "component_type": "Audio",
+            "component_name": null,
+            "property_name": "Chip audio",
+            "numeric_value": null,
+            "text_value": "MOS 8364 \"Paula\"",
+            "unit": null,
+            "normalized": {
+              "component_type": "Audio",
+              "component_name": null,
+              "property_name": "Chip audio",
+              "numeric_value": null,
+              "text_value": "MOS 8364 \"Paula\"",
+              "unit": null
+            },
+            "display": {
+              "component_type": "Audio",
+              "property_name": "Chip audio"
+            },
+            "sources": [],
+            "catalog_clean": true,
+            "specification_ids": [
+              4496
+            ],
+            "verification_status": "pending"
+          },
+          {
+            "id": 7409,
+            "component_type": "RAM",
+            "component_name": null,
+            "property_name": "Capacità",
+            "numeric_value": null,
+            "text_value": "512 KiB (esp. 1 MiB)",
+            "unit": null,
+            "normalized": {
+              "component_type": "RAM",
+              "component_name": null,
+              "property_name": "Capacità",
+              "numeric_value": null,
+              "text_value": "512 KB (esp. 1 MB)",
+              "unit": null
+            },
+            "display": {
+              "component_type": "RAM",
+              "property_name": "Capacità"
+            },
+            "sources": [
+              {
+                "id": 5905,
+                "title": "1000bit — Amiga 500",
+                "url": "https://www.1000bit.it/scheda.asp?id=396"
+              },
+              {
+                "id": 7327,
+                "title": "Wikipedia · Amiga 500",
+                "url": "https://en.wikipedia.org/w/index.php?title=Amiga_500&oldid=1371405836"
+              }
+            ],
+            "catalog_clean": true,
+            "catalog_metric": "ram.capacity",
+            "resolution_state": "reported",
+            "memory_values": [
+              {
+                "number": null,
+                "unit": "",
+                "text": "512 KiB (esp. 1 MiB)",
+                "role": "",
+                "qualifier": "",
+                "bytes": null,
+                "shownNumber": null,
+                "shownUnit": "",
+                "shownText": "512 KB (esp. 1 MB)",
+                "identity": "[\"\",\"\",[null,\"\",\"512 KiB (esp. 1 MiB)\"]]"
+              }
+            ],
+            "memory_notes": [],
+            "specification_ids": [
+              7409
+            ],
+            "verification_status": "pending"
+          },
+          {
+            "id": 7410,
+            "component_type": "ROM",
+            "component_name": null,
+            "property_name": "Capacità riportata",
+            "numeric_value": null,
+            "text_value": "Kickstart 1.2/1.3",
+            "unit": null,
+            "normalized": {
+              "component_type": "ROM",
+              "component_name": null,
+              "property_name": "Capacità riportata",
+              "numeric_value": null,
+              "text_value": "Kickstart 1.2/1.3",
+              "unit": null
+            },
+            "display": {
+              "component_type": "ROM",
+              "property_name": "Capacità riportata"
+            },
+            "sources": [
+              {
+                "id": 5905,
+                "title": "1000bit — Amiga 500",
+                "url": "https://www.1000bit.it/scheda.asp?id=396"
+              }
+            ],
+            "catalog_clean": true,
+            "specification_ids": [
+              7410
+            ],
+            "verification_status": "pending"
+          },
+          {
+            "id": 7411,
+            "component_type": "Sistema",
+            "component_name": null,
+            "property_name": "Formato",
+            "numeric_value": null,
+            "text_value": "Desktop",
+            "unit": null,
+            "normalized": {
+              "component_type": "Sistema",
+              "component_name": null,
+              "property_name": "Formato",
+              "numeric_value": null,
+              "text_value": "Desktop",
+              "unit": null
+            },
+            "display": {
+              "component_type": "Sistema",
+              "property_name": "Formato"
+            },
+            "sources": [
+              {
+                "id": 5905,
+                "title": "1000bit — Amiga 500",
+                "url": "https://www.1000bit.it/scheda.asp?id=396"
+              }
+            ],
+            "catalog_clean": true,
+            "specification_ids": [
+              7411
+            ],
+            "verification_status": "pending"
+          },
+          {
+            "id": 7412,
+            "component_type": "Video",
+            "component_name": null,
+            "property_name": "Grafica",
+            "numeric_value": null,
+            "text_value": "320x200 64col, 320x400 64col, 640x200 16col, 640x400 16col, 320x256 64col, 320x512 64col, 640x256 16col 640x512 16 col",
+            "unit": null,
+            "normalized": {
+              "component_type": "Video",
+              "component_name": null,
+              "property_name": "Grafica",
+              "numeric_value": null,
+              "text_value": "320x200 64col, 320x400 64col, 640x200 16col, 640x400 16col, 320x256 64col, 320x512 64col, 640x256 16col 640x512 16 col",
+              "unit": null
+            },
+            "display": {
+              "component_type": "Video",
+              "property_name": "Grafica"
+            },
+            "sources": [
+              {
+                "id": 5905,
+                "title": "1000bit — Amiga 500",
+                "url": "https://www.1000bit.it/scheda.asp?id=396"
+              }
+            ],
+            "catalog_clean": true,
+            "specification_ids": [
+              7412
+            ],
+            "verification_status": "pending"
+          },
+          {
+            "id": 7413,
+            "component_type": "Audio",
+            "component_name": null,
+            "property_name": "Dotazione",
+            "numeric_value": null,
+            "text_value": "4 canali( divisi su due uscite per effetto stereo) digitali ad 8 bit",
+            "unit": null,
+            "normalized": {
+              "component_type": "Audio",
+              "component_name": null,
+              "property_name": "Dotazione",
+              "numeric_value": null,
+              "text_value": "4 canali( divisi su due uscite per effetto stereo) digitali ad 8 bit",
+              "unit": null
+            },
+            "display": {
+              "component_type": "Audio",
+              "property_name": "Dotazione"
+            },
+            "sources": [
+              {
+                "id": 5905,
+                "title": "1000bit — Amiga 500",
+                "url": "https://www.1000bit.it/scheda.asp?id=396"
+              }
+            ],
+            "catalog_clean": true,
+            "specification_ids": [
+              7413
+            ],
+            "verification_status": "pending"
+          },
+          {
+            "id": 7414,
+            "component_type": "Storage",
+            "component_name": null,
+            "property_name": "Dotazione",
+            "numeric_value": null,
+            "text_value": "Floppy",
+            "unit": null,
+            "normalized": {
+              "component_type": "Storage",
+              "component_name": null,
+              "property_name": "Dotazione",
+              "numeric_value": null,
+              "text_value": "Floppy",
+              "unit": null
+            },
+            "display": {
+              "component_type": "Storage",
+              "property_name": "Dotazione"
+            },
+            "sources": [
+              {
+                "id": 5905,
+                "title": "1000bit — Amiga 500",
+                "url": "https://www.1000bit.it/scheda.asp?id=396"
+              }
+            ],
+            "catalog_clean": true,
+            "specification_ids": [
+              7414
+            ],
+            "verification_status": "pending"
+          },
+          {
+            "id": 7415,
+            "component_type": "Interfacce",
+            "component_name": null,
+            "property_name": "Porta seriale",
+            "numeric_value": null,
+            "text_value": "1",
+            "unit": null,
+            "normalized": {
+              "component_type": "Interfacce",
+              "component_name": null,
+              "property_name": "Porta seriale",
+              "numeric_value": null,
+              "text_value": "1",
+              "unit": null
+            },
+            "display": {
+              "component_type": "Interfacce",
+              "property_name": "Porta seriale"
+            },
+            "sources": [
+              {
+                "id": 5905,
+                "title": "1000bit — Amiga 500",
+                "url": "https://www.1000bit.it/scheda.asp?id=396"
+              }
+            ],
+            "catalog_clean": true,
+            "specification_ids": [
+              7415
+            ],
+            "verification_status": "pending"
+          },
+          {
+            "id": 7416,
+            "component_type": "Interfacce",
+            "component_name": null,
+            "property_name": "Porta parallela",
+            "numeric_value": null,
+            "text_value": "1",
+            "unit": null,
+            "normalized": {
+              "component_type": "Interfacce",
+              "component_name": null,
+              "property_name": "Porta parallela",
+              "numeric_value": null,
+              "text_value": "1",
+              "unit": null
+            },
+            "display": {
+              "component_type": "Interfacce",
+              "property_name": "Porta parallela"
+            },
+            "sources": [
+              {
+                "id": 5905,
+                "title": "1000bit — Amiga 500",
+                "url": "https://www.1000bit.it/scheda.asp?id=396"
+              }
+            ],
+            "catalog_clean": true,
+            "specification_ids": [
+              7416
+            ],
+            "verification_status": "pending"
+          },
+          {
+            "id": 7417,
+            "component_type": "Interfacce",
+            "component_name": null,
+            "property_name": "Altre porte",
+            "numeric_value": null,
+            "text_value": "Rgb, floppy esterno, 1 mouse/joystick, 1 joystick",
+            "unit": null,
+            "normalized": {
+              "component_type": "Interfacce",
+              "component_name": null,
+              "property_name": "Altre porte",
+              "numeric_value": null,
+              "text_value": "Rgb, floppy esterno, 1 mouse/joystick, 1 joystick",
+              "unit": null
+            },
+            "display": {
+              "component_type": "Interfacce",
+              "property_name": "Altre porte"
+            },
+            "sources": [
+              {
+                "id": 5905,
+                "title": "1000bit — Amiga 500",
+                "url": "https://www.1000bit.it/scheda.asp?id=396"
+              }
+            ],
+            "catalog_clean": true,
+            "specification_ids": [
+              7417
+            ],
+            "verification_status": "pending"
+          }
+        ]
+      }
+    ]
+  }
+]

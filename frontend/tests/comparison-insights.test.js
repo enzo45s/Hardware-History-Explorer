@@ -47,9 +47,9 @@ test('exact byte conversion uses original units, never the KB reader label of an
   b.configurations[0].specifications[0]=spec('RAM','Capacità',1024,'KB');
   assert.match(text(run([a,b]),'technical.ram'),/2 volte/);
 });
-test('main RAM never comes from maximum, video RAM, references, ranges, conflicting or source-free assertions',()=>{
+test('main RAM never comes from maximum, video RAM, references, ranges, conflicting or estimated assertions',()=>{
   const a=machine(1),b=machine(2);
-  for(const invalid of [spec('RAM','Capacità massima',64,'MiB'),spec('RAM','Capacità di riferimento',64,'KiB'),spec('Video','Memoria',64,'KiB'),spec('RAM','Capacità','16–64 KB'),{...spec('RAM','Capacità',64,'KiB'),sources:[]},{...spec('RAM','Capacità',64,'KiB'),resolution_state:'conflicting'},{...spec('RAM','Capacità',64,'KiB'),estimated:true}]) {
+  for(const invalid of [spec('RAM','Capacità massima',64,'MiB'),spec('RAM','Capacità di riferimento',64,'KiB'),spec('Video','Memoria',64,'KiB'),spec('RAM','Capacità','16–64 KB'),{...spec('RAM','Capacità',64,'KiB'),resolution_state:'conflicting'},{...spec('RAM','Capacità',64,'KiB'),estimated:true}]) {
     b.configurations[0].specifications=[invalid];assert.equal(text(run([a,b]),'technical.ram'),'');
   }
   b.configurations[0].specifications=[{...spec('RAM','Capacità',64,'KiB'),catalog_metric:'ram.capacity',resolution_state:'reference',memory_values:[{number:64,unit:'KiB',text:'',role:'',qualifier:''}]}];
@@ -74,7 +74,7 @@ test('ROM, hard disks, architecture/OS/video descriptors: different storage type
   const a=machine(1),b=machine(2);
   a.configurations[0].specifications=[spec('ROM','Capacità',16,'KiB'),spec('Storage','Disco rigido',10,'GB'),spec('Sistema operativo','Nome','CP/M 2.2'),spec('Video','Modalità testo','80 × 24')];
   b.configurations[0].specifications=[spec('ROM','Capacità',32,'KiB'),spec('Storage','Disco rigido',20,'GB'),spec('Sistema operativo','Nome','CP/M 2.2'),spec('Video','Modalità testo','40 × 24')];
-  let result=run([a,b]);assert.match(text(result,'technical.rom'),/32 KB/);assert.match(text(result,'technical.disk'),/20 GB/);assert.match(text(result,'technical.os'),/CP\/M/);
+  let result=run([a,b]);assert.match(text(result,'technical.rom'),/32 KB/);assert.match(text(result,'technical.disk'),/20 GB/);assert.match(text(result,'technical.context.software')||text(result,'technical.os'),/CP\/M/);
   b.configurations[0].specifications[1]=spec('Floppy','Capacità',40,'GB');assert.equal(text(run([a,b]),'technical.disk'),'');
 });
 test('dates: reference/production/presentation, invalid, unsourced overview and contradictory years cannot establish a launch',()=>{
@@ -108,9 +108,11 @@ test('model dates and workbook launch years are not invented as dates of a regio
   for(const c of [a,b])c.facts[0].statement+='; Anno lancio: 1920';
   const result=run([a,b]);assert.match(text(result,'economic.nominal'),/La data del prezzo non è accertata/);assert.doesNotMatch(text(result,'economic.nominal'),/1920|date delle offerte documentate/);
 });
-test('different currencies produce information, never converted numerical rankings',()=>{
+test('different currencies use documented historical rates instead of comparing face amounts',()=>{
   const a=priced(1,100),b=priced(2,200,{currency:'GBP'});const r=run([a,b]);
-  assert.equal(text(r,'economic.nominal'),'');assert.match(text(r,'economic.limits'),/GBP e USD.*nessun confronto diretto/);
+  assert.equal(text(r,'economic.nominal'),'');assert.match(text(r,'economic.reported'),/200 GBP ≈ 349,6 USD/);
+  assert.match(text(r,'economic.historical'),/349,6 USD.*249,6 USD.*249,6%/);
+  assert.match(text(r,'economic.historical'),/Nessuna.*1,748.*1982/s);
 });
 test('3+ prices, ties and missing data: maxima/minima refer only to a comparable subset',()=>{
   const all=[priced(1,100),priced(2,100),priced(3,200),machine(4)];const r=run(all),o=observation(r,'economic.nominal');

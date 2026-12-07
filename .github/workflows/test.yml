@@ -36,7 +36,7 @@ jobs:
           cache-dependency-path: backend/requirements.lock
       - run: python -m pip install -r backend/requirements.lock
       - run: python -m pip check
-      - name: Full-backup archive integrity and filesystem rollback
+      - name: Backup integrity, filesystem rollback and offline historical FX inputs
         run: python -m unittest discover -s tools/tests -v
       - name: SQLite tests
         working-directory: backend
