@@ -98,6 +98,7 @@ function ComputerEditor({ draft, setDraft, meta, sources, reload, onReferenceCha
       <Field label="Data di annuncio" placeholder="Es. 1982 oppure 1982-08 oppure 1982-08-01" pattern="[0-9]{4}(-[0-9]{2}(-[0-9]{2})?)?" value={draft.announcement_date} onChange={v => set('announcement_date', v)} />
     </div>
     <p className="muted">Per le date puoi indicare solo l'anno, anno e mese oppure la data completa. Lascia vuoto ciò che non conosci.</p>
+    <p className="muted">La data di annuncio compare nell'intestazione quando manca una data di commercializzazione. Per documentare l'uscita sul mercato, usa la sezione Commercializzazione.</p>
     <Choices label="Categorie" options={meta.categories} value={draft.category_ids} onChange={v => set('category_ids', v)} />
     <details className="admin-reference-tools"><summary>Aggiungi produttore o categoria</summary>
       <ReferenceCreator label="Nuovo produttore" path="manufacturers" onCreated={item => reference('manufacturers', item)} />

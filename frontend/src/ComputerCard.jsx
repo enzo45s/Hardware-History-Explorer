@@ -1,6 +1,6 @@
 import React from 'react';
 import { ChevronRight } from 'lucide-react';
-import { displayDescription } from './catalog-display.js';
+import { displayDescription, displayComputerDate } from './catalog-display.js';
 import './computer-card.css';
 
 export default function ComputerCard({ computer, Cover, onOpen, onOpenManufacturer, onCompare, selected = false }) {
@@ -13,7 +13,7 @@ export default function ComputerCard({ computer, Cover, onOpen, onOpenManufactur
       {onOpenManufacturer
         ? <button className="manufacturer-link" onClick={() => onOpenManufacturer(computer.manufacturer_id)}>{computer.manufacturer}</button>
         : <span>{computer.manufacturer}</span>}
-      <span className="catalog-card-date">{computer.first_release || computer.year || 'Data non disponibile'}</span>
+      <span className="catalog-card-date">{displayComputerDate(computer)}</span>
     </div>
     <p className="catalog-card-description">{description}</p>
     <div className="card-foot">

@@ -1,5 +1,15 @@
 # Commercializzazioni: sintesi di date, mercati e prezzi
 
+## Data di annuncio nelle schede
+
+L'intestazione del sistema, le anteprime del catalogo e dei produttori e i
+riquadri della home mostrano la data di annuncio con l'etichetta `Annuncio:`
+quando manca una prima commercializzazione datata. L'API restituisce
+`announcement_date` anche negli elenchi, con precisione anno, mese o giorno.
+Il salvataggio amministrativo mantiene i due fatti distinti: un annuncio non
+crea una commercializzazione, non data un prezzo e non cambia gli anni di
+commercializzazione usati dai filtri e dalle analisi.
+
 Una scheda puo contenere una data del modello da una fonte e un prezzo regionale
 da un'altra, importati in registrazioni separate. Il catalogo presenta anno e
 prezzo insieme quando i valori sono compatibili, anche con più offerte e mercati.

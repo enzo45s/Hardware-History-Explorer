@@ -1,7 +1,7 @@
 import React, { useEffect, useState } from 'react';
 import { ArrowRight, ArrowUpRight, BookOpen, Clock3, Database, Factory, GitCompareArrows, Bot } from 'lucide-react';
 import { api, latestRequest } from './api.js';
-import { displayDescription } from './catalog-display.js';
+import { displayDescription, displayComputerDate } from './catalog-display.js';
 import './home.css';
 
 const httpUrl = value => {
@@ -45,7 +45,7 @@ export default function HomePage({ revision, manufacturers, onNavigate, onOpenCo
           <div className="home-showcase-image"><span className="home-museum-label">IN VETRINA{hero.categories[0] ? ' / ' + hero.categories[0].toLocaleUpperCase('it') : ''}</span>
             {hero.year && <span className="home-exhibit-year" aria-hidden="true">{hero.year}</span>}
             <Cover src={hero.image_url} name={hero.model_name} year={hero.year} className="home-hero-cover" /></div>
-          <div className="home-showcase-caption"><div><h2>{hero.model_name}</h2><p>{[hero.manufacturer, hero.first_release || 'Data non disponibile'].join(' · ')}</p></div>
+          <div className="home-showcase-caption"><div><h2>{hero.model_name}</h2><p>{[hero.manufacturer, displayComputerDate(hero)].join(' · ')}</p></div>
             <button onClick={() => onOpenComputer(hero.id)} aria-label={'Scopri ' + hero.model_name}><ArrowUpRight size={19} /></button></div>
         </article>{cover && <p className="home-photo-credit">{cover.author ? 'Foto: ' + cover.author : 'Autore non indicato'} · {cover.license_name || 'Licenza non indicata'}
           {httpUrl(cover.source_url) && <> · <a href={httpUrl(cover.source_url)} target="_blank" rel="noopener noreferrer">Fonte della foto</a></>}
@@ -70,7 +70,7 @@ export default function HomePage({ revision, manufacturers, onNavigate, onOpenCo
     </section>
     {!!featured.length && <section className="home-collection" aria-labelledby="home-collection-title"><div className="home-section-heading"><div><p className="eyebrow">DALLA COLLEZIONE</p><h2 id="home-collection-title">Macchine che raccontano.</h2></div><button className="home-link" onClick={() => onNavigate('catalog')}>Il catalogo completo <ArrowRight size={15} /></button></div>
       <div className="home-exhibits">{display.map(c => <article className="home-exhibit" key={c.id}>
-        <div className="home-exhibit-image"><Cover src={c.image_url} name={c.model_name} year={c.year} className="home-card-cover" /><span className="home-date">{c.first_release || 'Data non disponibile'}</span></div>
+        <div className="home-exhibit-image"><Cover src={c.image_url} name={c.model_name} year={c.year} className="home-card-cover" /><span className="home-date">{displayComputerDate(c)}</span></div>
         <div className="home-exhibit-info"><p className="home-category">{c.categories[0] || 'CALCOLATORE'}</p><h3>{c.model_name}</h3><p className="home-card-caption">{displayDescription(c) || 'Esplora le informazioni disponibili nella scheda del sistema.'}</p><TextCredit attribution={c.description_attribution} />
           <button className="home-exhibit-open" onClick={() => onOpenComputer(c.id)} aria-label={'Scopri la storia di ' + c.model_name}>Scopri la storia <ArrowRight size={15} /></button></div>
       </article>)}</div></section>}

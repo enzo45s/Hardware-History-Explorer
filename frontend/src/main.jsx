@@ -22,7 +22,7 @@ import ComparisonTable from './ComparisonTable.jsx';
 import ReleasePanels from './ReleasePanels.jsx';
 import { comparisonSummary } from './comparison-api.js';
 import { computerSources } from './computer-sources.js';
-import { displaySpecification, displayDescription, displayConfigurationName, displayConfigurations } from './catalog-display.js';
+import { displaySpecification, displayDescription, displayConfigurationName, displayConfigurations, displayComputerDate } from './catalog-display.js';
 import { memorySpecifications, visibleMemoryNotes } from './ram-display.js';
 
 const nav = [
@@ -211,7 +211,7 @@ function ComputerDetail({ computer, onClose, onChanged, onOpenManufacturer }) {
     <button className="back" onClick={onClose}><ArrowLeft size={16} /> Torna all'esplorazione</button>
     <div className="eyebrow">SCHEDA SISTEMA · #{computer.id}</div>
     <h1>{computer.model_name}</h1>
-    <p className="lead"><button className="manufacturer-link" onClick={() => onOpenManufacturer(computer.manufacturer_id)}>{computer.manufacturer}</button> · {computer.first_release || 'Data non disponibile'}</p>
+    <p className="lead"><button className="manufacturer-link" onClick={() => onOpenManufacturer(computer.manufacturer_id)}>{computer.manufacturer}</button> · {displayComputerDate(computer)}</p>
     <p>{displayDescription(computer)}</p><div className="tag-row">{computer.categories.map(x => <span className="tag" key={x}>{x}</span>)}</div>
     {computer.description_attribution && <p className="muted">{computer.description_attribution.method === 'estratto introduttivo italiano' ? 'Estratto da ' : computer.description_attribution.method === 'passaggi italiani dedicati al modello' ? 'Passaggi da ' : 'Sintesi da '}<a href={computer.description_attribution.url} target="_blank" rel="noopener noreferrer">{computer.description_attribution.title}</a> · Collaboratori di Wikipedia · <a href={computer.description_attribution.license_url} target="_blank" rel="noopener noreferrer">CC BY-SA 4.0</a></p>}
     <div className="section-title">Galleria fotografica <span>{computer.images?.length || 0} fotografie</span></div>

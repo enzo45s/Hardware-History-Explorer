@@ -177,6 +177,25 @@ def test_unknown_dates_and_omitted_relationships_are_preserved(client):
         assert after[field] == before[field]
 
 
+@pytest.mark.parametrize('announced', ['1995', '1995-02', '1995-02-20'])
+def test_announcement_edit_reaches_public_detail_and_previews_without_inventing_a_release(client, announced):
+    created = client.post('/api/computers', json={
+        'model_name': 'Announcement-only fixture', 'manufacturer_id': 1}).json()
+    cid = created['id']
+    draft = editable(client, cid)
+    draft['announcement_date'] = announced
+    assert client.put(f'/api/computers/{cid}', json=draft).status_code == 200
+    detail = client.get(f'/api/computers/{cid}').json()
+    preview = client.get('/api/computers?q=Announcement-only').json()['items'][0]
+    for record in (detail, preview):
+        assert record['announcement_date'] == announced
+        assert record['first_release'] is None and record['year'] is None
+    assert detail['releases'] == []
+    draft['announcement_date'] = None
+    assert client.put(f'/api/computers/{cid}', json=draft).status_code == 200
+    assert client.get('/api/computers?q=Announcement-only').json()['items'][0]['announcement_date'] is None
+
+
 def test_manufacturer_crud_updates_catalog_without_changing_computers(client):
     data = {'name': '  Example   Computers ', 'country': 'Italia', 'founded': '1982-05-01', 'website': 'https://example.org'}
     result = client.post('/api/manufacturers', json=data)
