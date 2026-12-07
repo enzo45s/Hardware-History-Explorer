@@ -26,7 +26,12 @@ const path = require('node:path');
       await route.fulfill({ response });
     });
     const meta = await (await page.request.get(apiBase + '/api/meta')).json();
-    const maker = meta.manufacturers.find(m => m.name === 'Commodore');
+    let maker = meta.manufacturers.find(m => m.name === 'Commodore');
+    if (!maker) {
+      const created = await page.request.post(apiBase + '/api/manufacturers', { data: { name: 'Commodore' } });
+      assert.equal(created.status(), 201);
+      maker = await created.json();
+    }
     for (const name of ['Amiga 1200', 'Bulk Browser Fixture']) {
       const response = await page.request.post(apiBase + '/api/computers', { data: {
         model_name: name, manufacturer_id: maker.id, description: 'Synthetic browser baseline description' } });

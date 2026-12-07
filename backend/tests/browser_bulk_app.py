@@ -8,6 +8,7 @@ if os.getenv('HHE_ALLOW_BULK_BROWSER_FIXTURE') != '1':
 files = TemporaryDirectory(prefix='hhe-bulk-browser-')
 os.environ['DATABASE_URL'] = f'sqlite:///{files.name}/bulk_browser_test.sqlite'
 os.environ['UPLOAD_DIR'] = str(Path(files.name) / 'uploads')
+os.environ['HHE_CATALOG_AUTOLOAD'] = '0'  # Never copy the real catalog into this synthetic website.
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from app.main import app
 from app.importing import bulk1000bit as bulk
