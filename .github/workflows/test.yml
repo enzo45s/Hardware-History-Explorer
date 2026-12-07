@@ -113,6 +113,11 @@ jobs:
         env:
           HHE_BASE_URL: http://127.0.0.1:8080/
         run: npm run test:browser:manufacturers
+      - name: Browser deterministic comparison insights (synthetic responses, no writes)
+        working-directory: frontend
+        env:
+          HHE_BASE_URL: http://127.0.0.1:8080/
+        run: npm run test:browser:insights
       - name: Browser return position and live catalog updates
         working-directory: frontend
         env:

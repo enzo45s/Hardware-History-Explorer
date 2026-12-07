@@ -4,6 +4,7 @@ import { comparisonSpecifications, comparisonRows, selectedConfiguration } from 
 import { visibleMemoryNotes } from './ram-display.js';
 import { displayDescription, displayConfigurationName, displayConfigurations } from './catalog-display.js';
 import './comparison-table.css';
+import ComparisonInsights from './ComparisonInsights.jsx';
 
 export default function ComparisonTable({ revision = 0, ids, configurations, onConfigurationChange, Cover }) {
   const [response, setResponse] = useState(null);
@@ -47,5 +48,6 @@ export default function ComparisonTable({ revision = 0, ids, configurations, onC
         })}</tr>)}
       </tbody>
     </table></div>
+    <ComparisonInsights computers={data} configurations={configurations} />
   </section>;
 }

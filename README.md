@@ -634,3 +634,21 @@ Test browser dedicato, su un database di prova:
 `cd frontend && npm run test:browser:navigation` (variabile `HHE_BASE_URL`).
 Crea ed elimina soltanto le proprie fixture; la CI lo esegue prima del reset
 dell'archivio di prova.
+
+### Considerazioni comparative automatiche
+
+In **Confronta**, selezionando da 2 a 5 sistemi, sotto la tabella compaiono
+considerazioni storiche, tecniche ed economiche ricavate localmente dai dati
+censiti. Si aggiornano con selezione, configurazione e dati del catalogo.
+Il motore usa regole deterministiche: **nessuna AI, API esterna o costo**.
+
+Mostra fino a 8 osservazioni supportate, senza forzare un minimo. Le quantità
+ambigue o mancanti non diventano valori numerici. I prezzi sono confrontati
+soltanto in gruppi omogenei per valuta, mercato e offerta documentata, sempre
+come importi nominali, senza correzioni per l'inflazione o cambi valutari.
+Quando il contenuto dell'offerta non è accertabile, omette la graduatoria e lo
+spiega. Database, importer, assistente e limite del confronto restano invariati.
+
+[Regole, campi utilizzati, limiti e prove](docs/comparison-insights.md).
+Test dedicati: `cd frontend && npm test` e, con il frontend avviato,
+`npm run test:browser:insights` (`HHE_BASE_URL` indica l'URL locale da provare).
