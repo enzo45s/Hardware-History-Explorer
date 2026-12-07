@@ -62,6 +62,11 @@ async def lifespan(app):
  ensure_catalog_schema(engine)
  from .catalog_revision import ensure_schema as ensure_revision_schema
  ensure_revision_schema(engine)
+ if os.getenv('HHE_CATALOG_AUTOLOAD','1')!='0':
+  from .catalog_bundle import install_if_empty, DEFAULT_PATH
+  with SessionLocal() as db:
+   report=install_if_empty(db,UPLOAD_DIR,os.getenv('HHE_CATALOG_PATH',str(DEFAULT_PATH)))
+   log.info('Catalogo distribuito: %s.',report['status'])
  log.info('Avvio HHE: recupero dei prezzi e controllo delle categorie.')
  from .importing.price_recovery import recover_price_contexts
  with SessionLocal() as db: recover_price_contexts(db)

@@ -7,15 +7,19 @@ jobs:
     runs-on: windows-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Parse transfer tool with Windows PowerShell 5.1
+      - name: Parse archive tools with Windows PowerShell 5.1
         shell: powershell
         run: |
           $tokens = $null
           $issues = $null
-          [System.Management.Automation.Language.Parser]::ParseFile((Join-Path $PWD 'tools/Transfer-HheArchive.ps1'), [ref]$tokens, [ref]$issues) | Out-Null
-          if ($issues.Count) { $issues | Format-List; exit 1 }
+          foreach ($script in @('tools/Transfer-HheArchive.ps1','tools/Export-HheCatalog.ps1')) {
+            [System.Management.Automation.Language.Parser]::ParseFile((Join-Path $PWD $script), [ref]$tokens, [ref]$issues) | Out-Null
+            if ($issues.Count) { $issues | Format-List; exit 1 }
+          }
   verify:
     runs-on: ubuntu-latest
+    env:
+      HHE_CATALOG_AUTOLOAD: '0' # Browser/transfer fixtures must stay synthetic.
     services:
       postgres:
         image: postgres:16-alpine

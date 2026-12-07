@@ -7,4 +7,5 @@ RUN --mount=type=secret,id=proxy_ca \
     pip install --no-cache-dir -r requirements.lock
 COPY app ./app
 COPY migrations ./migrations
+COPY catalog ./catalog
 CMD ["uvicorn", "app.main:app", "--host", "0.0.0.0", "--port", "8000"]

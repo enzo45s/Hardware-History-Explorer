@@ -19,3 +19,8 @@ backups/
 hhe-revisione-parte-*
 .hhe-transfer-*/
 .hhe-transfer-*.lock
+
+# Public catalog candidates are reviewed before entering backend/catalog/.
+exports/
+*.hhe-catalog.zip
+.hhe-publication-*.lock

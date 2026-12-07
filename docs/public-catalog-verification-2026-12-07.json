@@ -1,0 +1,53 @@
+{
+  "date": "2026-12-07",
+  "production_catalog": {
+    "required_source": "Database locale del proprietario sul Mac",
+    "status": "In attesa del pacchetto esportato dal proprietario",
+    "published": false,
+    "cloud_test_catalog_committed": false
+  },
+  "checks": {
+    "backend_sqlite_full": {"passed": 846, "skipped": 4},
+    "backend_publication_final_sqlite": {"passed": 11},
+    "backend_postgresql_publication_and_regressions": {"passed": 32},
+    "tool_unit_tests": {"passed": 13},
+    "frontend_tests": {"passed": 91},
+    "frontend_build": "passed",
+    "docker_compose_configuration": "passed",
+    "docker_api_build": "passed",
+    "installed_python_dependencies": "35 packages compatible",
+    "powershell_7_export_end_to_end": {
+      "environment": "Linux Docker, PowerShell 7",
+      "source": "Istanza sintetica isolata",
+      "systems": 10,
+      "manufacturers": 8,
+      "result": "ZIP generato tramite Export-HheCatalog.ps1"
+    },
+    "read_only_cloud_test_roundtrip": {
+      "systems": 1159,
+      "manufacturers": 190,
+      "source_database_changed": false,
+      "public_api_content_differences": 0,
+      "comparison": "Tutte le schede; escluse impronte operative catalog_data, normalizzato solo l'ordine delle relazioni SQL prive di ordinamento",
+      "docker_first_boot": "passed",
+      "artifacts": "Conservati soltanto fuori dai percorsi pubblicati"
+    },
+    "privacy_and_integrity_tests": [
+      "Originali, code, note private delle associazioni e chiavi esclusi",
+      "Crediti di testi e immagini conservati",
+      "Licenze conservate anche alla ripubblicazione",
+      "Fotografie e miniature locali referenziate incluse; file non usati esclusi",
+      "Archivio esistente o svuotato intenzionalmente non sovrascritto",
+      "Avvii successivi idempotenti e sequenze PostgreSQL aggiornate",
+      "Hash, percorsi e URL non validi rifiutati",
+      "Rollback di dati e nuove fotografie in caso di errore",
+      "Pacchetti precedenti mai sovrascritti"
+    ]
+  },
+  "limitations": [
+    "Il database locale effettivo non è accessibile da questo ambiente: atteso ZIP del proprietario.",
+    "Prova PowerShell eseguita in Linux Docker; esecuzione nativa su macOS e Windows non effettuata.",
+    "Le immagini esterne restano URL e richiedono rete e disponibilità del sito originale.",
+    "La compilazione Vite segnala un bundle superiore alla soglia consigliata; build riuscita."
+  ]
+}

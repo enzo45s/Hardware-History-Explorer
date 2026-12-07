@@ -25,10 +25,17 @@ Aprire **http://localhost:8080**. Documentazione API:
 volumi se diverso da `hhe-import-test`; `docker compose ls -a` elenca le istanze.
 I servizi restano associati all'interfaccia locale.
 
-Il primo avvio con volumi nuovi crea uno schema vuoto. Per ottenere il catalogo
-popolato ripristinare il proprio backup oppure importare i propri file da
-Amministrazione. Aggiornare il codice su un'istanza esistente conserva i dati:
+Se la versione scaricata include il [catalogo pubblico](docs/PUBLIC_CATALOG.md),
+il primo avvio con volumi nuovi lo carica automaticamente: sistemi, produttori,
+specifiche, prezzi, fonti e fotografie locali. In assenza del pacchetto parte
+vuota: è possibile ripristinare un backup o importare da Amministrazione.
+Il pacchetto del database locale del proprietario è ancora da acquisire;
+la copia cloud usata nei test non viene distribuita come catalogo.
+Aggiornare il codice su un'istanza esistente conserva i dati:
 **non occorre reimportare il database né rieseguire popolamenti**.
+Un archivio esistente, anche svuotato intenzionalmente, non viene sovrascritto
+dal catalogo distribuito. `HHE_CATALOG_AUTOLOAD=0` in `.env` disattiva il
+caricamento iniziale per chi preferisce un nuovo archivio vuoto.
 Le migrazioni e la manutenzione incrementale restano automatiche.
 
 Arresto senza cancellare i volumi:
@@ -73,6 +80,22 @@ Su Windows usare lo stesso script con `powershell` e percorsi Windows.
 Il ripristino sostituisce l'archivio di destinazione dopo averne creato un backup
 automatico. Non cancellare i volumi Docker per aggiornare il programma.
 
+## Pubblicare il catalogo locale
+
+L'esportatore legge il database dell'istanza Docker sul proprio computer e
+prepara un pacchetto per la distribuzione, senza modificarlo o pubblicarlo.
+Sul Mac, dopo aver aggiornato e ricompilato i servizi come sopra:
+
+```bash
+pwsh -NoProfile -File ./tools/Export-HheCatalog.ps1 -ProjectName hhe-import-test
+```
+
+Il comando stampa il percorso di `exports/catalog-….hhe-catalog.zip`.
+Contiene il catalogo consultabile e le attribuzioni, escludendo originali delle
+importazioni, cronologie operative, note private delle associazioni e chiavi.
+Non sostituisce un backup completo. Le immagini esterne restano collegamenti
+alle rispettive fonti. [Formato, controlli e procedura di rilascio](docs/PUBLIC_CATALOG.md).
+
 ## Gestione del catalogo
 
 In **Amministrazione** rimangono disponibili:
@@ -96,6 +119,7 @@ Documentazione:
 - [Produttori e profili](docs/MANUFACTURERS.md)
 - [Fonti e formati di importazione](docs/IMPORT_SOURCES.md)
 - [Backup e trasferimento](docs/BACKUP_TRANSFER.md)
+- [Catalogo pubblico e prima installazione](docs/PUBLIC_CATALOG.md)
 - [Schede tecniche e RAM](docs/TECHNICAL_SHEETS.md)
 - [Commercializzazione](docs/RELEASE_SUMMARIES.md)
 - [Considerazioni comparative](docs/comparison-insights.md)

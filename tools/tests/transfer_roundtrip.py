@@ -102,6 +102,8 @@ def main():
   api:
     image: {api_image}
     pull_policy: never
+    environment:
+      HHE_CATALOG_AUTOLOAD: '0'
     ports: !reset []
   web:
     image: {web_image}
@@ -140,13 +142,23 @@ $p = @{}; $v.PSObject.Properties | ForEach-Object { $p[$_.Name] = $_.Value }
         try:
             for project in projects:
                 compose(project, "up", "--no-build", "-d", "--wait")
+                # The production image no longer contains demonstration data.
+                compose(project, "exec", "-T", "api", "python", "-",
+                        input=(ROOT / "backend/tests/demo_catalog.py").read_text())
             source, destination = projects
             python(source, FIXTURE)
+            # Settle offline fixture writes in both archives before taking
+            # references, including the source's physical-mode policies.
+            for project in projects:
+                compose(project, "restart", "api")
+                compose(project, "up", "--no-build", "-d", "--wait")
             python(destination, "from app.main import UPLOAD_DIR; (UPLOAD_DIR / 'destination-only.webp').write_bytes(b'old')")
             before_source, before_destination = snapshot(source), snapshot(destination)
             archive = work / "transfer.hhe-backup.tar.gz"
             print(transfer(source, "Export", archive))
-            assert snapshot(source) == before_source
+            after_export = snapshot(source)
+            assert after_export == before_source, [name for name in before_source
+                if after_export.get(name) != before_source[name]]
             assert_ready(source)
             for confirmed in (False,):
                 try:
