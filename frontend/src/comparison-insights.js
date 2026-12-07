@@ -171,7 +171,7 @@ function launch(computer, chosen) {
     if (r.model_variant && !matchesVariant(r, chosen)) return false;
     return sources(r.sources).length > 0 && historicalDate(r.release_date);
   });
-  if (groups(rows, r => key(r.market) + ':' + (r.model_variant || '')).some(([, entries]) => unique(entries.map(r => historicalDate(r.release_date).year)).length > 1)) return null;
+  if (groups(rows, r => key(market(r.market)) + ':' + (r.model_variant || '')).some(([, entries]) => unique(entries.map(r => historicalDate(r.release_date).year)).length > 1)) return null;
   const dates = rows.map(r => ({ ...historicalDate(r.release_date), sources: dateSources(r) })).filter(d => d.sources.length);
   // Regional availability may differ; use the first documented year, not an unsourced overview year.
   return dates.sort((a, b) => a.year - b.year || order(a.text, b.text))[0] || null;
@@ -269,7 +269,7 @@ function priceOffers(computer, chosen, configs) {
     if (contradicted) continue;
     // Existing catalog details expose model_variant, not a standardized bundle enum.
     // A selected, explicitly scoped variant can supply composition if it says so.
-    if (launchType(r.price_type) && r.model_variant) contexts.push({ text: r.model_variant, notes: '', region });
+    if (!contexts.length && launchType(r.price_type) && r.model_variant) contexts.push({ text: r.model_variant, notes: '', region });
     const parsed = contexts.map(c => ({ ...c, composition: offerComposition(c.text), tax: taxBasis(c.notes + '; ' + c.text) })).filter(c => c.composition);
     if (!parsed.length || parsed.length !== contexts.length) continue;
     const signatures = unique(parsed.map(c => JSON.stringify([c.composition,c.tax,c.region || region])));

@@ -84,6 +84,7 @@ test('dates: reference/production/presentation, invalid, unsourced overview and 
   }
   b.releases=[];b.first_release='1982';b.year=1982;assert.equal(text(run([a,b]),'history.chronology'),'');
   b.releases=[{release_date:'1982',market:'USA',sources:[source]},{release_date:'1983',market:'USA',sources:[source]}];assert.equal(text(run([a,b]),'history.chronology'),'');
+  b.releases[1].market='Stati Uniti';assert.equal(text(run([a,b]),'history.chronology'),'');
   b.releases[1].market='Europa';assert.match(text(run([a,b]),'history.chronology'),/1982/);
   assert.equal(historicalDate('1900-02-29'),null);assert(historicalDate('2000-02-29'));
 });
