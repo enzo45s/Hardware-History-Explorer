@@ -4,19 +4,22 @@ HHE può distribuire su GitHub un'istantanea del catalogo già compilato. Al
 primo avvio l'API la installa nelle tabelle PostgreSQL esistenti, con gli stessi
 identificativi e collegamenti. Non serve rieseguire le ricerche o i popolamenti
 storici. La versione corrente include il pacchetto
-`catalog-20261207-spectrum-v1`, basato sull'export locale del proprietario
-`catalog-20261207-172345-c132def5` e sull'[aggiornamento Spectrum](datasets/spectrum-2026-12/README.md)
+`catalog-20261207-ibm-photos-v1`, basato sull'export locale del proprietario
+`catalog-20261207-172345-c132def5`, sull'[aggiornamento Spectrum](datasets/spectrum-2026-12/README.md)
+e sulla [ricerca fotografica IBM](datasets/ibm-photos-2026-12/README.md)
 del 7 dicembre 2026: **1.103 sistemi, 161 produttori, 9.047 specifiche,
-1.128 record di commercializzazione e 7.502 fonti**. Include 5 immagini locali
-e 884 immagini esterne collegate. I dati cloud usati per i test non vengono
+1.128 record di commercializzazione e 7.513 fonti**. Include 5 immagini locali
+e 889 immagini esterne collegate. I dati cloud usati per i test non vengono
 pubblicati.
 
 Il pacchetto di base è stato verificato su PostgreSQL con controllo di tutti i
 record e delle 1.102 schede API, delle 5 immagini locali e di due avvii
 consecutivi. L'aggiornamento Spectrum aggiunge un sistema e completa due schede,
 con controllo dei dati non coinvolti e della ripetizione senza duplicati.
+La revisione fotografica IBM aggiunge 8 associazioni e rimuove 3 immagini
+automatiche di modelli diversi, senza modificare hardware, prezzi o date.
 Il [resoconto](public-catalog-verification-2026-12-07.json) riporta
-anche le 32 immagini con autore o licenza incompleti, mantenuti come nel
+anche le 33 immagini con autore o licenza incompleti, mantenuti come nel
 database originale. Non si presume una licenza aperta per quelle immagini.
 I testi di licenza e gli avvisi di copyright recuperati dai metadati storici
 si trovano in [backend/licenses/catalog](../backend/licenses/catalog/README.md)

@@ -1,19 +1,19 @@
 {
   "format": "hhe-public-catalog-v1",
-  "release": "catalog-20261207-spectrum-v1",
-  "created_at": "2026-12-07T17:16:06.010534+00:00",
+  "release": "catalog-20261207-ibm-photos-v1",
+  "created_at": "2026-12-07T22:12:37.485544+00:00",
   "schema_sha256": "9114244c041c454ff92d0d71aa42c24aa36e7bc919e68b440451a0e77532462e",
   "counts": {
     "categories": 14,
     "manufacturers": 161,
     "markets": 19,
-    "sources": 7502,
+    "sources": 7513,
     "computers": 1103,
     "manufacturer_sources": 350,
     "computer_aliases": 135,
     "computer_category": 1106,
-    "computer_images": 889,
-    "computer_sources": 5521,
+    "computer_images": 894,
+    "computer_sources": 5536,
     "configurations": 1150,
     "facts": 1042,
     "releases": 1128,
@@ -28,8 +28,8 @@
   },
   "files": {
     "catalog.json.gz": {
-      "size": 640189,
-      "sha256": "9f77f72a0632edd52bfc2bcc0b5487bcea45920e3094e535fe987a043985e1e1"
+      "size": 641478,
+      "sha256": "47d29770299a7966a14540160c9f265df8763ee1655a3bf1dc023687e9282e43"
     },
     "media/21b3e8ac57854f71977c63d5a69f9bff.webp": {
       "size": 97288,
@@ -53,7 +53,7 @@
     }
   },
   "local_media_files": 5,
-  "external_images": 884,
+  "external_images": 889,
   "image_credits_missing": [
     40,
     550,
@@ -86,7 +86,8 @@
     893,
     901,
     902,
-    903
+    903,
+    1115
   ],
   "source_licenses": [
     {

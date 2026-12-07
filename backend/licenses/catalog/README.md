@@ -18,10 +18,16 @@ originali delle importazioni, ROM o codice dei sistemi documentati.
   MAME 0.276, revisione `758c8a169a44f0ce3abfd28e8b5c44cc49148eba`.
 - `AppleDB-MIT.txt`: MIT, Copyright (c) 2022 emiyl; dati AppleDB alla revisione
   `5fb98e557f544b7ed783e7855e78c9db9d05ee57`.
+- `GFDL-1.3.txt`: testo GNU Free Documentation License 1.3 recuperato da
+  <https://www.gnu.org/licenses/fdl-1.3.txt>. La foto ThinkWiki del ThinkPad 600
+  richiama la GFDL tramite la politica generale del sito; la fonte non indica
+  una versione, né identifica il fotografo. Il caricatore Wyrfel è indicato
+  nella didascalia. Il testo 1.3 è fornito come riferimento, senza attribuire
+  alla fonte una dichiarazione di versione che non contiene.
 
 Le descrizioni con licenza Creative Commons conservano l'attribuzione e il
 collegamento alla licenza nelle schede. I permessi specifici dichiarati per
-altre fonti restano dichiarazioni circoscritte a quelle fonti. Le 32 immagini
+altre fonti restano dichiarazioni circoscritte a quelle fonti. Le 33 immagini
 con autore o licenza incompleti sono segnalate nel resoconto di verifica:
 nessuna autorizzazione aggiuntiva viene dedotta dai dati mancanti.
 

@@ -1,0 +1,216 @@
+{
+  "version": "ibm-photos-2026-12-v1",
+  "researched_on": "2026-12-07",
+  "base_owner_export": "catalog-20261207-172345-c132def5",
+  "application_base": "catalog-20261207-spectrum-v1",
+  "manufacturer": "IBM",
+  "inventory_count": 33,
+  "initial_missing": 12,
+  "updates": [
+    {
+      "model": "IBM RT PC Model 020",
+      "action": "fill",
+      "photo": {
+        "remote_url": "https://upload.wikimedia.org/wikipedia/commons/3/36/IBM_RT_PC_at_Vintage_Computer_Festival_Soutwest_%281%29.jpg",
+        "thumbnail_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/IBM_RT_PC_at_Vintage_Computer_Festival_Soutwest_%281%29.jpg/960px-IBM_RT_PC_at_Vintage_Computer_Festival_Soutwest_%281%29.jpg",
+        "caption": "IBM RT PC 6150: telaio tower comune ai modelli 020/025/A25; configurazione non identificata. VCF Southwest 2023.",
+        "author": "David Karguth; pubblicazione Patrick Finnegan (crediti Commons)",
+        "license_name": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:IBM_RT_PC_at_Vintage_Computer_Festival_Soutwest_(1).jpg"
+      },
+      "match_scope": "verified_chassis_family",
+      "identity_evidence": "La documentazione IBM 186-006, riportata da Ardent Tool, identifica 020/025/A25 come tipo 6150 tower; la foto mostra quel telaio, non la configurazione interna.",
+      "reference_url": "https://www.ardent-tool.com/615x/6150.html"
+    },
+    {
+      "model": "IBM RT PC Model 025",
+      "action": "fill",
+      "photo": {
+        "remote_url": "https://upload.wikimedia.org/wikipedia/commons/3/36/IBM_RT_PC_at_Vintage_Computer_Festival_Soutwest_%281%29.jpg",
+        "thumbnail_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/IBM_RT_PC_at_Vintage_Computer_Festival_Soutwest_%281%29.jpg/960px-IBM_RT_PC_at_Vintage_Computer_Festival_Soutwest_%281%29.jpg",
+        "caption": "IBM RT PC 6150: telaio tower comune ai modelli 020/025/A25; configurazione non identificata. VCF Southwest 2023.",
+        "author": "David Karguth; pubblicazione Patrick Finnegan (crediti Commons)",
+        "license_name": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:IBM_RT_PC_at_Vintage_Computer_Festival_Soutwest_(1).jpg"
+      },
+      "match_scope": "verified_chassis_family",
+      "identity_evidence": "La documentazione IBM 186-006, riportata da Ardent Tool, identifica 020/025/A25 come tipo 6150 tower; la foto mostra quel telaio, non la configurazione interna.",
+      "reference_url": "https://www.ardent-tool.com/615x/6150.html"
+    },
+    {
+      "model": "IBM RT PC Model A25",
+      "action": "fill",
+      "photo": {
+        "remote_url": "https://upload.wikimedia.org/wikipedia/commons/3/36/IBM_RT_PC_at_Vintage_Computer_Festival_Soutwest_%281%29.jpg",
+        "thumbnail_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/IBM_RT_PC_at_Vintage_Computer_Festival_Soutwest_%281%29.jpg/960px-IBM_RT_PC_at_Vintage_Computer_Festival_Soutwest_%281%29.jpg",
+        "caption": "IBM RT PC 6150: telaio tower comune ai modelli 020/025/A25; configurazione non identificata. VCF Southwest 2023.",
+        "author": "David Karguth; pubblicazione Patrick Finnegan (crediti Commons)",
+        "license_name": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:IBM_RT_PC_at_Vintage_Computer_Festival_Soutwest_(1).jpg"
+      },
+      "match_scope": "verified_chassis_family",
+      "identity_evidence": "La documentazione IBM 186-006, riportata da Ardent Tool, identifica 020/025/A25 come tipo 6150 tower; la foto mostra quel telaio, non la configurazione interna.",
+      "reference_url": "https://www.ardent-tool.com/615x/6150.html"
+    },
+    {
+      "model": "Multistation 5550",
+      "action": "fill",
+      "photo": {
+        "remote_url": "https://upload.wikimedia.org/wikipedia/commons/f/f1/IBM_5550.jpg",
+        "thumbnail_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/IBM_5550.jpg/960px-IBM_5550.jpg",
+        "caption": "Famiglia IBM 5550: unità centrale 5551 e display 5555, UEC Communication Museum, Tokyo.",
+        "author": "Darklanlan",
+        "license_name": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:IBM_5550.jpg"
+      },
+      "match_scope": "documented_family_member",
+      "identity_evidence": "La descrizione Commons identifica unità 5551 e display 5555; immagine utilizzata nella voce IBM 5550. Non si presume una revisione o configurazione specifica.",
+      "reference_url": "https://en.wikipedia.org/wiki/IBM_5550"
+    },
+    {
+      "model": "PS/1 Model 2011",
+      "action": "replace_automatic",
+      "wrong_sources": [
+        "https://commons.wikimedia.org/wiki/File:IBM_PS2_model_25_(1).jpg"
+      ],
+      "photo": {
+        "remote_url": "https://upload.wikimedia.org/wikipedia/commons/b/b9/IBM_PS1_2011%2C_ValorosoIT_collection_1.jpg",
+        "thumbnail_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/IBM_PS1_2011%2C_ValorosoIT_collection_1.jpg/960px-IBM_PS1_2011%2C_ValorosoIT_collection_1.jpg",
+        "caption": "IBM PS/1 Model 2011 — collezione ValorosoIT.",
+        "author": "ValorosoIT",
+        "license_name": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:IBM_PS1_2011,_ValorosoIT_collection_1.jpg"
+      },
+      "match_scope": "exact_model",
+      "identity_evidence": "Descrizione e nome del file Commons indicano esplicitamente PS/1 Model 2011."
+    },
+    {
+      "model": "PS/1 Model 2168",
+      "action": "fill",
+      "photo": {
+        "remote_url": "https://upload.wikimedia.org/wikipedia/commons/7/77/IBM_PS_1_Front_%282954638472%29_%28cropped%29.jpg",
+        "thumbnail_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/IBM_PS_1_Front_%282954638472%29_%28cropped%29.jpg/960px-IBM_PS_1_Front_%282954638472%29_%28cropped%29.jpg",
+        "caption": "IBM PS/1 2168, vista frontale del telaio a torre.",
+        "author": "Matt Quelch from Hampshire, UK",
+        "license_name": "CC BY-SA 2.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:IBM_PS_1_Front_(2954638472)_(cropped).jpg"
+      },
+      "match_scope": "article_identification",
+      "identity_evidence": "La voce IBM PS/1 identifica esplicitamente questa foto come IBM PS/1 2168.",
+      "reference_url": "https://en.wikipedia.org/wiki/IBM_PS/1"
+    },
+    {
+      "model": "IBM PC Jr",
+      "action": "improve_automatic",
+      "old_cover_sources": [
+        "https://commons.wikimedia.org/wiki/File:IBM_PC_Jr_Teardown.jpg"
+      ],
+      "photo": {
+        "remote_url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Ibm_pcjr_with_display.jpg",
+        "thumbnail_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Ibm_pcjr_with_display.jpg/960px-Ibm_pcjr_with_display.jpg",
+        "caption": "IBM PCjr con monitor originale e tastiera chiclet.",
+        "author": "Rik Myslewski",
+        "license_name": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Ibm_pcjr_with_display.jpg"
+      },
+      "match_scope": "exact_model",
+      "identity_evidence": "Descrizione Commons: IBM PCjr con display originale; la precedente foto dello smontaggio resta nella galleria."
+    },
+    {
+      "model": "ThinkPad 600",
+      "action": "replace_automatic",
+      "wrong_sources": [
+        "https://commons.wikimedia.org/wiki/File:IBM_ThinkPad_600X_7608.jpg"
+      ],
+      "photo": {
+        "remote_url": "https://www.thinkwiki.org/w/images/4/46/ThinkPad600.jpg",
+        "thumbnail_url": "https://www.thinkwiki.org/w/images/4/46/ThinkPad600.jpg",
+        "caption": "ThinkPad 600 secondo ThinkWiki; immagine di riferimento della serie, revisione interna non identificata. Caricamento Wyrfel.",
+        "author": null,
+        "license_name": "GFDL (politica generale ThinkWiki; versione non specificata)",
+        "license_url": "https://www.thinkwiki.org/wiki/ThinkWiki:General_disclaimer",
+        "source_url": "https://www.thinkwiki.org/w/index.php?title=File:ThinkPad600.jpg&oldid=15650"
+      },
+      "match_scope": "identified_by_source_revision_unconfirmed",
+      "identity_evidence": "La pagina del file e la categoria 600 lo identificano come ThinkPad 600. La stessa foto è usata anche per 600E/600X: non è una prova della configurazione interna. File 277×275 pixel, autore fotografico non indicato, caricato da Wyrfel. Politica generale ThinkWiki: GNU Free Documentation License, salvo diversa indicazione; nessuna eccezione indicata nella pagina del file.",
+      "reference_url": "https://www.thinkwiki.org/wiki/Category:600"
+    },
+    {
+      "model": "PS/2 Model 35 SX",
+      "action": "remove_wrong_automatic",
+      "wrong_sources": [
+        "https://commons.wikimedia.org/wiki/File:IBM_PS2_(R)_model_30_(white_background).jpg"
+      ],
+      "match_scope": "rejected_wrong_model",
+      "identity_evidence": "Il file automatico identifica un Model 30; non è una fotografia verificata del Model 35 SX."
+    }
+  ],
+  "unresolved": [
+    {
+      "model": "IBM RT PC Model 010",
+      "reason": "Tipo 6151 desktop: la foto verificata del 6150 tower non viene riutilizzata.",
+      "references": [
+        "https://www.ardent-tool.com/615x/6150.html",
+        "https://www.ardent-tool.com/615x/6151.html"
+      ]
+    },
+    {
+      "model": "IBM RT PC Model 015",
+      "reason": "Nessuna foto con corrispondenza documentata alla variante 015; nessuna assegnazione automatica della torre 6150.",
+      "references": [
+        "https://en.wikipedia.org/wiki/IBM_RT_PC"
+      ]
+    },
+    {
+      "model": "RS/6000 Type 7009 Model C10 Server",
+      "reason": "Nessuna foto verificata del tipo 7009 C10; le immagini RS/6000 di altri tipi sono state escluse.",
+      "references": [
+        "https://en.wikipedia.org/wiki/IBM_RS/6000"
+      ]
+    },
+    {
+      "model": "PS/1 Model 2121",
+      "reason": "Trovate foto sul wiki esterno, ma senza autore/licenza documentati. Il file riporta elaborazione eBay. Non viene attribuita una licenza aperta.",
+      "references": [
+        "https://wiki.preterhuman.net/IBM_PS/1_2121",
+        "https://wiki.preterhuman.net/File:2121-1.jpg"
+      ]
+    },
+    {
+      "model": "PS/1 Model 2133",
+      "reason": "Trovate foto specifiche sul wiki esterno, senza licenza documentata; le foto Commons generiche PS/1 non provano il modello 2133.",
+      "references": [
+        "https://wiki.preterhuman.net/IBM_PS/1_2133"
+      ]
+    },
+    {
+      "model": "PS/2 Note N51 SX",
+      "reason": "Nessuna foto specifica verificata; il N33 trovato da Commons è un modello differente.",
+      "references": [
+        "https://en.wikipedia.org/wiki/IBM_PS/2_Note"
+      ]
+    },
+    {
+      "model": "PS/note 182",
+      "reason": "Nessuna foto specifica verificata; non vengono riutilizzati N33 o PS/note 425.",
+      "references": [
+        "https://en.wikipedia.org/wiki/IBM_PS/2_Note"
+      ]
+    },
+    {
+      "model": "PS/2 Model 35 SX",
+      "reason": "Rimossa soltanto l’associazione automatica errata al Model 30; nessuna alternativa identificata con licenza documentata.",
+      "references": [
+        "https://www.ardent-tool.com/35_40/"
+      ]
+    }
+  ],
+  "policy": "Solo fotografie e relative fonti. Le foto personali e le copertine cambiate dopo l’export sono conservate. Le foto di telaio/famiglia sono dichiarate esplicitamente; non si attribuiscono licenze alle immagini esterne prive di una dichiarazione."
+}

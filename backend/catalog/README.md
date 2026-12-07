@@ -1,16 +1,16 @@
 # Catalogo distribuito
 
-Pacchetto `catalog-20261207-spectrum-v1`, derivato dall'export locale del
-proprietario `catalog-20261207-172345-c132def5` e dall'aggiornamento documentato
-dei tre Spectrum, verificato il 7 dicembre 2026. Contiene 1.103 sistemi,
-161 produttori, 9.047 specifiche e 7.502 fonti, con 5 immagini locali e 885
+Pacchetto `catalog-20261207-ibm-photos-v1`, derivato dall'export locale del
+proprietario `catalog-20261207-172345-c132def5` e dagli aggiornamenti documentati
+Spectrum e fotografie IBM, verificato il 7 dicembre 2026. Contiene 1.103 sistemi,
+161 produttori, 9.047 specifiche e 7.513 fonti, con 5 immagini locali e 885
 immagini esterne collegate. Nessun dato del catalogo cloud di test è incluso.
 
 In assenza del manifest l'applicazione parte vuota. Quando il pacchetto è
 presente, il primo avvio lo carica soltanto su un archivio nuovo. Un database
 già popolato o svuotato intenzionalmente non viene ripopolato né sovrascritto.
 
-I dati originali sono conservati: 32 immagini hanno autore o licenza incompleti,
+I dati originali sono conservati: 33 immagini hanno autore o licenza incompleti,
 senza licenze aggiunte arbitrariamente. Le condizioni restano quelle delle
 rispettive fonti; il pacchetto non attribuisce una licenza unica ai materiali.
 Vedere i [testi di licenza e gli avvisi di copyright](../licenses/catalog/README.md)
