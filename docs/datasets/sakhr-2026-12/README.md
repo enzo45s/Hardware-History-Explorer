@@ -1,3 +1,5 @@
+> **Documentazione storica.** I programmi e i pacchetti di popolamento citati sono stati ritirati. Le istruzioni CLI di questa pagina non si applicano alla distribuzione corrente; usare Amministrazione per importare nuovi file. Originali recuperabili dalla revisione Git `fc7b9f8`.
+
 # Sakhr: foto, memoria e caratteristiche per tutte le schede esistenti
 
 Supplemento compilato il **3 dicembre 2026** per i **10 Sakhr già presenti** nel

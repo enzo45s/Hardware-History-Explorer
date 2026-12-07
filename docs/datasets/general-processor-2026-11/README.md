@@ -1,6 +1,8 @@
+> **Documentazione storica.** I programmi e i pacchetti di popolamento citati sono stati ritirati. Le istruzioni CLI di questa pagina non si applicano alla distribuzione corrente; usare Amministrazione per importare nuovi file. Originali recuperabili dalla revisione Git `fc7b9f8`.
+
 # General Processor — ricerca e importazione del 24 novembre 2026
 
-Il [pacchetto offline](../../../backend/app/importing/data/general-processor-v1.json)
+Il [pacchetto offline](https://github.com/enzo45s/Hardware-History-Explorer/blob/fc7b9f8/backend/app/importing/data/general-processor-v1.json)
 aggiunge il produttore fiorentino, il suo profilo documentato e i prodotti
 identificati nelle fonti consultate. Non ricrea il progetto, non introduce tabelle,
 pannelli, code, scraping all’avvio o API a pagamento.

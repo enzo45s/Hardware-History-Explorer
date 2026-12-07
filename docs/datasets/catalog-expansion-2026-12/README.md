@@ -1,3 +1,5 @@
+> **Documentazione storica.** I programmi e i pacchetti di popolamento citati sono stati ritirati. Le istruzioni CLI di questa pagina non si applicano alla distribuzione corrente; usare Amministrazione per importare nuovi file. Originali recuperabili dalla revisione Git `fc7b9f8`.
+
 # MSX, cronologia Olivetti, Texas Instruments e Rockwell
 
 Ricerca del **3 dicembre 2026**, applicazione esplicita e senza chiamate API a
@@ -61,7 +63,7 @@ ripristina computer cancellati successivamente.
 [Inventario delle schede, fonti e fotografie](inventario.md).
 [Lacune documentate e limiti](lacune.json).
 Il pacchetto completo è in
-[`backend/app/importing/data/catalog-expansion-2026-12-v1.json`](../../../backend/app/importing/data/catalog-expansion-2026-12-v1.json).
+[`backend/app/importing/data/catalog-expansion-2026-12-v1.json`](https://github.com/enzo45s/Hardware-History-Explorer/blob/fc7b9f8/backend/app/importing/data/catalog-expansion-2026-12-v1.json).
 
 ## Correttezza e conservazione
 

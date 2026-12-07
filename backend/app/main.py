@@ -15,7 +15,6 @@ from sqlalchemy import create_engine, select, func, or_, event, case
 from sqlalchemy.orm import Session, sessionmaker, selectinload
 from .models import *
 from . import catalog_revision as catalog_revision_store
-from .seed import seed
 from . import import_models
 from .import_models import ComputerAlias
 from . import photo_jobs
@@ -63,17 +62,27 @@ async def lifespan(app):
  ensure_catalog_schema(engine)
  from .catalog_revision import ensure_schema as ensure_revision_schema
  ensure_revision_schema(engine)
- with SessionLocal() as db: seed(db)
- if os.getenv('HHE_MANUFACTURER_ENRICHMENT_AUTO','1')!='0':
-  from .manufacturer_enrichment import apply_enrichment
-  with SessionLocal() as db:
-   report=apply_enrichment(db)
-   log.info('Profili produttori: aggiornati %s; pacchetto %s.',report['updated'],report['version'])
  log.info('Avvio HHE: recupero dei prezzi e controllo delle categorie.')
  from .importing.price_recovery import recover_price_contexts
  with SessionLocal() as db: recover_price_contexts(db)
  from .importing.classification import normalize_categories
  with SessionLocal() as db: normalize_categories(db)
+ # Finished archives may be restored from a revision preceding the last
+ # one-off CPU/clock commands. Retiring those commands must not strand the
+ # pending correction: complete the approved policies once, in the services.
+ from .catalog_cleanup import physical_mode
+ from .cpu_normalization import enabled as cpu_enabled, apply as normalize_cpu
+ from .clock_normalization import enabled as clock_enabled, apply as normalize_clocks
+ with SessionLocal() as db:
+  if physical_mode(db):
+   if not cpu_enabled(db):
+    db.rollback()
+    report=normalize_cpu(db)
+    log.info('Normalizzazione CPU integrata: %s rettifiche.',report['changed'])
+   if not clock_enabled(db):
+    db.rollback()
+    report=normalize_clocks(db)
+    log.info('Normalizzazione clock integrata: %s rettifiche.',report['changed'])
  log.info('Avvio HHE: normalizzazione del catalogo; attendere il completamento prima di riavviare.')
  with SessionLocal() as db: refresh_pending(db)
  log.info('Avvio HHE: database pronto.')
@@ -428,8 +437,8 @@ async def assistant(data:Question,db:Session=Depends(get_db)):
 
 from .admin import create_admin_router
 app.include_router(create_admin_router(get_db))
-from .manufacturer_enrichment import create_router as create_manufacturer_enrichment_router
-app.include_router(create_manufacturer_enrichment_router(get_db))
+from .manufacturer_reports import create_router as create_manufacturer_report_router
+app.include_router(create_manufacturer_report_router(get_db))
 from .importing.router import create_import_router
 app.include_router(create_import_router(get_db))
 from .archive import create_archive_router
@@ -439,7 +448,5 @@ from .importing.classification import create_classification_router
 app.include_router(create_classification_router(get_db))
 from .importing.regional import create_regional_router
 app.include_router(create_regional_router(get_db))
-from .importing.enrichment import create_enrichment_router
-app.include_router(create_enrichment_router(get_db))
 from .importing.bulk1000bit import create_bulk_router
 app.include_router(create_bulk_router(get_db))

@@ -1,3 +1,5 @@
+> **Documentazione storica.** I programmi e i pacchetti di popolamento citati sono stati ritirati. Le istruzioni CLI di questa pagina non si applicano alla distribuzione corrente; usare Amministrazione per importare nuovi file. Originali recuperabili dalla revisione Git `fc7b9f8`.
+
 # Ricerca e raccolta dei profili dei produttori
 
 Ricerca del **23 novembre 2026** sui 184 nomi presenti nella copia di catalogo
@@ -5,7 +7,7 @@ fornita dall'utente. I profili riguardano aziende, marchi, collaborazioni,
 pubblicazioni e alcuni progettisti: non tutti rappresentano una società.
 
 La raccolta versionata è
-[`manufacturers-v1.json`](../backend/app/importing/data/manufacturers-v1.json).
+[`manufacturers-v1.json`](https://github.com/enzo45s/Hardware-History-Explorer/blob/fc7b9f8/backend/app/importing/data/manufacturers-v1.json).
 Contiene dati effettivamente ricercati, descrizioni italiane, citazioni per
 campo, identificativi e revisioni delle entità consultate e lacune. È un
 pacchetto editoriale offline, non un generatore di biografie o uno scraper
@@ -131,7 +133,7 @@ pacchetto.
 Il file indicato dall’utente,
 [Albert Computers Inc. Logo.png](https://commons.wikimedia.org/wiki/File:Albert_Computers_Inc._Logo.png),
 è disponibile nel pacchetto circoscritto
-[`manufacturer-albert-logo-v1.json`](../backend/app/importing/data/manufacturer-albert-logo-v1.json).
+[`manufacturer-albert-logo-v1.json`](https://github.com/enzo45s/Hardware-History-Explorer/blob/fc7b9f8/backend/app/importing/data/manufacturer-albert-logo-v1.json).
 Non riapplica la raccolta generale né modifica descrizioni, dati aziendali e
 fonti storiche esistenti. Aggiorna solo i campi mancanti del logo Albert.
 
@@ -166,7 +168,7 @@ produttori passano sia su SQLite sia su PostgreSQL.
 
 Il [file Commons indicato dall’utente](https://commons.wikimedia.org/wiki/File:Logo_retr%C3%B2_Unitron_Eletr%C3%B4nica.png)
 è disponibile nel pacchetto circoscritto
-[`manufacturer-unitron-logo-v1.json`](../backend/app/importing/data/manufacturer-unitron-logo-v1.json).
+[`manufacturer-unitron-logo-v1.json`](https://github.com/enzo45s/Hardware-History-Explorer/blob/fc7b9f8/backend/app/importing/data/manufacturer-unitron-logo-v1.json).
 Aggiorna soltanto i cinque campi mancanti del logo di **Unitron Eletronica**
 (anche nella grafia **Unitron Eletrônica**); non riapplica gli altri profili,
 non modifica storia e sistemi e non si abbina alla Unitron tedesca o alla

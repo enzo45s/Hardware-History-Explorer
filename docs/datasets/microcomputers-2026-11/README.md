@@ -1,6 +1,8 @@
+> **Documentazione storica.** I programmi e i pacchetti di popolamento citati sono stati ritirati. Le istruzioni CLI di questa pagina non si applicano alla distribuzione corrente; usare Amministrazione per importare nuovi file. Originali recuperabili dalla revisione Git `fc7b9f8`.
+
 # NewBrain, Micro-Professor I e Robotron — 24 novembre 2026
 
-[Pacchetto offline](../../../backend/app/importing/data/microcomputers-2026-11-v1.json)
+[Pacchetto offline](https://github.com/enzo45s/Hardware-History-Explorer/blob/fc7b9f8/backend/app/importing/data/microcomputers-2026-11-v1.json)
 con cinque schede, cinque configurazioni, **87 specifiche con fonte individuale**,
 cinque descrizioni italiane originali, dieci note, sei commercializzazioni
 (quattro prezzi) e cinque fotografie Commons. Riusa entità e percorsi esistenti:

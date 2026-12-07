@@ -1,3 +1,5 @@
+> **Documentazione storica.** I programmi e i pacchetti di popolamento citati sono stati ritirati. Le istruzioni CLI di questa pagina non si applicano alla distribuzione corrente; usare Amministrazione per importare nuovi file. Originali recuperabili dalla revisione Git `fc7b9f8`.
+
 # RAM mancante — ricerca del 21 novembre 2026
 
 L’esame della copia del dump fornito dall’operatore ha rilevato **408 sistemi

@@ -1,5 +1,6 @@
 """Isolated databases: never run tests against development or production data."""
 import os
+from contextlib import asynccontextmanager
 from pathlib import Path
 from tempfile import TemporaryDirectory
 
@@ -12,11 +13,28 @@ if make_url(_test_url).get_backend_name() != 'sqlite' and not make_url(_test_url
     raise RuntimeError('HHE_TEST_DATABASE_URL must use a dedicated database ending in _test')
 os.environ['DATABASE_URL'] = _test_url
 os.environ['UPLOAD_DIR'] = str(Path(_test_files.name) / 'uploads')
-os.environ['HHE_MANUFACTURER_ENRICHMENT_AUTO'] = '0'  # Tests use only their explicit synthetic evidence.
 
 from app.main import Base, app, engine, UPLOAD_DIR  # noqa: E402
 from migrations.retire_admin_tools import migrate as retire_admin_tools
 from fastapi.testclient import TestClient  # noqa: E402
+import app.main as app_module
+from demo_catalog import seed as demo_seed
+
+# Only test processes install demo data. The real application starts empty and
+# has no seed module/hook. Existing no_seed fixtures control this test helper.
+app_module.seed = demo_seed
+production_lifespan = app.router.lifespan_context
+
+
+@asynccontextmanager
+async def test_lifespan(application):
+    with app_module.SessionLocal() as db:
+        app_module.seed(db)
+    async with production_lifespan(application):
+        yield
+
+
+app.router.lifespan_context = test_lifespan
 
 # Reusable isolated PostgreSQL test databases may still have the old queue FKs.
 retire_admin_tools(engine)

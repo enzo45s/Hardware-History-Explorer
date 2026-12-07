@@ -10,7 +10,7 @@ from .source_policy import is_mame_source
 from .importing.normalize import name_key
 from .importing.identity import price_model_keys
 
-PROOFS = Path(__file__).parent/'importing/data/commercial-dates-v1.json'
+PROOFS = Path(__file__).parent/'data/commercial-dates-v1.json'
 
 
 def evidence(computer, release, history):

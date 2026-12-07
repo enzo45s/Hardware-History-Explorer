@@ -203,11 +203,11 @@ def refresh_pending(db, *, commit=True, force=False, locked=False):
         catalog_lock(db)
     # Opt-in, audited correction of primary CPU assertions. It runs on writes
     # before either storage mode rebuilds its catalog; never in a display path.
-    from .cpu_cleanup import enabled as cpu_enabled, write_pending as clean_cpu
+    from .cpu_normalization import enabled as cpu_enabled, write_pending as clean_cpu
     if cpu_enabled(db):
         ids = list(db.scalars(select(CatalogDirty.computer_id).order_by(CatalogDirty.computer_id)))
         clean_cpu(db, ids)
-    from .clock_cleanup import enabled as clock_enabled, write_pending as clean_clocks
+    from .clock_normalization import enabled as clock_enabled, write_pending as clean_clocks
     if clock_enabled(db):
         ids = list(db.scalars(select(CatalogDirty.computer_id).order_by(CatalogDirty.computer_id)))
         clean_clocks(db, ids)

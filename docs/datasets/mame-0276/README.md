@@ -1,3 +1,5 @@
+> **Documentazione storica.** I programmi e i pacchetti di popolamento citati sono stati ritirati. Le istruzioni CLI di questa pagina non si applicano alla distribuzione corrente; usare Amministrazione per importare nuovi file. Originali recuperabili dalla revisione Git `fc7b9f8`.
+
 # Corpus multimarca MAME 0.276 — 1.139 schede candidate
 
 Pacchetto pronto per **CSV / JSON autorizzato** di Hardware History Explorer.
@@ -88,11 +90,11 @@ riconoscimento dei valori testuali del processore emulato.
 
 | File da caricare | Schede nel file | Totale atteso, partendo da zero |
 |---|---:|---:|
-| [batch-01.json](batch-01.json) | 250 | 250 |
-| [batch-02.json](batch-02.json) | 250 | 500 |
-| [batch-03.json](batch-03.json) | 250 | 750 |
-| [batch-04.json](batch-04.json) | 250 | 1.000 |
-| [batch-05.json](batch-05.json) | 139 | **1.139** |
+| [batch-01.json](https://github.com/enzo45s/Hardware-History-Explorer/blob/fc7b9f8/docs/datasets/mame-0276/batch-01.json) | 250 | 250 |
+| [batch-02.json](https://github.com/enzo45s/Hardware-History-Explorer/blob/fc7b9f8/docs/datasets/mame-0276/batch-02.json) | 250 | 500 |
+| [batch-03.json](https://github.com/enzo45s/Hardware-History-Explorer/blob/fc7b9f8/docs/datasets/mame-0276/batch-03.json) | 250 | 750 |
+| [batch-04.json](https://github.com/enzo45s/Hardware-History-Explorer/blob/fc7b9f8/docs/datasets/mame-0276/batch-04.json) | 250 | 1.000 |
+| [batch-05.json](https://github.com/enzo45s/Hardware-History-Explorer/blob/fc7b9f8/docs/datasets/mame-0276/batch-05.json) | 139 | **1.139** |
 
 I file vanno da circa 1,14 a 2,59 MB, sotto il limite di 8 MB e 1.000 record
 per upload. Questi conteggi valgono applicando tutte le righe a un catalogo

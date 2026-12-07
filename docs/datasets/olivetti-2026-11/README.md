@@ -1,3 +1,5 @@
+> **Documentazione storica.** I programmi e i pacchetti di popolamento citati sono stati ritirati. Le istruzioni CLI di questa pagina non si applicano alla distribuzione corrente; usare Amministrazione per importare nuovi file. Originali recuperabili dalla revisione Git `fc7b9f8`.
+
 # Arricchimento tecnico Olivetti — 20 novembre 2026
 
 L’HTML del catalogo fornito dall’operatore contiene **81 schede Olivetti**.

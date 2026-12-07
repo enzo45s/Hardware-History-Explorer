@@ -1,5 +1,4 @@
 import json
-from pathlib import Path
 
 import pytest
 from sqlalchemy import select
@@ -8,9 +7,23 @@ from app.main import SessionLocal
 from app.models import Computer, Manufacturer, Configuration, Specification
 from app.import_models import ImportClaim, ImportRow
 from app.importing.normalize import Record
-from app.importing.ram_enrichment import documented_ram, validate_enrichment, has_documented_ram
+from app.importing.ram_validation import documented_ram, validate_enrichment, has_documented_ram
 
-PACKAGE = Path(__file__).resolve().parents[2] / 'docs/datasets/ram-2026-11/ram-mancante.json'
+def ram_payload():
+    # Synthetic import data: exercise constraints without distributing the
+    # historical population package or treating fixtures as real research.
+    rows = [('Apple','Lisa',{'numeric_value':512,'unit':'KB'}),
+            ('DEC','PDP-1',{'text_value':'4096 parole da 18 bit'}),
+            ('SGI','IRIS Indigo R4000',{'numeric_value':96,'unit':'MB','property_name':'Capacità massima riportata'}),
+            ('Synthetic absent maker','Synthetic absent computer',{'numeric_value':64,'unit':'KB'})]
+    return {'_metadata':{'import_mode':'existing_only','enrichment_mode':'missing_ram_only'},
+        'records':[{'manufacturer':maker,'model_name':name,
+            'source':{'title':'Synthetic test evidence','url':'https://example.org/ram-fixture'},
+            'configurations':[{'variant_name':'Scheda tecnica','specifications':[{
+                'component_type':'RAM','property_name':'Capacità',**value,
+                'source':{'title':'Synthetic test evidence','url':'https://example.org/ram-fixture'},
+                'evidence':'Synthetic fixture, not historical research.','estimated':False}]}]} for maker,name,value in rows]}
+
 
 
 @pytest.mark.parametrize('component,prop,number,text,unit,expected', [
@@ -48,10 +61,10 @@ def apply(client, job):
 
 
 def test_package_is_sourced_ram_only_and_keeps_unit_and_scope_distinctions():
-    data = json.loads(PACKAGE.read_text())
+    data = ram_payload()
     assert data['_metadata']['import_mode'] == 'existing_only'
     assert data['_metadata']['enrichment_mode'] == 'missing_ram_only'
-    assert len(data['records']) >= 140
+    assert len(data['records']) == 4
     assert len({(r['manufacturer'], r['model_name']) for r in data['records']}) == len(data['records'])
     for original in data['records']:
         row = Record.model_validate(original).model_dump(mode='json', exclude_none=True)
@@ -68,7 +81,7 @@ def test_package_is_sourced_ram_only_and_keeps_unit_and_scope_distinctions():
 
 
 def test_real_package_fills_existing_records_without_mutating_text_prices_photos_or_verified_status(client):
-    payload = json.loads(PACKAGE.read_text())
+    payload = ram_payload()
     absent = payload['records'][-1]
     with SessionLocal() as db:
         makers = {}
@@ -99,7 +112,7 @@ def test_real_package_fills_existing_records_without_mutating_text_prices_photos
 
 
 def test_ram_added_between_preview_and_apply_is_preserved_including_ambiguous_units(client):
-    data = json.loads(PACKAGE.read_text()); data['records'] = [next(r for r in data['records'] if r['model_name'] == 'Lisa')]
+    data = ram_payload(); data['records'] = [next(r for r in data['records'] if r['model_name'] == 'Lisa')]
     with SessionLocal() as db:
         c = Computer(manufacturer=db.scalar(select(Manufacturer).where(Manufacturer.name == 'Apple')), model_name='Lisa')
         db.add(c); db.commit(); cid = c.id
@@ -118,7 +131,7 @@ def test_ram_added_between_preview_and_apply_is_preserved_including_ambiguous_un
 
 
 def test_ram_package_cannot_import_other_fields(client):
-    data = json.loads(PACKAGE.read_text()); data['records'] = [data['records'][0]]
+    data = ram_payload(); data['records'] = [data['records'][0]]
     data['records'][0]['description'] = 'Non autorizzata dal vincolo RAM.'
     job = upload(client, data)
     assert apply(client, job)['counts'] == {'invalid': 1}

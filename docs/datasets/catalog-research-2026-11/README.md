@@ -1,3 +1,5 @@
+> **Documentazione storica.** I programmi e i pacchetti di popolamento citati sono stati ritirati. Le istruzioni CLI di questa pagina non si applicano alla distribuzione corrente; usare Amministrazione per importare nuovi file. Originali recuperabili dalla revisione Git `fc7b9f8`.
+
 # Revisione NEC, NeXT, Kaypro, SGI, Daewoo, Fenner e H/H
 
 Ricerca del **25 novembre 2026**. Il pacchetto offline contiene **103 schede**:

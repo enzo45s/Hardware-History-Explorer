@@ -58,7 +58,7 @@ def test_atari_one_sheet_repeated_cpu_once_scoped_clocks_and_complementary_specs
 
 def test_real_distributed_atari_records_merge_without_fabricating_missing_values():
     root = Path(__file__).resolve().parents[2]
-    records = json.loads((root / 'docs/datasets/mame-0276/batch-01.json').read_text(encoding='utf-8'))['records']
+    records = json.loads((root / 'backend/tests/fixtures/atari400-projection.json').read_text(encoding='utf-8'))['records']
     record = next(r for r in records if r['model_name'] == 'Atari 400')
     rows = []
     for i, cfg in enumerate(record['configurations'], 1):

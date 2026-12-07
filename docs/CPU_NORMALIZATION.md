@@ -5,44 +5,21 @@ documentato, e il modello/codice del processore. La rettifica scrive nella
 tabella SQL `specifications`: catalogo, editor, confronto e assistente leggono
 gli stessi dati corretti. Non è un filtro sul testo visualizzato.
 
-## Applicazione sul database locale
+## Distribuzione corrente
 
-Dalla cartella del repository, con Docker Desktop avviato, dopo aver aggiornato
-il branch `feat/historical-data-import`:
+I precedenti comandi di popolamento sono stati ritirati. La logica continua
+a funzionare come servizio interno del catalogo, in `backend/app/cpu_normalization.py`.
+Le registrazioni storiche e i dati corretti sono conservati nel database;
+non occorre ripetere una pulizia manuale. Aggiornare normalmente API e web:
 
 ```bash
 git pull --ff-only
-docker compose -p hhe-import-test up -d --build --wait --wait-timeout 900 api web
-
-# Anteprima: non scrive nel database.
-docker compose -p hhe-import-test exec api python -m app.cpu_cleanup
-
-# Rettifica in una transazione e attiva la manutenzione per le modifiche future.
-docker compose -p hhe-import-test exec api python -m app.cpu_cleanup --apply
+docker compose -p hhe-import-test up -d --build --wait --wait-timeout 900
 ```
 
-Usare il nome Compose del proprio archivio se diverso da `hhe-import-test`.
-Conservare prima un backup con lo strumento di trasferimento già previsto dal
-progetto. Non occorre reimportare il database né svuotare il catalogo.
-
-Il risultato contiene `examined` (campi esaminati), `changed` (campi rettificati),
-`computers` (schede interessate), `details` (informazioni separate) e `unresolved`
-(affermazioni non interpretabili con sicurezza). `--apply` riporta anche
-`added_specifications`. I conteggi dipendono dal database effettivo.
-Per salvare l'elenco completo prima di applicare:
-
-```bash
-docker compose -p hhe-import-test exec api python -m app.cpu_cleanup --report /tmp/cpu-report.json
-docker compose -p hhe-import-test cp api:/tmp/cpu-report.json ./cpu-report.json
-```
-
-L'anteprima non attiva alcuna manutenzione. Dopo la prima applicazione,
-`catalog_store.refresh_pending` rettifica fisicamente anche i nuovi dati CPU
-scritti da importazioni, editor o strumenti SQL, prima di aggiornare il catalogo.
-La normale coda di invalidazione e il contatore di revisione aggiornano anche
-le viste aperte. Le letture di presentazione non riscrivono i valori CPU.
-Un testo futuro non riconoscibile rimane intatto ed è segnalato da una nuova
-anteprima: non viene troncato per farlo sembrare normalizzato.
+Le verifiche e i conteggi seguenti documentano la precedente applicazione
+sulla copia del catalogo. Gli strumenti originali sono recuperabili dalla
+revisione Git `fc7b9f8`.
 
 ## Regole e conservazione delle informazioni
 

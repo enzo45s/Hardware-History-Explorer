@@ -5,42 +5,21 @@ non un filtro del frontend. Il campo CPU · Frequenza diventa un numero in MHz:
 le alternative regionali, le grafie arrotondate e le righe duplicate vengono
 tolte dalle specifiche attive e conservate nell'audit con i dati originali.
 
-## Database locale
+## Distribuzione corrente
 
-Aggiornare il branch `feat/historical-data-import`, conservando un backup con
-lo strumento di trasferimento già previsto dal progetto. Dalla cartella HHE:
+I precedenti comandi di popolamento sono stati ritirati. La logica continua
+a funzionare come servizio interno del catalogo, in `backend/app/clock_normalization.py`.
+Le registrazioni storiche e i dati corretti sono conservati nel database;
+non occorre ripetere una pulizia manuale. Aggiornare normalmente API e web:
 
 ```bash
 git pull --ff-only
-docker compose -p hhe-import-test up -d --build --wait --wait-timeout 900 api web
-
-# Anteprima senza scritture
-docker compose -p hhe-import-test exec api python -m app.clock_cleanup
-
-# Rettifica effettiva del database
-docker compose -p hhe-import-test exec api python -m app.clock_cleanup --apply
+docker compose -p hhe-import-test up -d --build --wait --wait-timeout 900
 ```
 
-Usare il nome Compose del proprio archivio se diverso. Non serve reimportare
-né svuotare il database. Si può salvare il rapporto completo:
-
-```bash
-docker compose -p hhe-import-test exec api python -m app.clock_cleanup --report /tmp/clock-report.json
-docker compose -p hhe-import-test cp api:/tmp/clock-report.json ./clock-report.json
-```
-
-`examined` conta i campi CPU esaminati; `changed` i gruppi rettificati;
-`computers` i computer interessati; `removed` le righe duplicate/alternative
-ritirate; `unresolved` i gruppi senza una quantità/unità interpretabile.
-Questi ultimi restano integralmente intatti, senza inventare MHz o cancellare
-un testo solo perché un'altra riga contiene un numero. I conteggi sul proprio
-archivio possono differire dalla copia cloud.
-
-La prima applicazione attiva la stessa normalizzazione fisica per le scritture
-successive, dopo la pulizia dei modelli CPU e prima della manutenzione del
-catalogo. L'anteprima non attiva alcuna manutenzione. Modificare direttamente
-il valore numerico sopravvissuto resta possibile: la precedente scelta viene
-riutilizzata solo quando il valore non è stato modificato.
+Le verifiche e i conteggi seguenti documentano la precedente applicazione
+sulla copia del catalogo. Gli strumenti originali sono recuperabili dalla
+revisione Git `fc7b9f8`.
 
 ## Scelta del valore
 

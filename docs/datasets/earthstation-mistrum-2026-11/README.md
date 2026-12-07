@@ -1,10 +1,12 @@
+> **Documentazione storica.** I programmi e i pacchetti di popolamento citati sono stati ritirati. Le istruzioni CLI di questa pagina non si applicano alla distribuzione corrente; usare Amministrazione per importare nuovi file. Originali recuperabili dalla revisione Git `fc7b9f8`.
+
 # EarthStation-I e Mistrum — revisione del 24 novembre 2026
 
 Aggiornamento offline di **due schede già esistenti**, richiesto dall’utente.
 La voce catalogata con produttore «Amaterske RADIO» è il **Mistrum**;
 non viene creata una macchina chiamata «Amaterske RADIO».
 
-Il [pacchetto](../../../backend/app/importing/data/earthstation-mistrum-v1.json)
+Il [pacchetto](https://github.com/enzo45s/Hardware-History-Explorer/blob/fc7b9f8/backend/app/importing/data/earthstation-mistrum-v1.json)
 contiene due descrizioni italiane originali, **44 asserzioni tecniche** con
 citazioni individuali, nove note contestuali, otto rettifiche puntuali e quattro
 fotografie collegate per URL. Non introduce tabelle, pannelli, code o ricerche

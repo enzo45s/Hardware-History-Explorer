@@ -7,7 +7,6 @@ from app.catalog_display import configuration_displays, description_text, specif
 from app.main import SessionLocal, EAGER, full
 from app.models import Computer, Configuration, Source, Specification
 from app.assistant_context import retrieve
-from app.importing.enrichment import italian_summary
 
 
 def test_display_keeps_default_ram_separate_from_documented_capacity():
@@ -82,7 +81,6 @@ def test_catalog_editor_compare_and_assistant_keep_raw_evidence(client):
     with SessionLocal() as db:
         loaded = db.scalar(select(Computer).where(Computer.id == 1).options(*EAGER))
         assert loaded.description == original_description
-        assert 'MAME' not in italian_summary(loaded) and 'emulat' not in italian_summary(loaded)
         context = retrieve(db, 'IBM System/360', EAGER, full)
         item = next(r for r in context['computers'] if r['id'] == 1)
         assert item['description'] == record['display_description']

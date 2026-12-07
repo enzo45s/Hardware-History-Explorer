@@ -1,8 +1,9 @@
+"""Explicit demo fixtures for tests and browser CI; excluded from application images."""
 from datetime import date
 from sqlalchemy import select
 from sqlalchemy.orm import Session
-from .models import Manufacturer,Category,Computer,Configuration,Specification,Market,Release,Fact,Source
-from .import_models import ArchiveReset, CatalogReconciliation
+from app.models import Manufacturer,Category,Computer,Configuration,Specification,Market,Release,Fact,Source
+from app.import_models import ArchiveReset, CatalogReconciliation
 
 # Esempi dimostrativi: valori indicativi, non un corpus verificato.
 DATA=[
@@ -36,3 +37,8 @@ def seed(db:Session):
   c.releases.append(Release(market=world,release_date=date(year,1,1),release_precision='year',price_type='launch'))
   db.add(c)
  db.commit()
+
+
+if __name__ == "__main__":
+ from app.main import SessionLocal
+ with SessionLocal() as db: seed(db)

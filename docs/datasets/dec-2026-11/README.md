@@ -1,6 +1,8 @@
+> **Documentazione storica.** I programmi e i pacchetti di popolamento citati sono stati ritirati. Le istruzioni CLI di questa pagina non si applicano alla distribuzione corrente; usare Amministrazione per importare nuovi file. Originali recuperabili dalla revisione Git `fc7b9f8`.
+
 # Ricerca Digital Equipment Corporation — novembre 2026
 
-Il pacchetto offline [dec-research-v1.json](../../../backend/app/importing/data/dec-research-v1.json)
+Il pacchetto offline [dec-research-v1.json](https://github.com/enzo45s/Hardware-History-Explorer/blob/fc7b9f8/backend/app/importing/data/dec-research-v1.json)
 arricchisce 19 schede DEC presenti nella copia del catalogo ricevuta e censisce
 **VAX-11/780, VAX-11/750 e GIGI (VK100)**. Contiene 22 introduzioni italiane,
 181 asserzioni tecniche con fonte ed evidenza individuale, 23 rettifiche puntuali

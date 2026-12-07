@@ -179,21 +179,10 @@ export default function AdminPanel({ revision = 0, onSaved, onDirtyChange, onOpe
   }
   function receive([computers, bibliography, metadata, makers]) { setRecords(computers); setSources(bibliography); setMeta(metadata); setManufacturers(makers); setLoading(false); }
   async function reload() { receive(await loadData()); }
-  async function enrichManufacturers() {
-    if (busy || !discard()) return;
-    setBusy(true); setError(''); setMessage('');
-    try {
-      const result = await api('/admin/manufacturers/enrichment/apply', { method: 'POST' });
-      setDraft(null); setDirty(false); onSaved();
-      setMessage(`Profili aggiornati: ${result.updated}. Descrizioni presenti: ${result.coverage.description} di ${result.coverage.total}; loghi: ${result.coverage.logo_url}.`);
-      await reload();
-    } catch (e) { setError(e.message); }
-    finally { setBusy(false); }
-  }
   async function downloadManufacturerReport() {
     setBusy(true); setError('');
     try {
-      const report = await api('/admin/manufacturers/enrichment/report');
+      const report = await api('/admin/manufacturers/report');
       const url = URL.createObjectURL(new Blob([JSON.stringify(report, null, 2) + '\n'], { type: 'application/json' }));
       const link = document.createElement('a'); link.href = url; link.download = 'profili-produttori.json'; link.click();
       setTimeout(() => URL.revokeObjectURL(url), 1000);
@@ -289,9 +278,9 @@ export default function AdminPanel({ revision = 0, onSaved, onDirtyChange, onOpe
     </div>
     {error && <p className="inline-error" role="alert">{error}</p>}
     {message && <p className="inline-success" role="status">{message}</p>}
-    {section === 'manufacturers' && <section className="panel" aria-label="Completamento produttori"><h2>Profili documentati</h2>
-      <p>Completa i campi vuoti con i dati e i loghi della raccolta documentata. I valori già presenti vengono conservati; il resoconto elenca le informazioni ancora mancanti e le fonti consultate.</p>
-      <div className="admin-save-bar"><button disabled={busy || loading} onClick={enrichManufacturers}>Completa profili documentati</button>
+    {section === 'manufacturers' && <section className="panel" aria-label="Stato dei produttori"><h2>Stato dei profili</h2>
+      <p>Il resoconto elenca le informazioni mancanti e le fonti presenti nel database. Puoi completare i profili con la gestione manuale dei produttori.</p>
+      <div className="admin-save-bar">
         <button disabled={busy || loading} onClick={downloadManufacturerReport}>Scarica resoconto produttori</button></div>
     </section>}
     {section === 'classification' ? <ClassificationPanel revision={revision} onEditComputer={editClassifiedComputer} onSaved={() => { onSaved(); reload().catch(e => setError(e.message)); }} /> : section === 'photos' ? <PhotoPanel onSaved={() => { onSaved(); reload().catch(e => setError(e.message)); }} /> : section === 'imports' ? <ImportPanel revision={revision} onSaved={() => { onSaved(); reload().catch(e => setError(e.message)); }}

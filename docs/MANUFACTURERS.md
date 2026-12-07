@@ -93,29 +93,12 @@ I nuovi collegamenti alle fonti sono conservati anche nelle riconciliazioni
 e negli snapshot di eliminazione. Un produttore con computer associati non
 può essere eliminato.
 
-## Verifiche
+## Resoconto dei profili
 
-Sulla copia isolata del dump: **184 produttori e 1.133 sistemi**, tutti i profili
-API consultabili. La raccolta ha aggiornato **148 profili**, aggiungendo
-**148 descrizioni italiane, 84 loghi e 310 fonti**. Le informazioni già presenti
-e tutte le fonti preesistenti sono rimaste identiche. Hash delle tabelle dei
-sistemi, configurazioni, specifiche, commercializzazioni, foto e relativi
-collegamenti invariati; nessun accesso al database sul Mac. Il secondo avvio
-non ha duplicato le fonti. Le lacune rimaste sono documentate nel resoconto.
+In Amministrazione → Produttori, **Scarica resoconto produttori** legge le
+informazioni mancanti e le fonti direttamente dal database. Non riapplica
+una raccolta di dati. L'API è `GET /api/admin/manufacturers/report`.
 
-Il test browser `npm run test:browser:manufacturers` crea esclusivamente dati
-sintetici su un'istanza locale di prova e li elimina al termine. Controlla
-modifica amministrativa, date parziali, fonti, attribuzioni, logo, ricerca, filtri,
-collegamenti azienda/sistemi, temi chiaro/scuro e viewport 320/390 px.
-
-Verifica del 23 novembre 2026: **958 test SQLite superati, due saltati;
-30 test mirati PostgreSQL e 45 test frontend superati**. La suite include
-protezione dei campi manuali, atomicità, citazioni, cronologie discordanti,
-nomi omonimi, applicazioni ripetute e conservazione delle cancellazioni manuali.
-Build React, build e health Docker Compose superati. Chromium ha verificato
-completamento dei profili, download e lettura del resoconto JSON, attribuzioni,
-ricerca e navigazione, temi e viewport 320/390 px senza errori JavaScript.
-Superata anche la regressione del pannello amministrativo su produttori e
-cancellazione dei computer. Controllo dipendenze Python riuscito.
-Rimangono l'avviso Vite sul bundle oltre 500 kB e la deprecazione
-Starlette/httpx preesistenti.
+Il vecchio pulsante «Completa profili documentati», il relativo endpoint
+di applicazione e i pacchetti offline sono stati ritirati. I loghi, i testi
+e le fonti già importati restano nel database e sono modificabili normalmente.

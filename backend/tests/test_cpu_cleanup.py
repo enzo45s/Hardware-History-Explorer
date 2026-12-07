@@ -8,7 +8,7 @@ from app.models import (Base, Computer, Manufacturer, Configuration, Specificati
 from app.import_models import CatalogReconciliation
 from app.catalog_store import refresh_pending
 from app.cpu_names import normalize_cpu
-from app import cpu_cleanup as cpu
+from app import cpu_normalization as cpu
 
 
 @pytest.fixture(autouse=True)

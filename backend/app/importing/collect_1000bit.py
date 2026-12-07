@@ -3,14 +3,11 @@
 This module deliberately does not guess the site's markup or import computers.
 Original response bodies can be imported through the shared 1000bit adapter.
 """
-import argparse
 import base64
 import hashlib
-import json
 import math
 import time
 from datetime import datetime, timezone
-from pathlib import Path
 from urllib.parse import urljoin, urlsplit, urlunsplit
 from urllib.robotparser import RobotFileParser
 
@@ -159,32 +156,3 @@ class Collector:
                 'permission': 'Recupero autorizzato dall’operatore; nessuna licenza aperta presunta.',
                 'interval_seconds': self.interval, 'robots': self.robots, 'pages': pages,
                 'errors': errors, 'pending_urls': urls[attempted:]}
-
-
-def main():
-    parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('--url', action='append', required=True, help='URL di una scheda; ripetibile, massimo 5.')
-    parser.add_argument('--output', type=Path, required=True, help='Nuovo file JSON con le pagine originali.')
-    parser.add_argument('--interval', type=float, default=MIN_INTERVAL, help='Pausa minima fra richieste, almeno 5 secondi.')
-    args = parser.parse_args()
-    # Do not accidentally overwrite an earlier collection.
-    if args.output.exists():
-        parser.error('Il file di output esiste già: scegli un nuovo nome.')
-    try:
-        with httpx.Client(timeout=httpx.Timeout(20, connect=10), follow_redirects=False,
-                          headers={'User-Agent': USER_AGENT, 'Accept': 'text/html,text/plain;q=0.9'}) as client:
-            result = Collector(client, args.interval).collect(args.url)
-        raw = json.dumps(result, ensure_ascii=False, indent=2).encode('utf-8')
-        if len(raw) > MAX_BYTES:
-            raise ValueError('Raccolta oltre 8 MB: suddividi gli indirizzi.')
-        with args.output.open('xb') as output:
-            output.write(raw)
-    except (ValueError, OSError) as exc:
-        parser.error(str(exc))
-    print(json.dumps({'output': str(args.output), 'pages': len(result['pages']),
-                      'errors': len(result['errors']), 'pending': len(result['pending_urls'])}))
-    return 1 if result['errors'] else 0
-
-
-if __name__ == '__main__':
-    raise SystemExit(main())

@@ -1,3 +1,5 @@
+> **Documentazione storica.** I programmi e i pacchetti di popolamento citati sono stati ritirati. Le istruzioni CLI di questa pagina non si applicano alla distribuzione corrente; usare Amministrazione per importare nuovi file. Originali recuperabili dalla revisione Git `fc7b9f8`.
+
 # Completamento Olivetti, Osborne e Altair — dicembre 2026
 
 Il pacchetto offline `backend/app/importing/data/catalog-completion-2026-12-v1.json`

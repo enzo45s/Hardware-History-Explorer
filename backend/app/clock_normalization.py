@@ -1,10 +1,9 @@
 """Physical, audited selection of one documented clock per CPU/configuration.
 
-CLI defaults to read-only preview. Apply enables the same policy for future
+The shared catalog maintenance applies this policy to future
 catalog writes; alternative values and their provenance live only in audit.
 Video refresh, external clocks and separate processors are different metrics.
 """
-import argparse
 from collections import defaultdict
 from copy import deepcopy
 import json
@@ -19,7 +18,7 @@ from .catalog_display import specification_display
 from .clock_values import clocks, clock_property, market_rank, near
 
 VERSION = 'hhe-clock-selection-v1'
-RULES_PATH = Path(__file__).parent / 'importing/data/clock-selections-v1.json'
+RULES_PATH = Path(__file__).parent / 'data/clock-selections-v1.json'
 
 
 def enabled(db):
@@ -249,7 +248,7 @@ def apply(db):
     try:
         catalog_lock(db)
         # Model cleanup may have extracted clock alternatives in this transaction.
-        from .cpu_cleanup import enabled as cpu_enabled, write_pending as clean_cpu
+        from .cpu_normalization import enabled as cpu_enabled, write_pending as clean_cpu
         if cpu_enabled(db):
             clean_cpu(db)
         report = write_pending(db,activate=True)
@@ -259,20 +258,3 @@ def apply(db):
     except Exception:
         db.rollback()
         raise
-
-
-def main():
-    parser=argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('--apply',action='store_true')
-    parser.add_argument('--report',type=Path)
-    args=parser.parse_args()
-    from .main import SessionLocal
-    with SessionLocal() as db:
-        result=apply(db) if args.apply else plan(db)
-    if args.report:
-        args.report.write_text(json.dumps(result,ensure_ascii=False,indent=2),encoding='utf-8')
-    print(json.dumps({k:v for k,v in result.items() if k!='changes'},ensure_ascii=False))
-
-
-if __name__=='__main__':
-    main()

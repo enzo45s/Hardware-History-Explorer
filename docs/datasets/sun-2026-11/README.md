@@ -1,6 +1,8 @@
+> **Documentazione storica.** I programmi e i pacchetti di popolamento citati sono stati ritirati. Le istruzioni CLI di questa pagina non si applicano alla distribuzione corrente; usare Amministrazione per importare nuovi file. Originali recuperabili dalla revisione Git `fc7b9f8`.
+
 # Sun Microsystems: date e fotografie — 24 novembre 2026
 
-[Pacchetto offline](../../../backend/app/importing/data/sun-dates-photos-v1.json)
+[Pacchetto offline](https://github.com/enzo45s/Hardware-History-Explorer/blob/fc7b9f8/backend/app/importing/data/sun-dates-photos-v1.json)
 limitato alle 24 schede Sun già presenti nel catalogo. Non crea computer,
 produttori, configurazioni o prezzi e non modifica il contenuto delle note
 originali. Nessun nuovo pannello, lavoro automatico all’avvio o richiesta di rete

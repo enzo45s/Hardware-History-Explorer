@@ -1,13 +1,10 @@
 """Preview/apply an audited correction of CPU identities in primary tables.
 
 No HTTP calls, presentation overrides, guessed clocks or new historical facts.
-Apply also enables the same physical correction for subsequent catalog writes.
+Used by shared catalog maintenance; there is no standalone population CLI.
 """
 from copy import deepcopy
-import argparse
-import json
 import re
-from pathlib import Path
 from sqlalchemy import select
 from sqlalchemy.orm import selectinload
 from .models import Specification, Configuration, CatalogDirty, spec_source
@@ -154,20 +151,3 @@ def apply(db):
     except Exception:
         db.rollback()
         raise
-
-
-def main():
-    parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('--apply', action='store_true', help='Scrive le rettifiche nel database e abilita la manutenzione CPU.')
-    parser.add_argument('--report', type=Path, help='Salva il rapporto completo JSON.')
-    args = parser.parse_args()
-    from .main import SessionLocal
-    with SessionLocal() as db:
-        report = apply(db) if args.apply else plan(db)
-    if args.report:
-        args.report.write_text(json.dumps(report, ensure_ascii=False, indent=2), encoding='utf-8')
-    print(json.dumps({k: v for k, v in report.items() if k != 'changes'}, ensure_ascii=False))
-
-
-if __name__ == '__main__':
-    main()

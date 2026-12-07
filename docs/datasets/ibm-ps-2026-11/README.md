@@ -1,7 +1,9 @@
+> **Documentazione storica.** I programmi e i pacchetti di popolamento citati sono stati ritirati. Le istruzioni CLI di questa pagina non si applicano alla distribuzione corrente; usare Amministrazione per importare nuovi file. Originali recuperabili dalla revisione Git `fc7b9f8`.
+
 # IBM PS/2, PS/1 e PS/note
 
 Ricerca del 23 novembre 2026 e importazione offline esplicita. Il pacchetto
-[ibm-ps-research-v1.json](../../../backend/app/importing/data/ibm-ps-research-v1.json)
+[ibm-ps-research-v1.json](https://github.com/enzo45s/Hardware-History-Explorer/blob/fc7b9f8/backend/app/importing/data/ibm-ps-research-v1.json)
 contiene 14 schede, 143 asserzioni tecniche con citazioni individuali e 24
 rettifiche che richiedono corrispondenza esatta con i precedenti valori importati.
 I nuovi dati restano `pending`: una fonte non equivale a una verifica umana.
@@ -130,7 +132,7 @@ Limitazioni conservate esplicitamente:
 
 Il pacchetto originale resta immutato, così il suo checksum continua a impedire
 la ripetizione di rinomine, rettifiche e accorpamenti già applicati.
-[ibm-ps-dates-v1.json](../../../backend/app/importing/data/ibm-ps-dates-v1.json)
+[ibm-ps-dates-v1.json](https://github.com/enzo45s/Hardware-History-Explorer/blob/fc7b9f8/backend/app/importing/data/ibm-ps-dates-v1.json)
 aggiunge la cronologia con citazioni ed evidenze indipendenti. Non richiede rete.
 
 Se le schede IBM sono già presenti, dopo aver aggiornato codice e container:

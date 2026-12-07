@@ -1,6 +1,8 @@
+> **Documentazione storica.** I programmi e i pacchetti di popolamento citati sono stati ritirati. Le istruzioni CLI di questa pagina non si applicano alla distribuzione corrente; usare Amministrazione per importare nuovi file. Originali recuperabili dalla revisione Git `fc7b9f8`.
+
 # Produttori: ricerca supplementare del 24 novembre 2026
 
-Il [pacchetto offline](../../../backend/app/importing/data/manufacturers-deep-2026-11-v1.json)
+Il [pacchetto offline](https://github.com/enzo45s/Hardware-History-Explorer/blob/fc7b9f8/backend/app/importing/data/manufacturers-deep-2026-11-v1.json)
 arricchisce **30 produttori esistenti**, aggiungendo **14 descrizioni italiane**
 e **18 loghi**. Compila soltanto campi mancanti; conserva testi, marchi, crediti
 e fonti già curati. Non crea, rinomina o accorpa aziende e non modifica le

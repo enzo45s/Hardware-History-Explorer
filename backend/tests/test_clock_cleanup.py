@@ -9,7 +9,7 @@ from app.import_models import CatalogReconciliation, ImportClaim, ImportJob, Imp
 from app.catalog_store import refresh_pending
 from app.catalog_cleanup import redirect, physical_mode
 from app.clock_values import clocks
-from app import clock_cleanup as cleanup
+from app import clock_normalization as cleanup
 
 
 @pytest.fixture(autouse=True)

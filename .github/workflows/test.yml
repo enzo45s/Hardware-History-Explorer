@@ -60,6 +60,8 @@ jobs:
       - run: docker compose config --quiet
       - run: docker compose build
       - run: docker compose up -d --wait
+      - name: Explicit browser fixtures (excluded from application images)
+        run: docker compose exec -T api python < backend/tests/demo_catalog.py
       - name: Full database and photo transfer on disposable Compose projects
         run: python tools/tests/transfer_roundtrip.py
       - working-directory: frontend

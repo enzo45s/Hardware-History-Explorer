@@ -122,7 +122,7 @@ def stage(db, provider, filename, format, raw, records=None, options=None, retry
             else:
                 data = Record.model_validate(original).model_dump(mode='json', exclude_none=True)
             if options.get('missing_ram_only'):
-                from .ram_enrichment import validate_enrichment
+                from .ram_validation import validate_enrichment
                 validate_enrichment(data)
             candidates, ambiguous = catalog_candidates(db, data, provider, description_index)
             row.normalized = data
@@ -227,7 +227,7 @@ def import_record(db, job, row):
     if c is None and candidates:
         c = db.get(Computer, candidates[0])
     if job.request_options.get('missing_ram_only'):
-        from .ram_enrichment import validate_enrichment, has_documented_ram
+        from .ram_validation import validate_enrichment, has_documented_ram
         validate_enrichment(data)
         if c is None or has_documented_ram(c):
             row.status, row.error = 'skipped', 'Quantità RAM già documentata o sistema rimosso: nessuna modifica.'
