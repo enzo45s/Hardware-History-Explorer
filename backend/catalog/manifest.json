@@ -1,7 +1,7 @@
 {
   "format": "hhe-public-catalog-v1",
-  "release": "catalog-20261207-ibm-photos-v1",
-  "created_at": "2026-12-07T22:12:37.485544+00:00",
+  "release": "catalog-20261207-rs6000-v1",
+  "created_at": "2026-12-07T22:33:06.453884+00:00",
   "schema_sha256": "9114244c041c454ff92d0d71aa42c24aa36e7bc919e68b440451a0e77532462e",
   "counts": {
     "categories": 14,
@@ -12,24 +12,24 @@
     "manufacturer_sources": 350,
     "computer_aliases": 135,
     "computer_category": 1106,
-    "computer_images": 894,
-    "computer_sources": 5536,
+    "computer_images": 895,
+    "computer_sources": 5537,
     "configurations": 1150,
-    "facts": 1042,
+    "facts": 1045,
     "releases": 1128,
     "reviews": 0,
     "sales": 0,
-    "fact_sources": 1042,
+    "fact_sources": 1046,
     "release_sources": 1884,
     "review_sources": 0,
     "sale_sources": 0,
-    "specifications": 9047,
-    "specification_sources": 11311
+    "specifications": 9063,
+    "specification_sources": 11328
   },
   "files": {
     "catalog.json.gz": {
-      "size": 641478,
-      "sha256": "47d29770299a7966a14540160c9f265df8763ee1655a3bf1dc023687e9282e43"
+      "size": 643167,
+      "sha256": "458466da334f9babf38a93efd1550a141466d7bc4e899a8113d15ac5cd321c19"
     },
     "media/21b3e8ac57854f71977c63d5a69f9bff.webp": {
       "size": 97288,
@@ -53,7 +53,7 @@
     }
   },
   "local_media_files": 5,
-  "external_images": 889,
+  "external_images": 890,
   "image_credits_missing": [
     40,
     550,
@@ -10448,22 +10448,6 @@
     },
     {
       "source_id": 2946,
-      "statement": "BSD-3-Clause; copyright e testi di licenza conservati nel blocco _metadata del lotto."
-    },
-    {
-      "source_id": 2947,
-      "statement": "BSD-3-Clause; copyright e testi di licenza conservati nel blocco _metadata del lotto."
-    },
-    {
-      "source_id": 2948,
-      "statement": "BSD-3-Clause; copyright e testi di licenza conservati nel blocco _metadata del lotto."
-    },
-    {
-      "source_id": 2949,
-      "statement": "BSD-3-Clause; copyright e testi di licenza conservati nel blocco _metadata del lotto."
-    },
-    {
-      "source_id": 2950,
       "statement": "BSD-3-Clause; copyright e testi di licenza conservati nel blocco _metadata del lotto."
     },
     {

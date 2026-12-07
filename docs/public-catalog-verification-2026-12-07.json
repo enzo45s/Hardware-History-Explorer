@@ -2,8 +2,8 @@
   "date": "2026-12-07",
   "production_catalog": {
     "source": "Database locale del proprietario sul Mac",
-    "status": "Base locale del proprietario, con aggiornamenti documentati Spectrum e fotografie IBM",
-    "release": "catalog-20261207-ibm-photos-v1",
+    "status": "Base locale del proprietario, con aggiornamenti documentati Spectrum, fotografie IBM e RS/6000",
+    "release": "catalog-20261207-rs6000-v1",
     "cloud_test_catalog_committed": false,
     "counts": {
       "categories": 14,
@@ -14,19 +14,19 @@
       "manufacturer_sources": 350,
       "computer_aliases": 135,
       "computer_category": 1106,
-      "computer_images": 894,
-      "computer_sources": 5536,
+      "computer_images": 895,
+      "computer_sources": 5537,
       "configurations": 1150,
-      "facts": 1042,
+      "facts": 1045,
       "releases": 1128,
       "reviews": 0,
       "sales": 0,
-      "fact_sources": 1042,
+      "fact_sources": 1046,
       "release_sources": 1884,
       "review_sources": 0,
       "sale_sources": 0,
-      "specifications": 9047,
-      "specification_sources": 11311
+      "specifications": 9063,
+      "specification_sources": 11328
     },
     "base_release": "catalog-20261207-172345-c132def5",
     "base_archive_sha256": "45d9c23bcdfc708d870628708fd509674b02487b8974582a4eefcd0c79171d52"
@@ -316,6 +316,65 @@
         "selected_distinct_images": 6,
         "selected_http_200": 6
       }
+    },
+    "rs6000_update": {
+      "base_release": "catalog-20261207-ibm-photos-v1",
+      "computer_id": 568,
+      "same_computer_id": true,
+      "other_systems_unchanged": true,
+      "specifications": 18,
+      "announcement_date": "1990-02-15",
+      "release_year": 1990,
+      "price_usd": 36935,
+      "photo_scope": "7013 chassis; submodel unidentified",
+      "idempotent": true,
+      "published_data_idempotent_without_private_audit": true,
+      "ambiguity_rejected": true,
+      "transaction_rollback_verified": true,
+      "obsolete_import_identity_and_claims_retired": true,
+      "api_verified": true,
+      "counts": {
+        "categories": 14,
+        "manufacturers": 161,
+        "markets": 19,
+        "sources": 7513,
+        "computers": 1103,
+        "manufacturer_sources": 350,
+        "computer_aliases": 135,
+        "computer_category": 1106,
+        "computer_images": 895,
+        "computer_sources": 5537,
+        "configurations": 1150,
+        "facts": 1045,
+        "releases": 1128,
+        "reviews": 0,
+        "sales": 0,
+        "fact_sources": 1046,
+        "release_sources": 1884,
+        "review_sources": 0,
+        "sale_sources": 0,
+        "specifications": 9063,
+        "specification_sources": 11328
+      },
+      "release": "catalog-20261207-rs6000-v1",
+      "local_media_files": 5,
+      "external_images": 890,
+      "incomplete_image_credits": 33,
+      "updater_sha256": "0af32a61ab1610761f24e3fe30dbadfd9ebc05f6246083b69dc56aa36e84e35b",
+      "package_tests": {
+        "passed": 12,
+        "database": "SQLite"
+      },
+      "docker": {
+        "image_built": true,
+        "fresh_boot_verified": true,
+        "second_boot_verified": true,
+        "standalone_helper_on_public_catalog_noop": true,
+        "systems": 1103,
+        "images": 895
+      },
+      "current_ibm_systems_without_photo": 7,
+      "catalog_gzip_sha256": "458466da334f9babf38a93efd1550a141466d7bc4e899a8113d15ac5cd321c19"
     }
   },
   "limitations": [

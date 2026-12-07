@@ -1,0 +1,295 @@
+{
+  "version": "rs6000-2026-12-v1",
+  "researched_on": "2026-12-07",
+  "base_owner_export": "catalog-20261207-172345-c132def5",
+  "application_base": "catalog-20261207-ibm-photos-v1",
+  "computer_id": 568,
+  "old_model": "RS/6000 Type 7009 Model C10 Server",
+  "new_model": "RS/6000",
+  "configuration": "7013 Model 530 (POWERserver)",
+  "announcement_date": "1990-02-15",
+  "release_year": "1990",
+  "market": "Stati Uniti",
+  "price": 36935,
+  "currency": "USD",
+  "price_type": "listino all’annuncio",
+  "description": "La famiglia IBM RS/6000 (RISC System/6000), presentata nel 1990, portò l’architettura POWER nelle workstation e nei server Unix di IBM, succedendo alla linea RT PC. Era rivolta al calcolo scientifico e tecnico e agli impieghi aziendali multiutente, con AIX come sistema operativo. La configurazione qui documentata è il POWERserver 530, tipo 7013: un sistema deskside con chipset POWER1 a 25 MHz, 16 MB di RAM di serie e possibilità di espansione tramite Micro Channel e periferiche SCSI. L’annuncio statunitense del 15 febbraio 1990 indicava un prezzo di 36.935 dollari e disponibilità prevista nel secondo trimestre dell’anno. La linea RS/6000 sarebbe poi confluita nelle famiglie pSeries e IBM Power Systems.",
+  "sources": {
+    "announcement": {
+      "title": "IBM 190-021 — RISC System/6000 POWERstations/POWERservers 520 and 530 (15 febbraio 1990)",
+      "url": "https://www.ardent-tool.com/RS6000/190-021.txt",
+      "author": "IBM",
+      "publisher": "IBM; copia archivistica Ardent Tool of Capitalism",
+      "source_type": "technical_document",
+      "publication_date": "1990-02-15",
+      "access_date": "2026-12-07"
+    },
+    "history": {
+      "title": "IBM Heritage — Reduced instruction set computer (RISC) architecture",
+      "url": "https://www.ibm.com/history/risc",
+      "author": "IBM",
+      "publisher": "IBM",
+      "source_type": "website",
+      "access_date": "2026-12-07"
+    },
+    "models": {
+      "title": "Wikipedia — IBM RS/6000: modelli Micro Channel, tipo 7013",
+      "url": "https://en.wikipedia.org/wiki/IBM_RS/6000",
+      "author": "Wikipedia contributors",
+      "publisher": "Wikipedia",
+      "source_type": "website",
+      "access_date": "2026-12-07"
+    },
+    "photo": {
+      "title": "Fotografia — IBM RS6000 type 7013",
+      "url": "https://commons.wikimedia.org/wiki/File:IBM_RS6000_type_7013.jpg",
+      "author": "epc (Flickr: https://www.flickr.com/photos/epc)",
+      "publisher": "Wikimedia Commons",
+      "source_type": "photograph",
+      "publication_date": "1998-02-01",
+      "access_date": "2026-12-07"
+    }
+  },
+  "specifications": [
+    {
+      "component_type": "CPU",
+      "component_name": null,
+      "property_name": "Modello",
+      "numeric_value": null,
+      "text_value": "IBM POWER1",
+      "unit": null,
+      "sources": [
+        "announcement",
+        "models"
+      ]
+    },
+    {
+      "component_type": "CPU",
+      "component_name": null,
+      "property_name": "Frequenza",
+      "numeric_value": 25,
+      "text_value": null,
+      "unit": "MHz",
+      "sources": [
+        "announcement"
+      ]
+    },
+    {
+      "component_type": "CPU",
+      "component_name": null,
+      "property_name": "Cache istruzioni",
+      "numeric_value": 8,
+      "text_value": null,
+      "unit": "KiB",
+      "sources": [
+        "announcement"
+      ]
+    },
+    {
+      "component_type": "CPU",
+      "component_name": null,
+      "property_name": "Cache dati",
+      "numeric_value": 64,
+      "text_value": null,
+      "unit": "KiB",
+      "sources": [
+        "announcement"
+      ]
+    },
+    {
+      "component_type": "RAM",
+      "component_name": null,
+      "property_name": "Capacità",
+      "numeric_value": 16,
+      "text_value": null,
+      "unit": "MiB",
+      "sources": [
+        "announcement"
+      ]
+    },
+    {
+      "component_type": "RAM",
+      "component_name": null,
+      "property_name": "Espansione massima",
+      "numeric_value": 128,
+      "text_value": null,
+      "unit": "MiB",
+      "sources": [
+        "announcement"
+      ]
+    },
+    {
+      "component_type": "Bus",
+      "component_name": null,
+      "property_name": "Bus memoria",
+      "numeric_value": 128,
+      "text_value": null,
+      "unit": "bit",
+      "sources": [
+        "announcement"
+      ]
+    },
+    {
+      "component_type": "Espansione",
+      "component_name": null,
+      "property_name": "Slot",
+      "numeric_value": null,
+      "text_value": "8 slot Micro Channel, uno occupato dal controller SCSI",
+      "unit": null,
+      "sources": [
+        "announcement"
+      ]
+    },
+    {
+      "component_type": "Memorizzazione",
+      "component_name": null,
+      "property_name": "Disco di base",
+      "numeric_value": null,
+      "text_value": "Disco SCSI da 355 MB, formato 5,25 pollici (capacità decimale)",
+      "unit": null,
+      "sources": [
+        "announcement"
+      ]
+    },
+    {
+      "component_type": "Memorizzazione",
+      "component_name": null,
+      "property_name": "Unità floppy",
+      "numeric_value": null,
+      "text_value": "3,5 pollici, 1,44 MB",
+      "unit": null,
+      "sources": [
+        "announcement"
+      ]
+    },
+    {
+      "component_type": "Memorizzazione",
+      "component_name": null,
+      "property_name": "Espandibilità",
+      "numeric_value": null,
+      "text_value": "Tre vani per dischi da 5,25 pollici; fino a sei dischi da 3,5 pollici montati in coppie. CD-ROM e unità a nastro opzionali.",
+      "unit": null,
+      "sources": [
+        "announcement"
+      ]
+    },
+    {
+      "component_type": "Porte",
+      "component_name": null,
+      "property_name": "Connessioni",
+      "numeric_value": null,
+      "text_value": "2 porte seriali, porta parallela stampante, tastiera/altoparlante, mouse e tavoletta grafica",
+      "unit": null,
+      "sources": [
+        "announcement"
+      ]
+    },
+    {
+      "component_type": "Video",
+      "component_name": null,
+      "property_name": "Grafica",
+      "numeric_value": null,
+      "text_value": "Adattatori grafici opzionali; la denominazione POWERstation identifica i sistemi ordinati con grafica. Nessuna risoluzione unica di serie.",
+      "unit": null,
+      "sources": [
+        "announcement"
+      ]
+    },
+    {
+      "component_type": "Sistema operativo",
+      "component_name": null,
+      "property_name": "Sistema",
+      "numeric_value": null,
+      "text_value": "IBM AIX Version 3 per RISC System/6000",
+      "unit": null,
+      "sources": [
+        "announcement"
+      ]
+    },
+    {
+      "component_type": "Telaio",
+      "component_name": null,
+      "property_name": "Formato",
+      "numeric_value": null,
+      "text_value": "Deskside, tipo IBM 7013",
+      "unit": null,
+      "sources": [
+        "announcement"
+      ]
+    },
+    {
+      "component_type": "Dimensioni",
+      "component_name": null,
+      "property_name": "Ingombro",
+      "numeric_value": null,
+      "text_value": "360 × 675 × 610 mm (larghezza × profondità × altezza)",
+      "unit": null,
+      "sources": [
+        "announcement"
+      ]
+    },
+    {
+      "component_type": "Peso",
+      "component_name": null,
+      "property_name": "Intervallo",
+      "numeric_value": null,
+      "text_value": "36,7–53,1 kg secondo la configurazione",
+      "unit": null,
+      "sources": [
+        "announcement"
+      ]
+    },
+    {
+      "component_type": "Alimentazione",
+      "component_name": null,
+      "property_name": "Potenza alimentatore",
+      "numeric_value": 650,
+      "text_value": null,
+      "unit": "W",
+      "sources": [
+        "announcement"
+      ]
+    }
+  ],
+  "photo": {
+    "remote_url": "https://upload.wikimedia.org/wikipedia/commons/a/ab/IBM_RS6000_type_7013.jpg",
+    "thumbnail_url": "https://upload.wikimedia.org/wikipedia/commons/a/ab/IBM_RS6000_type_7013.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:IBM_RS6000_type_7013.jpg",
+    "caption": "IBM RS/6000 tipo 7013, impiegati come file server di ibm.com nel 1998. Foto del telaio della famiglia: sottomodello e configurazione interna non identificati.",
+    "author": "epc (Flickr: https://www.flickr.com/photos/epc)",
+    "license_name": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0"
+  },
+  "facts": [
+    {
+      "type": "Configurazione di riferimento",
+      "text": "Le specifiche e il prezzo di questa scheda si riferiscono al POWERserver 530 (tipo 7013), non a tutti gli RS/6000 né al precedente C10 tipo 7009. La fotografia rappresenta il telaio 7013; il sottomodello fotografato non è documentato.",
+      "sources": [
+        "announcement",
+        "photo"
+      ]
+    },
+    {
+      "type": "Commercializzazione",
+      "text": "Il listino statunitense all’annuncio del 15 febbraio 1990 riporta 36.935 USD per il modello 530. La disponibilità era prevista per il secondo trimestre 1990: non è documentato qui il giorno della prima consegna. AIX e gli adattatori grafici non vengono considerati automaticamente inclusi nel prezzo del sistema base.",
+      "sources": [
+        "announcement"
+      ]
+    },
+    {
+      "type": "Espansione memoria",
+      "text": "Il Model 530 ha 16 MB di serie, costituiti da due schede da 8 MB; le schede aggiuntive si installano in coppie, fino a otto schede e 128 MB totali. IBM definisce esplicitamente 1 MB di memoria come 1.048.576 byte, diversamente dalle capacità decimali dei dischi.",
+      "sources": [
+        "announcement"
+      ]
+    }
+  ],
+  "photo_scope": "Telaio della famiglia 7013, non identificazione certa del Model 530 fotografato.",
+  "rejected_photos": [
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:IBM_RS-6000_7013_(1).jpg",
+      "reason": "Nome del file RS/6000 ma descrizione originale riferita a IBM AS/400; identificazione contraddittoria, non utilizzata."
+    }
+  ],
+  "policy": "Sostituzione esplicita della scheda 568 con la famiglia RS/6000, una configurazione 7013-530 documentata. Archiviazione transazionale dei dati C10 precedenti; nessuna equivalenza o alias C10→530. Nessun aggiornamento di altri computer o popolamento automatico degli archivi esistenti."
+}

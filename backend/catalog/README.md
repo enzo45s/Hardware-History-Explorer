@@ -1,9 +1,9 @@
 # Catalogo distribuito
 
-Pacchetto `catalog-20261207-ibm-photos-v1`, derivato dall'export locale del
+Pacchetto `catalog-20261207-rs6000-v1`, derivato dall'export locale del
 proprietario `catalog-20261207-172345-c132def5` e dagli aggiornamenti documentati
-Spectrum e fotografie IBM, verificato il 7 dicembre 2026. Contiene 1.103 sistemi,
-161 produttori, 9.047 specifiche e 7.513 fonti, con 5 immagini locali e 885
+Spectrum, fotografie IBM e revisione RS/6000, verificato il 7 dicembre 2026.
+Contiene 1.103 sistemi, 161 produttori, 9.063 specifiche e 7.513 fonti, con 5 immagini locali e 890
 immagini esterne collegate. Nessun dato del catalogo cloud di test è incluso.
 
 In assenza del manifest l'applicazione parte vuota. Quando il pacchetto è

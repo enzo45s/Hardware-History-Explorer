@@ -26,11 +26,12 @@ volumi se diverso da `hhe-import-test`; `docker compose ls -a` elenca le istanze
 I servizi restano associati all'interfaccia locale.
 
 Questa versione include il [catalogo pubblico](docs/PUBLIC_CATALOG.md) esportato
-dal database locale del proprietario sul Mac e completato con la ricerca
-[Spectrum](docs/datasets/spectrum-2026-12/README.md) e
-[fotografica IBM](docs/datasets/ibm-photos-2026-12/README.md): **1.103 sistemi, 161 produttori,
-9.047 specifiche e 7.513 fonti**. Il primo avvio con volumi nuovi lo carica
-automaticamente, con prezzi, attribuzioni e 5 fotografie locali. Le 885
+dal database locale del proprietario sul Mac e completato con gli aggiornamenti
+[Spectrum](docs/datasets/spectrum-2026-12/README.md),
+[fotografici IBM](docs/datasets/ibm-photos-2026-12/README.md) e la revisione
+[RS/6000](docs/datasets/rs6000-2026-12/README.md): **1.103 sistemi, 161 produttori,
+9.063 specifiche e 7.513 fonti**. Il primo avvio con volumi nuovi lo carica
+automaticamente, con prezzi, attribuzioni e 5 fotografie locali. Le 890
 immagini esterne restano collegamenti alle rispettive fonti.
 Aggiornare il codice su un'istanza esistente conserva i dati:
 **non occorre reimportare il database né rieseguire popolamenti**.
