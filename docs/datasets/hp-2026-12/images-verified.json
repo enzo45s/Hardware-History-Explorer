@@ -1,0 +1,65 @@
+[
+  {
+    "source": "https://commons.wikimedia.org/wiki/File:HP_9845C.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/HP_9845C.jpg/960px-HP_9845C.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "status": 200,
+    "bytes": 249273,
+    "sha256": "d1ac626e3fba120ab31e759d539e565d410d1eeaeaf40f291a6804344f2d94bb",
+    "width": 960,
+    "height": 1280
+  },
+  {
+    "source": "https://commons.wikimedia.org/wiki/File:Hewlett-Packard_9816_front.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Hewlett-Packard_9816_front.jpg/960px-Hewlett-Packard_9816_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "status": 200,
+    "bytes": 143164,
+    "sha256": "7134c1c5fdb340e0defcc824ef63ead732939c99a73004804c914ec97a956ca0",
+    "width": 960,
+    "height": 613
+  },
+  {
+    "source": "https://commons.wikimedia.org/wiki/File:HP-HP9000-370-380-Unix-Workstations_01.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/HP-HP9000-370-380-Unix-Workstations_01.jpg/1920px-HP-HP9000-370-380-Unix-Workstations_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "status": 200,
+    "bytes": 275309,
+    "sha256": "7cac70ce28dbf8991e4a969b7f0506dbc6e5bf98b489fd206ba38b9e341edeb0",
+    "width": 1920,
+    "height": 1440
+  },
+  {
+    "source": "https://commons.wikimedia.org/wiki/File:HP-HP9000-310-Workstation_13.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/HP-HP9000-310-Workstation_13.jpg/960px-HP-HP9000-310-Workstation_13.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "status": 200,
+    "bytes": 69007,
+    "sha256": "fab9a43d8dde81f01070274080c1c561f3461a108907b1c8dc100d3d6590e7ae",
+    "width": 960,
+    "height": 720
+  },
+  {
+    "source": "https://commons.wikimedia.org/wiki/File:HP-HP9000-300-Series300_01.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/HP-HP9000-300-Series300_01.jpg/1920px-HP-HP9000-300-Series300_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "status": 200,
+    "bytes": 212095,
+    "sha256": "9dafc63875720999d2650e590648e05d400a44ce1c89dd5a21744a9e52441f97",
+    "width": 1920,
+    "height": 1440
+  },
+  {
+    "source": "https://commons.wikimedia.org/wiki/File:HP-86-Computer_02.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/HP-86-Computer_02.jpg/960px-HP-86-Computer_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "status": 200,
+    "bytes": 77290,
+    "sha256": "c0e082e62f779dda948f41d0b550e2e3c92ff4b28a071ac0912d8d1b834a7cfd",
+    "width": 960,
+    "height": 720
+  },
+  {
+    "source": "https://commons.wikimedia.org/wiki/File:HP-HP9000-370-Workstation_51.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/HP-HP9000-370-Workstation_51.jpg/1920px-HP-HP9000-370-Workstation_51.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "status": 200,
+    "bytes": 649105,
+    "sha256": "8c8bfa8020c742be7dbfe6c7d500e27a03f081891d4571968c4a7fd136539ef5",
+    "width": 1920,
+    "height": 1440
+  }
+]

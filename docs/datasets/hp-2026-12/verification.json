@@ -1,0 +1,219 @@
+{
+  "baseline_systems": 1159,
+  "after_systems": 1159,
+  "hp_reviewed": 34,
+  "hp_enriched": 33,
+  "unrelated_rows_unchanged": true,
+  "manufacturer_rows_unchanged": true,
+  "configuration_ids_preserved": true,
+  "all_prices_currencies_markets_preserved": true,
+  "curated_descriptions_preserved": true,
+  "unconfirmed_9808A_unchanged": true,
+  "api_payloads_checked": 34,
+  "same_package_replay_changes_no_tables": true,
+  "merged_identical_offer_ids": [
+    1400
+  ],
+  "before_counts": {
+    "computers": 1159,
+    "manufacturers": 190,
+    "configurations": 1205,
+    "specifications": 9112,
+    "computer_images": 889,
+    "facts": 1045,
+    "releases": 1176
+  },
+  "after_counts": {
+    "computers": 1159,
+    "manufacturers": 190,
+    "configurations": 1205,
+    "specifications": 9295,
+    "computer_images": 897,
+    "facts": 1058,
+    "releases": 1175
+  },
+  "replay": {
+    "version": "hp-catalog-2026-12-v1",
+    "already_applied": true,
+    "created": 0,
+    "updated": 0
+  },
+  "apply": {
+    "version": "hp-catalog-2026-12-v1",
+    "checksum": "264da4e1f4d45f6c07de2eaabd5fb026b468b739afc99ee600b07fae607929ed",
+    "created": 0,
+    "updated": 33,
+    "specifications_added": 198,
+    "specifications_corrected": 37,
+    "specifications_retired": 15,
+    "descriptions_updated": 19,
+    "curated_descriptions_preserved": 2,
+    "photographs_added": 10,
+    "renamed": 0,
+    "skipped": [],
+    "protected": [],
+    "conflicts": [],
+    "supplement": {
+      "chronology": {
+        "dates_updated": 31,
+        "announcement_dates": 0,
+        "release_rows_created": 0,
+        "preserved": [],
+        "skipped": [],
+        "conflicts": [],
+        "import_job_id": 3078
+      },
+      "photo_corrections": [
+        {
+          "computer_id": 499,
+          "image_id": 560,
+          "action": "caption",
+          "before": {
+            "remote_url": "https://upload.wikimedia.org/wikipedia/commons/0/04/HP_9835A_foto3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "thumbnail_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/HP_9835A_foto3.jpg/500px-HP_9835A_foto3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "caption": "HP 9835A foto3.jpg",
+            "author": "Piergiovanna Grossi",
+            "license_name": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source_url": "https://commons.wikimedia.org/wiki/File:HP_9835A_foto3.jpg",
+            "is_primary": true,
+            "display_order": 0
+          },
+          "reason": "Abbinamento controllato confrontando modello dichiarato nella fonte fotografica e scheda del catalogo."
+        },
+        {
+          "computer_id": 500,
+          "image_id": 553,
+          "action": "caption",
+          "before": {
+            "remote_url": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Hewlett-Packard_9845B_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "thumbnail_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Hewlett-Packard_9845B_%281%29.jpg/500px-Hewlett-Packard_9845B_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "caption": "Hewlett-Packard 9845B (1).jpg",
+            "author": "Tekniska museet",
+            "license_name": "CC BY 4.0",
+            "license_url": "https://creativecommons.org/licenses/by/4.0",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Hewlett-Packard_9845B_(1).jpg",
+            "is_primary": true,
+            "display_order": 0
+          },
+          "reason": "Abbinamento controllato confrontando modello dichiarato nella fonte fotografica e scheda del catalogo."
+        },
+        {
+          "computer_id": 503,
+          "image_id": 554,
+          "action": "caption",
+          "before": {
+            "remote_url": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Hewlett-Packard_9845B_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "thumbnail_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Hewlett-Packard_9845B_%281%29.jpg/500px-Hewlett-Packard_9845B_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "caption": "Hewlett-Packard 9845B (1).jpg",
+            "author": "Tekniska museet",
+            "license_name": "CC BY 4.0",
+            "license_url": "https://creativecommons.org/licenses/by/4.0",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Hewlett-Packard_9845B_(1).jpg",
+            "is_primary": true,
+            "display_order": 0
+          },
+          "reason": "Abbinamento controllato confrontando modello dichiarato nella fonte fotografica e scheda del catalogo."
+        },
+        {
+          "computer_id": 509,
+          "image_id": 551,
+          "action": "caption",
+          "before": {
+            "remote_url": "https://upload.wikimedia.org/wikipedia/commons/4/4a/HP-HP9825B_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "thumbnail_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/HP-HP9825B_01.jpg/500px-HP-HP9825B_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "caption": "HP-HP9825B 01.jpg",
+            "author": "Thomas Schanz",
+            "license_name": "CC BY-SA 3.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+            "source_url": "https://commons.wikimedia.org/wiki/File:HP-HP9825B_01.jpg",
+            "is_primary": true,
+            "display_order": 0
+          },
+          "reason": "Abbinamento controllato confrontando modello dichiarato nella fonte fotografica e scheda del catalogo."
+        },
+        {
+          "computer_id": 517,
+          "image_id": 348,
+          "action": "retire",
+          "before": {
+            "remote_url": "https://upload.wikimedia.org/wikipedia/commons/2/21/HP-HP9000-ZX6000-Itanium2-Workstation_30.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "thumbnail_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/HP-HP9000-ZX6000-Itanium2-Workstation_30.jpg/500px-HP-HP9000-ZX6000-Itanium2-Workstation_30.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "caption": "Scelta automatica Commons · File:HP-HP9000-ZX6000-Itanium2-Workstation 30.jpg",
+            "author": "Thomas Schanz",
+            "license_name": "CC BY-SA 3.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+            "source_url": "https://commons.wikimedia.org/wiki/File:HP-HP9000-ZX6000-Itanium2-Workstation_30.jpg",
+            "is_primary": true,
+            "display_order": 0
+          },
+          "reason": "Abbinamento controllato confrontando modello dichiarato nella fonte fotografica e scheda del catalogo."
+        },
+        {
+          "computer_id": 521,
+          "image_id": 349,
+          "action": "retire",
+          "before": {
+            "remote_url": "https://upload.wikimedia.org/wikipedia/commons/e/e5/HP-HP9000-PARISC-PA8500-CPU_005.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "thumbnail_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/HP-HP9000-PARISC-PA8500-CPU_005.jpg/500px-HP-HP9000-PARISC-PA8500-CPU_005.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "caption": "Scelta automatica Commons · File:HP-HP9000-PARISC-PA8500-CPU 005.jpg",
+            "author": "Thomas Schanz",
+            "license_name": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source_url": "https://commons.wikimedia.org/wiki/File:HP-HP9000-PARISC-PA8500-CPU_005.jpg",
+            "is_primary": true,
+            "display_order": 0
+          },
+          "reason": "Abbinamento controllato confrontando modello dichiarato nella fonte fotografica e scheda del catalogo."
+        },
+        {
+          "computer_id": 522,
+          "image_id": 350,
+          "action": "demote",
+          "before": {
+            "remote_url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/HP-HP9000-370-Workstation-emptybox.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "thumbnail_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/HP-HP9000-370-Workstation-emptybox.jpg/500px-HP-HP9000-370-Workstation-emptybox.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "caption": "Scelta automatica Commons · File:HP-HP9000-370-Workstation-emptybox.jpg",
+            "author": "Thomas Schanz",
+            "license_name": "CC BY-SA 3.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+            "source_url": "https://commons.wikimedia.org/wiki/File:HP-HP9000-370-Workstation-emptybox.jpg",
+            "is_primary": true,
+            "display_order": 0
+          },
+          "reason": "Abbinamento controllato confrontando modello dichiarato nella fonte fotografica e scheda del catalogo."
+        },
+        {
+          "computer_id": 523,
+          "image_id": 351,
+          "action": "demote",
+          "before": {
+            "remote_url": "https://upload.wikimedia.org/wikipedia/commons/7/78/HP-HP9000-380-Firmware.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "thumbnail_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/HP-HP9000-380-Firmware.jpg/500px-HP-HP9000-380-Firmware.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "caption": "Scelta automatica Commons · File:HP-HP9000-380-Firmware.jpg",
+            "author": "Thomas Schanz",
+            "license_name": "CC BY-SA 3.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+            "source_url": "https://commons.wikimedia.org/wiki/File:HP-HP9000-380-Firmware.jpg",
+            "is_primary": true,
+            "display_order": 0
+          },
+          "reason": "Abbinamento controllato confrontando modello dichiarato nella fonte fotografica e scheda del catalogo."
+        }
+      ],
+      "documented_reference_promotions": []
+    },
+    "import_job_id": 3077,
+    "claims": {
+      "pending": 317
+    },
+    "specifications_created_before_normalization": 198,
+    "specifications_consolidated": 0,
+    "net_specifications_change": 183
+  },
+  "tests": {
+    "sqlite": 69,
+    "postgresql": 69,
+    "new_hp_cases": 10
+  }
+}

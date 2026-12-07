@@ -635,6 +635,30 @@ Test browser dedicato, su un database di prova:
 Crea ed elimina soltanto le proprie fixture; la CI lo esegue prima del reset
 dell'archivio di prova.
 
+### Supplemento HP: specifiche, descrizioni e fotografie
+
+Ricerca sulle 34 schede HP della copia del catalogo: supplemento documentato per
+33 modelli, con specifiche tecniche, date, cenni storici e immagini attribuite.
+Include rettifiche controllate delle foto abbinate a modelli estranei; fotografie
+di famiglia o dettagli sono dichiarati nelle didascalie. Le schede cancellate
+non sono ricreate e i dati verificati o modificati a mano sono protetti.
+
+Dopo il pull e la ricostruzione dell'API:
+
+```bash
+docker compose -p hhe-import-test exec api python -m app.importing.hp_catalog
+docker compose -p hhe-import-test exec api python -m app.importing.hp_catalog --apply
+```
+
+Il primo comando mostra l'anteprima, il secondo applica esplicitamente il
+supplemento. Il solo aggiornamento dei container non lo importa. Nessuna nuova
+tabella o chiamata di rete durante l'applicazione; ripetizione senza duplicati.
+L'identità del 9808A e alcune foto restano da documentare. Il controllo dei
+minicomputer trova la scheda generale HP 2100; mancano schede dedicate a 2116A,
+1000/21MX e 3000, che non vengono create da questo supplemento.
+
+[Fonti, copertura, limiti e verifica](docs/datasets/hp-2026-12/README.md).
+
 ### Considerazioni comparative automatiche
 
 In **Confronta**, selezionando da 2 a 5 sistemi, sotto la tabella compaiono
