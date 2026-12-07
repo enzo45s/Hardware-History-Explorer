@@ -27,9 +27,16 @@ originali delle importazioni, ROM o codice dei sistemi documentati.
 
 Le descrizioni con licenza Creative Commons conservano l'attribuzione e il
 collegamento alla licenza nelle schede. I permessi specifici dichiarati per
-altre fonti restano dichiarazioni circoscritte a quelle fonti. Le 33 immagini
+altre fonti restano dichiarazioni circoscritte a quelle fonti. Le 34 immagini
 con autore o licenza incompleti sono segnalate nel resoconto di verifica:
 nessuna autorizzazione aggiuntiva viene dedotta dai dati mancanti.
 
 Il Dockerfile include questa cartella in `/code/licenses/catalog`, così gli
 avvisi accompagnano anche la distribuzione dell'immagine API.
+
+La foto GIGI aggiunta nella revisione Digital proviene da Terminals Wiki.
+Il sito espone una politica generale CC BY-SA 3.0, ma la pagina del file
+indica una provenienza eBay senza fotografo o licenza individuale: autore
+non inventato e limitazione esplicita nei crediti. Non viene dichiarata
+verificata una licenza aperta per quella fotografia. Vedere
+[il resoconto Digital](../../../docs/datasets/digital-2026-12/README.md).

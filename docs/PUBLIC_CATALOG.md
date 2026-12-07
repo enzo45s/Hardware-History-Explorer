@@ -4,13 +4,14 @@ HHE può distribuire su GitHub un'istantanea del catalogo già compilato. Al
 primo avvio l'API la installa nelle tabelle PostgreSQL esistenti, con gli stessi
 identificativi e collegamenti. Non serve rieseguire le ricerche o i popolamenti
 storici. La versione corrente include il pacchetto
-`catalog-20261207-rs6000-v1`, basato sull'export locale del proprietario
+`catalog-20261207-digital-v1`, basato sull'export locale del proprietario
 `catalog-20261207-172345-c132def5`, sull'[aggiornamento Spectrum](datasets/spectrum-2026-12/README.md),
-sulla [ricerca fotografica IBM](datasets/ibm-photos-2026-12/README.md)
-e sulla [revisione RS/6000](datasets/rs6000-2026-12/README.md)
-del 7 dicembre 2026: **1.103 sistemi, 161 produttori, 9.063 specifiche,
-1.128 record di commercializzazione e 7.513 fonti**. Include 5 immagini locali
-e 890 immagini esterne collegate. I dati cloud usati per i test non vengono
+sulla [ricerca fotografica IBM](datasets/ibm-photos-2026-12/README.md),
+sulla [revisione RS/6000](datasets/rs6000-2026-12/README.md)
+e sull’[aggiornamento Digital/Alpha](datasets/digital-2026-12/README.md)
+del 7 dicembre 2026: **1.104 sistemi, 161 produttori, 9.082 specifiche,
+1.130 record di commercializzazione e 7.525 fonti**. Include 5 immagini locali
+e 897 immagini esterne collegate. I dati cloud usati per i test non vengono
 pubblicati.
 
 Il pacchetto di base è stato verificato su PostgreSQL con controllo di tutti i
@@ -21,9 +22,13 @@ La revisione fotografica IBM aggiunge 8 associazioni e rimuove 3 immagini
 automatiche di modelli diversi, senza modificare hardware, prezzi o date.
 La scheda RS/6000 568 sostituisce il C10 con una configurazione 7013-530
 documentata: 18 specifiche, data, prezzo USA e foto Commons del telaio.
+La revisione Digital completa il PDP-11, aggiunge AlphaStation 200, rettifica
+tre date Alpha e aggiunge otto associazioni fotografiche, rimuovendo un ritratto
+automatico estraneo al GIGI. Cinque foto restano da reperire.
 Il [resoconto](public-catalog-verification-2026-12-07.json) riporta
-anche le 33 immagini con autore o licenza incompleti, mantenuti come nel
-database originale. Non si presume una licenza aperta per quelle immagini.
+anche le 34 immagini con autore o licenza incompleti: 33 crediti pregressi e
+la nuova foto GIGI, con politica generale del sito e diritti individuali non
+documentati. Non si presume una licenza aperta per quelle immagini.
 I testi di licenza e gli avvisi di copyright recuperati dai metadati storici
 si trovano in [backend/licenses/catalog](../backend/licenses/catalog/README.md)
 e sono inclusi nell'immagine Docker, senza ripristinare i vecchi popolamenti.

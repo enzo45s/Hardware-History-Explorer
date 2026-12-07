@@ -1,0 +1,476 @@
+{
+  "version": "digital-2026-12-v1",
+  "researched_on": "2026-12-07",
+  "base_owner_export": "catalog-20261207-172345-c132def5",
+  "application_base": "catalog-20261207-rs6000-v1",
+  "manufacturer": "Digital Equipment Corporation",
+  "sources": {
+    "pdp": {
+      "title": "Wikipedia — PDP-11: storia, annuncio e architettura",
+      "url": "https://en.wikipedia.org/wiki/PDP-11",
+      "publisher": "Wikipedia",
+      "author": "Wikipedia contributors",
+      "source_type": "website",
+      "access_date": "2026-12-07"
+    },
+    "pdp-handbook": {
+      "title": "Digital — PDP-11 Systems Handbook, 1987",
+      "url": "https://bitsavers.org/pdf/dec/pdp11/handbooks/EB-29317_PDP-11_Systems_Handbook_1987.pdf",
+      "publisher": "Digital; archivio Bitsavers",
+      "author": "Digital Equipment Corporation",
+      "source_type": "manual",
+      "access_date": "2026-12-07"
+    },
+    "jensen": {
+      "title": "Wikipedia — DECpc AXP 150 e DEC 2000 AXP",
+      "url": "https://en.wikipedia.org/wiki/DECpc_AXP_150",
+      "publisher": "Wikipedia",
+      "author": "Wikipedia contributors",
+      "source_type": "website",
+      "access_date": "2026-12-07"
+    },
+    "station": {
+      "title": "Wikipedia — DECstation 2100/3100 e 5000",
+      "url": "https://en.wikipedia.org/wiki/DECstation",
+      "publisher": "Wikipedia",
+      "author": "Wikipedia contributors",
+      "source_type": "website",
+      "access_date": "2026-12-07"
+    },
+    "rainbow": {
+      "title": "Wikipedia — Rainbow 100: varianti 100B e 190",
+      "url": "https://en.wikipedia.org/wiki/Rainbow_100",
+      "publisher": "Wikipedia",
+      "author": "Wikipedia contributors",
+      "source_type": "website",
+      "access_date": "2026-12-07"
+    },
+    "alpha": {
+      "title": "Wikipedia — AlphaStation, modelli e processori",
+      "url": "https://en.wikipedia.org/wiki/AlphaStation",
+      "publisher": "Wikipedia",
+      "author": "Wikipedia contributors",
+      "source_type": "website",
+      "access_date": "2026-12-07"
+    },
+    "alpha-zx": {
+      "title": "ZXnet — Digital AlphaStation 200",
+      "url": "https://www.zx.net.nz/computers/dec/astn200/",
+      "publisher": "ZXnet",
+      "author": "David Goodwin",
+      "source_type": "website",
+      "access_date": "2026-12-07"
+    },
+    "alpha-manual": {
+      "title": "Digital — AlphaStation 200 Series User Information, EK-PCDTA-UI.E01, luglio 1995",
+      "url": "https://www.zx.net.nz/computers/dec/astn200/doc/ek-pcdta-ui-e01.pdf",
+      "publisher": "Digital; copia archivistica ZXnet",
+      "author": "Digital Equipment Corporation",
+      "source_type": "manual",
+      "access_date": "2026-12-07"
+    },
+    "gigi": {
+      "title": "Terminals Wiki — DEC VK100 (GIGI)",
+      "url": "https://terminals-wiki.org/wiki/index.php?title=DEC_VK100&oldid=18863",
+      "publisher": "Terminals Wiki",
+      "author": "Contributori di Terminals Wiki",
+      "source_type": "website",
+      "access_date": "2026-12-07"
+    }
+  },
+  "photo_updates": [
+    {
+      "model": "GIGI",
+      "photo": {
+        "remote_url": "https://terminals-wiki.org/wiki/images/3/39/DEC_VK100_221638651686-4.jpg",
+        "thumbnail_url": "https://terminals-wiki.org/wiki/images/thumb/3/39/DEC_VK100_221638651686-4.jpg/800px-DEC_VK100_221638651686-4.jpg",
+        "source_url": "https://terminals-wiki.org/wiki/index.php?title=File:DEC_VK100_221638651686-4.jpg&oldid=11896",
+        "caption": "Digital GIGI (VK100). Terminals Wiki, foto proveniente dall’inserzione eBay 221638651686 del venditore twenex, caricata da Legalize. Fotografo non identificato; il sito indica CC BY-SA 3.0 come politica generale, senza dichiarazione specifica per questa fotografia.",
+        "author": null,
+        "license_name": "CC BY-SA 3.0 (politica generale Terminals Wiki; diritti fotografici non specificati)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/"
+      },
+      "wrong_sources": [
+        "https://commons.wikimedia.org/wiki/File:Dr_David_S_Burbank_portrait.jpg"
+      ],
+      "evidence": "Scritta digital GIGI visibile; pagina e foto VK100 concordanti. Autore fotografico non documentato; nessun autore inventato.",
+      "sources": [
+        "gigi"
+      ]
+    },
+    {
+      "model": "DECstation 2100",
+      "photo": {
+        "remote_url": "https://upload.wikimedia.org/wikipedia/commons/d/d6/DECstation_2100_%2801%29.jpg",
+        "thumbnail_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/DECstation_2100_%2801%29.jpg/960px-DECstation_2100_%2801%29.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:DECstation_2100_(01).jpg",
+        "caption": "Digital DECstation 2100, identificato anche dalla targhetta frontale.",
+        "author": "Stephen Edmonds",
+        "license_name": "CC BY-SA 2.5",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.5"
+      },
+      "sources": [
+        "station"
+      ],
+      "evidence": "Targhetta DECstation 2100 leggibile."
+    },
+    {
+      "model": "DECstation 3100",
+      "photo": {
+        "remote_url": "https://upload.wikimedia.org/wikipedia/commons/d/d6/DECstation_2100_%2801%29.jpg",
+        "thumbnail_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/DECstation_2100_%2801%29.jpg/960px-DECstation_2100_%2801%29.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:DECstation_2100_(01).jpg",
+        "caption": "Telaio condiviso dalla famiglia DECstation 2100/3100. L’esemplare fotografato è un 2100: non documenta CPU e configurazione del 3100.",
+        "author": "Stephen Edmonds",
+        "license_name": "CC BY-SA 2.5",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.5"
+      },
+      "sources": [
+        "station"
+      ],
+      "evidence": "La documentazione tratta il contenitore comune 2100/3100; limitazione dichiarata nella didascalia."
+    },
+    {
+      "model": "DECstation 5000/133",
+      "photo": {
+        "remote_url": "https://upload.wikimedia.org/wikipedia/commons/a/ac/DECStation_5000_%28white_bg%29.jpg",
+        "thumbnail_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/DECStation_5000_%28white_bg%29.jpg/960px-DECStation_5000_%28white_bg%29.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:DECStation_5000_(white_bg).jpg",
+        "caption": "DECstation 5000/133 con monitor, tastiera e unità Storage Expansion; modello leggibile sulla targhetta. Foto Stephen Edmonds, sfondo rimosso e contrasto modificato da Shritwod.",
+        "author": "Stephen Edmonds",
+        "license_name": "CC BY-SA 2.5 au",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.5/au/deed.en"
+      },
+      "sources": [
+        "station"
+      ],
+      "evidence": "Il titolo Commons è generico, ma la targhetta nella fotografia riporta DECstation 5000/133."
+    },
+    {
+      "model": "Rainbow 100-B",
+      "photo": {
+        "remote_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/DEC_Rainbow_100_floor_model.JPG",
+        "thumbnail_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/DEC_Rainbow_100_floor_model.JPG/960px-DEC_Rainbow_100_floor_model.JPG",
+        "source_url": "https://commons.wikimedia.org/wiki/File:DEC_Rainbow_100_floor_model.JPG",
+        "caption": "Digital Rainbow 100 nel supporto verticale. Immagine del telaio della famiglia: revisione interna 100-B non identificata dalla foto.",
+        "author": "Gisling",
+        "license_name": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "sources": [
+        "rainbow"
+      ],
+      "evidence": "Varianti Rainbow 100 nello stesso contenitore; non si dichiara verificata la revisione interna."
+    },
+    {
+      "model": "Rainbow 190-B",
+      "photo": {
+        "remote_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/DEC_Rainbow_100_floor_model.JPG",
+        "thumbnail_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/DEC_Rainbow_100_floor_model.JPG/960px-DEC_Rainbow_100_floor_model.JPG",
+        "source_url": "https://commons.wikimedia.org/wiki/File:DEC_Rainbow_100_floor_model.JPG",
+        "caption": "Digital Rainbow 100, telaio della famiglia usato anche per il Rainbow 190-B. Fotografia di famiglia, non prova dell’hard disk o della dotazione del 190-B.",
+        "author": "Gisling",
+        "license_name": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "sources": [
+        "rainbow"
+      ],
+      "evidence": "Rainbow 190 commerciale basato sul 100B; foto impiegata solo come riferimento esterno."
+    },
+    {
+      "model": "VAX-11/785",
+      "photo": {
+        "remote_url": "https://upload.wikimedia.org/wikipedia/commons/c/c4/VAX-11_785_console.jpg",
+        "thumbnail_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/VAX-11_785_console.jpg/960px-VAX-11_785_console.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:VAX-11_785_console.jpg",
+        "caption": "Console/front-end del VAX-11/785. In basso il PDP-11/03 (LSI-11) dedicato alla console; non è il processore VAX principale.",
+        "author": "Michael L. Umbricht / Retro-Computing Society of Rhode Island",
+        "license_name": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "sources": [],
+      "evidence": "Identificazione esplicita nella descrizione Commons. La foto precedente del 780 rimane in galleria e viene indicata come tale.",
+      "prefer_over_export_image": 721
+    }
+  ],
+  "pdp": {
+    "model": "PDP-11",
+    "announcement_date": "1970-01",
+    "release_date": "1970",
+    "source": "pdp",
+    "description": "Il PDP-11 fu la famiglia di minicomputer a 16 bit introdotta da Digital Equipment Corporation nel 1970, inizialmente con il PDP-11/20. L’architettura combinava registri generali, indirizzamento per byte e periferiche mappate in memoria; il bus UNIBUS facilitò il collegamento di strumenti e dispositivi esterni. Nei modelli successivi arrivarono memoria più ampia, protezione e altre soluzioni di bus, fra cui Q-bus. La famiglia ebbe un ruolo centrale nell’evoluzione di UNIX e del linguaggio C e rimase in uso per decenni nell’industria, nei laboratori e negli enti pubblici. La scheda presenta le caratteristiche della famiglia: memoria, processore e prestazioni cambiano secondo il modello, e la fotografia rappresenta un PDP-11/40 del 1973.",
+    "specifications": [
+      {
+        "component_type": "CPU",
+        "component_name": null,
+        "property_name": "Lunghezza parola",
+        "numeric_value": 16,
+        "text_value": null,
+        "unit": "bit",
+        "sources": [
+          "pdp-handbook"
+        ]
+      },
+      {
+        "component_type": "Memoria",
+        "component_name": null,
+        "property_name": "Indirizzamento",
+        "numeric_value": null,
+        "text_value": "Per byte da 8 bit o parole da 16 bit",
+        "unit": null,
+        "sources": [
+          "pdp-handbook"
+        ]
+      },
+      {
+        "component_type": "I/O",
+        "component_name": null,
+        "property_name": "Trasferimento dati",
+        "numeric_value": null,
+        "text_value": "Accesso diretto alla memoria (DMA) tramite bus e dispositivi compatibili",
+        "unit": null,
+        "sources": [
+          "pdp-handbook"
+        ]
+      }
+    ],
+    "fact": "La famiglia fu annunciata nel gennaio 1970 e commercializzata nel 1970. La foto mostra un PDP-11/40 del 1973, non il primo PDP-11/20. Nessuna frequenza, memoria o prezzo viene esteso indistintamente a tutti i PDP-11."
+  },
+  "alpha": {
+    "model": "AlphaStation 200",
+    "category": "Workstation",
+    "configuration_description": "Configurazione di riferimento: AlphaStation 200 4/233 (Mustang+), CPU 21064A a 233 MHz. I 32 MB sono una configurazione d’esempio documentata nel manuale, non una dotazione universale della famiglia.",
+    "release_date": "1994-11",
+    "source": "alpha-zx",
+    "description": "La AlphaStation 200 inaugurò nel novembre 1994 la nuova linea di workstation Alpha di Digital, affiancando e sostituendo progressivamente le precedenti DEC 2000 e DEC 3000. Riuniva l’architettura RISC Alpha a 64 bit con periferiche e slot PCI/ISA, avvicinando le workstation scientifiche e professionali alla componentistica dei PC. La configurazione qui documentata è la 4/233, nota come Mustang+, con processore DECchip 21064A a 233 MHz. Poteva usare OpenVMS, DEC OSF/1/Digital UNIX oppure Windows NT secondo installazione e licenze. È un esempio della transizione DEC da VAX e dalle workstation MIPS alla piattaforma Alpha, non un riepilogo hardware di tutte le successive AlphaStation.",
+    "photo": {
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/2/27/Digital_AlphaStation_200_%281%29.jpg",
+      "thumbnail_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Digital_AlphaStation_200_%281%29.jpg/960px-Digital_AlphaStation_200_%281%29.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Digital_AlphaStation_200_(1).jpg",
+      "caption": "Digital AlphaStation 200 4/233 al Vintage Computer Faire West 2019. Modello indicato dalla descrizione Commons e dalla targhetta frontale; il DECserver e il sistema sottostante non fanno parte della workstation.",
+      "author": "leighklotz",
+      "license_name": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0"
+    },
+    "specifications": [
+      {
+        "component_type": "CPU",
+        "component_name": null,
+        "property_name": "Modello",
+        "numeric_value": null,
+        "text_value": "DEC Alpha 21064A",
+        "unit": null,
+        "sources": [
+          "alpha"
+        ]
+      },
+      {
+        "component_type": "CPU",
+        "component_name": null,
+        "property_name": "Frequenza",
+        "numeric_value": 233,
+        "text_value": null,
+        "unit": "MHz",
+        "sources": [
+          "alpha"
+        ]
+      },
+      {
+        "component_type": "CPU",
+        "component_name": null,
+        "property_name": "Architettura",
+        "numeric_value": null,
+        "text_value": "Alpha AXP, RISC a 64 bit",
+        "unit": null,
+        "sources": [
+          "alpha"
+        ]
+      },
+      {
+        "component_type": "RAM",
+        "component_name": null,
+        "property_name": "Capacità di riferimento",
+        "numeric_value": 32,
+        "text_value": null,
+        "unit": "MiB",
+        "sources": [
+          "alpha-manual"
+        ]
+      },
+      {
+        "component_type": "RAM",
+        "component_name": null,
+        "property_name": "Opzioni di memoria",
+        "numeric_value": null,
+        "text_value": "Fino a 192 MiB con i moduli descritti nel manuale; 384 MiB quando disponibili SIMM da 64 MiB",
+        "unit": null,
+        "sources": [
+          "alpha-manual"
+        ]
+      },
+      {
+        "component_type": "Memoria",
+        "component_name": null,
+        "property_name": "Organizzazione",
+        "numeric_value": null,
+        "text_value": "6 slot per SIMM da 72 pin con parità, installate in coppie",
+        "unit": null,
+        "sources": [
+          "alpha-manual"
+        ]
+      },
+      {
+        "component_type": "Cache",
+        "component_name": null,
+        "property_name": "Capacità L2",
+        "numeric_value": 512,
+        "text_value": null,
+        "unit": "KiB",
+        "sources": [
+          "alpha-manual"
+        ]
+      },
+      {
+        "component_type": "Chipset",
+        "component_name": null,
+        "property_name": "Modello",
+        "numeric_value": null,
+        "text_value": "DECchip 21071-AA",
+        "unit": null,
+        "sources": [
+          "alpha-manual"
+        ]
+      },
+      {
+        "component_type": "Espansione",
+        "component_name": null,
+        "property_name": "Slot",
+        "numeric_value": null,
+        "text_value": "1 PCI, 1 PCI/ISA condiviso, 1 ISA",
+        "unit": null,
+        "sources": [
+          "alpha-manual"
+        ]
+      },
+      {
+        "component_type": "Memorizzazione",
+        "component_name": null,
+        "property_name": "Interfaccia",
+        "numeric_value": null,
+        "text_value": "SCSI integrata, unità secondo configurazione",
+        "unit": null,
+        "sources": [
+          "alpha-manual"
+        ]
+      },
+      {
+        "component_type": "Rete",
+        "component_name": null,
+        "property_name": "Interfaccia",
+        "numeric_value": null,
+        "text_value": "Ethernet DECchip 21040 a 10 Mbit/s",
+        "unit": null,
+        "sources": [
+          "alpha-zx"
+        ]
+      },
+      {
+        "component_type": "Video",
+        "component_name": null,
+        "property_name": "Grafica",
+        "numeric_value": null,
+        "text_value": "Scheda grafica su slot; nessun adattatore grafico integrato",
+        "unit": null,
+        "sources": [
+          "alpha-zx"
+        ]
+      },
+      {
+        "component_type": "Software",
+        "component_name": null,
+        "property_name": "Sistemi operativi",
+        "numeric_value": null,
+        "text_value": "OpenVMS AXP, DEC OSF/1/Digital UNIX e Windows NT, secondo versione e installazione",
+        "unit": null,
+        "sources": [
+          "alpha-zx"
+        ]
+      },
+      {
+        "component_type": "Telaio",
+        "component_name": null,
+        "property_name": "Formato",
+        "numeric_value": null,
+        "text_value": "Desktop a basso profilo",
+        "unit": null,
+        "sources": [
+          "alpha-manual"
+        ]
+      },
+      {
+        "component_type": "Dimensioni",
+        "component_name": null,
+        "property_name": "Ingombro",
+        "numeric_value": null,
+        "text_value": "425 × 400 × 98,25 mm (larghezza × profondità × altezza)",
+        "unit": null,
+        "sources": [
+          "alpha-manual"
+        ]
+      },
+      {
+        "component_type": "Peso",
+        "component_name": null,
+        "property_name": "Intervallo",
+        "numeric_value": null,
+        "text_value": "11–14 kg secondo la configurazione",
+        "unit": null,
+        "sources": [
+          "alpha-manual"
+        ]
+      }
+    ],
+    "fact": "La 4/233 è una configurazione specifica della famiglia AlphaStation 200. Il manuale del luglio 1995 mostra un sistema a 233 MHz con 32 MB: è la configurazione di riferimento qui riportata. Il limite di 384 MB è condizionato alla disponibilità delle SIMM da 64 MB; non va confuso con la memoria di base."
+  },
+  "date_updates": [
+    {
+      "model": "DECpc AXP 150",
+      "release_date": "1993-05-25",
+      "source": "jensen"
+    },
+    {
+      "model": "DEC 2000 Model 300 AXP",
+      "release_date": "1993-10-12",
+      "source": "jensen"
+    },
+    {
+      "model": "DEC 2000 Model 500 AXP",
+      "release_date": "1993-11-15",
+      "source": "jensen"
+    }
+  ],
+  "unresolved_photos": [
+    {
+      "model": "DEC 2000 Model 300 AXP",
+      "reason": "Nessuna fotografia con identificazione e condizioni di riutilizzo sufficientemente documentate trovata nella ricerca; non viene sostituita con immagini di modelli diversi."
+    },
+    {
+      "model": "DEC 2000 Model 500 AXP",
+      "reason": "Nessuna fotografia con identificazione e condizioni di riutilizzo sufficientemente documentate trovata nella ricerca; non viene sostituita con immagini di modelli diversi."
+    },
+    {
+      "model": "DECpc AXP 150",
+      "reason": "Nessuna fotografia con identificazione e condizioni di riutilizzo sufficientemente documentate trovata nella ricerca; non viene sostituita con immagini di modelli diversi."
+    },
+    {
+      "model": "DECmate III",
+      "reason": "Nessuna fotografia con identificazione e condizioni di riutilizzo sufficientemente documentate trovata nella ricerca; non viene sostituita con immagini di modelli diversi."
+    },
+    {
+      "model": "MicroVAX 3500",
+      "reason": "Nessuna fotografia con identificazione e condizioni di riutilizzo sufficientemente documentate trovata nella ricerca; non viene sostituita con immagini di modelli diversi."
+    }
+  ],
+  "policy": "Solo modifiche esplicite a Digital e una nuova AlphaStation. Foto personali e modifiche locali conservate; un audit registra i dati precedenti. Nessun programma di popolamento aggiunto all’applicazione. Le descrizioni e le foto non acquisiscono stati di verifica automatici."
+}
