@@ -1,7 +1,7 @@
 {
   "format": "hhe-public-catalog-v1",
-  "release": "catalog-20261208-hp-mac-v1",
-  "created_at": "2026-12-08T14:44:33.030246+00:00",
+  "release": "catalog-20261208-171513-cb9d5228",
+  "created_at": "2026-12-08T16:15:23.007832+00:00",
   "schema_sha256": "9114244c041c454ff92d0d71aa42c24aa36e7bc919e68b440451a0e77532462e",
   "counts": {
     "categories": 14,
@@ -12,7 +12,7 @@
     "manufacturer_sources": 350,
     "computer_aliases": 135,
     "computer_category": 1113,
-    "computer_images": 907,
+    "computer_images": 904,
     "computer_sources": 5606,
     "configurations": 1157,
     "facts": 1056,
@@ -28,8 +28,8 @@
   },
   "files": {
     "catalog.json.gz": {
-      "size": 654013,
-      "sha256": "f51de0fc0fd983b0a76283a901c9ee13634ae2a8bb6deccae1111e994271394f"
+      "size": 653373,
+      "sha256": "6fe924745ddc0fd242de2df7a778cfff2518016ad86d29326739039e656705e5"
     },
     "media/21b3e8ac57854f71977c63d5a69f9bff.webp": {
       "size": 97288,
@@ -53,7 +53,7 @@
     }
   },
   "local_media_files": 5,
-  "external_images": 902,
+  "external_images": 899,
   "image_credits_missing": [
     40,
     637,
@@ -63,8 +63,9 @@
     716,
     717,
     756,
-    1115,
-    1117
+    1118,
+    1120,
+    1134
   ],
   "source_licenses": [
     {

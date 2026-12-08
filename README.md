@@ -26,16 +26,13 @@ volumi se diverso da `hhe-import-test`; `docker compose ls -a` elenca le istanze
 I servizi restano associati all'interfaccia locale.
 
 Questa versione include il [catalogo pubblico](docs/PUBLIC_CATALOG.md) esportato
-dal database locale del proprietario sul Mac e completato con gli aggiornamenti
-[Spectrum](docs/datasets/spectrum-2026-12/README.md),
-[fotografici IBM](docs/datasets/ibm-photos-2026-12/README.md),
-[RS/6000](docs/datasets/rs6000-2026-12/README.md),
-[Digital/Alpha](docs/datasets/digital-2026-12/README.md) e
-[HP 150, Power Macintosh e crediti fotografici](docs/datasets/hp-mac-credits-2026-12/README.md):
-**1.110 sistemi, 161 produttori,
-9.166 specifiche e 7.563 fonti**. Il primo avvio con volumi nuovi lo carica
-automaticamente, con prezzi, attribuzioni e 5 fotografie locali. Le 902
-immagini esterne restano collegamenti alle rispettive fonti.
+dal database locale del proprietario sul Mac, aggiornato all'export dell'8
+dicembre 2026: **1.110 sistemi, 161 produttori, 9.166 specifiche e 7.563 fonti**.
+Il primo avvio con volumi nuovi lo carica automaticamente, con prezzi,
+attribuzioni, 5 fotografie locali e 899 immagini esterne collegate.
+Il [resoconto della sincronizzazione](docs/datasets/owner-catalog-2026-12-08/README.md)
+documenta le differenze rispetto alla versione precedente. Gli arricchimenti
+storici e tecnici precedenti sono descritti nel catalogo pubblico.
 Aggiornare il codice su un'istanza esistente conserva i dati:
 **non occorre reimportare il database né rieseguire popolamenti**.
 Un archivio esistente, anche svuotato intenzionalmente, non viene sovrascritto

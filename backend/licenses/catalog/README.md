@@ -27,7 +27,7 @@ originali delle importazioni, ROM o codice dei sistemi documentati.
 
 Le descrizioni con licenza Creative Commons conservano l'attribuzione e il
 collegamento alla licenza nelle schede. I permessi specifici dichiarati per
-altre fonti restano dichiarazioni circoscritte a quelle fonti. Le 10 immagini
+altre fonti restano dichiarazioni circoscritte a quelle fonti. Le 11 immagini
 con autore o licenza incompleti sono segnalate nel resoconto di verifica:
 nessuna autorizzazione aggiuntiva viene dedotta dai dati mancanti.
 
@@ -44,5 +44,6 @@ verificata una licenza aperta per quella fotografia. Vedere
 La revisione dell'8 dicembre ha recuperato 24 crediti, inclusi quelli espliciti
 dei fotografi Commons, l'attribuzione collettiva All About Apple con ticket VRT,
 la licenza fotografica di Chris’s Acorns e quella di Retro Ordenadores Orty.
-Restano dieci immagini con dati incompleti. Attribuzioni, collegamenti richiesti
+La revisione di ricerca lasciava dieci crediti incompleti; il successivo
+export locale ne contiene undici, conservati senza interventi automatici. Attribuzioni, collegamenti richiesti
 e casi irrisolti sono nella [ricerca sui crediti](../../../docs/datasets/hp-mac-credits-2026-12/README.md).

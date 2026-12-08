@@ -4,16 +4,13 @@ HHE può distribuire su GitHub un'istantanea del catalogo già compilato. Al
 primo avvio l'API la installa nelle tabelle PostgreSQL esistenti, con gli stessi
 identificativi e collegamenti. Non serve rieseguire le ricerche o i popolamenti
 storici. La versione corrente include il pacchetto
-`catalog-20261208-hp-mac-v1`, basato sull'export locale del proprietario
-`catalog-20261207-172345-c132def5`, sull'[aggiornamento Spectrum](datasets/spectrum-2026-12/README.md),
-sulla [ricerca fotografica IBM](datasets/ibm-photos-2026-12/README.md),
-sulla [revisione RS/6000](datasets/rs6000-2026-12/README.md),
-sull’[aggiornamento Digital/Alpha](datasets/digital-2026-12/README.md)
-e sulla [revisione HP/Power Macintosh e crediti](datasets/hp-mac-credits-2026-12/README.md)
-dell’8 dicembre 2026: **1.110 sistemi, 161 produttori, 9.166 specifiche,
+`catalog-20261208-171513-cb9d5228`, esportato dal database del proprietario
+sul Mac l'8 dicembre 2026: **1.110 sistemi, 161 produttori, 9.166 specifiche,
 1.136 record di commercializzazione e 7.563 fonti**. Include 5 immagini locali
-e 902 immagini esterne collegate. I dati cloud usati per i test non vengono
-pubblicati.
+e 899 immagini esterne collegate. È una copia esatta dell'ultimo export,
+comprese modifiche e rimozioni manuali; i dati cloud di test sono esclusi.
+Il [resoconto della sincronizzazione](datasets/owner-catalog-2026-12-08/README.md)
+riporta differenze, verifiche e undici immagini con crediti ancora incompleti.
 
 Il pacchetto di base è stato verificato su PostgreSQL con controllo di tutti i
 record e delle 1.102 schede API, delle 5 immagini locali e di due avvii
@@ -27,10 +24,12 @@ La revisione Digital completa il PDP-11, aggiunge AlphaStation 200, rettifica
 tre date Alpha e aggiunge otto associazioni fotografiche, rimuovendo un ritratto
 automatico estraneo al GIGI. Cinque foto restano da reperire.
 La revisione HP/Mac aggiunge sei modelli, 84 specifiche e cinque immagini.
-I crediti di 24 immagini sono stati recuperati; il Power Macintosh 5400 resta
-senza foto. Il [resoconto](public-catalog-verification-2026-12-08.json) riporta
-le dieci immagini con autore o licenza ancora incompleti, senza inventarli.
-L'elenco dei casi irrisolti e le condizioni delle fonti sono nella ricerca.
+La ricerca precedente ha recuperato 24 crediti fotografici, descritti nella
+[revisione HP/Mac](datasets/hp-mac-credits-2026-12/README.md). Il successivo
+export del Mac è autoritativo e conserva anche le nuove scelte fotografiche;
+non vengono riapplicate le correzioni precedenti. Il
+[resoconto corrente](public-catalog-verification-2026-12-08.json) include le
+undici immagini con crediti incompleti e le condizioni delle rispettive fonti.
 I testi di licenza e gli avvisi di copyright recuperati dai metadati storici
 si trovano in [backend/licenses/catalog](../backend/licenses/catalog/README.md)
 e sono inclusi nell'immagine Docker, senza ripristinare i vecchi popolamenti.

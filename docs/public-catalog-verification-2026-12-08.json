@@ -2,8 +2,8 @@
   "date": "2026-12-08",
   "production_catalog": {
     "source": "Database locale del proprietario sul Mac",
-    "status": "Base locale del proprietario, con aggiornamenti documentati Spectrum, foto IBM, RS/6000, Digital/Alpha e HP/Mac/crediti",
-    "release": "catalog-20261208-hp-mac-v1",
+    "status": "Ultimo export ricevuto, riprodotto esattamente senza riapplicare aggiornamenti precedenti",
+    "release": "catalog-20261208-171513-cb9d5228",
     "cloud_test_catalog_committed": false,
     "counts": {
       "categories": 14,
@@ -14,7 +14,7 @@
       "manufacturer_sources": 350,
       "computer_aliases": 135,
       "computer_category": 1113,
-      "computer_images": 907,
+      "computer_images": 904,
       "computer_sources": 5606,
       "configurations": 1157,
       "facts": 1056,
@@ -28,8 +28,13 @@
       "specifications": 9166,
       "specification_sources": 11431
     },
-    "base_release": "catalog-20261207-172345-c132def5",
-    "base_archive_sha256": "45d9c23bcdfc708d870628708fd509674b02487b8974582a4eefcd0c79171d52"
+    "base_release": "catalog-20261208-171513-cb9d5228",
+    "base_archive_sha256": "595c9074ddee2e0d3c9dbcf62000c514998e9cd4a55d59a97731a0af963f668a",
+    "previous_release": "catalog-20261208-hp-mac-v1",
+    "previous_owner_base": {
+      "release": "catalog-20261207-172345-c132def5",
+      "archive_sha256": "45d9c23bcdfc708d870628708fd509674b02487b8974582a4eefcd0c79171d52"
+    }
   },
   "checks": {
     "backend_sqlite_full": {
@@ -577,6 +582,255 @@
         "images": 907
       },
       "catalog_gzip_sha256": "f51de0fc0fd983b0a76283a901c9ee13634ae2a8bb6deccae1111e994271394f"
+    },
+    "owner_catalog_refresh_20261208": {
+      "release": "catalog-20261208-171513-cb9d5228",
+      "counts": {
+        "categories": 14,
+        "manufacturers": 161,
+        "markets": 19,
+        "sources": 7563,
+        "computers": 1110,
+        "manufacturer_sources": 350,
+        "computer_aliases": 135,
+        "computer_category": 1113,
+        "computer_images": 904,
+        "computer_sources": 5606,
+        "configurations": 1157,
+        "facts": 1056,
+        "releases": 1136,
+        "reviews": 0,
+        "sales": 0,
+        "fact_sources": 1058,
+        "release_sources": 1892,
+        "review_sources": 0,
+        "sale_sources": 0,
+        "specifications": 9166,
+        "specification_sources": 11431
+      },
+      "all_public_rows_equal_to_bundle": true,
+      "api_details_verified": 1110,
+      "local_media_verified": 5,
+      "startup_cycles": 2,
+      "idempotent": true,
+      "private_import_jobs": 0,
+      "postgresql_sequences": "passed",
+      "image_credits_missing": 11,
+      "source_archive": "catalog-20261208-171513-cb9d5228.hhe-catalog.zip",
+      "source_archive_sha256": "595c9074ddee2e0d3c9dbcf62000c514998e9cd4a55d59a97731a0af963f668a",
+      "previous_release": "catalog-20261208-hp-mac-v1",
+      "archive_paths_and_symlinks_checked": true,
+      "source_bundle_schema_hashes_and_images_valid": true,
+      "source_bundle_bytes_preserved": true,
+      "local_media_unchanged_from_previous_release": true,
+      "description_attributions_unchanged": true,
+      "policies_unchanged": true,
+      "no_previous_updaters_run": true,
+      "computer_changes": [
+        {
+          "computer_id": 125,
+          "model_name": "ZX Spectrum +2",
+          "fields": {
+            "manufacturer_id": {
+              "before": 32,
+              "after": 178
+            }
+          }
+        },
+        {
+          "computer_id": 126,
+          "model_name": "ZX Spectrum +2a",
+          "fields": {
+            "manufacturer_id": {
+              "before": 32,
+              "after": 178
+            }
+          }
+        },
+        {
+          "computer_id": 127,
+          "model_name": "ZX Spectrum +3",
+          "fields": {
+            "manufacturer_id": {
+              "before": 32,
+              "after": 178
+            }
+          }
+        },
+        {
+          "computer_id": 1234,
+          "model_name": "Philos 44",
+          "fields": {
+            "announcement_date": {
+              "before": null,
+              "after": "1993-01-01"
+            },
+            "announcement_precision": {
+              "before": null,
+              "after": "year"
+            }
+          }
+        },
+        {
+          "computer_id": 1319,
+          "model_name": "Philos 20",
+          "fields": {
+            "announcement_date": {
+              "before": null,
+              "after": "1993-01-01"
+            },
+            "announcement_precision": {
+              "before": null,
+              "after": "year"
+            }
+          }
+        },
+        {
+          "computer_id": 1321,
+          "model_name": "Philos 22",
+          "fields": {
+            "announcement_date": {
+              "before": null,
+              "after": "1993-01-01"
+            },
+            "announcement_precision": {
+              "before": null,
+              "after": "year"
+            }
+          }
+        },
+        {
+          "computer_id": 1323,
+          "model_name": "Philos 33",
+          "fields": {
+            "announcement_date": {
+              "before": null,
+              "after": "1992-01-01"
+            },
+            "announcement_precision": {
+              "before": null,
+              "after": "year"
+            }
+          }
+        },
+        {
+          "computer_id": 1327,
+          "model_name": "Philos 45 Color",
+          "fields": {
+            "announcement_date": {
+              "before": null,
+              "after": "1993-01-01"
+            },
+            "announcement_precision": {
+              "before": null,
+              "after": "year"
+            }
+          }
+        }
+      ],
+      "table_diff": {
+        "computer_images": {
+          "before": 907,
+          "after": 904,
+          "added": 5,
+          "removed": 8,
+          "changed": 24
+        },
+        "computers": {
+          "before": 1110,
+          "after": 1110,
+          "added": 0,
+          "removed": 0,
+          "changed": 8
+        }
+      },
+      "external_images": 899,
+      "incomplete_image_credits": [
+        {
+          "image_id": 40,
+          "computer_id": 65,
+          "model_name": "Atom",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Acorn_atom_zx1.jpg"
+        },
+        {
+          "image_id": 637,
+          "computer_id": 754,
+          "model_name": "M240",
+          "source_url": "https://baldi.it/storia-dei-personal-computer-olivetti/"
+        },
+        {
+          "image_id": 684,
+          "computer_id": 491,
+          "model_name": "Do-Do",
+          "source_url": "https://www.facebook.com/groups/5251478676/?multi_permalinks=10161457371078677"
+        },
+        {
+          "image_id": 685,
+          "computer_id": 491,
+          "model_name": "Do-Do",
+          "source_url": "https://www.facebook.com/groups/5251478676/posts/10165820958023677/"
+        },
+        {
+          "image_id": 715,
+          "computer_id": 678,
+          "model_name": "Bungo mini 5SX",
+          "source_url": null
+        },
+        {
+          "image_id": 716,
+          "computer_id": 1069,
+          "model_name": "Etikettendrucker 6240",
+          "source_url": "https://retroport.de/sx64-tesa-etiketten/"
+        },
+        {
+          "image_id": 717,
+          "computer_id": 1201,
+          "model_name": "S6000",
+          "source_url": "https://www.museodelcalcolatore.it/singolo.php?cod=593&ord=1"
+        },
+        {
+          "image_id": 756,
+          "computer_id": 1356,
+          "model_name": "Modello T",
+          "source_url": "https://www.1000bit.it/scheda.asp?id=1528"
+        },
+        {
+          "image_id": 1118,
+          "computer_id": 569,
+          "model_name": "ThinkPad 600",
+          "source_url": "https://www.thinkwiki.org/w/index.php?title=File:ThinkPad600.jpg&oldid=15650"
+        },
+        {
+          "image_id": 1120,
+          "computer_id": 1345,
+          "model_name": "GIGI",
+          "source_url": "https://terminals-wiki.org/wiki/index.php?title=File:DEC_VK100_221638651686-4.jpg&oldid=11896"
+        },
+        {
+          "image_id": 1134,
+          "computer_id": 1377,
+          "model_name": "Power Macintosh 5500",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Power_Macintosh_5500.jpg"
+        }
+      ],
+      "review_notes": [
+        "La scheda Power Macintosh 5400 usa File:Power_Macintosh_5500.png, come nel pacchetto del proprietario. Nessuna sostituzione o nuova attribuzione eseguita.",
+        "Nuova immagine Power_Macintosh_5500.jpg con autore assente: conservato il dato mancante e segnalato dal manifest."
+      ],
+      "catalog_gzip_sha256": "6fe924745ddc0fd242de2df7a778cfff2518016ad86d29326739039e656705e5",
+      "package_tests": {
+        "passed": 12,
+        "database": "SQLite"
+      },
+      "docker": {
+        "image_built": true,
+        "fresh_boot_verified": true,
+        "second_boot_verified": true,
+        "all_public_rows_equal_to_owner_export": true,
+        "systems": 1110,
+        "images": 904,
+        "specific_manual_changes_verified": true
+      }
     }
   },
   "limitations": [
@@ -584,5 +838,6 @@
     "Le immagini esterne restano URL e richiedono rete e disponibilità del sito originale.",
     "L’export locale è stato ricevuto come ZIP; il database PostgreSQL del Mac non è accessibile direttamente dal cloud.",
     "La compilazione Vite segnala un bundle superiore alla soglia consigliata; build riuscita."
-  ]
+  ],
+  "checks_scope_note": "Ogni blocco di verifica si riferisce alla propria release; lo stato corrente è in production_catalog e owner_catalog_refresh_20261208."
 }
