@@ -2,20 +2,20 @@
   "date": "2026-12-08",
   "production_catalog": {
     "source": "Database locale del proprietario sul Mac",
-    "status": "Ultimo export del Mac con accorpamento HP 9000 esplicitamente richiesto; altri modelli invariati",
-    "release": "catalog-20261208-hp9000-v1",
+    "status": "Ultimo export del Mac, accorpamento HP 9000 e completamento HP di testi e immagini; altre schede e scelte personali conservate",
+    "release": "catalog-20261208-hp-completion-v1",
     "cloud_test_catalog_committed": false,
     "counts": {
       "categories": 14,
       "manufacturers": 161,
       "markets": 19,
-      "sources": 7522,
+      "sources": 7529,
       "computers": 1102,
       "manufacturer_sources": 350,
       "computer_aliases": 144,
       "computer_category": 1105,
-      "computer_images": 904,
-      "computer_sources": 5574,
+      "computer_images": 908,
+      "computer_sources": 5588,
       "configurations": 1149,
       "facts": 1049,
       "releases": 1127,
@@ -30,7 +30,7 @@
     },
     "base_release": "catalog-20261208-171513-cb9d5228",
     "base_archive_sha256": "595c9074ddee2e0d3c9dbcf62000c514998e9cd4a55d59a97731a0af963f668a",
-    "previous_release": "catalog-20261208-hp-mac-v1",
+    "previous_release": "catalog-20261208-hp9000-v1",
     "previous_owner_base": {
       "release": "catalog-20261207-172345-c132def5",
       "archive_sha256": "45d9c23bcdfc708d870628708fd509674b02487b8974582a4eefcd0c79171d52"
@@ -900,13 +900,92 @@
         "helper_noop_on_published_catalog": true
       },
       "catalog_gzip_sha256": "ac52419bbb2b278d9486a61c4519be16a42c31ea38438ca8b1a6b51531117f73"
+    },
+    "hp_completion": {
+      "base_release": "catalog-20261208-hp9000-v1",
+      "release": "catalog-20261208-hp-completion-v1",
+      "systems": 1102,
+      "hp_models_reviewed": 26,
+      "descriptions_updated": 9,
+      "historical_descriptions": 8,
+      "identity_clarifications": 1,
+      "photos_added": 4,
+      "wrong_generation_photos_replaced": 2,
+      "family_captions_corrected": 2,
+      "missing_hp_photos_before": 7,
+      "missing_hp_photos_after": 3,
+      "new_photo_scope": {
+        "exact_model": 1,
+        "keyboard_detail": 2,
+        "family_not_exact_model": 1
+      },
+      "individual_photographers_unknown_for_external_gallery_images": 3,
+      "other_models_preserved": true,
+      "hp9000_merge_preserved": true,
+      "specifications_dates_prices_aliases_unchanged": true,
+      "existing_source_records_preserved": true,
+      "personal_description_gallery_legacy_cover_preserved": true,
+      "ambiguous_matches_rejected": true,
+      "rollback_after_writes_verified": true,
+      "idempotent": true,
+      "api_details_catalog_comparison_analytics_suggestions_verified": true,
+      "counts": {
+        "categories": 14,
+        "manufacturers": 161,
+        "markets": 19,
+        "sources": 7529,
+        "computers": 1102,
+        "manufacturer_sources": 350,
+        "computer_aliases": 144,
+        "computer_category": 1105,
+        "computer_images": 908,
+        "computer_sources": 5588,
+        "configurations": 1149,
+        "facts": 1049,
+        "releases": 1127,
+        "reviews": 0,
+        "sales": 0,
+        "fact_sources": 1051,
+        "release_sources": 1876,
+        "review_sources": 0,
+        "sale_sources": 0,
+        "specifications": 9138,
+        "specification_sources": 11403
+      },
+      "export": {
+        "directory": "/tmp/hhe-hp-final-20261208/release",
+        "archive": "/tmp/hhe-hp-final-20261208/release.hhe-catalog.zip",
+        "release": "catalog-20261208-hp-completion-v1",
+        "systems": 1102,
+        "manufacturers": 161,
+        "local_media_files": 5,
+        "external_images": 903,
+        "images_with_incomplete_credits": 14
+      },
+      "updater_sha256": "3f26b83440157f854a4303bb26e48ffa1647582616a7887b8885ea49aac88fea",
+      "package_tests": {
+        "passed": 12,
+        "database": "SQLite"
+      },
+      "docker": {
+        "image_built": true,
+        "fresh_boot_verified": true,
+        "second_boot_verified": true,
+        "systems": 1102,
+        "images": 908,
+        "hp_models": 26,
+        "helper_noop_on_published_catalog": true,
+        "published_history_image_api_and_hp9000_preservation_verified": true
+      },
+      "catalog_gzip_sha256": "23402ca32fa5054dfc329e661f50626f38b04a4861223a99f287d9908a936a1e"
     }
   },
   "limitations": [
-    "33 immagini hanno autore o licenza incompleti: inclusa la nuova foto ThinkWiki, che indica il caricatore ma non il fotografo. Nessun autore è stato inventato.",
+    "14 associazioni fotografiche hanno autore o licenza incompleti: le 11 già presenti nel Mac più tre associazioni HP da due foto della galleria HP 9845 Project. Per queste ultime il permesso del sito è documentato, ma il fotografo individuale non è indicato e author resta nullo.",
     "Le immagini esterne restano URL e richiedono rete e disponibilità del sito originale.",
     "L’export locale è stato ricevuto come ZIP; il database PostgreSQL del Mac non è accessibile direttamente dal cloud.",
-    "La compilazione Vite segnala un bundle superiore alla soglia consigliata; build riuscita."
+    "La compilazione Vite segnala un bundle superiore alla soglia consigliata; build riuscita.",
+    "Tre schede HP restano prive di foto utilizzabile: 9826A, 9831A e Integral 9808A; dettagli e fotografie di famiglia sono qualificati nelle didascalie. Identità commerciale 9808A non confermata."
   ],
-  "checks_scope_note": "Ogni blocco di verifica si riferisce alla propria release; lo stato corrente è in production_catalog e hp9000_family_consolidation."
+  "checks_scope_note": "Ogni blocco di verifica si riferisce alla propria release; lo stato corrente è in production_catalog e hp_completion."
 }

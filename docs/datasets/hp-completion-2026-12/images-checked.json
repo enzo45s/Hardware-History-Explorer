@@ -1,0 +1,38 @@
+[
+  {
+    "url": "https://www.hp9845.net/9845/hardware/9845b/images/closeups/9845T-01.jpg",
+    "source_url": "https://www.hp9845.net/9845/hardware/9845b/",
+    "http_status": 200,
+    "bytes": 186371,
+    "sha256": "f8874fc59ff2917be22ef953bcfb4e3f46217120e2238ec3a0af71249f1b766e",
+    "width": 1488,
+    "height": 1603
+  },
+  {
+    "url": "https://www.hp9845.net/9845/hardware/9845a/images/closeups/9845A-front-view.jpg",
+    "source_url": "https://www.hp9845.net/9845/hardware/9845a/",
+    "http_status": 200,
+    "bytes": 205279,
+    "sha256": "0c26990d1e795fa509dd9997692bbb98c29c7f602a02b03cef5b4efba358a01c",
+    "width": 1766,
+    "height": 1567
+  },
+  {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Hewlett-Packard_9816_front.jpg/960px-Hewlett-Packard_9816_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Hewlett-Packard_9816_front.jpg",
+    "http_status": 200,
+    "bytes": 143164,
+    "sha256": "7134c1c5fdb340e0defcc824ef63ead732939c99a73004804c914ec97a956ca0",
+    "width": 960,
+    "height": 613
+  },
+  {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/HP-HP9825B_01.jpg/960px-HP-HP9825B_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source_url": "https://commons.wikimedia.org/wiki/File:HP-HP9825B_01.jpg",
+    "http_status": 200,
+    "bytes": 103278,
+    "sha256": "94bc61ee1fc5e20205dc0d23fe02ebfb4fa8ed0abf59f7e0d9823636e0340dfa",
+    "width": 960,
+    "height": 726
+  }
+]

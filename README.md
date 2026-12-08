@@ -27,14 +27,17 @@ I servizi restano associati all'interfaccia locale.
 
 Questa versione include il [catalogo pubblico](docs/PUBLIC_CATALOG.md) esportato
 dal database locale del proprietario sul Mac, con l'[accorpamento HP 9000](docs/datasets/hp9000-family-2026-12/README.md)
-richiesto l'8 dicembre 2026: **1.102 sistemi, 161 produttori, 9.138 specifiche e 7.522 fonti**.
+richiesto l'8 dicembre 2026 e il [completamento delle schede HP](docs/datasets/hp-completion-2026-12/README.md):
+**1.102 sistemi, 161 produttori, 9.138 specifiche e 7.529 fonti**.
 Il primo avvio con volumi nuovi lo carica automaticamente, con prezzi,
-attribuzioni, 5 fotografie locali e 899 immagini esterne collegate.
+attribuzioni, 5 fotografie locali e 903 immagini esterne collegate.
 Il [resoconto della sincronizzazione](docs/datasets/owner-catalog-2026-12-08/README.md)
 documenta la base locale prima dell’accorpamento. Gli arricchimenti
 storici e tecnici precedenti sono descritti nel catalogo pubblico.
 Aggiornare il codice su un'istanza esistente conserva i dati:
 **non occorre reimportare il database né rieseguire popolamenti**.
+Le correzioni ai dati di un archivio già presente si applicano con i file
+una tantum descritti nei resoconti, come quello del completamento HP.
 Un archivio esistente, anche svuotato intenzionalmente, non viene sovrascritto
 dal catalogo distribuito. `HHE_CATALOG_AUTOLOAD=0` in `.env` disattiva il
 caricamento iniziale per chi preferisce un nuovo archivio vuoto.

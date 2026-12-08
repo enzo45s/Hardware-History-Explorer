@@ -27,7 +27,7 @@ originali delle importazioni, ROM o codice dei sistemi documentati.
 
 Le descrizioni con licenza Creative Commons conservano l'attribuzione e il
 collegamento alla licenza nelle schede. I permessi specifici dichiarati per
-altre fonti restano dichiarazioni circoscritte a quelle fonti. Le 11 immagini
+altre fonti restano dichiarazioni circoscritte a quelle fonti. Le 14 immagini
 con autore o licenza incompleti sono segnalate nel resoconto di verifica:
 nessuna autorizzazione aggiuntiva viene dedotta dai dati mancanti.
 
@@ -47,3 +47,11 @@ la licenza fotografica di Chris’s Acorns e quella di Retro Ordenadores Orty.
 La revisione di ricerca lasciava dieci crediti incompleti; il successivo
 export locale ne contiene undici, conservati senza interventi automatici. Attribuzioni, collegamenti richiesti
 e casi irrisolti sono nella [ricerca sui crediti](../../../docs/datasets/hp-mac-credits-2026-12/README.md).
+
+Il completamento HP aggiunge due fotografie distinte della galleria tecnica
+di HP 9845 Project, usate in tre schede. Il sito consente il riutilizzo salvo
+diritti di terzi: si conserva questo permesso, senza trasformarlo in una
+licenza Creative Commons. Non essendo attestato il fotografo individuale,
+il campo autore rimane vuoto e il credito al sito compare in didascalia.
+Vedere [HP9845-reuse.txt](HP9845-reuse.txt) e il
+[resoconto HP](../../../docs/datasets/hp-completion-2026-12/README.md).

@@ -4,14 +4,18 @@ HHE può distribuire su GitHub un'istantanea del catalogo già compilato. Al
 primo avvio l'API la installa nelle tabelle PostgreSQL esistenti, con gli stessi
 identificativi e collegamenti. Non serve rieseguire le ricerche o i popolamenti
 storici. La versione corrente include il pacchetto
-`catalog-20261208-hp9000-v1`, basato sull'ultimo export del proprietario
+`catalog-20261208-hp-completion-v1`, basato sull'ultimo export del proprietario
 `catalog-20261208-171513-cb9d5228` e sul successivo
-[accorpamento HP 9000](datasets/hp9000-family-2026-12/README.md):
+[accorpamento HP 9000](datasets/hp9000-family-2026-12/README.md), con il
+[completamento di testi e foto HP](datasets/hp-completion-2026-12/README.md):
 **1.102 sistemi, 161 produttori, 9.138 specifiche, 1.127 record di
-commercializzazione e 7.522 fonti**. Include 5 immagini locali e 899 esterne.
+commercializzazione e 7.529 fonti**. Include 5 immagini locali e 903 esterne.
 I nove modelli HP 9000 della serie 300 diventano una scheda con riferimento
-tecnico 310; gli altri dati del Mac restano invariati. Nessun catalogo cloud
-estraneo è incluso. Le undici immagini con crediti incompleti restano segnalate.
+tecnico 310; la revisione HP aggiorna 9 testi, aggiunge 4 immagini, sostituisce
+2 foto di generazione diversa e corregge 2 didascalie. Le altre schede del Mac
+restano invariate. Nessun catalogo cloud estraneo è incluso. Le 14 immagini
+con crediti incompleti restano segnalate: per le tre nuove associazioni HP il
+permesso del sito è documentato, ma il fotografo individuale non è indicato.
 
 Il [resoconto della sincronizzazione](datasets/owner-catalog-2026-12-08/README.md)
 documenta l'export locale prima dell'accorpamento. Un aggiornamento del codice
@@ -35,7 +39,7 @@ La ricerca precedente ha recuperato 24 crediti fotografici, descritti nella
 export del Mac è autoritativo e conserva anche le nuove scelte fotografiche;
 non vengono riapplicate le correzioni precedenti. Il
 [resoconto corrente](public-catalog-verification-2026-12-08.json) include le
-undici immagini con crediti incompleti e le condizioni delle rispettive fonti.
+immagini con crediti incompleti e le condizioni delle rispettive fonti.
 I testi di licenza e gli avvisi di copyright recuperati dai metadati storici
 si trovano in [backend/licenses/catalog](../backend/licenses/catalog/README.md)
 e sono inclusi nell'immagine Docker, senza ripristinare i vecchi popolamenti.
