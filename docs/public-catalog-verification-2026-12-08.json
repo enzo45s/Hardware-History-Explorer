@@ -2,31 +2,31 @@
   "date": "2026-12-08",
   "production_catalog": {
     "source": "Database locale del proprietario sul Mac",
-    "status": "Ultimo export ricevuto, riprodotto esattamente senza riapplicare aggiornamenti precedenti",
-    "release": "catalog-20261208-171513-cb9d5228",
+    "status": "Ultimo export del Mac con accorpamento HP 9000 esplicitamente richiesto; altri modelli invariati",
+    "release": "catalog-20261208-hp9000-v1",
     "cloud_test_catalog_committed": false,
     "counts": {
       "categories": 14,
       "manufacturers": 161,
       "markets": 19,
-      "sources": 7563,
-      "computers": 1110,
+      "sources": 7522,
+      "computers": 1102,
       "manufacturer_sources": 350,
-      "computer_aliases": 135,
-      "computer_category": 1113,
+      "computer_aliases": 144,
+      "computer_category": 1105,
       "computer_images": 904,
-      "computer_sources": 5606,
-      "configurations": 1157,
-      "facts": 1056,
-      "releases": 1136,
+      "computer_sources": 5574,
+      "configurations": 1149,
+      "facts": 1049,
+      "releases": 1127,
       "reviews": 0,
       "sales": 0,
-      "fact_sources": 1058,
-      "release_sources": 1892,
+      "fact_sources": 1051,
+      "release_sources": 1876,
       "review_sources": 0,
       "sale_sources": 0,
-      "specifications": 9166,
-      "specification_sources": 11431
+      "specifications": 9138,
+      "specification_sources": 11403
     },
     "base_release": "catalog-20261208-171513-cb9d5228",
     "base_archive_sha256": "595c9074ddee2e0d3c9dbcf62000c514998e9cd4a55d59a97731a0af963f668a",
@@ -831,6 +831,75 @@
         "images": 904,
         "specific_manual_changes_verified": true
       }
+    },
+    "hp9000_family_consolidation": {
+      "base_release": "catalog-20261208-171513-cb9d5228",
+      "release": "catalog-20261208-hp9000-v1",
+      "systems": 1102,
+      "survivor_id": 516,
+      "removed_ids": [
+        517,
+        518,
+        519,
+        520,
+        521,
+        522,
+        523,
+        524
+      ],
+      "one_configuration": true,
+      "one_release": true,
+      "reference_model": "9000/310",
+      "reference_ram_bytes": 1048576,
+      "aliases": 9,
+      "source_credit_limitations_preserved": true,
+      "other_models_unchanged": true,
+      "idempotent": true,
+      "published_data_idempotent_without_private_audit": true,
+      "stale_operations_retired": true,
+      "ambiguities_rejected": true,
+      "rollback_after_deletions_verified": true,
+      "api_search_suggestions_comparison_verified": true,
+      "counts": {
+        "categories": 14,
+        "manufacturers": 161,
+        "markets": 19,
+        "sources": 7522,
+        "computers": 1102,
+        "manufacturer_sources": 350,
+        "computer_aliases": 144,
+        "computer_category": 1105,
+        "computer_images": 904,
+        "computer_sources": 5574,
+        "configurations": 1149,
+        "facts": 1049,
+        "releases": 1127,
+        "reviews": 0,
+        "sales": 0,
+        "fact_sources": 1051,
+        "release_sources": 1876,
+        "review_sources": 0,
+        "sale_sources": 0,
+        "specifications": 9138,
+        "specification_sources": 11403
+      },
+      "local_media_files": 5,
+      "external_images": 899,
+      "incomplete_image_credits": 11,
+      "updater_sha256": "6c3ab7cdfccb2b1d3900553b8a2ee7bb76069f08b57d1a4360f3abe3a4818d44",
+      "package_tests": {
+        "passed": 12,
+        "database": "SQLite"
+      },
+      "docker": {
+        "image_built": true,
+        "fresh_boot_verified": true,
+        "second_boot_verified": true,
+        "systems": 1102,
+        "single_hp9000_card_config_release_verified": true,
+        "helper_noop_on_published_catalog": true
+      },
+      "catalog_gzip_sha256": "ac52419bbb2b278d9486a61c4519be16a42c31ea38438ca8b1a6b51531117f73"
     }
   },
   "limitations": [
@@ -839,5 +908,5 @@
     "L’export locale è stato ricevuto come ZIP; il database PostgreSQL del Mac non è accessibile direttamente dal cloud.",
     "La compilazione Vite segnala un bundle superiore alla soglia consigliata; build riuscita."
   ],
-  "checks_scope_note": "Ogni blocco di verifica si riferisce alla propria release; lo stato corrente è in production_catalog e owner_catalog_refresh_20261208."
+  "checks_scope_note": "Ogni blocco di verifica si riferisce alla propria release; lo stato corrente è in production_catalog e hp9000_family_consolidation."
 }

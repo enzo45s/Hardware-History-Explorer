@@ -1,0 +1,115 @@
+{
+  "version": "hp9000-family-2026-12-v1",
+  "base_release": "catalog-20261208-171513-cb9d5228",
+  "old_names": [
+    "HP9000/310",
+    "HP9000/320",
+    "HP9000/330",
+    "HP9000/332",
+    "HP9000/340",
+    "HP9000/360",
+    "HP9000/370",
+    "HP9000/380",
+    "HP9000/382"
+  ],
+  "new_name": "HP 9000",
+  "preferred_survivor_id": 516,
+  "reference_model": "9000/310",
+  "year": "1985",
+  "price": 5055,
+  "currency": "USD",
+  "price_type": "listino 1986",
+  "description": "HP 9000 è la famiglia di workstation e server Hewlett-Packard legata al sistema operativo Unix HP-UX. Questa scheda riunisce i modelli della serie 300 precedentemente censiti come 310, 320, 330, 332, 340, 360, 370, 380 e 382. Introdotta nel 1985, la serie 300 impiegò processori Motorola 68000, dal 68010 fino al 68040 nelle revisioni successive. La configurazione qui usata come riferimento è il Model 310: processore Motorola MC68010 a 10 MHz, 1 MB di RAM e interfacce HP-IB, RS-232 e HP-HIL. Le caratteristiche riportate appartengono a questo riferimento, mentre la famiglia comprendeva macchine con dotazioni e prestazioni diverse.",
+  "specifications": [
+    {
+      "component_type": "CPU",
+      "component_name": null,
+      "property_name": "Modello",
+      "numeric_value": null,
+      "text_value": "Motorola MC68010",
+      "unit": null
+    },
+    {
+      "component_type": "CPU",
+      "component_name": null,
+      "property_name": "Frequenza",
+      "numeric_value": 10,
+      "text_value": null,
+      "unit": "MHz"
+    },
+    {
+      "component_type": "RAM",
+      "component_name": null,
+      "property_name": "Capacità",
+      "numeric_value": 1,
+      "text_value": null,
+      "unit": "MiB"
+    },
+    {
+      "component_type": "Video",
+      "component_name": null,
+      "property_name": "Interfaccia",
+      "numeric_value": null,
+      "text_value": "Video monocromatico integrato; monitor esterno",
+      "unit": null
+    },
+    {
+      "component_type": "I/O",
+      "component_name": null,
+      "property_name": "Porte",
+      "numeric_value": null,
+      "text_value": "HP-IB/IEEE-488, RS-232 e HP-HIL",
+      "unit": null
+    },
+    {
+      "component_type": "Archiviazione",
+      "component_name": null,
+      "property_name": "Unità",
+      "numeric_value": null,
+      "text_value": "Memorizzazione esterna; nessun disco integrato nell’unità base",
+      "unit": null
+    },
+    {
+      "component_type": "Telaio",
+      "component_name": null,
+      "property_name": "Formato",
+      "numeric_value": null,
+      "text_value": "Workstation modulare da tavolo con monitor separato",
+      "unit": null
+    },
+    {
+      "component_type": "Software",
+      "component_name": null,
+      "property_name": "Sistema operativo",
+      "numeric_value": null,
+      "text_value": "HP-UX",
+      "unit": null
+    }
+  ],
+  "sources": {
+    "hardware": {
+      "title": "HP Computer Museum — HP 9000/310, 98561A",
+      "url": "https://www.hpmuseum.net/display_item.php?hw=120",
+      "publisher": "HP Computer Museum",
+      "source_type": "website",
+      "access_date": "2026-12-07"
+    },
+    "family": {
+      "title": "Wikipedia — HP 9000, serie 300/400",
+      "url": "https://en.wikipedia.org/wiki/HP_9000",
+      "publisher": "Wikipedia",
+      "author": "Wikipedia contributors",
+      "source_type": "website",
+      "access_date": "2026-12-07"
+    }
+  },
+  "price_note": "Il prezzo di 5.055 USD si riferisce al Model 310 nel catalogo HP 1986, pagina 70. Non è un prezzo unico dell’intera famiglia né un listino verificato del giorno di lancio.",
+  "policy": "Accorpamento esplicitamente richiesto dal proprietario, che autorizza la perdita dei dettagli delle varianti. Una scheda e una configurazione di riferimento; otto schede eliminate fisicamente. Alias solo per ricerca e riconoscimento, senza scope di configurazioni. I dati precedenti sono conservati in un audit locale, non ripubblicati come schede.",
+  "evidence": {
+    "hardware_cache": "hpm-hw-120.html",
+    "hardware_cache_sha256": "adf8614c2d24794235a26a3d466d9717521d6ea1fb2afd0298a3e22904f1e772",
+    "family_cache": "wiki-9000.html",
+    "family_cache_sha256": "5c3f1cacfec087491d4674ca9864b2c991e8f80d096a1f9b7a98e595bf0af2ce",
+    "live_hardware_request": "HTTP 403 il 2026-12-08; utilizzata la copia consultata nella precedente ricerca, non aggirato il blocco."
+  }
+}

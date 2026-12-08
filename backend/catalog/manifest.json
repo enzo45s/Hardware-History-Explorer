@@ -1,35 +1,35 @@
 {
   "format": "hhe-public-catalog-v1",
-  "release": "catalog-20261208-171513-cb9d5228",
-  "created_at": "2026-12-08T16:15:23.007832+00:00",
+  "release": "catalog-20261208-hp9000-v1",
+  "created_at": "2026-12-08T17:06:04.209287+00:00",
   "schema_sha256": "9114244c041c454ff92d0d71aa42c24aa36e7bc919e68b440451a0e77532462e",
   "counts": {
     "categories": 14,
     "manufacturers": 161,
     "markets": 19,
-    "sources": 7563,
-    "computers": 1110,
+    "sources": 7522,
+    "computers": 1102,
     "manufacturer_sources": 350,
-    "computer_aliases": 135,
-    "computer_category": 1113,
+    "computer_aliases": 144,
+    "computer_category": 1105,
     "computer_images": 904,
-    "computer_sources": 5606,
-    "configurations": 1157,
-    "facts": 1056,
-    "releases": 1136,
+    "computer_sources": 5574,
+    "configurations": 1149,
+    "facts": 1049,
+    "releases": 1127,
     "reviews": 0,
     "sales": 0,
-    "fact_sources": 1058,
-    "release_sources": 1892,
+    "fact_sources": 1051,
+    "release_sources": 1876,
     "review_sources": 0,
     "sale_sources": 0,
-    "specifications": 9166,
-    "specification_sources": 11431
+    "specifications": 9138,
+    "specification_sources": 11403
   },
   "files": {
     "catalog.json.gz": {
-      "size": 653373,
-      "sha256": "6fe924745ddc0fd242de2df7a778cfff2518016ad86d29326739039e656705e5"
+      "size": 652017,
+      "sha256": "ac52419bbb2b278d9486a61c4519be16a42c31ea38438ca8b1a6b51531117f73"
     },
     "media/21b3e8ac57854f71977c63d5a69f9bff.webp": {
       "size": 97288,
@@ -9582,150 +9582,6 @@
     },
     {
       "source_id": 2714,
-      "statement": "BSD-3-Clause; copyright e testi di licenza conservati nel blocco _metadata del lotto."
-    },
-    {
-      "source_id": 2715,
-      "statement": "BSD-3-Clause; copyright e testi di licenza conservati nel blocco _metadata del lotto."
-    },
-    {
-      "source_id": 2716,
-      "statement": "BSD-3-Clause; copyright e testi di licenza conservati nel blocco _metadata del lotto."
-    },
-    {
-      "source_id": 2717,
-      "statement": "BSD-3-Clause; copyright e testi di licenza conservati nel blocco _metadata del lotto."
-    },
-    {
-      "source_id": 2718,
-      "statement": "BSD-3-Clause; copyright e testi di licenza conservati nel blocco _metadata del lotto."
-    },
-    {
-      "source_id": 2719,
-      "statement": "BSD-3-Clause; copyright e testi di licenza conservati nel blocco _metadata del lotto."
-    },
-    {
-      "source_id": 2720,
-      "statement": "BSD-3-Clause; copyright e testi di licenza conservati nel blocco _metadata del lotto."
-    },
-    {
-      "source_id": 2721,
-      "statement": "BSD-3-Clause; copyright e testi di licenza conservati nel blocco _metadata del lotto."
-    },
-    {
-      "source_id": 2722,
-      "statement": "BSD-3-Clause; copyright e testi di licenza conservati nel blocco _metadata del lotto."
-    },
-    {
-      "source_id": 2723,
-      "statement": "BSD-3-Clause; copyright e testi di licenza conservati nel blocco _metadata del lotto."
-    },
-    {
-      "source_id": 2724,
-      "statement": "BSD-3-Clause; copyright e testi di licenza conservati nel blocco _metadata del lotto."
-    },
-    {
-      "source_id": 2725,
-      "statement": "BSD-3-Clause; copyright e testi di licenza conservati nel blocco _metadata del lotto."
-    },
-    {
-      "source_id": 2726,
-      "statement": "BSD-3-Clause; copyright e testi di licenza conservati nel blocco _metadata del lotto."
-    },
-    {
-      "source_id": 2727,
-      "statement": "BSD-3-Clause; copyright e testi di licenza conservati nel blocco _metadata del lotto."
-    },
-    {
-      "source_id": 2728,
-      "statement": "BSD-3-Clause; copyright e testi di licenza conservati nel blocco _metadata del lotto."
-    },
-    {
-      "source_id": 2729,
-      "statement": "BSD-3-Clause; copyright e testi di licenza conservati nel blocco _metadata del lotto."
-    },
-    {
-      "source_id": 2730,
-      "statement": "BSD-3-Clause; copyright e testi di licenza conservati nel blocco _metadata del lotto."
-    },
-    {
-      "source_id": 2731,
-      "statement": "BSD-3-Clause; copyright e testi di licenza conservati nel blocco _metadata del lotto."
-    },
-    {
-      "source_id": 2732,
-      "statement": "BSD-3-Clause; copyright e testi di licenza conservati nel blocco _metadata del lotto."
-    },
-    {
-      "source_id": 2733,
-      "statement": "BSD-3-Clause; copyright e testi di licenza conservati nel blocco _metadata del lotto."
-    },
-    {
-      "source_id": 2734,
-      "statement": "BSD-3-Clause; copyright e testi di licenza conservati nel blocco _metadata del lotto."
-    },
-    {
-      "source_id": 2735,
-      "statement": "BSD-3-Clause; copyright e testi di licenza conservati nel blocco _metadata del lotto."
-    },
-    {
-      "source_id": 2736,
-      "statement": "BSD-3-Clause; copyright e testi di licenza conservati nel blocco _metadata del lotto."
-    },
-    {
-      "source_id": 2737,
-      "statement": "BSD-3-Clause; copyright e testi di licenza conservati nel blocco _metadata del lotto."
-    },
-    {
-      "source_id": 2738,
-      "statement": "BSD-3-Clause; copyright e testi di licenza conservati nel blocco _metadata del lotto."
-    },
-    {
-      "source_id": 2739,
-      "statement": "BSD-3-Clause; copyright e testi di licenza conservati nel blocco _metadata del lotto."
-    },
-    {
-      "source_id": 2740,
-      "statement": "BSD-3-Clause; copyright e testi di licenza conservati nel blocco _metadata del lotto."
-    },
-    {
-      "source_id": 2741,
-      "statement": "BSD-3-Clause; copyright e testi di licenza conservati nel blocco _metadata del lotto."
-    },
-    {
-      "source_id": 2742,
-      "statement": "BSD-3-Clause; copyright e testi di licenza conservati nel blocco _metadata del lotto."
-    },
-    {
-      "source_id": 2743,
-      "statement": "BSD-3-Clause; copyright e testi di licenza conservati nel blocco _metadata del lotto."
-    },
-    {
-      "source_id": 2744,
-      "statement": "BSD-3-Clause; copyright e testi di licenza conservati nel blocco _metadata del lotto."
-    },
-    {
-      "source_id": 2745,
-      "statement": "BSD-3-Clause; copyright e testi di licenza conservati nel blocco _metadata del lotto."
-    },
-    {
-      "source_id": 2746,
-      "statement": "BSD-3-Clause; copyright e testi di licenza conservati nel blocco _metadata del lotto."
-    },
-    {
-      "source_id": 2747,
-      "statement": "BSD-3-Clause; copyright e testi di licenza conservati nel blocco _metadata del lotto."
-    },
-    {
-      "source_id": 2748,
-      "statement": "BSD-3-Clause; copyright e testi di licenza conservati nel blocco _metadata del lotto."
-    },
-    {
-      "source_id": 2749,
-      "statement": "BSD-3-Clause; copyright e testi di licenza conservati nel blocco _metadata del lotto."
-    },
-    {
-      "source_id": 2750,
       "statement": "BSD-3-Clause; copyright e testi di licenza conservati nel blocco _metadata del lotto."
     },
     {

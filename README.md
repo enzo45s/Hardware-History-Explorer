@@ -26,12 +26,12 @@ volumi se diverso da `hhe-import-test`; `docker compose ls -a` elenca le istanze
 I servizi restano associati all'interfaccia locale.
 
 Questa versione include il [catalogo pubblico](docs/PUBLIC_CATALOG.md) esportato
-dal database locale del proprietario sul Mac, aggiornato all'export dell'8
-dicembre 2026: **1.110 sistemi, 161 produttori, 9.166 specifiche e 7.563 fonti**.
+dal database locale del proprietario sul Mac, con l'[accorpamento HP 9000](docs/datasets/hp9000-family-2026-12/README.md)
+richiesto l'8 dicembre 2026: **1.102 sistemi, 161 produttori, 9.138 specifiche e 7.522 fonti**.
 Il primo avvio con volumi nuovi lo carica automaticamente, con prezzi,
 attribuzioni, 5 fotografie locali e 899 immagini esterne collegate.
 Il [resoconto della sincronizzazione](docs/datasets/owner-catalog-2026-12-08/README.md)
-documenta le differenze rispetto alla versione precedente. Gli arricchimenti
+documenta la base locale prima dell’accorpamento. Gli arricchimenti
 storici e tecnici precedenti sono descritti nel catalogo pubblico.
 Aggiornare il codice su un'istanza esistente conserva i dati:
 **non occorre reimportare il database né rieseguire popolamenti**.

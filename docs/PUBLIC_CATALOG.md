@@ -4,13 +4,19 @@ HHE può distribuire su GitHub un'istantanea del catalogo già compilato. Al
 primo avvio l'API la installa nelle tabelle PostgreSQL esistenti, con gli stessi
 identificativi e collegamenti. Non serve rieseguire le ricerche o i popolamenti
 storici. La versione corrente include il pacchetto
-`catalog-20261208-171513-cb9d5228`, esportato dal database del proprietario
-sul Mac l'8 dicembre 2026: **1.110 sistemi, 161 produttori, 9.166 specifiche,
-1.136 record di commercializzazione e 7.563 fonti**. Include 5 immagini locali
-e 899 immagini esterne collegate. È una copia esatta dell'ultimo export,
-comprese modifiche e rimozioni manuali; i dati cloud di test sono esclusi.
+`catalog-20261208-hp9000-v1`, basato sull'ultimo export del proprietario
+`catalog-20261208-171513-cb9d5228` e sul successivo
+[accorpamento HP 9000](datasets/hp9000-family-2026-12/README.md):
+**1.102 sistemi, 161 produttori, 9.138 specifiche, 1.127 record di
+commercializzazione e 7.522 fonti**. Include 5 immagini locali e 899 esterne.
+I nove modelli HP 9000 della serie 300 diventano una scheda con riferimento
+tecnico 310; gli altri dati del Mac restano invariati. Nessun catalogo cloud
+estraneo è incluso. Le undici immagini con crediti incompleti restano segnalate.
+
 Il [resoconto della sincronizzazione](datasets/owner-catalog-2026-12-08/README.md)
-riporta differenze, verifiche e undici immagini con crediti ancora incompleti.
+documenta l'export locale prima dell'accorpamento. Un aggiornamento del codice
+non sovrascrive i database già popolati: per applicare la modifica al Mac si
+usa il file una tantum fornito insieme alla revisione.
 
 Il pacchetto di base è stato verificato su PostgreSQL con controllo di tutti i
 record e delle 1.102 schede API, delle 5 immagini locali e di due avvii
