@@ -1,5 +1,23 @@
 # Loghi del progetto
 
+## Avatar in alto a destra
+
+Salva l'immagine originale con il nome `avatar.png` in questa cartella.
+Il frontend la visualizza in un cerchio fisso di 40 × 40 px, con ritaglio
+centrale anche quando il file è rettangolare. Colori e immagine rimangono
+gli stessi nei temi chiaro e scuro. Se il file manca o non viene caricato,
+compare la precedente iniziale H, sempre nello stesso cerchio.
+
+L'immagine RAM mostrata nella chat è al momento disponibile solo come
+anteprima, non come file originale accessibile: `avatar.png` non è ancora
+incluso nel repository. Dopo averlo aggiunto, ricostruire il servizio `web`.
+Build Vite e controlli Chromium superati: cerchio visibile di 40 × 40 px nei
+due temi a 320, 375 e 1440 px, usando una figura rettangolare di prova;
+verificato anche il ritorno alla H quando il file manca. La resa dell'originale
+RAM resta da verificare quando sarà disponibile come file.
+
+## Loghi della barra laterale
+
 Copia qui i due PNG originali, con questi nomi esatti:
 
 - `logo-light.png`: logo con lettere blu per il tema chiaro.

@@ -12,6 +12,7 @@ import { ResponsiveContainer, BarChart, Bar, XAxis, YAxis, Tooltip, CartesianGri
 import './style.css';
 import ThemeSwitcher from './ThemeSwitcher.jsx';
 import BrandLogo from './BrandLogo.jsx';
+import HeaderAvatar from './HeaderAvatar.jsx';
 import { api, allComputers, latestRequest } from './api.js';
 import AdminPanel from './AdminPanel.jsx';
 import ManufacturerProfiles from './ManufacturerProfiles.jsx';
@@ -343,7 +344,7 @@ function App() {
     <div className="side-label">ESPLORA</div>
     <nav aria-label="Navigazione principale">{nav.map(([id, label, Icon]) => <button key={id} aria-label={id === 'manufacturers' ? 'Esplora produttori' : undefined} onClick={() => navigate(id)} className={tab === id ? 'active' : ''} aria-current={tab === id ? 'page' : undefined}><Icon size={18} />{label}{id === 'compare' && compare.length > 0 ? <small>{compare.length}</small> : null}</button>)}</nav>
     <div className="side-bottom"><div className="status-dot" />Archivio storico<br /><span>Versione 1.1 · Single-user</span></div>
-  </aside><main><header><div className="breadcrumb">ARCHIVIO DIGITALE <ChevronRight size={14} /> {nav.find(x => x[0] === tab)?.[1].toUpperCase()}</div><div className="header-actions"><ThemeSwitcher /><div className="header-right"><span className="header-tagline">STORIA DELL'INFORMATICA</span><span className="avatar">H</span></div></div></header>
+  </aside><main><header><div className="breadcrumb">ARCHIVIO DIGITALE <ChevronRight size={14} /> {nav.find(x => x[0] === tab)?.[1].toUpperCase()}</div><div className="header-actions"><ThemeSwitcher /><div className="header-right"><span className="header-tagline">STORIA DELL'INFORMATICA</span><HeaderAvatar /></div></div></header>
     <div className={'content' + (tab === 'home' && !selected ? ' home-content' : '')}>{error && <div className="error">{error} <button onClick={() => setError('')}>×</button></div>}
       {selected && <ComputerDetail computer={selected} onClose={closeComputer} onChanged={refreshComputer} onOpenManufacturer={openManufacturer} />}<div hidden={Boolean(selected)}>
         {tab === 'home' && <HomePage revision={revision} manufacturers={meta.manufacturers} onNavigate={navigate} onOpenComputer={openComputer} onOpenManufacturer={openManufacturer} Cover={SystemCover} />}
