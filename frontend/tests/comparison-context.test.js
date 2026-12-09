@@ -18,7 +18,7 @@ test('regression: BBC A3000, Amiga 500 and Atari ST use real catalog shapes, hid
   const r=run(trio);
   assert(r.categories.some(c=>c.id==='technical'));
   for(const key of ['ram','video','audio','storage','ports','rom'])assert(text(r,'technical.context.'+key),key);
-  assert.match(text(r,'technical.cpu'),/ARM.*Modelli CPU|Modelli CPU.*ARM/s);assert.match(text(r,'technical.cpu'),/Motorola 68000/);
+  assert.match(text(r,'technical.cpu'),/BBC A3000.*ARM.*famiglia ARM/s);assert.match(text(r,'technical.cpu'),/Motorola 68000/);
   assert.match(text(r,'technical.context.ram'),/512 KB \(esp\. 1 MB\).*configurazione di riferimento: 1 MB/s);
   assert.match(text(r,'technical.clock'),/7\.09379 MHz|7,09379 MHz/);
   assert.match(text(r,'history.catalog-years'),/1987.*1989.*1985.*4 anni/);

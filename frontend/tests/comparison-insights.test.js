@@ -14,6 +14,52 @@ function priced(id, amount, {currency='USD',context='configurazione base',status
 const text = (result,id) => result.observations.find(o=>o.ruleId===id)?.text || '';
 const observation = (result,id) => result.observations.find(o=>o.ruleId===id);
 
+test('CPU summary includes stored architectures, their citations and an explanation distinct from bus or performance',()=>{
+  const a=machine(1),b=machine(2),architectureSource={id:99,title:'Manuale architettura',url:'https://example.org/architecture'};
+  a.configurations[0].specifications.push({...spec('CPU','Architettura',16,'bit'),sources:[architectureSource]});
+  b.configurations[0].specifications.push(spec('CPU','Architettura',8,'bit'));
+  const before=structuredClone([a,b]),o=observation(run([a,b]),'technical.cpu');
+  assert.equal(o.layout.title,'Processori e famiglie');
+  assert.match(o.layout.items[0].text,/Intel 8086; famiglia x86; architettura a 16 bit/);
+  assert.match(o.layout.items[1].text,/Zilog Z80; famiglia Z80; architettura a 8 bit/);
+  assert.match(o.layout.notes.join(' '),/8 e 16 bit.*bus esterno.*non stabilisce da solo la velocità/s);
+  assert(o.sources.some(s=>s.url===architectureSource.url));
+  assert.deepEqual([a,b],before);
+});
+
+test('same CPU and unrecognized models still include their reported architecture; missing widths are never inferred',()=>{
+  const a=machine(1),b=machine(2);
+  b.configurations[0].specifications[0]=spec('CPU','Modello','Intel 8086');
+  for(const c of [a,b])c.configurations[0].specifications.push(spec('CPU','Architettura',16,'bit'));
+  let o=observation(run([a,b]),'technical.cpu');
+  assert.equal(o.layout.title,'Processori e famiglie');assert(o.layout.items.every(i=>i.text.includes('architettura a 16 bit')));
+  assert.match(o.text,/stesso modello di CPU/);
+  a.configurations[0].specifications[0]=spec('CPU','Modello','Processore personalizzato A');
+  b.configurations[0].specifications[0]=spec('CPU','Modello','Processore personalizzato B');
+  b.configurations[0].specifications.at(-1).verification_status='rejected';
+  o=observation(run([a,b]),'technical.cpu');
+  assert.match(o.layout.items[1].text,/architettura non documentata/);
+  assert.doesNotMatch(o.layout.items[1].text,/architettura a 16 bit/);
+  a.configurations[0].specifications.splice(-1,1);
+  assert(observation(run([a,b]),'technical.cpu').layout.items.every(i=>i.text.includes('architettura non documentata')));
+});
+
+test('architecture commentary respects active configurations, decimal systems and heterogeneous CPU widths',()=>{
+  const a=machine(1),b=machine(2);
+  a.configurations=[{id:10,specifications:[spec('CPU','Modello','Intel 8086'),spec('CPU','Architettura',16,'bit')]},
+    {id:11,specifications:[spec('CPU','Modello','Intel 80386'),spec('CPU','Architettura',32,'bit')]}];
+  b.configurations[0].specifications.push(spec('CPU','Architettura',8,'bit'));
+  assert.match(observation(run([a,b]),'technical.cpu').layout.items[0].text,/architettura non documentata in modo univoco/);
+  assert.match(observation(run([a,b],{1:11}),'technical.cpu').layout.items[0].text,/architettura a 32 bit/);
+  a.configurations=[{id:10,specifications:[spec('CPU','Architettura','Decimale')]}];
+  b.configurations=[{id:20,specifications:[spec('CPU','Architettura','8 / 16 bit')]}];
+  let o=observation(run([a,b]),'technical.cpu');
+  assert.match(o.layout.items[0].text,/architettura decimale/);assert.match(o.text,/non vengono assimilate.*classi binarie/);
+  assert.match(o.layout.items[1].text,/8 \/ 16 bit/);assert.match(o.text,/larghezze multiple restano distinte/);
+  b.configurations[0].specifications=[spec('CPU','Modello','Motorola MC68008'),spec('CPU','Architettura',32,'bit')];
+  o=observation(run([a,b]),'technical.cpu');assert.match(o.text,/16\/32 bit.*modello di programmazione.*bus esterno/s);
+});
+
 test('persisted numeric CPU widths participate in comparisons; unknown and rejected widths do not',()=>{
   const a=machine(1),b=machine(2);
   a.configurations[0].specifications.push(spec('CPU','Architettura',16,'bit'));

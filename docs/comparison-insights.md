@@ -61,13 +61,24 @@ numerico nelle tabelle principali, condiviso anche da editor e assistente.
   ROM/firmware. Espone anche dati di un solo sistema, indicando che mancano
   negli altri. Le configurazioni diverse conservano nome e contenuto.
 - **CPU:** modelli letterali e famiglie riconosciute (x86, Z80, 6502, Motorola
-  68000, Intel 8080, ARM). Una famiglia sconosciuta non diventa un'architettura
-  inventata. Frequenza maggiore non significa prestazioni maggiori.
+  68000, Intel 8080, ARM), accompagnati in «Processori e famiglie» dall’architettura
+  registrata per ogni sistema. Le frasi di contesto distinguono larghezza
+  architetturale, bus esterno, indirizzamento e prestazioni. Per i Motorola 68000
+  classificati a 32 bit si chiarisce il significato storico di «16/32 bit»;
+  organizzazioni decimali e larghezze multiple restano esplicite. Una famiglia
+  sconosciuta non diventa un’architettura inventata: il dato arriva dalla
+  specifica CPU · Architettura, con le sue fonti e la configurazione selezionata.
+  Valori respinti o non univoci non vengono scelti arbitrariamente.
 - **Economia:** confronto rigoroso di offerte omogenee, panoramica degli
   importi originali, confronto storico più ampio ed eventuali limiti dei dati.
 
 Stessi dati e configurazioni producono sempre lo stesso risultato, anche
 invertendo l'ordine dei computer. Non viene generata ogni coppia possibile.
+
+Nella scheda tecnica e nella tabella di confronto **CPU · Architettura** segue
+subito **CPU · Frequenza**. Se la frequenza manca, segue il modello della CPU.
+Questo ordinamento di presentazione conserva l’ordine degli altri campi,
+compresa la coppia RAM/opzioni; non modifica righe o valori nel database.
 
 ### Memoria, numeri e varianti
 

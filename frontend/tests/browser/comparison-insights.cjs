@@ -12,7 +12,7 @@ const spec = (component,property,value,unit) => ({component_type:component,prope
 function fixture(id) {
  const model_name='Museo test '+String.fromCharCode(64+id),price=id*100,currency=id===3?'GBP':'USD';
  return {id,model_name,manufacturer:id<4?'Marca Uno':'Marca Due',manufacturer_id:id<4?10:11,categories:['Personal computer'],year:1980+id,first_release:String(1980+id),images:[],image_url:null,
-  configurations:[{id:id*10,variant_name:'Base',specifications:[spec('RAM','Capacità',id*64,'KiB'),spec('CPU','Frequenza',id,'MHz'),spec('CPU','Modello',id===1?'Intel 8086':'Zilog Z80'),spec('Sistema operativo','Nome','CP/M 2.2')]}],
+  configurations:[{id:id*10,variant_name:'Base',specifications:[spec('RAM','Capacità',id*64,'KiB'),spec('CPU','Frequenza',id,'MHz'),spec('CPU','Modello',id===1?'Intel 8086':'Zilog Z80'),spec('Sistema operativo','Nome','CP/M 2.2'),spec('CPU','Architettura',id===1?16:8,'bit')]}],
   releases:[{id,market:'Stati Uniti',release_date:String(1980+id),price,currency,price_type:'prezzo riportato',sources:[source]}],
   facts:[{id,type:'Contesto del prezzo',sources:[source],statement:`ID: ${id}; Prezzo al lancio: ${price}; Valuta: ${currency}; Mercato / Paese: Stati Uniti; Configurazione cui si riferisce: configurazione base; Stato ricerca: Prezzo di lancio con fonte`}],sources:[source]};
 }
@@ -34,6 +34,7 @@ function fixture(id) {
   if(url.pathname==='/api/catalog/revision')body={revision:'test:'+revision};
   else if(url.pathname==='/api/meta')body={manufacturers:[{id:10,name:'Marca Uno'},{id:11,name:'Marca Due'}],categories:[],markets:[]};
   else if(url.pathname==='/api/home')body={summary:{systems:5,manufacturers:2},spotlight:null,featured:[]};
+  else if(url.pathname==='/api/computers')body={items:models,total:models.length};
   else if(url.pathname==='/api/computers/suggestions') {
    const excluded=url.searchParams.getAll('exclude_ids'),term=(url.searchParams.get('q')||'').toLowerCase();
    body={items:models.filter(c=>c.model_name.toLowerCase().includes(term)&&!excluded.includes(String(c.id))),has_more:false};
@@ -57,6 +58,12 @@ function fixture(id) {
   await region.getByRole('heading',{name:'Differenze tecniche',exact:true}).waitFor();
   await region.getByRole('heading',{name:'Confronto economico',exact:true}).waitFor();
   assert.match(await region.innerText(),/64 KB.*2 volte/s);assert.match(await region.innerText(),/100% del prezzo minimo/);
+  const cpu=region.locator('[data-rule-id="technical.cpu"]');
+  assert.match(await cpu.locator('li').nth(0).innerText(),/Intel 8086; famiglia x86; architettura a 16 bit/);
+  assert.match(await cpu.locator('li').nth(1).innerText(),/Zilog Z80; famiglia Z80; architettura a 8 bit/);
+  assert.match(await cpu.locator('.comparison-insight-note').last().innerText(),/bus esterno.*non stabilisce da solo la velocità/s);
+  const labels=await page.locator('.comparison tbody th').allTextContents();
+  assert.equal(labels.indexOf('CPU · Architettura'),labels.indexOf('CPU · Frequenza')+1);
   // Every per-system summary is a real list, with notes outside its items.
   for(const id of ['technical.ram','technical.cpu','history.chronology','economic.nominal']) {
    const summary=region.locator(`[data-rule-id="${id}"]`);
@@ -67,6 +74,18 @@ function fixture(id) {
   }
   // Table first, considerations beneath it; unchanged table row behavior.
   assert(await page.getByRole('table').evaluate((table)=>table.compareDocumentPosition(document.querySelector('.comparison-insights'))&Node.DOCUMENT_POSITION_FOLLOWING));
+  // The detail and the comparison share the same ordering, without changing
+  // catalog values. Open a detail through the normal catalog navigation.
+  const nav=page.getByRole('navigation',{name:'Navigazione principale'});
+  await nav.getByRole('button',{name:'Catalogo',exact:true}).click();
+  await page.locator('.catalog-card').filter({has:page.getByRole('heading',{name:models[0].model_name,exact:true})}).getByRole('button',{name:'Dettagli',exact:true}).click();
+  const detail=page.getByRole('region',{name:'Configurazione · Base',exact:true});
+  await detail.waitFor();
+  const detailLabels=await detail.locator('tbody tr td:first-child').allTextContents();
+  assert.equal(detailLabels.indexOf('CPU · Architettura'),detailLabels.indexOf('CPU · Frequenza')+1);
+  await page.getByRole('button',{name:"Torna all'esplorazione"}).click();
+  await nav.getByRole('button',{name:/Confronta/}).click();
+  await region.waitFor();
   const before=await region.innerText();
   for(const mode of ['Tema: Chiaro','Tema: Fosfori verdi']) {
    await page.getByRole('button',{name:mode,exact:true}).click();
@@ -78,7 +97,7 @@ function fixture(id) {
    }
   }
   // A normal catalog revision refresh supplies the existing table payload, not a new insights endpoint.
-  models[1].configurations.push({id:21,variant_name:'Espansa',specifications:[spec('RAM','Capacità',512,'KiB'),spec('CPU','Frequenza',2,'MHz'),spec('CPU','Modello','Zilog Z80'),spec('Sistema operativo','Nome','CP/M 2.2')]});
+  models[1].configurations.push({id:21,variant_name:'Espansa',specifications:[spec('RAM','Capacità',512,'KiB'),spec('CPU','Frequenza',2,'MHz'),spec('CPU','Modello','Intel 80386'),spec('Sistema operativo','Nome','CP/M 2.2'),spec('CPU','Architettura',32,'bit')]});
   revision++;await page.getByRole('combobox',{name:'Configurazione di Museo test B'}).waitFor({timeout:15000});
   assert.equal(await region.locator('[data-rule-id="technical.ram"]').count(),0);
   const compareRequests=requests.filter(u=>u.startsWith('/api/compare')).length;
@@ -87,6 +106,7 @@ function fixture(id) {
   assert.match(await region.innerText(),/100% del prezzo minimo/);
   await page.getByRole('combobox',{name:'Configurazione di Museo test B'}).selectOption('21');
   await page.waitForFunction(()=>document.querySelector('.comparison-insights')?.textContent.includes('8 volte'));
+  assert.match(await cpu.locator('li').nth(1).innerText(),/Intel 80386; famiglia x86; architettura a 32 bit/);
   assert.match(await region.innerText(),/confronto numerico è omesso/);
   assert.equal(requests.filter(u=>u.startsWith('/api/compare')).length,compareRequests,'Selecting configurations computes observations locally.');
   await page.getByRole('combobox',{name:'Configurazione di Museo test B'}).selectOption('20');
