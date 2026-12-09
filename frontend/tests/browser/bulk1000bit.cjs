@@ -21,8 +21,12 @@ const path = require('node:path');
     assert.equal(fixture.isolated, true);
     // Exercise the built frontend, forwarding API calls to a disposable fixture.
     await page.route('**/api/**', async route => {
-      const original = new URL(route.request().url());
-      const response = await route.fetch({ url: new URL(original.pathname + original.search, apiBase).href });
+      const request = route.request();
+      const original = new URL(request.url());
+      // The local fixture can close an idle keep-alive socket as a poll starts.
+      // Playwright retries ECONNRESET only; never retry mutations that may have committed.
+      const response = await route.fetch({ url: new URL(original.pathname + original.search, apiBase).href,
+        maxRetries: ['GET', 'HEAD'].includes(request.method()) ? 2 : 0 });
       await route.fulfill({ response });
     });
     const meta = await (await page.request.get(apiBase + '/api/meta')).json();

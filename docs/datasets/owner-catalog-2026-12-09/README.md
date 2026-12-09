@@ -50,3 +50,14 @@ anche originali, cronologie e fotografie locali dalla vecchia istanza
 La prova Docker/PowerShell è eseguita su Linux Intel/x86-64. L'esecuzione
 nativa sul Mac del proprietario richiede i comandi locali e non è dichiarata
 come già avvenuta dal cloud. I controlli CI della PR restano consultabili su GitHub.
+
+## Connessione della fixture browser
+
+Nella verifica CI `48290742207` il collegamento Playwright alla fixture
+sintetica 1000bit ha ricevuto `ECONNRESET` durante `GET /api/meta`; la stessa
+prova era passata nella pipeline della PR. Il proxy del test ora consente due
+tentativi aggiuntivi alle sole letture GET/HEAD per quel tipo di errore di rete.
+Le mutazioni non vengono ritentate e le asserzioni restano invariate.
+La prova browser completa è passata anche con due reset TCP iniettati sulle
+letture dei metadati: raccolta, pausa/ripresa, recupero Fujitsu e layout mobile.
+La modifica riguarda il test, senza cambiare l'applicazione o il catalogo.

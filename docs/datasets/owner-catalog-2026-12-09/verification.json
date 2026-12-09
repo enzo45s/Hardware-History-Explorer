@@ -139,5 +139,17 @@
     "native_macos_execution": false
   },
   "migration_helper_verification": "migration-helper-verification.json",
-  "docker_compose_configuration": "passed"
+  "docker_compose_configuration": "passed",
+  "ci_fixture_connection_regression": {
+    "observed_run": 48290742207,
+    "observed_error": "route.fetch ECONNRESET on GET /api/meta against synthetic 1000bit fixture",
+    "test_only_fix": "Playwright maxRetries=2 for GET/HEAD, 0 for mutations; only ECONNRESET is retried",
+    "fault_injection": {
+      "injected_get_meta_resets": 2,
+      "mutation_resets": 0
+    },
+    "full_bulk_browser_test_with_injected_resets": "passed",
+    "pause_resume_legacy_fujitsu_and_desktop_mobile_assertions": "passed",
+    "application_code_or_owner_database_changed": false
+  }
 }
