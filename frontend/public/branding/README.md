@@ -14,7 +14,7 @@ un'installazione esistente, dalla cartella del progetto:
 
 ```bash
 git pull --ff-only
-docker compose -p hhe-import-test up -d --build web
+docker compose -p hardware-history-explorer up -d --build web
 ```
 
 Ricaricare la pagina dopo l'aggiornamento. Il database non viene modificato.

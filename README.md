@@ -11,29 +11,32 @@ usati per costruire il catalogo e non inserisce computer dimostrativi all'avvio.
 
 ## Avvio e aggiornamento
 
-Con Docker Desktop avviato, dalla cartella del repository:
+Con Docker Desktop avviato, dalla cartella del repository. Il branch stabile
+è `main` e il progetto Docker è `hardware-history-explorer`.
+Chi usa ancora `hhe-import-test` deve prima seguire il
+[passaggio con trasferimento completo dei dati](docs/DOCKER_PROJECT_MIGRATION.md).
 
 ```bash
-# Aggiornare lo stesso branch usato dall'altro computer
+# Aggiornare il branch stabile, alla stessa revisione sui due computer
+git switch main
 git pull --ff-only
 
-docker compose -p hhe-import-test up -d --build --wait --wait-timeout 900
+docker compose up -d --build --wait --wait-timeout 900
 ```
 
 Aprire **http://localhost:8080**. Documentazione API:
 **http://localhost:8000/docs**. Usare il nome Compose dell'istanza con i propri
-volumi se diverso da `hhe-import-test`; `docker compose ls -a` elenca le istanze.
+volumi se diverso da `hardware-history-explorer`; `docker compose ls -a` elenca le istanze.
 I servizi restano associati all'interfaccia locale.
 
 Questa versione include il [catalogo pubblico](docs/PUBLIC_CATALOG.md) esportato
-dal database locale del proprietario sul Mac, con l'[accorpamento HP 9000](docs/datasets/hp9000-family-2026-12/README.md)
-richiesto l'8 dicembre 2026 e il [completamento delle schede HP](docs/datasets/hp-completion-2026-12/README.md):
+dal database locale del proprietario sul Mac il **9 dicembre 2026**:
 **1.102 sistemi, 161 produttori, 9.138 specifiche e 7.529 fonti**.
 Il primo avvio con volumi nuovi lo carica automaticamente, con prezzi,
 attribuzioni, 5 fotografie locali e 903 immagini esterne collegate.
-Il [resoconto della sincronizzazione](docs/datasets/owner-catalog-2026-12-08/README.md)
-documenta la base locale prima dell’accorpamento. Gli arricchimenti
-storici e tecnici precedenti sono descritti nel catalogo pubblico.
+Il [resoconto finale della sincronizzazione](docs/datasets/owner-catalog-2026-12-09/README.md)
+documenta la corrispondenza con l'export locale. Gli arricchimenti storici
+e tecnici precedenti sono descritti nel catalogo pubblico.
 Aggiornare il codice su un'istanza esistente conserva i dati:
 **non occorre reimportare il database né rieseguire popolamenti**.
 Le correzioni ai dati di un archivio già presente si applicano con i file
@@ -46,14 +49,14 @@ Le migrazioni e la manutenzione incrementale restano automatiche.
 Arresto senza cancellare i volumi:
 
 ```bash
-docker compose -p hhe-import-test down
+docker compose -p hardware-history-explorer down
 ```
 
 Per diagnosticare l'avvio:
 
 ```bash
-docker compose -p hhe-import-test ps -a
-docker compose -p hhe-import-test logs --tail=150 api
+docker compose -p hardware-history-explorer ps -a
+docker compose -p hardware-history-explorer logs --tail=150 api
 ```
 
 ## Backup e trasferimento fra computer
@@ -66,19 +69,19 @@ I due computer devono utilizzare la stessa versione Git del progetto.
 Su Windows, da PowerShell:
 
 ```powershell
-powershell -NoProfile -ExecutionPolicy Bypass -File .\tools\Transfer-HheArchive.ps1 -Mode Export -ProjectName hhe-import-test
+powershell -NoProfile -ExecutionPolicy Bypass -File .\tools\Transfer-HheArchive.ps1 -Mode Export -ProjectName hardware-history-explorer
 ```
 
 Sul Mac, con PowerShell 7 già installato:
 
 ```bash
-pwsh -NoProfile -File ./tools/Transfer-HheArchive.ps1 -Mode Export -ProjectName hhe-import-test
+pwsh -NoProfile -File ./tools/Transfer-HheArchive.ps1 -Mode Export -ProjectName hardware-history-explorer
 ```
 
 Copiare il file creato in `backups/` sul secondo computer. Per ripristinarlo sul Mac:
 
 ```bash
-pwsh -NoProfile -File ./tools/Transfer-HheArchive.ps1 -Mode Restore -ProjectName hhe-import-test -ArchivePath "./backups/NOME-FILE.hhe-backup.tar.gz" -ConfirmRestore
+pwsh -NoProfile -File ./tools/Transfer-HheArchive.ps1 -Mode Restore -ProjectName hardware-history-explorer -ArchivePath "./backups/NOME-FILE.hhe-backup.tar.gz" -ConfirmRestore
 ```
 
 Su Windows usare lo stesso script con `powershell` e percorsi Windows.
@@ -92,7 +95,7 @@ prepara un pacchetto per la distribuzione, senza modificarlo o pubblicarlo.
 Sul Mac, dopo aver aggiornato e ricompilato i servizi come sopra:
 
 ```bash
-pwsh -NoProfile -File ./tools/Export-HheCatalog.ps1 -ProjectName hhe-import-test
+pwsh -NoProfile -File ./tools/Export-HheCatalog.ps1 -ProjectName hardware-history-explorer
 ```
 
 Il comando stampa il percorso di `exports/catalog-….hhe-catalog.zip`.

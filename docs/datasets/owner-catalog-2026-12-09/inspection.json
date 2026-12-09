@@ -1,0 +1,100 @@
+{
+  "date": "2026-12-09",
+  "source_archive": "catalog-20261209-121125-8b017c15.hhe-catalog.zip",
+  "source_archive_sha256": "dd03e022d51651ca5ef730d711d0a8ab9474b296deaab311197420dbf7eb56b5",
+  "previous_release": "catalog-20261208-hp-completion-v1",
+  "release": "catalog-20261209-121125-8b017c15",
+  "counts": {
+    "categories": 14,
+    "manufacturers": 161,
+    "markets": 19,
+    "sources": 7529,
+    "computers": 1102,
+    "manufacturer_sources": 350,
+    "computer_aliases": 144,
+    "computer_category": 1105,
+    "computer_images": 908,
+    "computer_sources": 5588,
+    "configurations": 1149,
+    "facts": 1049,
+    "releases": 1127,
+    "reviews": 0,
+    "sales": 0,
+    "fact_sources": 1051,
+    "release_sources": 1876,
+    "review_sources": 0,
+    "sale_sources": 0,
+    "specifications": 9138,
+    "specification_sources": 11403
+  },
+  "previous_counts": {
+    "categories": 14,
+    "manufacturers": 161,
+    "markets": 19,
+    "sources": 7529,
+    "computers": 1102,
+    "manufacturer_sources": 350,
+    "computer_aliases": 144,
+    "computer_category": 1105,
+    "computer_images": 908,
+    "computer_sources": 5588,
+    "configurations": 1149,
+    "facts": 1049,
+    "releases": 1127,
+    "reviews": 0,
+    "sales": 0,
+    "fact_sources": 1051,
+    "release_sources": 1876,
+    "review_sources": 0,
+    "sale_sources": 0,
+    "specifications": 9138,
+    "specification_sources": 11403
+  },
+  "local_media_files": 5,
+  "external_images": 903,
+  "image_credits_missing": [
+    40,
+    553,
+    554,
+    637,
+    684,
+    685,
+    715,
+    716,
+    717,
+    756,
+    1118,
+    1120,
+    1134,
+    1135
+  ],
+  "description_attributions": 146,
+  "previous_description_attributions": 146,
+  "differences": {},
+  "files": {
+    "catalog.json.gz": {
+      "size": 654777,
+      "sha256": "23402ca32fa5054dfc329e661f50626f38b04a4861223a99f287d9908a936a1e"
+    },
+    "media/21b3e8ac57854f71977c63d5a69f9bff.webp": {
+      "size": 97288,
+      "sha256": "14fbc9969cc7dc6d63e2b1f5db5bb13085a2f606d0f604f91ab03e04778cf2c1"
+    },
+    "media/9510a2ac6e904ed6a7c57b3006d325d0.webp": {
+      "size": 244840,
+      "sha256": "a6b769f2d404c823061cf76c1caab369cc3634a5a5585deef2cc19f204d80f8f"
+    },
+    "media/a072d72cae384edf9f4119262fc2cdfa.webp": {
+      "size": 99630,
+      "sha256": "2d074254baa819f89eb19ab4dbdb36148b84f52fa3bceebdf1dc9875763cfe72"
+    },
+    "media/a55c2998e3624905874504c35dc27060.webp": {
+      "size": 67994,
+      "sha256": "d380de4526bbc3bc6f1c69af3e3941cb9bac9769d8ad3b28ac9961cf594cf988"
+    },
+    "media/e4a45a80570a4c21a3e9810a4e204bb9.webp": {
+      "size": 90480,
+      "sha256": "f76546067c082e2c089606582189d1b463ef1c637a34589ca140569a5a53ae8b"
+    }
+  }
+}

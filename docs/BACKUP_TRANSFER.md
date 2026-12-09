@@ -7,6 +7,10 @@ occorre Docker Desktop con container Linux. Su macOS installa PowerShell 7
 separatamente. Non richiede Python o PostgreSQL installati sul computer.
 Non aggiunge endpoint amministrativi esposti via HTTP.
 
+Per passare dalla vecchia istanza `hhe-import-test` al nome definitivo, seguire
+[la procedura dedicata](DOCKER_PROJECT_MIGRATION.md): occorre trasferire i dati,
+non soltanto cambiare il parametro `-p`.
+
 ## Cosa viene trasferito
 
 - Tutte le tabelle PostgreSQL, sequenze e collegamenti: sistemi, produttori,
@@ -25,32 +29,32 @@ L'archivio non e cifrato; custodiscilo come il database originale. Le cartelle
 
 ## Primo PC: esportazione
 
-Apri PowerShell nella cartella del repository e aggiorna il branch di lavoro:
+Apri PowerShell nella cartella del repository e aggiorna il branch stabile `main`:
 
 ```powershell
-git switch feat/historical-data-import
+git switch main
 git pull --ff-only
 docker compose ls -a
-docker compose -p hhe-import-test ps -a
+docker compose -p hardware-history-explorer ps -a
 ```
 
 Usa **il nome progetto che contiene il tuo archivio**. Nei comandi qui sotto e
-`hhe-import-test`; non confonderlo con `hardware-history-explorer` se hai
+`hardware-history-explorer`; non confonderlo con `hhe-import-test` se hai
 entrambe le istanze. I servizi devono essere gia creati e il database avviato.
-Se occorre: `docker compose -p hhe-import-test up --build -d --wait`.
+Se occorre: `docker compose -p hardware-history-explorer up --build -d --wait`.
 Metti in pausa le ricerche automatiche e chiudi le schede di amministrazione
 che potrebbero continuare a inviare richieste.
 
 ```powershell
-powershell -NoProfile -ExecutionPolicy Bypass -File .\tools\Transfer-HheArchive.ps1 -Mode Export -ProjectName hhe-import-test
+powershell -NoProfile -ExecutionPolicy Bypass -File .\tools\Transfer-HheArchive.ps1 -Mode Export -ProjectName hardware-history-explorer
 ```
 
 Il comando stampa il percorso del file, per esempio:
-`backups\hhe-hhe-import-test-20261115-230000.hhe-backup.tar.gz`.
+`backups\hhe-hardware-history-explorer-20261209-130000.hhe-backup.tar.gz`.
 Puoi scegliere nome e destinazione (la cartella deve esistere):
 
 ```powershell
-powershell -NoProfile -ExecutionPolicy Bypass -File .\tools\Transfer-HheArchive.ps1 -Mode Export -ProjectName hhe-import-test -ArchivePath "E:\Trasferimenti\archivio.hhe-backup.tar.gz"
+powershell -NoProfile -ExecutionPolicy Bypass -File .\tools\Transfer-HheArchive.ps1 -Mode Export -ProjectName hardware-history-explorer -ArchivePath "E:\Trasferimenti\archivio.hhe-backup.tar.gz"
 ```
 
 Il nome di un backup esistente non viene sovrascritto. Durante la copia API
@@ -69,16 +73,16 @@ di sistema. In PowerShell 7 puoi invocare direttamente lo script con `&`.
 
    ```powershell
    git fetch origin
-   git switch --track origin/feat/historical-data-import
+   git switch --track origin/main
    ```
 
-   Se il branch esiste gia: `git switch feat/historical-data-import` e
+   Se il branch esiste gia: `git switch main` e
    `git pull --ff-only`. Configura separatamente `.env` se usi l'assistente AI.
 3. Dalla cartella del repository:
 
    ```powershell
-   docker compose -p hhe-import-test up --build -d --wait
-   powershell -NoProfile -ExecutionPolicy Bypass -File .\tools\Transfer-HheArchive.ps1 -Mode Restore -ProjectName hhe-import-test -ArchivePath "E:\Trasferimenti\archivio.hhe-backup.tar.gz" -ConfirmRestore
+   docker compose -p hardware-history-explorer up --build -d --wait
+   powershell -NoProfile -ExecutionPolicy Bypass -File .\tools\Transfer-HheArchive.ps1 -Mode Restore -ProjectName hardware-history-explorer -ArchivePath "E:\Trasferimenti\archivio.hhe-backup.tar.gz" -ConfirmRestore
    ```
 
 4. Attendi la conclusione e apri **http://localhost:8080**; se era gia aperto,
@@ -144,13 +148,13 @@ Apri il Terminale nella cartella del repository sul Mac e aggiorna il branch:
 
 ```bash
 git fetch origin
-git switch feat/historical-data-import
+git switch main
 git pull --ff-only
 git rev-parse HEAD
 ```
 
 Se il branch non esiste ancora sul Mac, al posto di `git switch` usa
-`git switch --track origin/feat/historical-data-import`.
+`git switch --track origin/main`.
 La revisione deve essere la stessa usata per **creare** il backup su Windows.
 Se il backup e precedente a un aggiornamento, il controllo di versione lo
 segnala: puoi aggiornare Windows e creare un nuovo backup oppure usare sul Mac
@@ -162,8 +166,8 @@ Copia il file da Windows nella cartella `backups/` del repository sul Mac
 condivisione di rete o un altro trasferimento di file. Dalla cartella del progetto:
 
 ```bash
-docker compose -p hhe-import-test up --build -d --wait
-pwsh -NoProfile -File ./tools/Transfer-HheArchive.ps1 -Mode Restore -ProjectName hhe-import-test -ArchivePath "./backups/NOME-FILE.hhe-backup.tar.gz" -ConfirmRestore
+docker compose -p hardware-history-explorer up --build -d --wait
+pwsh -NoProfile -File ./tools/Transfer-HheArchive.ps1 -Mode Restore -ProjectName hardware-history-explorer -ArchivePath "./backups/NOME-FILE.hhe-backup.tar.gz" -ConfirmRestore
 ```
 
 Sostituisci `NOME-FILE` con il nome reale. Il ripristino conserva una copia
@@ -174,12 +178,12 @@ separatamente `.env` sul Mac se vuoi usare l'assistente AI.
 Per tornare a lavorare su Windows, prima esporta dal Mac:
 
 ```bash
-pwsh -NoProfile -File ./tools/Transfer-HheArchive.ps1 -Mode Export -ProjectName hhe-import-test
+pwsh -NoProfile -File ./tools/Transfer-HheArchive.ps1 -Mode Export -ProjectName hardware-history-explorer
 ```
 
 Copia il nuovo file da `backups/` a Windows e usa il comando di ripristino
 Windows descritto sopra. Indica sempre il progetto Compose con il tuo archivio
-locale se sul Mac usavi gia un nome diverso da `hhe-import-test`.
+locale se sul Mac usavi gia un nome diverso da `hardware-history-explorer`.
 
 La prova completa disponibile e stata eseguita su Linux Intel/x86-64 con
 PowerShell 7 e Docker; l'esecuzione nativa su macOS Sonoma non e stata verificata
@@ -221,8 +225,8 @@ foto e occorre recuperarle prima di riprovare. Un database
 gia attivo e il backup precedente e disponibile. Controlla:
 
 ```powershell
-docker compose -p hhe-import-test ps -a
-docker compose -p hhe-import-test logs --tail 100 api web
+docker compose -p hardware-history-explorer ps -a
+docker compose -p hardware-history-explorer logs --tail 100 api web
 ```
 
 Non eseguire contemporaneamente due trasferimenti o altre istanze che scrivono
@@ -236,7 +240,7 @@ override personali apri PowerShell ed esegui lo script direttamente per
 passare un array (mantieni gli stessi file usati per avviare il progetto):
 
 ```powershell
-& .\tools\Transfer-HheArchive.ps1 -Mode Export -ProjectName hhe-import-test -ComposeFile @('docker-compose.yml', 'docker-compose.local.yml')
+& .\tools\Transfer-HheArchive.ps1 -Mode Export -ProjectName hardware-history-explorer -ComposeFile @('docker-compose.yml', 'docker-compose.local.yml')
 ```
 
 Test offline del contenitore di backup, senza Docker o database:

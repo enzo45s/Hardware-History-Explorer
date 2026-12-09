@@ -1,11 +1,8 @@
 # Catalogo distribuito
 
-Pacchetto `catalog-20261208-hp-completion-v1`, derivato dall'ultimo export del
-proprietario sul Mac `catalog-20261208-171513-cb9d5228` e dal successivo
-accorpamento esplicitamente richiesto dei nove HP 9000 della serie 300,
-con il successivo completamento di testi e immagini HP.
-La scheda unica mantiene ID 516; gli otto modelli separati sono eliminati.
-Le altre schede del Mac sono conservate, incluse le modifiche personali.
+Pacchetto `catalog-20261209-121125-8b017c15`, copiato byte per byte dall'ultimo
+export del proprietario sul Mac. Dati, foto locali, attribuzioni e politiche
+coincidono con la precedente release HP; nessuna correzione viene riapplicata.
 
 Contiene 1.102 sistemi, 161 produttori, 9.138 specifiche, 7.529 fonti,
 5 immagini locali e 903 immagini esterne. Restano 14 immagini con autore
@@ -18,6 +15,6 @@ presente, il primo avvio lo carica soltanto su un archivio nuovo. Un database
 già popolato o svuotato intenzionalmente non viene ripopolato né sovrascritto.
 
 Vedere i [testi di licenza](../licenses/catalog/README.md), il
-[resoconto corrente](../../docs/public-catalog-verification-2026-12-08.json)
-e [il completamento HP](../../docs/datasets/hp-completion-2026-12/README.md).
+[resoconto corrente](../../docs/public-catalog-verification-2026-12-09.json)
+e [la sincronizzazione finale](../../docs/datasets/owner-catalog-2026-12-09/README.md).
 Non inserire dump completi, backup personali o file originali di importazione.

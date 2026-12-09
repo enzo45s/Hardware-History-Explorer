@@ -1,7 +1,7 @@
 {
   "format": "hhe-public-catalog-v1",
-  "release": "catalog-20261208-hp-completion-v1",
-  "created_at": "2026-12-08T17:29:09.856436+00:00",
+  "release": "catalog-20261209-121125-8b017c15",
+  "created_at": "2026-12-09T11:11:37.419257+00:00",
   "schema_sha256": "9114244c041c454ff92d0d71aa42c24aa36e7bc919e68b440451a0e77532462e",
   "counts": {
     "categories": 14,

@@ -4,23 +4,20 @@ HHE può distribuire su GitHub un'istantanea del catalogo già compilato. Al
 primo avvio l'API la installa nelle tabelle PostgreSQL esistenti, con gli stessi
 identificativi e collegamenti. Non serve rieseguire le ricerche o i popolamenti
 storici. La versione corrente include il pacchetto
-`catalog-20261208-hp-completion-v1`, basato sull'ultimo export del proprietario
-`catalog-20261208-171513-cb9d5228` e sul successivo
-[accorpamento HP 9000](datasets/hp9000-family-2026-12/README.md), con il
-[completamento di testi e foto HP](datasets/hp-completion-2026-12/README.md):
+`catalog-20261209-121125-8b017c15`, copiato dall'ultimo export del proprietario
+sul Mac, senza unire dati cloud o rieseguire aggiornamenti precedenti:
 **1.102 sistemi, 161 produttori, 9.138 specifiche, 1.127 record di
 commercializzazione e 7.529 fonti**. Include 5 immagini locali e 903 esterne.
-I nove modelli HP 9000 della serie 300 diventano una scheda con riferimento
-tecnico 310; la revisione HP aggiorna 9 testi, aggiunge 4 immagini, sostituisce
-2 foto di generazione diversa e corregge 2 didascalie. Le altre schede del Mac
-restano invariate. Nessun catalogo cloud estraneo è incluso. Le 14 immagini
-con crediti incompleti restano segnalate: per le tre nuove associazioni HP il
-permesso del sito è documentato, ma il fotografo individuale non è indicato.
+L'export conferma integralmente il catalogo precedente, compreso l'accorpamento
+HP 9000, il completamento HP e le scelte personali. Le 14 immagini con crediti
+incompleti restano segnalate senza inventare autori o licenze.
 
-Il [resoconto della sincronizzazione](datasets/owner-catalog-2026-12-08/README.md)
-documenta l'export locale prima dell'accorpamento. Un aggiornamento del codice
-non sovrascrive i database già popolati: per applicare la modifica al Mac si
-usa il file una tantum fornito insieme alla revisione.
+Il [resoconto finale](datasets/owner-catalog-2026-12-09/README.md) documenta
+hash e corrispondenza delle tabelle, delle attribuzioni e delle immagini.
+Un aggiornamento del codice non sovrascrive i database già popolati.
+La distribuzione stabile usa `main` e il progetto Docker
+`hardware-history-explorer`. Per migrare l'istanza `hhe-import-test`, seguire
+[il trasferimento completo](DOCKER_PROJECT_MIGRATION.md).
 
 Il pacchetto di base è stato verificato su PostgreSQL con controllo di tutti i
 record e delle 1.102 schede API, delle 5 immagini locali e di due avvii
@@ -38,7 +35,7 @@ La ricerca precedente ha recuperato 24 crediti fotografici, descritti nella
 [revisione HP/Mac](datasets/hp-mac-credits-2026-12/README.md). Il successivo
 export del Mac è autoritativo e conserva anche le nuove scelte fotografiche;
 non vengono riapplicate le correzioni precedenti. Il
-[resoconto corrente](public-catalog-verification-2026-12-08.json) include le
+[resoconto corrente](public-catalog-verification-2026-12-09.json) include le
 immagini con crediti incompleti e le condizioni delle rispettive fonti.
 I testi di licenza e gli avvisi di copyright recuperati dai metadati storici
 si trovano in [backend/licenses/catalog](../backend/licenses/catalog/README.md)
@@ -51,8 +48,8 @@ sullo stesso branch aggiornato del progetto:
 
 ```bash
 git pull --ff-only
-docker compose -p hhe-import-test up -d --build --wait --wait-timeout 900
-pwsh -NoProfile -File ./tools/Export-HheCatalog.ps1 -ProjectName hhe-import-test
+docker compose -p hardware-history-explorer up -d --build --wait --wait-timeout 900
+pwsh -NoProfile -File ./tools/Export-HheCatalog.ps1 -ProjectName hardware-history-explorer
 ```
 
 Usare il nome Compose dell'istanza contenente i dati: `docker compose ls -a`
@@ -82,7 +79,7 @@ avviato. Gli errori lasciano intatto il database e i pacchetti precedenti.
 Su Windows si può usare lo stesso strumento con Windows PowerShell 5.1:
 
 ```powershell
-powershell -NoProfile -ExecutionPolicy Bypass -File .\tools\Export-HheCatalog.ps1 -ProjectName hhe-import-test
+powershell -NoProfile -ExecutionPolicy Bypass -File .\tools\Export-HheCatalog.ps1 -ProjectName hardware-history-explorer
 ```
 
 ## Contenuto
