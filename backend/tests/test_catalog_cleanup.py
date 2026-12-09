@@ -53,6 +53,29 @@ def fixture(db):
     db.commit();return c.id
 
 
+def test_cpu_enrichment_keeps_curated_sheet_label_and_retired_configuration_ids(client):
+    with SessionLocal() as db:
+        cid=fixture(db)
+        apply(db,prepare(db))
+        db.expire_all()
+        cfg=db.get(Computer,cid).configurations[0]
+        original_ids=list(cfg.catalog_details['configuration_ids'])
+        cfg.variant_name='Configurazione curata'
+        cfg.catalog_details={**cfg.catalog_details,'display_name':cfg.variant_name,
+            'regional_variants':['German'],'configuration_ids':original_ids+[987654]}
+        db.commit()
+        cfg.specifications.append(Specification(component_type='CPU',property_name='Architettura',numeric_value=8,unit='bit'))
+        db.commit()
+        refresh_pending(db)
+        db.expire_all()
+        cfg=db.get(Configuration,cfg.id)
+        assert cfg.variant_name=='Configurazione curata'
+        assert set(cfg.catalog_details['configuration_ids'])==set(original_ids+[987654])
+        assert cfg.catalog_details['regional_variants']==['German']
+        assert any(s.property_name=='Architettura' and s.numeric_value==8 for s in cfg.specifications)
+        assert not any(r['computer_id']==cid for r in prepare(db)['changes'])
+
+
 def test_physical_tables_are_clean_not_only_display_with_archived_originals(client):
     with SessionLocal() as db:
         cid=fixture(db)
