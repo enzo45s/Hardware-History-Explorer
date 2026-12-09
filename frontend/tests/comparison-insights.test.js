@@ -14,6 +14,20 @@ function priced(id, amount, {currency='USD',context='configurazione base',status
 const text = (result,id) => result.observations.find(o=>o.ruleId===id)?.text || '';
 const observation = (result,id) => result.observations.find(o=>o.ruleId===id);
 
+test('persisted numeric CPU widths participate in comparisons; unknown and rejected widths do not',()=>{
+  const a=machine(1),b=machine(2);
+  a.configurations[0].specifications.push(spec('CPU','Architettura',16,'bit'));
+  b.configurations[0].specifications.push(spec('CPU','Architettura',8,'bit'));
+  const before=structuredClone([a,b]);
+  assert.match(text(run([a,b]),'technical.architecture'),/«Sistema 1» — 16 bit/);
+  assert.match(text(run([a,b]),'technical.architecture'),/«Sistema 2» — 8 bit/);
+  assert.deepEqual([a,b],before);
+  b.configurations[0].specifications.at(-1).verification_status='rejected';
+  assert.equal(text(run([a,b]),'technical.architecture'),'');
+  b.configurations[0].specifications.splice(-1,1,spec('CPU','Architettura','Non documentata'));
+  assert.equal(text(run([a,b]),'technical.architecture'),'');
+});
+
 test('clock ratio note explicitly names both systems, values and difference',()=>{
   const a=machine(1,{model_name:'Amstrad PPC640'}),b=machine(2,{model_name:'BBC Micro Model B'});
   a.configurations[0].specifications=[spec('CPU','Frequenza',8,'MHz')];

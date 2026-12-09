@@ -130,7 +130,15 @@ function descriptor(configs, component, property) {
       return v.component_type === component && v.property_name === property;
     });
     if (!specs.length || specs.some(s => !supported(s))) return null;
-    const texts = specs.map(s => clean(displaySpecification(s).text_value));
+    const texts = specs.map(s => {
+      const v = displaySpecification(s);
+      if (component === 'CPU' && property === 'Architettura') {
+        const bits = finiteNumber(v.numeric_value);
+        if (v.unit === 'bit' && bits !== null && bits > 0) return `${bits} bit`;
+        if (/^(?:non documentata|non determinata)$/i.test(clean(v.text_value))) return '';
+      }
+      return clean(v.text_value);
+    });
     if (texts.some(t => !t || t.length > 200) || new Set(texts.map(key)).size !== 1) return null;
     values.push({ text: texts[0], sources: sources(specs.flatMap(s => s.sources || [])) });
   }

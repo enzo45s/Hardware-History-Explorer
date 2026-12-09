@@ -121,6 +121,15 @@ function fixture(id) {
    const summary=region.locator(`[data-rule-id="${id}"]`);
    assert.equal(await summary.locator('.comparison-insight-systems > li').count(),3,id);
   }
+  await page.setViewportSize({width:1440,height:1000});
+  const yearsBox=await region.locator('[data-rule-id="history.catalog-years"]').boundingBox();
+  const makersBox=await region.locator('[data-rule-id="history.manufacturers"]').boundingBox();
+  assert(makersBox.x>yearsBox.x,'Manufacturers appear to the right of catalog years.');
+  assert(Math.abs(makersBox.y-yearsBox.y)<2,'Catalog years and manufacturers share a row.');
+  await page.setViewportSize({width:390,height:1000});
+  const mobileYears=await region.locator('[data-rule-id="history.catalog-years"]').boundingBox();
+  const mobileMakers=await region.locator('[data-rule-id="history.manufacturers"]').boundingBox();
+  assert(mobileMakers.y>=mobileYears.y+mobileYears.height,'History summaries stack on mobile.');
   for(const mode of ['Tema: Chiaro','Tema: Fosfori verdi']) {
    await page.getByRole('button',{name:mode,exact:true}).click();
    for(const width of [320,390,768,1440]) {
