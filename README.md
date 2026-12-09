@@ -29,18 +29,18 @@ Aprire **http://localhost:8080**. Documentazione API:
 volumi se diverso da `hardware-history-explorer`; `docker compose ls -a` elenca le istanze.
 I servizi restano associati all'interfaccia locale.
 
-Questa versione include il [catalogo pubblico](docs/PUBLIC_CATALOG.md) esportato
-dal database locale del proprietario sul Mac il **9 dicembre 2026**:
-**1.102 sistemi, 161 produttori, 9.138 specifiche e 7.529 fonti**.
+Questa versione include il [catalogo pubblico](docs/PUBLIC_CATALOG.md), basato
+sul database del proprietario esportato dal Mac il **9 dicembre 2026** e
+arricchito con Aquarius, quattro sistemi Xerox e le architetture CPU:
+**1.107 sistemi, 163 produttori, 10.333 specifiche e 7.596 fonti**.
 Il primo avvio con volumi nuovi lo carica automaticamente, con prezzi,
-attribuzioni, 5 fotografie locali e 903 immagini esterne collegate.
-Il [resoconto finale della sincronizzazione](docs/datasets/owner-catalog-2026-12-09/README.md)
-documenta la corrispondenza con l'export locale. Gli arricchimenti storici
-e tecnici precedenti sono descritti nel catalogo pubblico.
+attribuzioni, 5 fotografie locali e 908 immagini esterne collegate.
+La [revisione del catalogo](docs/datasets/catalog-architecture-2026-12-09/README.md)
+documenta fonti, classificazione dei processori e casi non documentati.
 Aggiornare il codice su un'istanza esistente conserva i dati:
 **non occorre reimportare il database né rieseguire popolamenti**.
-Le correzioni ai dati di un archivio già presente si applicano con i file
-una tantum descritti nei resoconti, come quello del completamento HP.
+Le nuove correzioni a un archivio già presente si applicano con il file
+una tantum descritto nella revisione corrente del catalogo.
 Un archivio esistente, anche svuotato intenzionalmente, non viene sovrascritto
 dal catalogo distribuito. `HHE_CATALOG_AUTOLOAD=0` in `.env` disattiva il
 caricamento iniziale per chi preferisce un nuovo archivio vuoto.

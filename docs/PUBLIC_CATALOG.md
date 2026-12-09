@@ -4,16 +4,16 @@ HHE può distribuire su GitHub un'istantanea del catalogo già compilato. Al
 primo avvio l'API la installa nelle tabelle PostgreSQL esistenti, con gli stessi
 identificativi e collegamenti. Non serve rieseguire le ricerche o i popolamenti
 storici. La versione corrente include il pacchetto
-`catalog-20261209-121125-8b017c15`, copiato dall'ultimo export del proprietario
-sul Mac, senza unire dati cloud o rieseguire aggiornamenti precedenti:
-**1.102 sistemi, 161 produttori, 9.138 specifiche, 1.127 record di
-commercializzazione e 7.529 fonti**. Include 5 immagini locali e 903 esterne.
-L'export conferma integralmente il catalogo precedente, compreso l'accorpamento
-HP 9000, il completamento HP e le scelte personali. Le 14 immagini con crediti
-incompleti restano segnalate senza inventare autori o licenze.
+`catalog-20261209-architecture-v1`: **1.107 sistemi, 163 produttori,
+10.333 specifiche, 1.130 commercializzazioni e 7.596 fonti**. Include 5 immagini
+locali e 908 esterne. È derivato dall’ultimo export del Mac, con cinque nuove
+schede Mattel/Xerox e il campo CPU · Architettura. Conserva le scelte personali,
+l’accorpamento HP 9000 e i 14 crediti fotografici incompleti già presenti.
 
-Il [resoconto finale](datasets/owner-catalog-2026-12-09/README.md) documenta
-hash e corrispondenza delle tabelle, delle attribuzioni e delle immagini.
+La [revisione corrente](datasets/catalog-architecture-2026-12-09/README.md)
+documenta fonti, classificazioni, limiti e aggiornamento del database esistente.
+La [sincronizzazione del Mac](datasets/owner-catalog-2026-12-09/README.md)
+rimane la base autoritativa; nessun vecchio popolamento viene riapplicato.
 Un aggiornamento del codice non sovrascrive i database già popolati.
 La distribuzione stabile usa `main` e il progetto Docker
 `hardware-history-explorer`. Per migrare l'istanza `hhe-import-test`, seguire
