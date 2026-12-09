@@ -1,4 +1,6 @@
 .env
+# Finder metadata, at any directory depth.
+.DS_Store
 node_modules/
 frontend/test-results/
 dist/

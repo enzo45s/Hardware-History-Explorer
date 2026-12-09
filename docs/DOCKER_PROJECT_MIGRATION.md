@@ -77,6 +77,27 @@ Da questo momento usare il progetto definitivo anche per backup ed export.
 
 ## Se il passaggio si interrompe
 
+### Metadati Finder `.DS_Store`
+
+I `.DS_Store` sono esclusi da Git e dai contesti Docker a qualsiasi profondità.
+Le vecchie copie tracciate sono state rimosse dall'indice del repository;
+Finder può ricrearle sul Mac senza far risultare modificato il codice.
+Per aggiornare una copia precedente, in cui questi file risultano modificati:
+
+```bash
+git restore --source=HEAD --staged --worktree -- ':(glob)**/.DS_Store'
+git pull --ff-only
+```
+
+Il primo comando ripristina soltanto i metadati Finder già tracciati, permettendo
+il pull che li elimina dal repository. Non ripristina codice, database o
+fotografie. Finder può ricreare i propri metadati, che da questo aggiornamento
+saranno ignorati. Il controllo dello script continua a proteggere le vere
+modifiche al codice. Dopo il pull ripetere il passaggio. Se la copia è già
+aggiornata e non traccia più `.DS_Store`, il primo comando non è necessario.
+
+### Riprendere la vecchia istanza
+
 Fermare prima la nuova istanza per liberare le porte, poi riprendere la vecchia:
 
 ```bash
