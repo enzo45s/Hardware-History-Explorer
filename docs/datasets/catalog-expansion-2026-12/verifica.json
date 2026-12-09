@@ -1,0 +1,3814 @@
+{
+  "checked_on": "2026-12-03",
+  "basis": "Copia cloud del database già verificato dopo il supplemento Sakhr; nessun accesso al Mac e nessuna modifica al suo DB.",
+  "result": {
+    "version": "catalog-expansion-2026-12-v1",
+    "checksum": "986267ce87e6d5baad81fe74e35708c85732f4a3e10ceb849c69ca76c166a263",
+    "created": 5,
+    "updated": 205,
+    "specifications_added": 1316,
+    "specifications_corrected": 323,
+    "specifications_retired": 194,
+    "descriptions_updated": 92,
+    "curated_descriptions_preserved": 113,
+    "photographs_added": 143,
+    "renamed": 0,
+    "skipped": [],
+    "protected": [
+      {
+        "model_name": "V-10",
+        "property": "Modello",
+        "reason": "Dato verificato o non riconducibile al legacy: conservato."
+      },
+      {
+        "model_name": "MX-10",
+        "property": "Modello",
+        "reason": "Dato verificato o non riconducibile al legacy: conservato."
+      },
+      {
+        "model_name": "MX-101",
+        "property": "Modello",
+        "reason": "Dato verificato o non riconducibile al legacy: conservato."
+      },
+      {
+        "model_name": "PV-16",
+        "property": "Modello",
+        "reason": "Dato verificato o non riconducibile al legacy: conservato."
+      },
+      {
+        "model_name": "PV-7",
+        "property": "Modello",
+        "reason": "Dato verificato o non riconducibile al legacy: conservato."
+      },
+      {
+        "model_name": "FM-X",
+        "property": "Modello",
+        "reason": "Dato verificato o non riconducibile al legacy: conservato."
+      },
+      {
+        "model_name": "CX7M/128",
+        "property": "Modello",
+        "reason": "Dato verificato o non riconducibile al legacy: conservato."
+      },
+      {
+        "model_name": "SX-100",
+        "property": "Modello",
+        "reason": "Dato verificato o non riconducibile al legacy: conservato."
+      },
+      {
+        "model_name": "CF-3300",
+        "property": "Modello",
+        "reason": "Dato verificato o non riconducibile al legacy: conservato."
+      },
+      {
+        "model_name": "FS-1300",
+        "property": "Modello",
+        "reason": "Dato verificato o non riconducibile al legacy: conservato."
+      },
+      {
+        "model_name": "HB-701FD",
+        "property": "Modello",
+        "reason": "Dato verificato o non riconducibile al legacy: conservato."
+      },
+      {
+        "model_name": "HB-F1II",
+        "property": "Modello",
+        "reason": "Dato verificato o non riconducibile al legacy: conservato."
+      },
+      {
+        "model_name": "HB-F1XD",
+        "property": "Modello",
+        "reason": "Dato verificato o non riconducibile al legacy: conservato."
+      },
+      {
+        "model_name": "HB-F1XDJ",
+        "property": "Modello",
+        "reason": "Dato verificato o non riconducibile al legacy: conservato."
+      },
+      {
+        "model_name": "HB-F1XV",
+        "property": "Modello",
+        "reason": "Dato verificato o non riconducibile al legacy: conservato."
+      },
+      {
+        "model_name": "HB-F5",
+        "property": "Modello",
+        "reason": "Dato verificato o non riconducibile al legacy: conservato."
+      },
+      {
+        "model_name": "Expert DDPlus",
+        "property": "Modello",
+        "reason": "Dato verificato o non riconducibile al legacy: conservato."
+      },
+      {
+        "model_name": "Expert Plus",
+        "property": "Modello",
+        "reason": "Dato verificato o non riconducibile al legacy: conservato."
+      },
+      {
+        "model_name": "ML-8000",
+        "property": "Modello",
+        "reason": "Dato verificato o non riconducibile al legacy: conservato."
+      },
+      {
+        "model_name": "ML-F110",
+        "property": "Modello",
+        "reason": "Dato verificato o non riconducibile al legacy: conservato."
+      },
+      {
+        "model_name": "ML-F120",
+        "property": "Modello",
+        "reason": "Dato verificato o non riconducibile al legacy: conservato."
+      },
+      {
+        "model_name": "ML-F48",
+        "property": "Modello",
+        "reason": "Dato verificato o non riconducibile al legacy: conservato."
+      },
+      {
+        "model_name": "ML-FX1",
+        "property": "Modello",
+        "reason": "Dato verificato o non riconducibile al legacy: conservato."
+      },
+      {
+        "model_name": "ML-G1",
+        "property": "Modello",
+        "reason": "Dato verificato o non riconducibile al legacy: conservato."
+      },
+      {
+        "model_name": "ML-G10",
+        "property": "Modello",
+        "reason": "Dato verificato o non riconducibile al legacy: conservato."
+      },
+      {
+        "model_name": "ML-G3",
+        "property": "Modello",
+        "reason": "Dato verificato o non riconducibile al legacy: conservato."
+      },
+      {
+        "model_name": "CF-1200",
+        "property": "Modello",
+        "reason": "Dato verificato o non riconducibile al legacy: conservato."
+      },
+      {
+        "model_name": "CF-2000",
+        "property": "Modello",
+        "reason": "Dato verificato o non riconducibile al legacy: conservato."
+      },
+      {
+        "model_name": "CF-2700",
+        "property": "Modello",
+        "reason": "Dato verificato o non riconducibile al legacy: conservato."
+      },
+      {
+        "model_name": "CF-3000",
+        "property": "Modello",
+        "reason": "Dato verificato o non riconducibile al legacy: conservato."
+      },
+      {
+        "model_name": "ML-F80",
+        "property": "Modello",
+        "reason": "Dato verificato o non riconducibile al legacy: conservato."
+      },
+      {
+        "model_name": "FS-TM1",
+        "property": "Modello",
+        "reason": "Dato verificato o non riconducibile al legacy: conservato."
+      },
+      {
+        "model_name": "HX-23",
+        "property": "Modello",
+        "reason": "Dato verificato o non riconducibile al legacy: conservato."
+      },
+      {
+        "model_name": "HX-23F",
+        "property": "Modello",
+        "reason": "Dato verificato o non riconducibile al legacy: conservato."
+      },
+      {
+        "model_name": "HX-32",
+        "property": "Modello",
+        "reason": "Dato verificato o non riconducibile al legacy: conservato."
+      },
+      {
+        "model_name": "YIS303",
+        "property": "Modello",
+        "reason": "Dato verificato o non riconducibile al legacy: conservato."
+      },
+      {
+        "model_name": "YIS503",
+        "property": "Modello",
+        "reason": "Dato verificato o non riconducibile al legacy: conservato."
+      },
+      {
+        "model_name": "YIS503II",
+        "property": "Modello",
+        "reason": "Dato verificato o non riconducibile al legacy: conservato."
+      },
+      {
+        "model_name": "YIS604/128",
+        "property": "Modello",
+        "reason": "Dato verificato o non riconducibile al legacy: conservato."
+      },
+      {
+        "model_name": "YIS805/128",
+        "property": "Modello",
+        "reason": "Dato verificato o non riconducibile al legacy: conservato."
+      },
+      {
+        "model_name": "YIS805/256",
+        "property": "Modello",
+        "reason": "Dato verificato o non riconducibile al legacy: conservato."
+      }
+    ],
+    "conflicts": [
+      {
+        "model_name": "V-10",
+        "property": "Modello",
+        "retained": {
+          "numeric_value": null,
+          "text_value": "Zilog Z80 / Z80",
+          "unit": null
+        },
+        "incoming": {
+          "numeric_value": null,
+          "text_value": "Z80A",
+          "unit": null
+        },
+        "candidate_ids": [
+          957
+        ]
+      },
+      {
+        "model_name": "V-30F",
+        "property": "Capacità",
+        "retained": {
+          "numeric_value": null,
+          "text_value": "128 KiB + 128 KiB VRAM",
+          "unit": null
+        },
+        "incoming": {
+          "numeric_value": 64.0,
+          "text_value": null,
+          "unit": "KB"
+        },
+        "candidate_ids": [
+          8256
+        ]
+      },
+      {
+        "model_name": "MX-10",
+        "property": "Modello",
+        "retained": {
+          "numeric_value": null,
+          "text_value": "Zilog Z80 / Z80A",
+          "unit": null
+        },
+        "incoming": {
+          "numeric_value": null,
+          "text_value": "Z80A",
+          "unit": null
+        },
+        "candidate_ids": [
+          975
+        ]
+      },
+      {
+        "model_name": "MX-101",
+        "property": "Modello",
+        "retained": {
+          "numeric_value": null,
+          "text_value": "Zilog Z80 / Z80A",
+          "unit": null
+        },
+        "incoming": {
+          "numeric_value": null,
+          "text_value": "Z80A",
+          "unit": null
+        },
+        "candidate_ids": [
+          977
+        ]
+      },
+      {
+        "model_name": "PV-16",
+        "property": "Modello",
+        "retained": {
+          "numeric_value": null,
+          "text_value": "Zilog Z80 / Z80A",
+          "unit": null
+        },
+        "incoming": {
+          "numeric_value": null,
+          "text_value": "Z80A",
+          "unit": null
+        },
+        "candidate_ids": [
+          981
+        ]
+      },
+      {
+        "model_name": "PV-7",
+        "property": "Modello",
+        "retained": {
+          "numeric_value": null,
+          "text_value": "Zilog Z80 / Z80A",
+          "unit": null
+        },
+        "incoming": {
+          "numeric_value": null,
+          "text_value": "Z80A",
+          "unit": null
+        },
+        "candidate_ids": [
+          983
+        ]
+      },
+      {
+        "model_name": "FM-X",
+        "property": "Modello",
+        "retained": {
+          "numeric_value": null,
+          "text_value": "Zilog Z80 / Z80A",
+          "unit": null
+        },
+        "incoming": {
+          "numeric_value": null,
+          "text_value": "Z80A",
+          "unit": null
+        },
+        "candidate_ids": [
+          1574
+        ]
+      },
+      {
+        "model_name": "HB-10",
+        "property": "Capacità",
+        "retained": {
+          "numeric_value": null,
+          "text_value": "64 KiB + 16 KiB VRAM",
+          "unit": null
+        },
+        "incoming": {
+          "numeric_value": 16.0,
+          "text_value": null,
+          "unit": "KB"
+        },
+        "candidate_ids": [
+          8510
+        ]
+      },
+      {
+        "model_name": "HB-101",
+        "property": "Capacità",
+        "retained": {
+          "numeric_value": null,
+          "text_value": "32 KiB + 16 KiB VRAM",
+          "unit": null
+        },
+        "incoming": {
+          "numeric_value": 16.0,
+          "text_value": null,
+          "unit": "KB"
+        },
+        "candidate_ids": [
+          8640
+        ]
+      },
+      {
+        "model_name": "CX7M/128",
+        "property": "Modello",
+        "retained": {
+          "numeric_value": null,
+          "text_value": "Zilog Z80 / Z80A",
+          "unit": null
+        },
+        "incoming": {
+          "numeric_value": null,
+          "text_value": "Z80A",
+          "unit": null
+        },
+        "candidate_ids": [
+          3244
+        ]
+      },
+      {
+        "model_name": "SX-100",
+        "property": "Modello",
+        "retained": {
+          "numeric_value": null,
+          "text_value": "Zilog Z80 / Z80A",
+          "unit": null
+        },
+        "incoming": {
+          "numeric_value": null,
+          "text_value": "Z80A",
+          "unit": null
+        },
+        "candidate_ids": [
+          3246
+        ]
+      },
+      {
+        "model_name": "CF-3300",
+        "property": "Capacità",
+        "retained": {
+          "numeric_value": null,
+          "text_value": "64 KiB + 16 KiB VRAM",
+          "unit": null
+        },
+        "incoming": {
+          "numeric_value": 64.0,
+          "text_value": null,
+          "unit": "KB"
+        },
+        "candidate_ids": [
+          8120
+        ]
+      },
+      {
+        "model_name": "CF-3300",
+        "property": "Modello",
+        "retained": {
+          "numeric_value": null,
+          "text_value": "Zilog Z80 / Z80A",
+          "unit": null
+        },
+        "incoming": {
+          "numeric_value": null,
+          "text_value": "Z80A",
+          "unit": null
+        },
+        "candidate_ids": [
+          2036
+        ]
+      },
+      {
+        "model_name": "FS-1300",
+        "property": "Capacità",
+        "retained": {
+          "numeric_value": null,
+          "text_value": "64 KiB + 16 KiB VRAM",
+          "unit": null
+        },
+        "incoming": {
+          "numeric_value": 64.0,
+          "text_value": null,
+          "unit": "KB"
+        },
+        "candidate_ids": [
+          8102
+        ]
+      },
+      {
+        "model_name": "FS-1300",
+        "property": "Modello",
+        "retained": {
+          "numeric_value": null,
+          "text_value": "Zilog Z80 / Z80A",
+          "unit": null
+        },
+        "incoming": {
+          "numeric_value": null,
+          "text_value": "Z80A",
+          "unit": null
+        },
+        "candidate_ids": [
+          2038
+        ]
+      },
+      {
+        "model_name": "FS-4000",
+        "property": "Capacità",
+        "retained": {
+          "numeric_value": null,
+          "text_value": "64 KiB + 128 KiB VRAM + 8 KiB SRAM",
+          "unit": null
+        },
+        "incoming": {
+          "numeric_value": 64.0,
+          "text_value": null,
+          "unit": "KB"
+        },
+        "candidate_ids": [
+          8151
+        ]
+      },
+      {
+        "model_name": "FS-4000",
+        "property": "Chip audio",
+        "retained": {
+          "numeric_value": null,
+          "text_value": "YM2149 SSG",
+          "unit": null
+        },
+        "incoming": {
+          "numeric_value": null,
+          "text_value": "PSG (YM2149 integrated in MSX-Engine S3527)",
+          "unit": null
+        },
+        "candidate_ids": [
+          5750,
+          5753
+        ],
+        "reason": "Dotazione del modello non trasferita su allestimenti sostanziali diversi."
+      },
+      {
+        "model_name": "FS-4500",
+        "property": "Capacità",
+        "retained": {
+          "numeric_value": null,
+          "text_value": "64 KiB + 128 KiB VRAM + 8 KiB SRAM",
+          "unit": null
+        },
+        "incoming": {
+          "numeric_value": 64.0,
+          "text_value": null,
+          "unit": "KB"
+        },
+        "candidate_ids": [
+          8141
+        ]
+      },
+      {
+        "model_name": "FS-A1",
+        "property": "Capacità",
+        "retained": {
+          "numeric_value": 64.0,
+          "text_value": null,
+          "unit": "KiB"
+        },
+        "incoming": {
+          "numeric_value": 64.0,
+          "text_value": null,
+          "unit": "KB"
+        },
+        "candidate_ids": [
+          9645
+        ]
+      },
+      {
+        "model_name": "FS-A1",
+        "property": "Chip audio",
+        "retained": {
+          "numeric_value": null,
+          "text_value": "YM2149 SSG",
+          "unit": null
+        },
+        "incoming": {
+          "numeric_value": null,
+          "text_value": "PSG (integrated in MSX-Engine S1985)",
+          "unit": null
+        },
+        "candidate_ids": [
+          6067,
+          6070
+        ],
+        "reason": "Dotazione del modello non trasferita su allestimenti sostanziali diversi."
+      },
+      {
+        "model_name": "FS-A1",
+        "property": "Modello",
+        "retained": {
+          "numeric_value": null,
+          "text_value": "Zilog Z80",
+          "unit": null
+        },
+        "incoming": {
+          "numeric_value": null,
+          "text_value": "Z80A",
+          "unit": null
+        },
+        "candidate_ids": [
+          2301,
+          2303
+        ],
+        "reason": "Dotazione del modello non trasferita su allestimenti sostanziali diversi."
+      },
+      {
+        "model_name": "FS-A1F",
+        "property": "Capacità",
+        "retained": {
+          "numeric_value": 64.0,
+          "text_value": null,
+          "unit": "KiB"
+        },
+        "incoming": {
+          "numeric_value": 64.0,
+          "text_value": null,
+          "unit": "KB"
+        },
+        "candidate_ids": [
+          9646
+        ]
+      },
+      {
+        "model_name": "FS-A1FM",
+        "property": "Capacità",
+        "retained": {
+          "numeric_value": 64.0,
+          "text_value": null,
+          "unit": "KiB"
+        },
+        "incoming": {
+          "numeric_value": 64.0,
+          "text_value": null,
+          "unit": "KB"
+        },
+        "candidate_ids": [
+          9647
+        ]
+      },
+      {
+        "model_name": "FS-A1FX",
+        "property": "Capacità",
+        "retained": {
+          "numeric_value": 64.0,
+          "text_value": null,
+          "unit": "KiB"
+        },
+        "incoming": {
+          "numeric_value": 64.0,
+          "text_value": null,
+          "unit": "KB"
+        },
+        "candidate_ids": [
+          9648
+        ]
+      },
+      {
+        "model_name": "FS-A1WSX",
+        "property": "Capacità",
+        "retained": {
+          "numeric_value": 64.0,
+          "text_value": null,
+          "unit": "KiB"
+        },
+        "incoming": {
+          "numeric_value": 64.0,
+          "text_value": null,
+          "unit": "KB"
+        },
+        "candidate_ids": [
+          9651
+        ]
+      },
+      {
+        "model_name": "FS-A1WX",
+        "property": "Capacità",
+        "retained": {
+          "numeric_value": 64.0,
+          "text_value": null,
+          "unit": "KiB"
+        },
+        "incoming": {
+          "numeric_value": 64.0,
+          "text_value": null,
+          "unit": "KB"
+        },
+        "candidate_ids": [
+          9652
+        ]
+      },
+      {
+        "model_name": "FS-A1WX",
+        "property": "Chip audio",
+        "retained": {
+          "numeric_value": null,
+          "text_value": "AY-3-8910A PSG; YM2413 OPLL",
+          "unit": null
+        },
+        "incoming": {
+          "numeric_value": null,
+          "text_value": "PSG , MSX-MUSIC",
+          "unit": null
+        },
+        "candidate_ids": [
+          6094,
+          6097
+        ],
+        "reason": "Dotazione del modello non trasferita su allestimenti sostanziali diversi."
+      },
+      {
+        "model_name": "FS-A1WX",
+        "property": "Modello",
+        "retained": {
+          "numeric_value": null,
+          "text_value": "Zilog Z80",
+          "unit": null
+        },
+        "incoming": {
+          "numeric_value": null,
+          "text_value": "Z80A",
+          "unit": null
+        },
+        "candidate_ids": [
+          2319,
+          2321
+        ],
+        "reason": "Dotazione del modello non trasferita su allestimenti sostanziali diversi."
+      },
+      {
+        "model_name": "NMS 8245",
+        "property": "Capacità",
+        "retained": {
+          "numeric_value": 128.0,
+          "text_value": null,
+          "unit": "KiB"
+        },
+        "incoming": {
+          "numeric_value": 128.0,
+          "text_value": null,
+          "unit": "KB"
+        },
+        "candidate_ids": [
+          9654
+        ]
+      },
+      {
+        "model_name": "NMS 8250",
+        "property": "Capacità",
+        "retained": {
+          "numeric_value": 128.0,
+          "text_value": null,
+          "unit": "KiB"
+        },
+        "incoming": {
+          "numeric_value": 128.0,
+          "text_value": null,
+          "unit": "KB"
+        },
+        "candidate_ids": [
+          9655
+        ]
+      },
+      {
+        "model_name": "NMS 8255",
+        "property": "Capacità",
+        "retained": {
+          "numeric_value": 128.0,
+          "text_value": null,
+          "unit": "KiB"
+        },
+        "incoming": {
+          "numeric_value": 128.0,
+          "text_value": null,
+          "unit": "KB"
+        },
+        "candidate_ids": [
+          9656
+        ]
+      },
+      {
+        "model_name": "HB-10P",
+        "property": "Capacità",
+        "retained": {
+          "numeric_value": null,
+          "text_value": "64 KiB + 16 KiB",
+          "unit": null
+        },
+        "incoming": {
+          "numeric_value": 64.0,
+          "text_value": null,
+          "unit": "KB"
+        },
+        "candidate_ids": [
+          8617
+        ]
+      },
+      {
+        "model_name": "HB-201",
+        "property": "Capacità",
+        "retained": {
+          "numeric_value": null,
+          "text_value": "64 KiB + 16 KiB VRAM",
+          "unit": null
+        },
+        "incoming": {
+          "numeric_value": 64.0,
+          "text_value": null,
+          "unit": "KB"
+        },
+        "candidate_ids": [
+          8538
+        ]
+      },
+      {
+        "model_name": "HB-701FD",
+        "property": "Capacità",
+        "retained": {
+          "numeric_value": null,
+          "text_value": "64 KiB + 16 KiB VRAM",
+          "unit": null
+        },
+        "incoming": {
+          "numeric_value": 64.0,
+          "text_value": null,
+          "unit": "KB"
+        },
+        "candidate_ids": [
+          8556
+        ]
+      },
+      {
+        "model_name": "HB-701FD",
+        "property": "Modello",
+        "retained": {
+          "numeric_value": null,
+          "text_value": "Zilog Z80 / Z80A - Mhz",
+          "unit": null
+        },
+        "incoming": {
+          "numeric_value": null,
+          "text_value": "Z80A",
+          "unit": null
+        },
+        "candidate_ids": [
+          2761
+        ]
+      },
+      {
+        "model_name": "HB-75",
+        "property": "Capacità",
+        "retained": {
+          "numeric_value": null,
+          "text_value": "64 KiB + 16 KiB VRAM",
+          "unit": null
+        },
+        "incoming": {
+          "numeric_value": 64.0,
+          "text_value": null,
+          "unit": "KB"
+        },
+        "candidate_ids": [
+          8649
+        ]
+      },
+      {
+        "model_name": "HB-F1II",
+        "property": "Modello",
+        "retained": {
+          "numeric_value": null,
+          "text_value": "Zilog Z80 / Z80A",
+          "unit": null
+        },
+        "incoming": {
+          "numeric_value": null,
+          "text_value": "Z80A",
+          "unit": null
+        },
+        "candidate_ids": [
+          2771
+        ]
+      },
+      {
+        "model_name": "HB-F1XD",
+        "property": "Modello",
+        "retained": {
+          "numeric_value": null,
+          "text_value": "Zilog Z80 / Z80A",
+          "unit": null
+        },
+        "incoming": {
+          "numeric_value": null,
+          "text_value": "Z80A",
+          "unit": null
+        },
+        "candidate_ids": [
+          2773
+        ]
+      },
+      {
+        "model_name": "HB-F1XDJ",
+        "property": "Capacità",
+        "retained": {
+          "numeric_value": null,
+          "text_value": "64 KiB + 128 KiB VRAM",
+          "unit": null
+        },
+        "incoming": {
+          "numeric_value": 64.0,
+          "text_value": null,
+          "unit": "KB"
+        },
+        "candidate_ids": [
+          8568
+        ]
+      },
+      {
+        "model_name": "HB-F1XDJ",
+        "property": "Modello",
+        "retained": {
+          "numeric_value": null,
+          "text_value": "Zilog Z80 / Z80A",
+          "unit": null
+        },
+        "incoming": {
+          "numeric_value": null,
+          "text_value": "Z80A",
+          "unit": null
+        },
+        "candidate_ids": [
+          2775
+        ]
+      },
+      {
+        "model_name": "HB-F1XV",
+        "property": "Capacità",
+        "retained": {
+          "numeric_value": null,
+          "text_value": "64 KiB + 128 KiB VRAM",
+          "unit": null
+        },
+        "incoming": {
+          "numeric_value": 64.0,
+          "text_value": null,
+          "unit": "KB"
+        },
+        "candidate_ids": [
+          8578
+        ]
+      },
+      {
+        "model_name": "HB-F1XV",
+        "property": "Modello",
+        "retained": {
+          "numeric_value": null,
+          "text_value": "Zilog Z80 / Z80A",
+          "unit": null
+        },
+        "incoming": {
+          "numeric_value": null,
+          "text_value": "Z80A",
+          "unit": null
+        },
+        "candidate_ids": [
+          2777
+        ]
+      },
+      {
+        "model_name": "HB-F5",
+        "property": "Modello",
+        "retained": {
+          "numeric_value": null,
+          "text_value": "Zilog Z80 / Z80A",
+          "unit": null
+        },
+        "incoming": {
+          "numeric_value": null,
+          "text_value": "Z80A",
+          "unit": null
+        },
+        "candidate_ids": [
+          2779
+        ]
+      },
+      {
+        "model_name": "Expert DDPlus",
+        "property": "Capacità",
+        "retained": {
+          "numeric_value": null,
+          "text_value": "64 KiB + 16 KiB VRAM",
+          "unit": null
+        },
+        "incoming": {
+          "numeric_value": 64.0,
+          "text_value": null,
+          "unit": "KB"
+        },
+        "candidate_ids": [
+          8180
+        ]
+      },
+      {
+        "model_name": "Expert DDPlus",
+        "property": "Modello",
+        "retained": {
+          "numeric_value": null,
+          "text_value": "Zilog Z80 / Z80A",
+          "unit": null
+        },
+        "incoming": {
+          "numeric_value": null,
+          "text_value": "Z80A",
+          "unit": null
+        },
+        "candidate_ids": [
+          1599
+        ]
+      },
+      {
+        "model_name": "Expert Plus",
+        "property": "Capacità",
+        "retained": {
+          "numeric_value": null,
+          "text_value": "64 KiB + 16 KiB VRAM",
+          "unit": null
+        },
+        "incoming": {
+          "numeric_value": 64.0,
+          "text_value": null,
+          "unit": "KB"
+        },
+        "candidate_ids": [
+          8171
+        ]
+      },
+      {
+        "model_name": "Expert Plus",
+        "property": "Modello",
+        "retained": {
+          "numeric_value": null,
+          "text_value": "Zilog Z80 / Z80A",
+          "unit": null
+        },
+        "incoming": {
+          "numeric_value": null,
+          "text_value": "Z80A",
+          "unit": null
+        },
+        "candidate_ids": [
+          1603
+        ]
+      },
+      {
+        "model_name": "MB-H1E",
+        "property": "Capacità",
+        "retained": {
+          "numeric_value": 16.0,
+          "text_value": null,
+          "unit": "KiB"
+        },
+        "incoming": {
+          "numeric_value": null,
+          "text_value": "16 / 64 KB secondo allestimento",
+          "unit": null
+        },
+        "candidate_ids": [
+          9592
+        ]
+      },
+      {
+        "model_name": "MB-H2",
+        "property": "Capacità",
+        "retained": {
+          "numeric_value": 64.0,
+          "text_value": null,
+          "unit": "KiB"
+        },
+        "incoming": {
+          "numeric_value": 64.0,
+          "text_value": null,
+          "unit": "KB"
+        },
+        "candidate_ids": [
+          9593
+        ]
+      },
+      {
+        "model_name": "MB-H25",
+        "property": "Capacità",
+        "retained": {
+          "numeric_value": 32.0,
+          "text_value": null,
+          "unit": "KiB"
+        },
+        "incoming": {
+          "numeric_value": 32.0,
+          "text_value": null,
+          "unit": "KB"
+        },
+        "candidate_ids": [
+          9594
+        ]
+      },
+      {
+        "model_name": "MB-H3",
+        "property": "Capacità",
+        "retained": {
+          "numeric_value": 64.0,
+          "text_value": null,
+          "unit": "KiB"
+        },
+        "incoming": {
+          "numeric_value": 64.0,
+          "text_value": null,
+          "unit": "KB"
+        },
+        "candidate_ids": [
+          9595
+        ]
+      },
+      {
+        "model_name": "MB-H50",
+        "property": "Capacità",
+        "retained": {
+          "numeric_value": 64.0,
+          "text_value": null,
+          "unit": "KiB"
+        },
+        "incoming": {
+          "numeric_value": 64.0,
+          "text_value": null,
+          "unit": "KB"
+        },
+        "candidate_ids": [
+          9596
+        ]
+      },
+      {
+        "model_name": "MB-H70",
+        "property": "Capacità",
+        "retained": {
+          "numeric_value": 128.0,
+          "text_value": null,
+          "unit": "KiB"
+        },
+        "incoming": {
+          "numeric_value": 128.0,
+          "text_value": null,
+          "unit": "KB"
+        },
+        "candidate_ids": [
+          9597
+        ]
+      },
+      {
+        "model_name": "HB-F900",
+        "property": "Chip audio",
+        "retained": {
+          "numeric_value": null,
+          "text_value": "YM2149 SSG",
+          "unit": null
+        },
+        "incoming": {
+          "numeric_value": null,
+          "text_value": "PSG (YM2149 integrated in MSX-Engine S1985 )",
+          "unit": null
+        },
+        "candidate_ids": [
+          6709,
+          6712
+        ],
+        "reason": "Dotazione del modello non trasferita su allestimenti sostanziali diversi."
+      },
+      {
+        "model_name": "ML-8000",
+        "property": "Modello",
+        "retained": {
+          "numeric_value": null,
+          "text_value": "Zilog Z80 / Z80A",
+          "unit": null
+        },
+        "incoming": {
+          "numeric_value": null,
+          "text_value": "Z80A",
+          "unit": null
+        },
+        "candidate_ids": [
+          1968
+        ]
+      },
+      {
+        "model_name": "ML-F110",
+        "property": "Modello",
+        "retained": {
+          "numeric_value": null,
+          "text_value": "Zilog Z80 / Z80",
+          "unit": null
+        },
+        "incoming": {
+          "numeric_value": null,
+          "text_value": "Z80A",
+          "unit": null
+        },
+        "candidate_ids": [
+          1970
+        ]
+      },
+      {
+        "model_name": "ML-F120",
+        "property": "Modello",
+        "retained": {
+          "numeric_value": null,
+          "text_value": "Zilog Z80 / Z80",
+          "unit": null
+        },
+        "incoming": {
+          "numeric_value": null,
+          "text_value": "Z80A",
+          "unit": null
+        },
+        "candidate_ids": [
+          1972
+        ]
+      },
+      {
+        "model_name": "ML-F48",
+        "property": "Modello",
+        "retained": {
+          "numeric_value": null,
+          "text_value": "Zilog Z80 (Europa) / Z80",
+          "unit": null
+        },
+        "incoming": {
+          "numeric_value": null,
+          "text_value": "Z80A",
+          "unit": null
+        },
+        "candidate_ids": [
+          1974
+        ]
+      },
+      {
+        "model_name": "ML-FX1",
+        "property": "Capacità",
+        "retained": {
+          "numeric_value": null,
+          "text_value": "64 KiB + 16 KiB VRAM",
+          "unit": null
+        },
+        "incoming": {
+          "numeric_value": 64.0,
+          "text_value": null,
+          "unit": "KB"
+        },
+        "candidate_ids": [
+          7990
+        ]
+      },
+      {
+        "model_name": "ML-FX1",
+        "property": "Modello",
+        "retained": {
+          "numeric_value": null,
+          "text_value": "Zilog Z80 (Europa) / Z80A",
+          "unit": null
+        },
+        "incoming": {
+          "numeric_value": null,
+          "text_value": "Z80A",
+          "unit": null
+        },
+        "candidate_ids": [
+          1978
+        ]
+      },
+      {
+        "model_name": "ML-G1",
+        "property": "Modello",
+        "retained": {
+          "numeric_value": null,
+          "text_value": "Zilog Z80 (Europa) / Z80A",
+          "unit": null
+        },
+        "incoming": {
+          "numeric_value": null,
+          "text_value": "Z80A",
+          "unit": null
+        },
+        "candidate_ids": [
+          1980
+        ]
+      },
+      {
+        "model_name": "ML-G10",
+        "property": "Modello",
+        "retained": {
+          "numeric_value": null,
+          "text_value": "Zilog Z80 / Z80A",
+          "unit": null
+        },
+        "incoming": {
+          "numeric_value": null,
+          "text_value": "Z80A",
+          "unit": null
+        },
+        "candidate_ids": [
+          1982
+        ]
+      },
+      {
+        "model_name": "ML-G3",
+        "property": "Modello",
+        "retained": {
+          "numeric_value": null,
+          "text_value": "Zilog Z80 (Europa) / Z80A",
+          "unit": null
+        },
+        "incoming": {
+          "numeric_value": null,
+          "text_value": "Z80A",
+          "unit": null
+        },
+        "candidate_ids": [
+          1984
+        ]
+      },
+      {
+        "model_name": "CF-1200",
+        "property": "Modello",
+        "retained": {
+          "numeric_value": null,
+          "text_value": "Zilog Z80 / Z80",
+          "unit": null
+        },
+        "incoming": {
+          "numeric_value": null,
+          "text_value": "Z80A",
+          "unit": null
+        },
+        "candidate_ids": [
+          2028
+        ]
+      },
+      {
+        "model_name": "CF-2000",
+        "property": "Modello",
+        "retained": {
+          "numeric_value": null,
+          "text_value": "Zilog Z80 / Z80A",
+          "unit": null
+        },
+        "incoming": {
+          "numeric_value": null,
+          "text_value": "Z80A",
+          "unit": null
+        },
+        "candidate_ids": [
+          2030
+        ]
+      },
+      {
+        "model_name": "CF-2700",
+        "property": "Modello",
+        "retained": {
+          "numeric_value": null,
+          "text_value": "Zilog Z80 / Z80A",
+          "unit": null
+        },
+        "incoming": {
+          "numeric_value": null,
+          "text_value": "Z80A",
+          "unit": null
+        },
+        "candidate_ids": [
+          2032
+        ]
+      },
+      {
+        "model_name": "CF-3000",
+        "property": "Capacità",
+        "retained": {
+          "numeric_value": null,
+          "text_value": "64 KiB + 16 KiB VRAM",
+          "unit": null
+        },
+        "incoming": {
+          "numeric_value": 64.0,
+          "text_value": null,
+          "unit": "KB"
+        },
+        "candidate_ids": [
+          8072
+        ]
+      },
+      {
+        "model_name": "CF-3000",
+        "property": "Modello",
+        "retained": {
+          "numeric_value": null,
+          "text_value": "Zilog Z80 / Z80A",
+          "unit": null
+        },
+        "incoming": {
+          "numeric_value": null,
+          "text_value": "Z80A",
+          "unit": null
+        },
+        "candidate_ids": [
+          2034
+        ]
+      },
+      {
+        "model_name": "SVI-738",
+        "property": "Capacità",
+        "retained": {
+          "numeric_value": 64.0,
+          "text_value": null,
+          "unit": "KiB"
+        },
+        "incoming": {
+          "numeric_value": 64.0,
+          "text_value": null,
+          "unit": "KB"
+        },
+        "candidate_ids": [
+          9693
+        ]
+      },
+      {
+        "model_name": "SVI-738",
+        "property": "Chip audio",
+        "retained": {
+          "numeric_value": null,
+          "text_value": "AY-3-8910A PSG",
+          "unit": null
+        },
+        "incoming": {
+          "numeric_value": null,
+          "text_value": "PSG (AY-3-8910)",
+          "unit": null
+        },
+        "candidate_ids": [
+          6783,
+          6786,
+          6789,
+          6798
+        ],
+        "reason": "Dotazione del modello non trasferita su allestimenti sostanziali diversi."
+      },
+      {
+        "model_name": "NMS-801",
+        "property": "Capacità",
+        "retained": {
+          "numeric_value": 64.0,
+          "text_value": null,
+          "unit": "KiB"
+        },
+        "incoming": {
+          "numeric_value": 64.0,
+          "text_value": null,
+          "unit": "KB"
+        },
+        "candidate_ids": [
+          9658
+        ]
+      },
+      {
+        "model_name": "VG-8000",
+        "property": "Capacità",
+        "retained": {
+          "numeric_value": 16.0,
+          "text_value": null,
+          "unit": "KiB"
+        },
+        "incoming": {
+          "numeric_value": 16.0,
+          "text_value": null,
+          "unit": "KB"
+        },
+        "candidate_ids": [
+          9659
+        ]
+      },
+      {
+        "model_name": "VG-8230",
+        "property": "Capacità",
+        "retained": {
+          "numeric_value": 64.0,
+          "text_value": null,
+          "unit": "KiB"
+        },
+        "incoming": {
+          "numeric_value": 64.0,
+          "text_value": null,
+          "unit": "KB"
+        },
+        "candidate_ids": [
+          9660
+        ]
+      },
+      {
+        "model_name": "YIS-503 III R",
+        "property": "Capacità",
+        "retained": {
+          "numeric_value": 128.0,
+          "text_value": null,
+          "unit": "KiB"
+        },
+        "incoming": {
+          "numeric_value": 128.0,
+          "text_value": null,
+          "unit": "KB"
+        },
+        "candidate_ids": [
+          9708
+        ]
+      },
+      {
+        "model_name": "ML-F80",
+        "property": "Capacità",
+        "retained": {
+          "numeric_value": null,
+          "text_value": "64 KiB + 16 KiB VRAM",
+          "unit": null
+        },
+        "incoming": {
+          "numeric_value": 64.0,
+          "text_value": null,
+          "unit": "KB"
+        },
+        "candidate_ids": [
+          7981
+        ]
+      },
+      {
+        "model_name": "ML-F80",
+        "property": "Modello",
+        "retained": {
+          "numeric_value": null,
+          "text_value": "Zilog Z80 (Europa) / Z80A",
+          "unit": null
+        },
+        "incoming": {
+          "numeric_value": null,
+          "text_value": "Z80A",
+          "unit": null
+        },
+        "candidate_ids": [
+          1976
+        ]
+      },
+      {
+        "model_name": "FS-A1GT",
+        "property": "Capacità",
+        "retained": {
+          "numeric_value": 512.0,
+          "text_value": null,
+          "unit": "KiB"
+        },
+        "incoming": {
+          "numeric_value": 512.0,
+          "text_value": null,
+          "unit": "KB"
+        },
+        "candidate_ids": [
+          9649
+        ]
+      },
+      {
+        "model_name": "FS-A1ST",
+        "property": "Capacità",
+        "retained": {
+          "numeric_value": 256.0,
+          "text_value": null,
+          "unit": "KiB"
+        },
+        "incoming": {
+          "numeric_value": 256.0,
+          "text_value": null,
+          "unit": "KB"
+        },
+        "candidate_ids": [
+          9650
+        ]
+      },
+      {
+        "model_name": "NMS 8280",
+        "property": "Capacità",
+        "retained": {
+          "numeric_value": 128.0,
+          "text_value": null,
+          "unit": "KiB"
+        },
+        "incoming": {
+          "numeric_value": 128.0,
+          "text_value": null,
+          "unit": "KB"
+        },
+        "candidate_ids": [
+          9657
+        ]
+      },
+      {
+        "model_name": "VG-8235",
+        "property": "Capacità",
+        "retained": {
+          "numeric_value": 128.0,
+          "text_value": null,
+          "unit": "KiB"
+        },
+        "incoming": {
+          "numeric_value": 128.0,
+          "text_value": null,
+          "unit": "KB"
+        },
+        "candidate_ids": [
+          9661
+        ]
+      },
+      {
+        "model_name": "MPC-100",
+        "property": "Capacità",
+        "retained": {
+          "numeric_value": 64.0,
+          "text_value": null,
+          "unit": "KiB"
+        },
+        "incoming": {
+          "numeric_value": 64.0,
+          "text_value": null,
+          "unit": "KB"
+        },
+        "candidate_ids": [
+          9663
+        ]
+      },
+      {
+        "model_name": "MPC-200",
+        "property": "Capacità",
+        "retained": {
+          "numeric_value": 64.0,
+          "text_value": null,
+          "unit": "KiB"
+        },
+        "incoming": {
+          "numeric_value": 64.0,
+          "text_value": null,
+          "unit": "KB"
+        },
+        "candidate_ids": [
+          9664
+        ]
+      },
+      {
+        "model_name": "MPC-64",
+        "property": "Capacità",
+        "retained": {
+          "numeric_value": 64.0,
+          "text_value": null,
+          "unit": "KiB"
+        },
+        "incoming": {
+          "numeric_value": 64.0,
+          "text_value": null,
+          "unit": "KB"
+        },
+        "candidate_ids": [
+          9665
+        ]
+      },
+      {
+        "model_name": "FS-TM1",
+        "property": "Modello",
+        "retained": {
+          "numeric_value": null,
+          "text_value": "Zilog Z80 (Europa) / Z80A",
+          "unit": null
+        },
+        "incoming": {
+          "numeric_value": null,
+          "text_value": "Z80A",
+          "unit": null
+        },
+        "candidate_ids": [
+          3112
+        ]
+      },
+      {
+        "model_name": "HX-20",
+        "property": "Capacità",
+        "retained": {
+          "numeric_value": null,
+          "text_value": "64 KiB + 16 KiB VRAM",
+          "unit": null
+        },
+        "incoming": {
+          "numeric_value": 64.0,
+          "text_value": null,
+          "unit": "KB"
+        },
+        "candidate_ids": [
+          8986
+        ]
+      },
+      {
+        "model_name": "HX-20E",
+        "property": "Capacità",
+        "retained": {
+          "numeric_value": null,
+          "text_value": "64 KiB + 16 KiB VRAM",
+          "unit": null
+        },
+        "incoming": {
+          "numeric_value": 64.0,
+          "text_value": null,
+          "unit": "KB"
+        },
+        "candidate_ids": [
+          8929
+        ]
+      },
+      {
+        "model_name": "HX-21",
+        "property": "Capacità",
+        "retained": {
+          "numeric_value": null,
+          "text_value": "64 KiB + 16 KiB VRAM",
+          "unit": null
+        },
+        "incoming": {
+          "numeric_value": 64.0,
+          "text_value": null,
+          "unit": "KB"
+        },
+        "candidate_ids": [
+          8905
+        ]
+      },
+      {
+        "model_name": "HX-22",
+        "property": "Capacità",
+        "retained": {
+          "numeric_value": null,
+          "text_value": "64 KiB + 16 KiB VRAM",
+          "unit": null
+        },
+        "incoming": {
+          "numeric_value": 64.0,
+          "text_value": null,
+          "unit": "KB"
+        },
+        "candidate_ids": [
+          8965
+        ]
+      },
+      {
+        "model_name": "HX-23",
+        "property": "Modello",
+        "retained": {
+          "numeric_value": null,
+          "text_value": "Zilog Z80 / Z80A",
+          "unit": null
+        },
+        "incoming": {
+          "numeric_value": null,
+          "text_value": "Z80A",
+          "unit": null
+        },
+        "candidate_ids": [
+          3142
+        ]
+      },
+      {
+        "model_name": "HX-23F",
+        "property": "Capacità",
+        "retained": {
+          "numeric_value": null,
+          "text_value": "128 KiB + 64 KiB VRAM",
+          "unit": null
+        },
+        "incoming": {
+          "numeric_value": 64.0,
+          "text_value": null,
+          "unit": "KB"
+        },
+        "candidate_ids": [
+          8917
+        ]
+      },
+      {
+        "model_name": "HX-23F",
+        "property": "Modello",
+        "retained": {
+          "numeric_value": null,
+          "text_value": "Zilog Z80 / Z80A",
+          "unit": null
+        },
+        "incoming": {
+          "numeric_value": null,
+          "text_value": "Z80A",
+          "unit": null
+        },
+        "candidate_ids": [
+          3144
+        ]
+      },
+      {
+        "model_name": "HX-32",
+        "property": "Capacità",
+        "retained": {
+          "numeric_value": null,
+          "text_value": "64 KiB + 16 KiB VRAM",
+          "unit": null
+        },
+        "incoming": {
+          "numeric_value": 64.0,
+          "text_value": null,
+          "unit": "KB"
+        },
+        "candidate_ids": [
+          8941
+        ]
+      },
+      {
+        "model_name": "HX-32",
+        "property": "Modello",
+        "retained": {
+          "numeric_value": null,
+          "text_value": "Zilog Z80 / Z80A",
+          "unit": null
+        },
+        "incoming": {
+          "numeric_value": null,
+          "text_value": "Z80A",
+          "unit": null
+        },
+        "candidate_ids": [
+          3146
+        ]
+      },
+      {
+        "model_name": "HC-5",
+        "property": "Capacità",
+        "retained": {
+          "numeric_value": 16.0,
+          "text_value": null,
+          "unit": "KiB"
+        },
+        "incoming": {
+          "numeric_value": null,
+          "text_value": "16 / 32 KB secondo allestimento",
+          "unit": null
+        },
+        "candidate_ids": [
+          9702
+        ]
+      },
+      {
+        "model_name": "HC-6",
+        "property": "Capacità",
+        "retained": {
+          "numeric_value": 16.0,
+          "text_value": null,
+          "unit": "KiB"
+        },
+        "incoming": {
+          "numeric_value": 32.0,
+          "text_value": null,
+          "unit": "KB"
+        },
+        "candidate_ids": [
+          9703
+        ]
+      },
+      {
+        "model_name": "HC-7",
+        "property": "Capacità",
+        "retained": {
+          "numeric_value": 64.0,
+          "text_value": null,
+          "unit": "KiB"
+        },
+        "incoming": {
+          "numeric_value": 64.0,
+          "text_value": null,
+          "unit": "KB"
+        },
+        "candidate_ids": [
+          9704
+        ]
+      },
+      {
+        "model_name": "HC-80",
+        "property": "Capacità",
+        "retained": {
+          "numeric_value": 64.0,
+          "text_value": null,
+          "unit": "KiB"
+        },
+        "incoming": {
+          "numeric_value": 64.0,
+          "text_value": null,
+          "unit": "KB"
+        },
+        "candidate_ids": [
+          9705
+        ]
+      },
+      {
+        "model_name": "HC-90",
+        "property": "Capacità",
+        "retained": {
+          "numeric_value": null,
+          "text_value": "128-512 KiB",
+          "unit": null
+        },
+        "incoming": {
+          "numeric_value": 64.0,
+          "text_value": null,
+          "unit": "KB"
+        },
+        "candidate_ids": [
+          9706
+        ]
+      },
+      {
+        "model_name": "HC-95",
+        "property": "Capacità",
+        "retained": {
+          "numeric_value": null,
+          "text_value": "64-256 KiB",
+          "unit": null
+        },
+        "incoming": {
+          "numeric_value": 64.0,
+          "text_value": null,
+          "unit": "KB"
+        },
+        "candidate_ids": [
+          9707
+        ]
+      },
+      {
+        "model_name": "YIS303",
+        "property": "Modello",
+        "retained": {
+          "numeric_value": null,
+          "text_value": "Zilog Z80 / Z80A",
+          "unit": null
+        },
+        "incoming": {
+          "numeric_value": null,
+          "text_value": "Z80A",
+          "unit": null
+        },
+        "candidate_ids": [
+          3252
+        ]
+      },
+      {
+        "model_name": "YIS503",
+        "property": "Modello",
+        "retained": {
+          "numeric_value": null,
+          "text_value": "Zilog Z80 / Z80A",
+          "unit": null
+        },
+        "incoming": {
+          "numeric_value": null,
+          "text_value": "Z80A",
+          "unit": null
+        },
+        "candidate_ids": [
+          3254
+        ]
+      },
+      {
+        "model_name": "YIS503II",
+        "property": "Capacità",
+        "retained": {
+          "numeric_value": null,
+          "text_value": "64 KiB + 16 KiB VRAM",
+          "unit": null
+        },
+        "incoming": {
+          "numeric_value": 64.0,
+          "text_value": null,
+          "unit": "KB"
+        },
+        "candidate_ids": [
+          8820
+        ]
+      },
+      {
+        "model_name": "YIS503II",
+        "property": "Modello",
+        "retained": {
+          "numeric_value": null,
+          "text_value": "Zilog Z80 / Z80A",
+          "unit": null
+        },
+        "incoming": {
+          "numeric_value": null,
+          "text_value": "Z80A",
+          "unit": null
+        },
+        "candidate_ids": [
+          3258
+        ]
+      },
+      {
+        "model_name": "YIS503IIR",
+        "property": "Capacità",
+        "retained": {
+          "numeric_value": 64.0,
+          "text_value": null,
+          "unit": "KiB"
+        },
+        "incoming": {
+          "numeric_value": 64.0,
+          "text_value": null,
+          "unit": "KB"
+        },
+        "candidate_ids": [
+          9709
+        ]
+      },
+      {
+        "model_name": "YIS604/128",
+        "property": "Modello",
+        "retained": {
+          "numeric_value": null,
+          "text_value": "Zilog Z80 / Z80A",
+          "unit": null
+        },
+        "incoming": {
+          "numeric_value": null,
+          "text_value": "Z80A",
+          "unit": null
+        },
+        "candidate_ids": [
+          3264
+        ]
+      },
+      {
+        "model_name": "YIS805/128",
+        "property": "Modello",
+        "retained": {
+          "numeric_value": null,
+          "text_value": "Zilog Z80 / Z80A",
+          "unit": null
+        },
+        "incoming": {
+          "numeric_value": null,
+          "text_value": "Z80A",
+          "unit": null
+        },
+        "candidate_ids": [
+          3266
+        ]
+      },
+      {
+        "model_name": "YIS805/256",
+        "property": "Modello",
+        "retained": {
+          "numeric_value": null,
+          "text_value": "Zilog Z80 / Z80A",
+          "unit": null
+        },
+        "incoming": {
+          "numeric_value": null,
+          "text_value": "Z80A",
+          "unit": null
+        },
+        "candidate_ids": [
+          3272
+        ]
+      },
+      {
+        "model_name": "SVI-728",
+        "property": "Capacità",
+        "retained": {
+          "numeric_value": 64.0,
+          "text_value": null,
+          "unit": "KiB"
+        },
+        "incoming": {
+          "numeric_value": 64.0,
+          "text_value": null,
+          "unit": "KB"
+        },
+        "candidate_ids": [
+          9692
+        ]
+      },
+      {
+        "model_name": "SVI-728",
+        "property": "Chip audio",
+        "retained": {
+          "numeric_value": null,
+          "text_value": "AY-3-8910A PSG",
+          "unit": null
+        },
+        "incoming": {
+          "numeric_value": null,
+          "text_value": "PSG (AY-3-8910)",
+          "unit": null
+        },
+        "candidate_ids": [
+          6777,
+          6780
+        ],
+        "reason": "Dotazione del modello non trasferita su allestimenti sostanziali diversi."
+      },
+      {
+        "model_name": "SVI-728",
+        "property": "Modello",
+        "retained": {
+          "numeric_value": null,
+          "text_value": "Zilog Z80",
+          "unit": null
+        },
+        "incoming": {
+          "numeric_value": null,
+          "text_value": "Z80A",
+          "unit": null
+        },
+        "candidate_ids": [
+          2851,
+          2853
+        ],
+        "reason": "Dotazione del modello non trasferita su allestimenti sostanziali diversi."
+      },
+      {
+        "model_name": "V-20",
+        "property": "Capacità",
+        "retained": {
+          "numeric_value": null,
+          "text_value": "64 KiB + 16 KiB VRAM",
+          "unit": null
+        },
+        "incoming": {
+          "numeric_value": 64.0,
+          "text_value": null,
+          "unit": "KB"
+        },
+        "candidate_ids": [
+          8280
+        ]
+      }
+    ],
+    "supplement": {
+      "chronology": {
+        "dates_updated": 150,
+        "announcement_dates": 13,
+        "release_rows_created": 7,
+        "preserved": [
+          {
+            "model_name": "FS-A1GT",
+            "release_id": 741,
+            "reason": "Data curata/verificata o allestimento specifico."
+          },
+          {
+            "model_name": "FS-A1ST",
+            "release_id": 743,
+            "reason": "Data curata/verificata o allestimento specifico."
+          }
+        ],
+        "skipped": [],
+        "conflicts": [
+          {
+            "model_name": "YIS303",
+            "release_id": 1162,
+            "retained": "1984",
+            "incoming": "1983-11"
+          },
+          {
+            "model_name": "M20 ST",
+            "release_id": 1797,
+            "retained": "1982",
+            "incoming": "1983"
+          },
+          {
+            "model_name": "P6060",
+            "release_id": 1782,
+            "retained": "1976",
+            "incoming": "1975-04"
+          },
+          {
+            "model_name": "M22",
+            "release_id": 1800,
+            "retained": "1986",
+            "incoming": "1984"
+          },
+          {
+            "model_name": "PCS 86",
+            "release_id": 1813,
+            "retained": "1989",
+            "incoming": "1986"
+          },
+          {
+            "model_name": "BCS 2025",
+            "release_id": 1791,
+            "retained": "1979",
+            "incoming": "1980"
+          },
+          {
+            "model_name": "Programma 101",
+            "release_id": 1770,
+            "retained": "1965",
+            "incoming": "1966"
+          },
+          {
+            "model_name": "BCS 2030",
+            "release_id": 1792,
+            "retained": "1979",
+            "incoming": "1980"
+          },
+          {
+            "model_name": "M20 BC",
+            "release_id": 1796,
+            "retained": "1982",
+            "incoming": "1983"
+          },
+          {
+            "model_name": "P6066",
+            "release_id": 1785,
+            "retained": "1977",
+            "incoming": "1979"
+          },
+          {
+            "model_name": "M10",
+            "release_id": 1798,
+            "retained": "1983",
+            "incoming": "1984-05"
+          }
+        ],
+        "import_job_id": 3073
+      },
+      "manufacturer_fields": [
+        {
+          "manufacturer_id": 221,
+          "changes": {
+            "legal_name": {
+              "before": null,
+              "after": "Texas Instruments Incorporated"
+            },
+            "headquarters": {
+              "before": null,
+              "after": "Dallas, Texas, Stati Uniti"
+            },
+            "founders": {
+              "before": null,
+              "after": "Cecil H. Green; J. Erik Jonsson; Eugene McDermott; Patrick Haggerty"
+            },
+            "website": {
+              "before": null,
+              "after": "https://www.ti.com"
+            },
+            "logo_url": {
+              "before": null,
+              "after": "https://upload.wikimedia.org/wikipedia/commons/3/36/Texas_Instruments_logo_2024.svg"
+            },
+            "logo_author": {
+              "before": null,
+              "after": "DavidAndrewProsser"
+            },
+            "logo_license": {
+              "before": null,
+              "after": "Public domain"
+            },
+            "logo_source_url": {
+              "before": null,
+              "after": "https://commons.wikimedia.org/wiki/File:Texas_Instruments_logo_2024.svg"
+            },
+            "description_author": {
+              "before": null,
+              "after": "Contributori di Wikipedia; sintesi italiana"
+            },
+            "description_source_url": {
+              "before": null,
+              "after": "https://en.wikipedia.org/w/index.php?title=Texas_Instruments&oldid=1388483931"
+            },
+            "description_license_url": {
+              "before": null,
+              "after": "https://creativecommons.org/licenses/by-sa/4.0/"
+            },
+            "founded": {
+              "before": null,
+              "after": "1930"
+            }
+          },
+          "source": {
+            "title": "Wikipedia — Texas Instruments",
+            "url": "https://en.wikipedia.org/w/index.php?title=Texas_Instruments&oldid=1388483931",
+            "publisher": "Wikipedia",
+            "author": "Contributori di Wikipedia",
+            "license": "CC BY-SA 4.0",
+            "source_type": "reference",
+            "access_date": "2026-12-03"
+          }
+        },
+        {
+          "manufacturer_id": 222,
+          "changes": {
+            "legal_name": {
+              "before": null,
+              "after": "Rockwell International"
+            },
+            "headquarters": {
+              "before": null,
+              "after": "Pittsburgh, Pennsylvania, Stati Uniti (sede fino al 1988)"
+            },
+            "founders": {
+              "before": null,
+              "after": "Willard F. Rockwell"
+            },
+            "logo_url": {
+              "before": null,
+              "after": "https://upload.wikimedia.org/wikipedia/commons/6/69/Rockwell_Logo.svg"
+            },
+            "logo_author": {
+              "before": null,
+              "after": "Saul Bass (attribuzione della pagina Commons)"
+            },
+            "logo_license": {
+              "before": null,
+              "after": "Public domain"
+            },
+            "logo_source_url": {
+              "before": null,
+              "after": "https://commons.wikimedia.org/wiki/File:Rockwell_Logo.svg"
+            },
+            "description_author": {
+              "before": null,
+              "after": "Contributori di Wikipedia; sintesi italiana"
+            },
+            "description_source_url": {
+              "before": null,
+              "after": "https://en.wikipedia.org/w/index.php?title=Rockwell_International&oldid=1386894791"
+            },
+            "description_license_url": {
+              "before": null,
+              "after": "https://creativecommons.org/licenses/by-sa/4.0/"
+            },
+            "founded": {
+              "before": null,
+              "after": "1919"
+            },
+            "ceased": {
+              "before": null,
+              "after": "2001"
+            }
+          },
+          "source": {
+            "title": "Wikipedia — Rockwell International",
+            "url": "https://en.wikipedia.org/w/index.php?title=Rockwell_International&oldid=1386894791",
+            "publisher": "Wikipedia",
+            "author": "Contributori di Wikipedia",
+            "license": "CC BY-SA 4.0",
+            "source_type": "reference",
+            "access_date": "2026-12-03"
+          }
+        }
+      ]
+    },
+    "import_job_id": 3072,
+    "claims": {
+      "pending": 2099,
+      "conflict": 111
+    },
+    "specifications_created_before_normalization": 1316,
+    "specifications_consolidated": 0,
+    "net_specifications_change": 1122
+  },
+  "replay": {
+    "version": "catalog-expansion-2026-12-v1",
+    "already_applied": true,
+    "created": 0,
+    "updated": 0
+  },
+  "unchanged_computers_outside_scope": 906,
+  "outside_scope_changed": [],
+  "all_original_computer_ids_names_manufacturers_preserved": true,
+  "all_existing_prices_currencies_markets_end_dates_preserved": true,
+  "all_previous_photographs_and_covers_preserved": true,
+  "all_previous_manufacturer_source_category_rows_identical": true,
+  "no_new_verified_claims": true,
+  "replay_all_tables_identical": true,
+  "tables": {
+    "archive_resets": {
+      "before": 2,
+      "after": 2,
+      "unchanged": true
+    },
+    "bit1000_bulk_jobs": {
+      "before": 3,
+      "after": 3,
+      "unchanged": true
+    },
+    "bit1000_bulk_pages": {
+      "before": 7696,
+      "after": 7696,
+      "unchanged": true
+    },
+    "bit1000_bulk_targets": {
+      "before": 3315,
+      "after": 3315,
+      "unchanged": true
+    },
+    "catalog_dirty": {
+      "before": 0,
+      "after": 0,
+      "unchanged": true
+    },
+    "catalog_metric_assertions": {
+      "before": 0,
+      "after": 0,
+      "unchanged": true
+    },
+    "catalog_metric_sources": {
+      "before": 0,
+      "after": 0,
+      "unchanged": true
+    },
+    "catalog_metrics": {
+      "before": 0,
+      "after": 0,
+      "unchanged": true
+    },
+    "catalog_reconciliations": {
+      "before": 302,
+      "after": 305,
+      "unchanged": false
+    },
+    "catalog_snapshots": {
+      "before": 0,
+      "after": 0,
+      "unchanged": true
+    },
+    "categories": {
+      "before": 13,
+      "after": 13,
+      "unchanged": true
+    },
+    "commons_photo_items": {
+      "before": 5203,
+      "after": 5203,
+      "unchanged": true
+    },
+    "commons_photo_jobs": {
+      "before": 6,
+      "after": 6,
+      "unchanged": true
+    },
+    "computer_aliases": {
+      "before": 142,
+      "after": 142,
+      "unchanged": true
+    },
+    "computer_category": {
+      "before": 1154,
+      "after": 1161,
+      "unchanged": false
+    },
+    "computer_images": {
+      "before": 706,
+      "after": 849,
+      "unchanged": false
+    },
+    "computer_sources": {
+      "before": 5350,
+      "after": 5608,
+      "unchanged": false
+    },
+    "computers": {
+      "before": 1154,
+      "after": 1159,
+      "unchanged": false
+    },
+    "configurations": {
+      "before": 1192,
+      "after": 1197,
+      "unchanged": false
+    },
+    "fact_sources": {
+      "before": 1002,
+      "after": 1037,
+      "unchanged": false
+    },
+    "facts": {
+      "before": 1002,
+      "after": 1037,
+      "unchanged": false
+    },
+    "import_claims": {
+      "before": 73863,
+      "after": 76247,
+      "unchanged": false
+    },
+    "import_identities": {
+      "before": 2616,
+      "after": 2616,
+      "unchanged": true
+    },
+    "import_jobs": {
+      "before": 3058,
+      "after": 3060,
+      "unchanged": false
+    },
+    "import_rows": {
+      "before": 11134,
+      "after": 11508,
+      "unchanged": false
+    },
+    "manufacturer_sources": {
+      "before": 378,
+      "after": 382,
+      "unchanged": false
+    },
+    "manufacturers": {
+      "before": 188,
+      "after": 190,
+      "unchanged": false
+    },
+    "markets": {
+      "before": 19,
+      "after": 19,
+      "unchanged": true
+    },
+    "release_sources": {
+      "before": 1844,
+      "after": 1930,
+      "unchanged": false
+    },
+    "releases": {
+      "before": 1164,
+      "after": 1176,
+      "unchanged": false
+    },
+    "review_sources": {
+      "before": 0,
+      "after": 0,
+      "unchanged": true
+    },
+    "reviews": {
+      "before": 0,
+      "after": 0,
+      "unchanged": true
+    },
+    "sale_sources": {
+      "before": 0,
+      "after": 0,
+      "unchanged": true
+    },
+    "sales": {
+      "before": 0,
+      "after": 0,
+      "unchanged": true
+    },
+    "sources": {
+      "before": 8015,
+      "after": 8215,
+      "unchanged": false
+    },
+    "specification_sources": {
+      "before": 10157,
+      "after": 11231,
+      "unchanged": false
+    },
+    "specifications": {
+      "before": 7828,
+      "after": 8950,
+      "unchanged": false
+    }
+  },
+  "olivetti_without_date": [
+    "Echos P75",
+    "PCS 33",
+    "Philos 11",
+    "M4 40 Modulo",
+    "Notebook S20",
+    "Philos 20",
+    "Philos 22",
+    "PCS 44",
+    "Philos 45 Color",
+    "Philos 33"
+  ],
+  "olivetti_dates": [
+    {
+      "model_name": "Olivetti L1 M44",
+      "announcement": "None",
+      "dates": [
+        {
+          "date": "1986-01-01",
+          "precision": "year",
+          "kind": "reference",
+          "price": null,
+          "currency": null,
+          "market": "Mercato non documentato"
+        }
+      ]
+    },
+    {
+      "model_name": "BCS 2010",
+      "announcement": "None",
+      "dates": [
+        {
+          "date": "1979-01-01",
+          "precision": "year",
+          "kind": "documented",
+          "price": null,
+          "currency": null,
+          "market": "Mercato non documentato"
+        }
+      ]
+    },
+    {
+      "model_name": "M20 ST",
+      "announcement": "None",
+      "dates": [
+        {
+          "date": "1982-01-01",
+          "precision": "year",
+          "kind": "documented",
+          "price": null,
+          "currency": null,
+          "market": "Mercato non documentato"
+        }
+      ]
+    },
+    {
+      "model_name": "M290",
+      "announcement": "None",
+      "dates": [
+        {
+          "date": "1988-01-01",
+          "precision": "year",
+          "kind": "documented",
+          "price": null,
+          "currency": null,
+          "market": "Mercato non documentato"
+        }
+      ]
+    },
+    {
+      "model_name": "M700-10",
+      "announcement": "None",
+      "dates": [
+        {
+          "date": "1992-01-01",
+          "precision": "year",
+          "kind": "documented",
+          "price": null,
+          "currency": null,
+          "market": "Mercato non documentato"
+        }
+      ]
+    },
+    {
+      "model_name": "Quaderno",
+      "announcement": "None",
+      "dates": [
+        {
+          "date": "1992-01-01",
+          "precision": "year",
+          "kind": "documented",
+          "price": null,
+          "currency": null,
+          "market": "Mercato non documentato"
+        }
+      ]
+    },
+    {
+      "model_name": "Echos P75",
+      "announcement": "None",
+      "dates": []
+    },
+    {
+      "model_name": "M240",
+      "announcement": "None",
+      "dates": [
+        {
+          "date": "1987-01-01",
+          "precision": "year",
+          "kind": "reference",
+          "price": null,
+          "currency": null,
+          "market": "Mercato non documentato"
+        }
+      ]
+    },
+    {
+      "model_name": "Olivetti L1 M40",
+      "announcement": "None",
+      "dates": [
+        {
+          "date": "1982-01-01",
+          "precision": "year",
+          "kind": "documented_production",
+          "price": null,
+          "currency": null,
+          "market": "Mercato non documentato"
+        }
+      ]
+    },
+    {
+      "model_name": "Prodest PC 128",
+      "announcement": "None",
+      "dates": [
+        {
+          "date": "1986-01-01",
+          "precision": "year",
+          "kind": "documented_launch",
+          "price": 380000.0,
+          "currency": "ITL",
+          "market": "Europa"
+        }
+      ]
+    },
+    {
+      "model_name": "Audit 7",
+      "announcement": "None",
+      "dates": [
+        {
+          "date": "1974-10-01",
+          "precision": "month",
+          "kind": "documented_production",
+          "price": null,
+          "currency": null,
+          "market": "Mercato non documentato"
+        }
+      ]
+    },
+    {
+      "model_name": "P6040 SBS",
+      "announcement": "None",
+      "dates": [
+        {
+          "date": "1977-01-01",
+          "precision": "year",
+          "kind": "documented",
+          "price": null,
+          "currency": null,
+          "market": "Mercato non documentato"
+        }
+      ]
+    },
+    {
+      "model_name": "BCS 2005",
+      "announcement": "None",
+      "dates": [
+        {
+          "date": "1979-01-01",
+          "precision": "year",
+          "kind": "documented",
+          "price": null,
+          "currency": null,
+          "market": "Mercato non documentato"
+        }
+      ]
+    },
+    {
+      "model_name": "BCS 2030",
+      "announcement": "None",
+      "dates": [
+        {
+          "date": "1979-01-01",
+          "precision": "year",
+          "kind": "documented",
+          "price": null,
+          "currency": null,
+          "market": "Mercato non documentato"
+        }
+      ]
+    },
+    {
+      "model_name": "M20 BC",
+      "announcement": "None",
+      "dates": [
+        {
+          "date": "1982-01-01",
+          "precision": "year",
+          "kind": "documented",
+          "price": null,
+          "currency": null,
+          "market": "Mercato non documentato"
+        }
+      ]
+    },
+    {
+      "model_name": "M200",
+      "announcement": "None",
+      "dates": [
+        {
+          "date": "1988-01-01",
+          "precision": "year",
+          "kind": "documented",
+          "price": null,
+          "currency": null,
+          "market": "Mercato non documentato"
+        }
+      ]
+    },
+    {
+      "model_name": "M290S",
+      "announcement": "None",
+      "dates": [
+        {
+          "date": "1989-01-01",
+          "precision": "year",
+          "kind": "documented",
+          "price": null,
+          "currency": null,
+          "market": "Mercato non documentato"
+        }
+      ]
+    },
+    {
+      "model_name": "PCS 286",
+      "announcement": "None",
+      "dates": [
+        {
+          "date": "1989-01-01",
+          "precision": "year",
+          "kind": "documented",
+          "price": null,
+          "currency": null,
+          "market": "Mercato non documentato"
+        }
+      ]
+    },
+    {
+      "model_name": "A12",
+      "announcement": "None",
+      "dates": [
+        {
+          "date": "1991-01-01",
+          "precision": "year",
+          "kind": "documented",
+          "price": null,
+          "currency": null,
+          "market": "Mercato non documentato"
+        }
+      ]
+    },
+    {
+      "model_name": "PCS 11",
+      "announcement": "None",
+      "dates": [
+        {
+          "date": "1993-01-01",
+          "precision": "year",
+          "kind": "documented",
+          "price": null,
+          "currency": null,
+          "market": "Mercato non documentato"
+        }
+      ]
+    },
+    {
+      "model_name": "Echos 42",
+      "announcement": "None",
+      "dates": [
+        {
+          "date": "1994-01-01",
+          "precision": "year",
+          "kind": "documented",
+          "price": null,
+          "currency": null,
+          "market": "Mercato non documentato"
+        }
+      ]
+    },
+    {
+      "model_name": "M22",
+      "announcement": "None",
+      "dates": [
+        {
+          "date": "1986-01-01",
+          "precision": "year",
+          "kind": "documented",
+          "price": null,
+          "currency": null,
+          "market": "Mercato non documentato"
+        }
+      ]
+    },
+    {
+      "model_name": "M15 Plus",
+      "announcement": "None",
+      "dates": [
+        {
+          "date": "1987-01-01",
+          "precision": "year",
+          "kind": "documented_production",
+          "price": null,
+          "currency": null,
+          "market": "Mercato non documentato"
+        }
+      ]
+    },
+    {
+      "model_name": "PCS 33",
+      "announcement": "None",
+      "dates": []
+    },
+    {
+      "model_name": "Philos 11",
+      "announcement": "None",
+      "dates": []
+    },
+    {
+      "model_name": "BCS 2025",
+      "announcement": "None",
+      "dates": [
+        {
+          "date": "1979-01-01",
+          "precision": "year",
+          "kind": "documented",
+          "price": null,
+          "currency": null,
+          "market": "Mercato non documentato"
+        }
+      ]
+    },
+    {
+      "model_name": "S6000",
+      "announcement": "None",
+      "dates": [
+        {
+          "date": "1979-01-01",
+          "precision": "year",
+          "kind": "documented",
+          "price": null,
+          "currency": null,
+          "market": "Mercato non documentato"
+        }
+      ]
+    },
+    {
+      "model_name": "Philos 44",
+      "announcement": "None",
+      "dates": [
+        {
+          "date": "1993-01-01",
+          "precision": "year",
+          "kind": "documented",
+          "price": null,
+          "currency": null,
+          "market": "Mercato non documentato"
+        }
+      ]
+    },
+    {
+      "model_name": "M28 SP",
+      "announcement": "None",
+      "dates": [
+        {
+          "date": "1986-01-01",
+          "precision": "year",
+          "kind": "documented_production",
+          "price": null,
+          "currency": null,
+          "market": "Mercato non documentato"
+        }
+      ]
+    },
+    {
+      "model_name": "M280",
+      "announcement": "None",
+      "dates": [
+        {
+          "date": "1987-01-01",
+          "precision": "year",
+          "kind": "documented",
+          "price": null,
+          "currency": null,
+          "market": "Mercato non documentato"
+        }
+      ]
+    },
+    {
+      "model_name": "M15",
+      "announcement": "None",
+      "dates": [
+        {
+          "date": "1987-08-01",
+          "precision": "month",
+          "kind": "documented_production",
+          "price": 1580000.0,
+          "currency": "ITL",
+          "market": "Europa"
+        }
+      ]
+    },
+    {
+      "model_name": "Elea 9003",
+      "announcement": "None",
+      "dates": [
+        {
+          "date": "1959-01-01",
+          "precision": "year",
+          "kind": "documented",
+          "price": null,
+          "currency": null,
+          "market": "Mercato non documentato"
+        }
+      ]
+    },
+    {
+      "model_name": "Elea 6001",
+      "announcement": "None",
+      "dates": [
+        {
+          "date": "1961-01-01",
+          "precision": "year",
+          "kind": "documented",
+          "price": null,
+          "currency": null,
+          "market": "Mercato non documentato"
+        }
+      ]
+    },
+    {
+      "model_name": "P6040",
+      "announcement": "1975-01-01",
+      "dates": [
+        {
+          "date": "1977-01-01",
+          "precision": "year",
+          "kind": "documented",
+          "price": null,
+          "currency": null,
+          "market": "Mercato non documentato"
+        }
+      ]
+    },
+    {
+      "model_name": "BCS 3030",
+      "announcement": "None",
+      "dates": [
+        {
+          "date": "1978-01-01",
+          "precision": "year",
+          "kind": "documented",
+          "price": null,
+          "currency": null,
+          "market": "Mercato non documentato"
+        }
+      ]
+    },
+    {
+      "model_name": "BCS 2035",
+      "announcement": "None",
+      "dates": [
+        {
+          "date": "1979-01-01",
+          "precision": "year",
+          "kind": "documented",
+          "price": null,
+          "currency": null,
+          "market": "Mercato non documentato"
+        }
+      ]
+    },
+    {
+      "model_name": "M24 SP",
+      "announcement": "None",
+      "dates": [
+        {
+          "date": "1986-01-01",
+          "precision": "year",
+          "kind": "documented",
+          "price": null,
+          "currency": null,
+          "market": "Mercato non documentato"
+        }
+      ]
+    },
+    {
+      "model_name": "Elea 4001",
+      "announcement": "None",
+      "dates": [
+        {
+          "date": "1963-01-01",
+          "precision": "year",
+          "kind": "documented",
+          "price": null,
+          "currency": null,
+          "market": "Mercato non documentato"
+        }
+      ]
+    },
+    {
+      "model_name": "P6060",
+      "announcement": "1975-01-01",
+      "dates": [
+        {
+          "date": "1976-01-01",
+          "precision": "year",
+          "kind": "documented",
+          "price": null,
+          "currency": null,
+          "market": "Mercato non documentato"
+        }
+      ]
+    },
+    {
+      "model_name": "M28",
+      "announcement": "None",
+      "dates": [
+        {
+          "date": "1986-01-01",
+          "precision": "year",
+          "kind": "documented",
+          "price": null,
+          "currency": null,
+          "market": "Mercato non documentato"
+        }
+      ]
+    },
+    {
+      "model_name": "M111",
+      "announcement": "None",
+      "dates": [
+        {
+          "date": "1989-01-01",
+          "precision": "year",
+          "kind": "documented",
+          "price": null,
+          "currency": null,
+          "market": "Mercato non documentato"
+        }
+      ]
+    },
+    {
+      "model_name": "M211",
+      "announcement": "None",
+      "dates": [
+        {
+          "date": "1989-01-01",
+          "precision": "year",
+          "kind": "documented",
+          "price": null,
+          "currency": null,
+          "market": "Mercato non documentato"
+        }
+      ]
+    },
+    {
+      "model_name": "PCS 86",
+      "announcement": "None",
+      "dates": [
+        {
+          "date": "1989-01-01",
+          "precision": "year",
+          "kind": "documented",
+          "price": null,
+          "currency": null,
+          "market": "Mercato non documentato"
+        }
+      ]
+    },
+    {
+      "model_name": "PCS 386",
+      "announcement": "None",
+      "dates": [
+        {
+          "date": "1990-01-01",
+          "precision": "year",
+          "kind": "documented",
+          "price": null,
+          "currency": null,
+          "market": "Mercato non documentato"
+        }
+      ]
+    },
+    {
+      "model_name": "Quaderno 33",
+      "announcement": "None",
+      "dates": [
+        {
+          "date": "1993-01-01",
+          "precision": "year",
+          "kind": "documented",
+          "price": null,
+          "currency": null,
+          "market": "Mercato non documentato"
+        }
+      ]
+    },
+    {
+      "model_name": "Echos 43 Color",
+      "announcement": "None",
+      "dates": [
+        {
+          "date": "1994-01-01",
+          "precision": "year",
+          "kind": "documented",
+          "price": null,
+          "currency": null,
+          "market": "Mercato non documentato"
+        }
+      ]
+    },
+    {
+      "model_name": "LSX 5000",
+      "announcement": "None",
+      "dates": [
+        {
+          "date": "1991-01-01",
+          "precision": "year",
+          "kind": "documented_launch",
+          "price": null,
+          "currency": null,
+          "market": "Mercato non documentato"
+        }
+      ]
+    },
+    {
+      "model_name": "M4 40 Modulo",
+      "announcement": "None",
+      "dates": []
+    },
+    {
+      "model_name": "Audit 5",
+      "announcement": "None",
+      "dates": [
+        {
+          "date": "1974-01-01",
+          "precision": "year",
+          "kind": "documented",
+          "price": null,
+          "currency": null,
+          "market": "Mercato non documentato"
+        }
+      ]
+    },
+    {
+      "model_name": "P102",
+      "announcement": "None",
+      "dates": [
+        {
+          "date": "1967-01-01",
+          "precision": "year",
+          "kind": "documented",
+          "price": null,
+          "currency": null,
+          "market": "Mercato non documentato"
+        }
+      ]
+    },
+    {
+      "model_name": "P6066",
+      "announcement": "None",
+      "dates": [
+        {
+          "date": "1977-01-01",
+          "precision": "year",
+          "kind": "documented",
+          "price": null,
+          "currency": null,
+          "market": "Mercato non documentato"
+        }
+      ]
+    },
+    {
+      "model_name": "BCS 2020",
+      "announcement": "None",
+      "dates": [
+        {
+          "date": "1979-01-01",
+          "precision": "year",
+          "kind": "documented",
+          "price": null,
+          "currency": null,
+          "market": "Mercato non documentato"
+        }
+      ]
+    },
+    {
+      "model_name": "M19",
+      "announcement": "None",
+      "dates": [
+        {
+          "date": "1986-01-01",
+          "precision": "year",
+          "kind": "documented",
+          "price": null,
+          "currency": null,
+          "market": "Mercato non documentato"
+        }
+      ]
+    },
+    {
+      "model_name": "M300",
+      "announcement": "None",
+      "dates": [
+        {
+          "date": "1989-01-01",
+          "precision": "year",
+          "kind": "documented",
+          "price": null,
+          "currency": null,
+          "market": "Mercato non documentato"
+        }
+      ]
+    },
+    {
+      "model_name": "M380",
+      "announcement": "None",
+      "dates": [
+        {
+          "date": "1989-01-01",
+          "precision": "year",
+          "kind": "documented",
+          "price": null,
+          "currency": null,
+          "market": "Mercato non documentato"
+        }
+      ]
+    },
+    {
+      "model_name": "M316",
+      "announcement": "None",
+      "dates": [
+        {
+          "date": "1990-01-01",
+          "precision": "year",
+          "kind": "documented",
+          "price": null,
+          "currency": null,
+          "market": "Mercato non documentato"
+        }
+      ]
+    },
+    {
+      "model_name": "D33/C",
+      "announcement": "None",
+      "dates": [
+        {
+          "date": "1991-01-01",
+          "precision": "year",
+          "kind": "documented",
+          "price": null,
+          "currency": null,
+          "market": "Mercato non documentato"
+        }
+      ]
+    },
+    {
+      "model_name": "Echos 20",
+      "announcement": "None",
+      "dates": [
+        {
+          "date": "1995-01-01",
+          "precision": "year",
+          "kind": "documented",
+          "price": null,
+          "currency": null,
+          "market": "Mercato non documentato"
+        }
+      ]
+    },
+    {
+      "model_name": "CP486",
+      "announcement": "None",
+      "dates": [
+        {
+          "date": "1989-01-01",
+          "precision": "year",
+          "kind": "documented_marketing",
+          "price": null,
+          "currency": null,
+          "market": "Mercato non documentato"
+        }
+      ]
+    },
+    {
+      "model_name": "Notebook S20",
+      "announcement": "None",
+      "dates": []
+    },
+    {
+      "model_name": "P500",
+      "announcement": "None",
+      "dates": [
+        {
+          "date": "1989-01-01",
+          "precision": "year",
+          "kind": "documented_marketing",
+          "price": null,
+          "currency": null,
+          "market": "Mercato non documentato"
+        }
+      ]
+    },
+    {
+      "model_name": "Philos 20",
+      "announcement": "None",
+      "dates": []
+    },
+    {
+      "model_name": "Philos 22",
+      "announcement": "None",
+      "dates": []
+    },
+    {
+      "model_name": "PCS 42",
+      "announcement": "None",
+      "dates": [
+        {
+          "date": "1994-01-01",
+          "precision": "year",
+          "kind": "documented_marketing",
+          "price": null,
+          "currency": null,
+          "market": "Mercato non documentato"
+        }
+      ]
+    },
+    {
+      "model_name": "PCX 386",
+      "announcement": "None",
+      "dates": [
+        {
+          "date": "1989-01-01",
+          "precision": "year",
+          "kind": "documented_marketing",
+          "price": null,
+          "currency": null,
+          "market": "Mercato non documentato"
+        }
+      ]
+    },
+    {
+      "model_name": "PCS 44",
+      "announcement": "None",
+      "dates": []
+    },
+    {
+      "model_name": "Philos 45 Color",
+      "announcement": "None",
+      "dates": []
+    },
+    {
+      "model_name": "Philos 33",
+      "announcement": "None",
+      "dates": []
+    },
+    {
+      "model_name": "M24",
+      "announcement": "1984-03-29",
+      "dates": [
+        {
+          "date": "1984-01-01",
+          "precision": "year",
+          "kind": "documented_launch",
+          "price": 3000000.0,
+          "currency": "ITL",
+          "market": "Europa"
+        }
+      ]
+    },
+    {
+      "model_name": "M21",
+      "announcement": "1984-01-01",
+      "dates": [
+        {
+          "date": "1984-01-01",
+          "precision": "year",
+          "kind": "documented_production",
+          "price": 4850000.0,
+          "currency": "ITL",
+          "market": "Europa"
+        }
+      ]
+    },
+    {
+      "model_name": "P603",
+      "announcement": "1972-01-01",
+      "dates": [
+        {
+          "date": "1972-01-01",
+          "precision": "year",
+          "kind": "documented",
+          "price": null,
+          "currency": null,
+          "market": "Mercato non documentato"
+        }
+      ]
+    },
+    {
+      "model_name": "P652",
+      "announcement": "1973-01-01",
+      "dates": [
+        {
+          "date": "1973-01-01",
+          "precision": "year",
+          "kind": "documented",
+          "price": null,
+          "currency": null,
+          "market": "Mercato non documentato"
+        }
+      ]
+    },
+    {
+      "model_name": "Programma 101",
+      "announcement": "1965-10-01",
+      "dates": [
+        {
+          "date": "1965-01-01",
+          "precision": "year",
+          "kind": "documented",
+          "price": null,
+          "currency": null,
+          "market": "Mercato non documentato"
+        }
+      ]
+    },
+    {
+      "model_name": "Prodest PC 1",
+      "announcement": "1987-01-01",
+      "dates": [
+        {
+          "date": "1987-01-01",
+          "precision": "year",
+          "kind": "documented_production",
+          "price": null,
+          "currency": null,
+          "market": "Mercato non documentato"
+        }
+      ]
+    },
+    {
+      "model_name": "M10",
+      "announcement": "1983-01-01",
+      "dates": [
+        {
+          "date": "1983-01-01",
+          "precision": "year",
+          "kind": "documented",
+          "price": null,
+          "currency": null,
+          "market": "Mercato non documentato"
+        }
+      ]
+    },
+    {
+      "model_name": "P203",
+      "announcement": "1967-01-01",
+      "dates": [
+        {
+          "date": "1967-01-01",
+          "precision": "year",
+          "kind": "documented",
+          "price": null,
+          "currency": null,
+          "market": "Mercato non documentato"
+        }
+      ]
+    },
+    {
+      "model_name": "P602",
+      "announcement": "1971-01-01",
+      "dates": [
+        {
+          "date": "1971-01-01",
+          "precision": "year",
+          "kind": "documented",
+          "price": null,
+          "currency": null,
+          "market": "Mercato non documentato"
+        }
+      ]
+    },
+    {
+      "model_name": "Envision P75",
+      "announcement": "1995-01-01",
+      "dates": [
+        {
+          "date": "1995-01-01",
+          "precision": "year",
+          "kind": "documented",
+          "price": null,
+          "currency": null,
+          "market": "Mercato non documentato"
+        }
+      ]
+    },
+    {
+      "model_name": "Envision 400",
+      "announcement": "1995-01-01",
+      "dates": [
+        {
+          "date": "1995-01-01",
+          "precision": "year",
+          "kind": "documented",
+          "price": null,
+          "currency": null,
+          "market": "Mercato non documentato"
+        }
+      ]
+    },
+    {
+      "model_name": "Prodest PC 128S",
+      "announcement": "1987-01-01",
+      "dates": [
+        {
+          "date": "1987-01-01",
+          "precision": "year",
+          "kind": "documented_presentation",
+          "price": 660000.0,
+          "currency": "ITL",
+          "market": "Europa"
+        }
+      ]
+    },
+    {
+      "model_name": "Olivetti L1 M20",
+      "announcement": "1982-03-31",
+      "dates": [
+        {
+          "date": "1982-01-01",
+          "precision": "year",
+          "kind": "documented_launch",
+          "price": 4700000.0,
+          "currency": "ITL",
+          "market": "Europa"
+        }
+      ]
+    }
+  ],
+  "msx_remaining_without_photo": [
+    {
+      "manufacturer": "Panasonic",
+      "model_name": "CF-2700"
+    },
+    {
+      "manufacturer": "Sony",
+      "model_name": "HB-55D"
+    },
+    {
+      "manufacturer": "Ciel",
+      "model_name": "Expert 3 IDE"
+    },
+    {
+      "manufacturer": "Ciel",
+      "model_name": "Expert 3 Turbo"
+    },
+    {
+      "manufacturer": "Daewoo",
+      "model_name": "DPC-200E"
+    },
+    {
+      "manufacturer": "Eurohard",
+      "model_name": "Dragon MSX-64"
+    },
+    {
+      "manufacturer": "Gradiente",
+      "model_name": "Expert AC88+"
+    },
+    {
+      "manufacturer": "JVC",
+      "model_name": "HC-7E / HC-7GB"
+    },
+    {
+      "manufacturer": "Talent",
+      "model_name": "TPP-311"
+    },
+    {
+      "manufacturer": "Pioneer",
+      "model_name": "PX-07UK Palcom"
+    },
+    {
+      "manufacturer": "Sanyo",
+      "model_name": "MPC-200SP"
+    },
+    {
+      "manufacturer": "Sanyo",
+      "model_name": "PHC-23JB / Wavy23"
+    },
+    {
+      "manufacturer": "Toshiba",
+      "model_name": "HX-10F"
+    },
+    {
+      "manufacturer": "Toshiba",
+      "model_name": "HX-10SA"
+    },
+    {
+      "manufacturer": "Toshiba",
+      "model_name": "HX-51I"
+    },
+    {
+      "manufacturer": "Fenner",
+      "model_name": "DPC-200"
+    },
+    {
+      "manufacturer": "Yamaha",
+      "model_name": "CX5MU"
+    },
+    {
+      "manufacturer": "Talent",
+      "model_name": "TPS-312"
+    },
+    {
+      "manufacturer": "Olympia",
+      "model_name": "PHC-28"
+    }
+  ],
+  "package_checksum": "986267ce87e6d5baad81fe74e35708c85732f4a3e10ceb849c69ca76c166a263",
+  "tests": {
+    "backend_sqlite": {
+      "passed": 952,
+      "skipped": 2,
+      "skip_reason": "Due test richiedono PostgreSQL; eseguiti separatamente sul database di test PostgreSQL."
+    },
+    "postgresql_focused": {
+      "passed": 141,
+      "skipped": 0
+    },
+    "postgresql_final_package_and_skipped_tests": {
+      "passed": 25,
+      "skipped": 0
+    },
+    "sqlite_final_package": {
+      "passed": 23
+    },
+    "frontend": {
+      "passed": 47
+    },
+    "react_build": "passed; avviso preesistente sul bundle JavaScript oltre 500 KB",
+    "docker_build": "passed",
+    "docker_services": "database, api e web healthy",
+    "docker_cli_replay": {
+      "version": "catalog-expansion-2026-12-v1",
+      "already_applied": true,
+      "created": 0,
+      "updated": 0
+    },
+    "api": {
+      "health": "ok",
+      "analytics_total": 1159,
+      "comparison_TI_models": 2,
+      "date_filter_contains_TI_99_4A": true
+    },
+    "browser": {
+      "results": [
+        {
+          "maker": "Texas Instruments",
+          "name": "TI-99/4",
+          "width": 1440,
+          "theme": "light",
+          "source_and_author_visible": true
+        },
+        {
+          "maker": "Texas Instruments",
+          "name": "TI-99/4A",
+          "width": 390,
+          "theme": "dark",
+          "source_and_author_visible": true
+        },
+        {
+          "maker": "Texas Instruments",
+          "name": "Compact Computer 40 (CC-40)",
+          "width": 1440,
+          "theme": "light",
+          "source_and_author_visible": true
+        },
+        {
+          "maker": "Texas Instruments",
+          "name": "TI-74 BASICALC",
+          "width": 390,
+          "theme": "dark",
+          "source_and_author_visible": true
+        },
+        {
+          "profile": "Texas Instruments",
+          "logo_rendered": true,
+          "source_visible": true
+        },
+        {
+          "maker": "Rockwell",
+          "name": "AIM 65",
+          "width": 1440,
+          "theme": "light",
+          "source_and_author_visible": true
+        },
+        {
+          "profile": "Rockwell",
+          "logo_rendered": true,
+          "source_visible": true
+        },
+        {
+          "maker": "Sony",
+          "name": "HB-101P",
+          "width": 390,
+          "theme": "dark",
+          "source_and_author_visible": true
+        },
+        {
+          "maker": "National",
+          "name": "FS-4600F",
+          "width": 1440,
+          "theme": "light",
+          "source_and_author_visible": true
+        },
+        {
+          "maker": "Victor",
+          "name": "HC-95A",
+          "width": 390,
+          "theme": "dark",
+          "source_and_author_visible": true
+        },
+        {
+          "olivetti": "M24",
+          "year": "1984",
+          "kind": "documented_launch"
+        },
+        {
+          "olivetti": "PCS 42",
+          "year": "1994",
+          "kind": "documented_marketing"
+        }
+      ],
+      "page_errors": [],
+      "verified_originals_rendered": 11,
+      "network": "Byte originali e metadati fotografici verificati separatamente via HTTP; screenshot senza dipendere dalla rete esterna di Chromium. Non è un test del caricamento diretto dai siti remoti nel browser cloud."
+    }
+  }
+}

@@ -1,0 +1,416 @@
+{
+  "version": "sakhr-research-2026-12-v1",
+  "models": [
+    {
+      "model_name": "AX-150",
+      "source": {
+        "title": "MSX Resource Center — Sakhr AX-150",
+        "url": "https://www.msx.org/wiki/Sakhr_AX-150",
+        "publisher": "MSX Resource Center",
+        "source_type": "reference",
+        "access_date": "2026-11-25"
+      },
+      "photos": [
+        {
+          "image_url": "https://www.msx.org/wiki/images/e/e4/Ax150e.jpg",
+          "caption": "Sakhr AX-150 — fotografia nella galleria del modello",
+          "author": "Fotografo non documentato; file caricato da Mars2000you su MSX Resource Center",
+          "license_name": "Diritti riservati; licenza di riutilizzo non documentata",
+          "license_url": "https://www.msx.org/node/3",
+          "source_url": "https://www.msx.org/wiki/File:Ax150e.jpg",
+          "permission_basis": "Collegamento remoto all’originale per consultazione personale locale. Crediti e pagina del file conservati; il caricatore non viene automaticamente identificato come fotografo. Nessuna licenza libera dichiarata."
+        }
+      ]
+    },
+    {
+      "model_name": "AX-170",
+      "source": {
+        "title": "MSX Resource Center — Sakhr AX-170",
+        "url": "https://www.msx.org/wiki/Sakhr_AX-170",
+        "publisher": "MSX Resource Center",
+        "source_type": "reference",
+        "access_date": "2026-11-25"
+      },
+      "photos": [
+        {
+          "image_url": "https://www.msx.org/wiki/images/b/b6/Sakhr_AX-170.jpg",
+          "caption": "Sakhr AX-170 — fotografia nella galleria del modello",
+          "author": "Fotografo non documentato; file caricato da Gdx su MSX Resource Center",
+          "license_name": "Diritti riservati; licenza di riutilizzo non documentata",
+          "license_url": "https://www.msx.org/node/3",
+          "source_url": "https://www.msx.org/wiki/File:Sakhr_AX-170.jpg",
+          "permission_basis": "Collegamento remoto all’originale per consultazione personale locale. Crediti e pagina del file conservati; il caricatore non viene automaticamente identificato come fotografo. Nessuna licenza libera dichiarata."
+        }
+      ]
+    },
+    {
+      "model_name": "AX-200",
+      "source": {
+        "title": "MSX Resource Center — Sakhr AX-200",
+        "url": "https://www.msx.org/wiki/Sakhr_AX-200",
+        "publisher": "MSX Resource Center",
+        "source_type": "reference",
+        "access_date": "2026-11-25"
+      },
+      "photos": [
+        {
+          "image_url": "https://www.msx.org/wiki/images/9/91/Ax200b.jpg",
+          "caption": "Sakhr AX-200 — esemplare AX-200M della famiglia, con modulo musicale",
+          "author": "Fotografo non documentato; file caricato da Gdx, Mars2000you su MSX Resource Center",
+          "license_name": "Diritti riservati; licenza di riutilizzo non documentata",
+          "license_url": "https://www.msx.org/node/3",
+          "source_url": "https://www.msx.org/wiki/File:Ax200b.jpg",
+          "permission_basis": "Collegamento remoto all’originale per consultazione personale locale. Crediti e pagina del file conservati; il caricatore non viene automaticamente identificato come fotografo. Nessuna licenza libera dichiarata."
+        }
+      ]
+    },
+    {
+      "model_name": "AX-200M",
+      "source": {
+        "title": "MSX Resource Center — Sakhr AX-200",
+        "url": "https://www.msx.org/wiki/Sakhr_AX-200",
+        "publisher": "MSX Resource Center",
+        "source_type": "reference",
+        "access_date": "2026-11-25"
+      },
+      "photos": [
+        {
+          "image_url": "https://www.msx.org/wiki/images/9/91/Ax200b.jpg",
+          "caption": "Sakhr AX-200M — fotografia nella galleria del modello",
+          "author": "Fotografo non documentato; file caricato da Gdx, Mars2000you su MSX Resource Center",
+          "license_name": "Diritti riservati; licenza di riutilizzo non documentata",
+          "license_url": "https://www.msx.org/node/3",
+          "source_url": "https://www.msx.org/wiki/File:Ax200b.jpg",
+          "permission_basis": "Collegamento remoto all’originale per consultazione personale locale. Crediti e pagina del file conservati; il caricatore non viene automaticamente identificato come fotografo. Nessuna licenza libera dichiarata."
+        }
+      ]
+    },
+    {
+      "model_name": "AX-230",
+      "source": {
+        "title": "MSX Resource Center — Sakhr AX-230",
+        "url": "https://www.msx.org/wiki/Sakhr_AX-230",
+        "publisher": "MSX Resource Center",
+        "source_type": "reference",
+        "access_date": "2026-11-25"
+      },
+      "photos": [
+        {
+          "image_url": "https://www.msx.org/wiki/images/3/3d/Ax230c.jpg",
+          "caption": "Sakhr AX-230 — fotografia nella galleria del modello",
+          "author": "Fotografo non documentato; file caricato da Mars2000you su MSX Resource Center",
+          "license_name": "Diritti riservati; licenza di riutilizzo non documentata",
+          "license_url": "https://www.msx.org/node/3",
+          "source_url": "https://www.msx.org/wiki/File:Ax230c.jpg",
+          "permission_basis": "Collegamento remoto all’originale per consultazione personale locale. Crediti e pagina del file conservati; il caricatore non viene automaticamente identificato come fotografo. Nessuna licenza libera dichiarata."
+        }
+      ]
+    },
+    {
+      "model_name": "AX-350",
+      "source": {
+        "title": "MSX Resource Center — Sakhr AX-350",
+        "url": "https://www.msx.org/wiki/Sakhr_AX-350",
+        "publisher": "MSX Resource Center",
+        "source_type": "reference",
+        "access_date": "2026-11-25"
+      },
+      "photos": [
+        {
+          "image_url": "https://www.msx.org/wiki/images/9/99/Ax350d.jpg",
+          "caption": "Sakhr AX-350 — identificazione secondo la galleria; il frontale non certifica la revisione del firmware",
+          "author": "Fotografo non documentato; file caricato da Mars2000you su MSX Resource Center",
+          "license_name": "Diritti riservati; licenza di riutilizzo non documentata",
+          "license_url": "https://www.msx.org/node/3",
+          "source_url": "https://www.msx.org/wiki/File:Ax350d.jpg",
+          "permission_basis": "Collegamento remoto all’originale per consultazione personale locale. Crediti e pagina del file conservati; il caricatore non viene automaticamente identificato come fotografo. Nessuna licenza libera dichiarata."
+        }
+      ]
+    },
+    {
+      "model_name": "AX-350 II",
+      "source": {
+        "title": "MSX Resource Center — Sakhr AX-350II",
+        "url": "https://www.msx.org/wiki/Sakhr_AX-350II",
+        "publisher": "MSX Resource Center",
+        "source_type": "reference",
+        "access_date": "2026-11-25"
+      },
+      "photos": [
+        {
+          "image_url": "https://www.msx.org/wiki/images/2/21/Ax350iii.jpg",
+          "caption": "Sakhr AX-350 II — fotografia nella galleria del modello",
+          "author": "Fotografo non documentato; file caricato da Gdx, Mars2000you su MSX Resource Center",
+          "license_name": "Diritti riservati; licenza di riutilizzo non documentata",
+          "license_url": "https://www.msx.org/node/3",
+          "source_url": "https://www.msx.org/wiki/File:Ax350iii.jpg",
+          "permission_basis": "Collegamento remoto all’originale per consultazione personale locale. Crediti e pagina del file conservati; il caricatore non viene automaticamente identificato come fotografo. Nessuna licenza libera dichiarata."
+        }
+      ]
+    },
+    {
+      "model_name": "AX-350 II F",
+      "source": {
+        "title": "MSX Resource Center — Sakhr AX-350II",
+        "url": "https://www.msx.org/wiki/Sakhr_AX-350II",
+        "publisher": "MSX Resource Center",
+        "source_type": "reference",
+        "access_date": "2026-11-25"
+      },
+      "photos": [
+        {
+          "image_url": "https://www.msx.org/wiki/images/5/52/Ax350iia.jpg",
+          "caption": "Sakhr AX-350 II F — fotografia nella galleria del modello",
+          "author": "Fotografo non documentato; file caricato da Mars2000you su MSX Resource Center",
+          "license_name": "Diritti riservati; licenza di riutilizzo non documentata",
+          "license_url": "https://www.msx.org/node/3",
+          "source_url": "https://www.msx.org/wiki/File:Ax350iia.jpg",
+          "permission_basis": "Collegamento remoto all’originale per consultazione personale locale. Crediti e pagina del file conservati; il caricatore non viene automaticamente identificato come fotografo. Nessuna licenza libera dichiarata."
+        }
+      ]
+    },
+    {
+      "model_name": "AX-370",
+      "source": {
+        "title": "MSX Resource Center — Sakhr AX-370",
+        "url": "https://www.msx.org/wiki/Sakhr_AX-370",
+        "publisher": "MSX Resource Center",
+        "source_type": "reference",
+        "access_date": "2026-11-25"
+      },
+      "photos": [
+        {
+          "image_url": "https://www.msx.org/wiki/images/d/d4/Ax370a.jpg",
+          "caption": "Sakhr AX-370 — fotografia nella galleria del modello",
+          "author": "Fotografo non documentato; file caricato da Mars2000you su MSX Resource Center",
+          "license_name": "Diritti riservati; licenza di riutilizzo non documentata",
+          "license_url": "https://www.msx.org/node/3",
+          "source_url": "https://www.msx.org/wiki/File:Ax370a.jpg",
+          "permission_basis": "Collegamento remoto all’originale per consultazione personale locale. Crediti e pagina del file conservati; il caricatore non viene automaticamente identificato come fotografo. Nessuna licenza libera dichiarata."
+        }
+      ]
+    },
+    {
+      "model_name": "AX-500",
+      "source": {
+        "title": "MSX Resource Center — Sakhr AX-500",
+        "url": "https://www.msx.org/wiki/Sakhr_AX-500",
+        "publisher": "MSX Resource Center",
+        "source_type": "reference",
+        "access_date": "2026-11-25"
+      },
+      "photos": [
+        {
+          "image_url": "https://www.msx.org/wiki/images/1/11/Ax500a.jpg",
+          "caption": "Sakhr AX-500 — fotografia nella galleria del modello",
+          "author": "Fotografo non documentato; file caricato da Mars2000you su MSX Resource Center",
+          "license_name": "Diritti riservati; licenza di riutilizzo non documentata",
+          "license_url": "https://www.msx.org/node/3",
+          "source_url": "https://www.msx.org/wiki/File:Ax500a.jpg",
+          "permission_basis": "Collegamento remoto all’originale per consultazione personale locale. Crediti e pagina del file conservati; il caricatore non viene automaticamente identificato come fotografo. Nessuna licenza libera dichiarata."
+        }
+      ]
+    }
+  ],
+  "research": {
+    "category": "https://www.msx.org/wiki/Category:Sakhr/Al_Alamiah",
+    "text_access_date": "2026-11-25",
+    "image_access_date": "2026-12-03",
+    "method": "Lettura mirata delle otto pagine dei modelli, tabelle, specifiche, connessioni e didascalie; dieci schede HHE già presenti. Distinte le varianti arabo-inglesi e arabo-francesi, il modulo musicale e le revisioni di firmware.",
+    "limits": [
+      "Nessun prezzo di lancio disponibile nelle tabelle: commercializzazioni e prezzi esistenti conservati.",
+      "Le date 1986/1987/1988 sono usate nel contesto descrittivo, senza creare altre commercializzazioni. Il periodo 1986–1993 dell’AX-230 non viene trasformato in una data di lancio precisa.",
+      "Le mappe degli slot segnalate come ipotesi e le voci con punto interrogativo non sono importate come fatti certi.",
+      "Il VDP dell’AX-150 è descritto a 10,6 MHz: non è la frequenza della CPU. Le frequenze CPU esistenti non vengono modificate né sostenute con questa misura.",
+      "L’AX-200 riceve una foto di famiglia che identifica esplicitamente l’esemplare AX-200M. Le due schede esistenti rimangono distinte.",
+      "Le foto dell’AX-350 seguono la didascalia della galleria: il solo frontale non certifica la revisione del firmware.",
+      "Foto: diritti riservati, autore non sempre documentato; il caricatore non è automaticamente il fotografo. Collegamenti remoti per consultazione personale locale; nessuna licenza libera o autorizzazione alla ripubblicazione inventata.",
+      "I modelli AH-200, AX-100, AX-330, AX-660, AX-990 e AX-170 (TH) della categoria non sono aggiunti: questo supplemento completa soltanto il catalogo esistente."
+    ],
+    "image_checks": [
+      {
+        "model_name": "AX-150",
+        "page": "https://www.msx.org/wiki/Sakhr_AX-150",
+        "label": "Sakhr AX-150",
+        "url": "https://www.msx.org/wiki/images/e/e4/Ax150e.jpg",
+        "file_page": "https://www.msx.org/wiki/File:Ax150e.jpg",
+        "http": 200,
+        "dimensions": [
+          1600,
+          900
+        ],
+        "sha256": "c2020b45c289cbc91110c49c60f6dce06be2ea9c71dbd79a11439b1a8ac42183",
+        "bytes": 213466,
+        "uploaders": [
+          "Mars2000you"
+        ],
+        "file_history": "Date/Time Thumbnail Dimensions User Comment current 21:32, 30 May 2021 1,600×900 (208 KB) Mars2000you ( Talk | contribs ) (Sakhr AX-150) 10:55, 21 February 2018 960×647 (109 KB) Mars2000you ( Talk | contribs ) (Sakhr AX-150 )"
+      },
+      {
+        "model_name": "AX-170",
+        "page": "https://www.msx.org/wiki/Sakhr_AX-170",
+        "label": "Sakhr AX-170",
+        "url": "https://www.msx.org/wiki/images/b/b6/Sakhr_AX-170.jpg",
+        "file_page": "https://www.msx.org/wiki/File:Sakhr_AX-170.jpg",
+        "http": 200,
+        "dimensions": [
+          1600,
+          900
+        ],
+        "sha256": "54f1cfbbade05d331c7a5b8f7a92d828d78f9efcfa62a580f62d5c7563e026fd",
+        "bytes": 222515,
+        "uploaders": [
+          "Gdx"
+        ],
+        "file_history": "Date/Time Thumbnail Dimensions User Comment current 01:52, 28 December 2021 1,600×900 (217 KB) Gdx ( Talk | contribs ) (Sakhr AX-170) 09:21, 14 June 2018 1,600×900 (216 KB) Gdx ( Talk | contribs ) (MSX1 Personal Computer AX170 (Sanyo)) 08:36, 21 October 2015 975×588 (144 KB) Gdx ( Talk | contribs ) (MSX1 Personal Computer AX170 (Sanyo))"
+      },
+      {
+        "model_name": "AX-200",
+        "page": "https://www.msx.org/wiki/Sakhr_AX-200",
+        "label": "Sakhr AX-200M",
+        "url": "https://www.msx.org/wiki/images/9/91/Ax200b.jpg",
+        "file_page": "https://www.msx.org/wiki/File:Ax200b.jpg",
+        "http": 200,
+        "dimensions": [
+          3936,
+          2786
+        ],
+        "sha256": "dd753850639c957490b66ff6b2fa409bd53d9c6ed36ea4bdd59247697c03220b",
+        "bytes": 1891245,
+        "uploaders": [
+          "Gdx",
+          "Mars2000you"
+        ],
+        "file_history": "Date/Time Thumbnail Dimensions User Comment current 11:39, 26 December 2021 3,936×2,786 (1.8 MB) Gdx ( Talk | contribs ) (Sakhr AX-200) 19:01, 30 May 2021 4,015×2,575 (1.64 MB) Mars2000you ( Talk | contribs ) (Sakhr AX-200)"
+      },
+      {
+        "model_name": "AX-200M",
+        "page": "https://www.msx.org/wiki/Sakhr_AX-200",
+        "label": "Sakhr AX-200M",
+        "url": "https://www.msx.org/wiki/images/9/91/Ax200b.jpg",
+        "file_page": "https://www.msx.org/wiki/File:Ax200b.jpg",
+        "http": 200,
+        "dimensions": [
+          3936,
+          2786
+        ],
+        "sha256": "dd753850639c957490b66ff6b2fa409bd53d9c6ed36ea4bdd59247697c03220b",
+        "bytes": 1891245,
+        "uploaders": [
+          "Gdx",
+          "Mars2000you"
+        ],
+        "file_history": "Date/Time Thumbnail Dimensions User Comment current 11:39, 26 December 2021 3,936×2,786 (1.8 MB) Gdx ( Talk | contribs ) (Sakhr AX-200) 19:01, 30 May 2021 4,015×2,575 (1.64 MB) Mars2000you ( Talk | contribs ) (Sakhr AX-200)"
+      },
+      {
+        "model_name": "AX-230",
+        "page": "https://www.msx.org/wiki/Sakhr_AX-230",
+        "label": "Sakhr AX-230 blue",
+        "url": "https://www.msx.org/wiki/images/3/3d/Ax230c.jpg",
+        "file_page": "https://www.msx.org/wiki/File:Ax230c.jpg",
+        "http": 200,
+        "dimensions": [
+          1920,
+          1440
+        ],
+        "sha256": "4de5fde6baaafbcb2a1541600521b9209f5233cabb4730a95721a8a1b9bd0ecc",
+        "bytes": 112644,
+        "uploaders": [
+          "Mars2000you"
+        ],
+        "file_history": "Date/Time Thumbnail Dimensions User Comment current 22:01, 14 January 2016 1,920×1,440 (325 KB) Mars2000you ( Talk | contribs ) (Sakr AX-230 blue)"
+      },
+      {
+        "model_name": "AX-350",
+        "page": "https://www.msx.org/wiki/Sakhr_AX-350",
+        "label": "Sakhr AX-350",
+        "url": "https://www.msx.org/wiki/images/9/99/Ax350d.jpg",
+        "file_page": "https://www.msx.org/wiki/File:Ax350d.jpg",
+        "http": 200,
+        "dimensions": [
+          1583,
+          1039
+        ],
+        "sha256": "a1862908ba179e3312be6348fd6783eb58f10ee7e2a97323f2f3ec15f278e028",
+        "bytes": 631764,
+        "uploaders": [
+          "Mars2000you"
+        ],
+        "file_history": "Date/Time Thumbnail Dimensions User Comment current 12:29, 5 June 2021 1,583×1,039 (617 KB) Mars2000you ( Talk | contribs ) (Sakhr AX-350) 12:23, 5 June 2021 1,593×1,083 (607 KB) Mars2000you ( Talk | contribs ) (Sakhr AX-350)"
+      },
+      {
+        "model_name": "AX-350 II",
+        "page": "https://www.msx.org/wiki/Sakhr_AX-350II",
+        "label": "Sakhr AX-350II",
+        "url": "https://www.msx.org/wiki/images/2/21/Ax350iii.jpg",
+        "file_page": "https://www.msx.org/wiki/File:Ax350iii.jpg",
+        "http": 200,
+        "dimensions": [
+          3725,
+          2925
+        ],
+        "sha256": "2ddc42b60f6f9ed452de2e610bf7e74699581c5b011ea6c56811cb672e3b2885",
+        "bytes": 1795705,
+        "uploaders": [
+          "Gdx",
+          "Mars2000you"
+        ],
+        "file_history": "Date/Time Thumbnail Dimensions User Comment current 09:31, 6 June 2021 3,725×2,925 (1.71 MB) Gdx ( Talk | contribs ) (Sakhr AX-350II) 00:22, 5 June 2021 3,751×2,681 (1.64 MB) Mars2000you ( Talk | contribs ) (Sakhr AX-350II)"
+      },
+      {
+        "model_name": "AX-350 II F",
+        "page": "https://www.msx.org/wiki/Sakhr_AX-350II",
+        "label": "Sakhr AX-350IIF",
+        "url": "https://www.msx.org/wiki/images/5/52/Ax350iia.jpg",
+        "file_page": "https://www.msx.org/wiki/File:Ax350iia.jpg",
+        "http": 200,
+        "dimensions": [
+          2048,
+          1152
+        ],
+        "sha256": "9c35ce3e58fdc19d32cedd6d8377c585ba6105a9d0f9911b984a7d75c4ecd556",
+        "bytes": 226898,
+        "uploaders": [
+          "Mars2000you"
+        ],
+        "file_history": "Date/Time Thumbnail Dimensions User Comment current 17:48, 14 January 2016 2,048×1,152 (323 KB) Mars2000you ( Talk | contribs ) (Sakhr AX-350II)"
+      },
+      {
+        "model_name": "AX-370",
+        "page": "https://www.msx.org/wiki/Sakhr_AX-370",
+        "label": "Sakhr AX-370",
+        "url": "https://www.msx.org/wiki/images/d/d4/Ax370a.jpg",
+        "file_page": "https://www.msx.org/wiki/File:Ax370a.jpg",
+        "http": 200,
+        "dimensions": [
+          1581,
+          1141
+        ],
+        "sha256": "fbac685d36315d4448abbb333f61baedaba22a3eb03ee6b0067a0bddb24fdee8",
+        "bytes": 493627,
+        "uploaders": [
+          "Mars2000you"
+        ],
+        "file_history": "Date/Time Thumbnail Dimensions User Comment current 14:12, 29 July 2023 1,581×1,141 (482 KB) Mars2000you ( Talk | contribs ) (Sakhr AX-370) 23:55, 22 January 2016 2,046×1,126 (310 KB) Mars2000you ( Talk | contribs ) (Sakhr AX-370)"
+      },
+      {
+        "model_name": "AX-500",
+        "page": "https://www.msx.org/wiki/Sakhr_AX-500",
+        "label": "Sakhr AX-500",
+        "url": "https://www.msx.org/wiki/images/1/11/Ax500a.jpg",
+        "file_page": "https://www.msx.org/wiki/File:Ax500a.jpg",
+        "http": 200,
+        "dimensions": [
+          1665,
+          1483
+        ],
+        "sha256": "988639865e807c78cda572cd39384e6b78da89af7c360451890d43d64c5dd76b",
+        "bytes": 258391,
+        "uploaders": [
+          "Mars2000you"
+        ],
+        "file_history": "Date/Time Thumbnail Dimensions User Comment current 19:30, 14 January 2016 1,665×1,483 (253 KB) Mars2000you ( Talk | contribs ) (Sakhr AX-500)"
+      }
+    ]
+  }
+}

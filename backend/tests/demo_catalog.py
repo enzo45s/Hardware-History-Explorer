@@ -1,7 +1,9 @@
+"""Explicit demo fixtures for tests and browser CI; excluded from application images."""
 from datetime import date
 from sqlalchemy import select
 from sqlalchemy.orm import Session
-from .models import Manufacturer,Category,Computer,Configuration,Specification,Market,Release,Fact,Source
+from app.models import Manufacturer,Category,Computer,Configuration,Specification,Market,Release,Fact,Source
+from app.import_models import ArchiveReset, CatalogReconciliation
 
 # Esempi dimostrativi: valori indicativi, non un corpus verificato.
 DATA=[
@@ -17,6 +19,8 @@ DATA=[
  ('Digital Equipment Corporation','PDP-11','Minicomputer',1970,'Famiglia di minicomputer a 16 bit.', [('CPU','Architettura','16-bit')]),
 ]
 def seed(db:Session):
+ if db.scalar(select(ArchiveReset.id).limit(1)) is not None:return
+ if db.scalar(select(CatalogReconciliation.id).where(CatalogReconciliation.entity.in_(['computer_delete', 'manufacturer_delete'])).limit(1)) is not None:return
  if db.scalar(select(Computer.id).limit(1)) is not None:return
  world=Market(name='Globale',region='Globale'); db.add(world)
  makers={};cats={}
@@ -33,3 +37,8 @@ def seed(db:Session):
   c.releases.append(Release(market=world,release_date=date(year,1,1),release_precision='year',price_type='launch'))
   db.add(c)
  db.commit()
+
+
+if __name__ == "__main__":
+ from app.main import SessionLocal
+ with SessionLocal() as db: seed(db)

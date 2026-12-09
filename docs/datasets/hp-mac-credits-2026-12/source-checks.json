@@ -1,0 +1,143 @@
+{
+  "researched_on": "2026-12-08",
+  "new_model_sources": [
+    {
+      "file": "hp150museum.html",
+      "http_status": 200,
+      "sha256": "98ffbc1507fe3f43aae4ce84e646f22440bdf59bfc5cc9e84d22a319903187f0"
+    },
+    {
+      "file": "hp150iimuseum.html",
+      "http_status": 200,
+      "sha256": "d78ca328545a9742c93b1e7bc568d41b37de78fd1a68f21e2a5aa0ca15588124"
+    },
+    {
+      "file": "every5400.html",
+      "http_status": 200,
+      "sha256": "84cbf5c75acee4cfd9c7c83375c4984301a263a4da51874b4b5f1f1f9a4f6952"
+    },
+    {
+      "file": "every5500.html",
+      "http_status": 200,
+      "sha256": "3f1b6462cc042c980649d391fcff8a491192d93503d945fd4c1f57a59d76e302"
+    },
+    {
+      "file": "every6400.html",
+      "http_status": 200,
+      "sha256": "4dc8fcee52b39be0de167ff198a93a1a6620fde09f56ef421662f6f0229d293d"
+    },
+    {
+      "file": "every6500.html",
+      "http_status": 200,
+      "sha256": "887474c3a13af97bc2cea3875df37879eae288b39433d5be4995a6747d1b1ad8"
+    }
+  ],
+  "commons_credit_batch": {
+    "unique_files": 18,
+    "api_http_status": 200,
+    "methods": [
+      "imageinfo",
+      "extmetadata",
+      "original wikitext",
+      "original description/upload log when attribution explicitly identifies photographer"
+    ]
+  },
+  "specific_credit_evidence": [
+    {
+      "source": "Commons Template:All About Apple museum",
+      "http_status": 200,
+      "evidence": "Explicit collective attribution and VRT permission 2010010310012264; CC BY-SA 2.5 Italia grant; existing individual file licenses retained."
+    },
+    {
+      "source": "Commons File:Se30.jpg oldest revision",
+      "http_status": 200,
+      "evidence": "Danamania, 2006-11-09: own photograph digitally modified from a Macintosh SE; caption corrected to illustration."
+    },
+    {
+      "source": "Chris’s Acorns homepage: License to reuse",
+      "http_status": 200,
+      "evidence": "Explicit CC BY-SA 3.0 covers text and photos except stated exclusions; photographer Chris Whytehead already identified."
+    },
+    {
+      "source": "1000bit cards 576 and 171",
+      "http_status": 200,
+      "evidence": "Picture by Piero Andreini attached to the exact images; no transfer of this credit to card 1528."
+    },
+    {
+      "source": "Retro Ordenadores Orty post and author biography",
+      "http_status": 200,
+      "evidence": "José Antonio Ortigueira Amor; explicit CC BY 4.0 statement for blog photographs."
+    }
+  ],
+  "new_photos": {
+    "distinct_files": 5,
+    "http_200": 5,
+    "visually_inspected": true,
+    "all_with_author_and_reported_license": true
+  },
+  "user_clarification": {
+    "local_do_do_and_bungo": "Owner states these were found among Facebook groups and various websites; no specific permission or licence supplied. Existing authors/source links retained; no licence inferred."
+  },
+  "unresolved": [
+    {
+      "image_id": 40,
+      "model": "Atom",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Acorn_atom_zx1.jpg",
+      "reason": "Le fonti consultate non identificano con sufficiente certezza il fotografo o una licenza applicabile. Uploader, autore del sito e museo ospitante non vengono equiparati automaticamente al fotografo."
+    },
+    {
+      "image_id": 637,
+      "model": "M240",
+      "source_url": "https://baldi.it/storia-dei-personal-computer-olivetti/",
+      "reason": "Le fonti consultate non identificano con sufficiente certezza il fotografo o una licenza applicabile. Uploader, autore del sito e museo ospitante non vengono equiparati automaticamente al fotografo."
+    },
+    {
+      "image_id": 684,
+      "model": "Do-Do",
+      "source_url": "https://www.facebook.com/groups/5251478676/?multi_permalinks=10161457371078677",
+      "reason": "Fotografo o licenza individuale non documentati nelle fonti consultate. Per Bungo e Do-Do il proprietario conferma reperimento da Facebook e siti vari, senza indicazione di autorizzazione; nessuna licenza inferita."
+    },
+    {
+      "image_id": 685,
+      "model": "Do-Do",
+      "source_url": "https://www.facebook.com/groups/5251478676/posts/10165820958023677/",
+      "reason": "Fotografo o licenza individuale non documentati nelle fonti consultate. Per Bungo e Do-Do il proprietario conferma reperimento da Facebook e siti vari, senza indicazione di autorizzazione; nessuna licenza inferita."
+    },
+    {
+      "image_id": 715,
+      "model": "Bungo mini 5SX",
+      "source_url": null,
+      "reason": "Fotografo o licenza individuale non documentati nelle fonti consultate. Per Bungo e Do-Do il proprietario conferma reperimento da Facebook e siti vari, senza indicazione di autorizzazione; nessuna licenza inferita."
+    },
+    {
+      "image_id": 716,
+      "model": "Etikettendrucker 6240",
+      "source_url": "https://retroport.de/sx64-tesa-etiketten/",
+      "reason": "Le fonti consultate non identificano con sufficiente certezza il fotografo o una licenza applicabile. Uploader, autore del sito e museo ospitante non vengono equiparati automaticamente al fotografo."
+    },
+    {
+      "image_id": 717,
+      "model": "S6000",
+      "source_url": "https://www.museodelcalcolatore.it/singolo.php?cod=593&ord=1",
+      "reason": "Le fonti consultate non identificano con sufficiente certezza il fotografo o una licenza applicabile. Uploader, autore del sito e museo ospitante non vengono equiparati automaticamente al fotografo."
+    },
+    {
+      "image_id": 756,
+      "model": "Modello T",
+      "source_url": "https://www.1000bit.it/scheda.asp?id=1528",
+      "reason": "Le fonti consultate non identificano con sufficiente certezza il fotografo o una licenza applicabile. Uploader, autore del sito e museo ospitante non vengono equiparati automaticamente al fotografo."
+    },
+    {
+      "image_id": 1115,
+      "model": "ThinkPad 600",
+      "source_url": "https://www.thinkwiki.org/w/index.php?title=File:ThinkPad600.jpg&oldid=15650",
+      "reason": "Le fonti consultate non identificano con sufficiente certezza il fotografo o una licenza applicabile. Uploader, autore del sito e museo ospitante non vengono equiparati automaticamente al fotografo."
+    },
+    {
+      "image_id": 1117,
+      "model": "GIGI",
+      "source_url": "https://terminals-wiki.org/wiki/index.php?title=File:DEC_VK100_221638651686-4.jpg&oldid=11896",
+      "reason": "Le fonti consultate non identificano con sufficiente certezza il fotografo o una licenza applicabile. Uploader, autore del sito e museo ospitante non vengono equiparati automaticamente al fotografo."
+    }
+  ]
+}

@@ -1,0 +1,406 @@
+[
+  {
+    "name": "hpm-robots",
+    "url": "https://www.hpmuseum.net/robots.txt",
+    "final": "https://www.hpmuseum.net/robots.txt",
+    "status": 200,
+    "bytes": 3983,
+    "sha256": "839252621d41ce957700359edccce8c263e75acc9acc9c2b60db925d954e4669"
+  },
+  {
+    "name": "hpm-computers",
+    "url": "https://www.hpmuseum.net/exhibit.php?class=1&cat=0",
+    "final": "https://www.hpmuseum.net/exhibit.php?class=1&cat=0",
+    "status": 200,
+    "bytes": 17552,
+    "sha256": "d2f4743b631fd5d367416739c3eca6251cccb23479d3579a299a6de65cf96bd9"
+  },
+  {
+    "name": "9845-robots",
+    "url": "https://www.hp9845.net/robots.txt",
+    "final": "https://www.hp9845.net/robots.txt",
+    "status": 200,
+    "bytes": 205,
+    "sha256": "6bda3be5dbebf6b362391a379913397a1a12d1fe0fd0fad8de0f8d15276fa23a"
+  },
+  {
+    "name": "9845",
+    "url": "https://www.hp9845.net/9845/",
+    "final": "https://www.hp9845.net/9845/",
+    "status": 200,
+    "bytes": 12276,
+    "sha256": "461d1df838412b0c2d3256925b196a81392cabaa41c9219e8a79a7af8dbe5b9c"
+  },
+  {
+    "name": "9825",
+    "url": "https://www.hp9825.com/html/hp_9825.html",
+    "error": "HTTP Error 503: Service Unavailable"
+  },
+  {
+    "name": "wiki-9000",
+    "url": "https://en.wikipedia.org/wiki/HP_9000",
+    "final": "https://en.wikipedia.org/wiki/HP_9000",
+    "status": 200,
+    "bytes": 257032,
+    "sha256": "5c3f1cacfec087491d4674ca9864b2c991e8f80d096a1f9b7a98e595bf0af2ce"
+  },
+  {
+    "name": "wiki-9800",
+    "url": "https://en.wikipedia.org/wiki/HP_9800_series",
+    "final": "https://en.wikipedia.org/wiki/HP_9800_series",
+    "status": 200,
+    "bytes": 165963,
+    "sha256": "05aee5ddf11c56e733a602dc5e32f91b84355d42ae5b6167738eebf658958084"
+  },
+  {
+    "name": "wiki-80",
+    "url": "https://en.wikipedia.org/wiki/HP_series_80",
+    "final": "https://en.wikipedia.org/wiki/HP_series_80",
+    "status": 200,
+    "bytes": 154054,
+    "sha256": "f70b2d5342087c722a04acb695d78a0981272489dd205d8471c151b13e568f41"
+  },
+  {
+    "name": "wiki-integral",
+    "url": "https://en.wikipedia.org/wiki/HP_Integral_PC",
+    "final": "https://en.wikipedia.org/wiki/HP_Integral_PC",
+    "status": 200,
+    "bytes": 140371,
+    "sha256": "b13fb297e9b495a14333740a11ade4623ef42d50466a4439d1f42bbd3daf0cb5"
+  },
+  {
+    "name": "wiki-95lx",
+    "url": "https://en.wikipedia.org/wiki/HP_95LX",
+    "final": "https://en.wikipedia.org/wiki/HP_95LX",
+    "status": 200,
+    "bytes": 175635,
+    "sha256": "c1469c5793d468939b26f0f1715f0396d588c243593afb37fcc1d30259b81862"
+  },
+  {
+    "name": "wiki-jornada",
+    "url": "https://en.wikipedia.org/wiki/Jornada_720",
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "name": "wiki-2100",
+    "url": "https://en.wikipedia.org/wiki/HP_2100",
+    "final": "https://en.wikipedia.org/wiki/HP_2100",
+    "status": 200,
+    "bytes": 372405,
+    "sha256": "7453175197e72b0aa53543d4860992cd74ea5b5bae56f0efa889973d2e926528"
+  },
+  {
+    "name": "wiki-3000",
+    "url": "https://en.wikipedia.org/wiki/HP_3000",
+    "final": "https://en.wikipedia.org/wiki/HP_3000",
+    "status": 200,
+    "bytes": 303841,
+    "sha256": "0079656203a73acda4652f10459f616672585b472269ccdbe2eba38a759b4f22"
+  },
+  {
+    "name": "hpm-hw-2",
+    "url": "https://www.hpmuseum.net/display_item.php?hw=2",
+    "final": "https://www.hpmuseum.net/display_item.php?hw=2",
+    "status": 200,
+    "bytes": 22993,
+    "sha256": "7e2d9192a48ae7e98fbb7ef2071d547b6ffeb4be86489d3326dfa90df9e9e2b6"
+  },
+  {
+    "name": "hpm-hw-3",
+    "url": "https://www.hpmuseum.net/display_item.php?hw=3",
+    "final": "https://www.hpmuseum.net/display_item.php?hw=3",
+    "status": 200,
+    "bytes": 20505,
+    "sha256": "765a67ccfa8d1d539141aa9d0b958ef1b4878e9eebb20f62330c0c4cb3582230"
+  },
+  {
+    "name": "hpm-hw-4",
+    "url": "https://www.hpmuseum.net/display_item.php?hw=4",
+    "final": "https://www.hpmuseum.net/display_item.php?hw=4",
+    "status": 200,
+    "bytes": 18544,
+    "sha256": "d87bdbe9a2f987014e512667d98397afcd44059cdfaf755b75b9fd79ecf7ca50"
+  },
+  {
+    "name": "hpm-hw-33",
+    "url": "https://www.hpmuseum.net/display_item.php?hw=33",
+    "final": "https://www.hpmuseum.net/display_item.php?hw=33",
+    "status": 200,
+    "bytes": 19905,
+    "sha256": "3a1297ba7ea20a22315f484e857e6951cf1668e53107bf89c9ceecd494a6541a"
+  },
+  {
+    "name": "hpm-hw-35",
+    "url": "https://www.hpmuseum.net/display_item.php?hw=35",
+    "final": "https://www.hpmuseum.net/display_item.php?hw=35",
+    "status": 200,
+    "bytes": 18236,
+    "sha256": "3310152ffb5e23719e8afd152f63859131f537caa24826370b310f8f8f93b657"
+  },
+  {
+    "name": "hpm-hw-122",
+    "url": "https://www.hpmuseum.net/display_item.php?hw=122",
+    "final": "https://www.hpmuseum.net/display_item.php?hw=122",
+    "status": 200,
+    "bytes": 19260,
+    "sha256": "26f84b5f2b58c485cca8dddb626bab7fcdef5bda2858a49693d427834905fd68"
+  },
+  {
+    "name": "hpm-hw-148",
+    "url": "https://www.hpmuseum.net/display_item.php?hw=148",
+    "final": "https://www.hpmuseum.net/display_item.php?hw=148",
+    "status": 200,
+    "bytes": 20938,
+    "sha256": "810dc7669b44e098303d95b4929cefe95a41a8d5d964d52125e21acbc1210e76"
+  },
+  {
+    "name": "hpm-hw-149",
+    "url": "https://www.hpmuseum.net/display_item.php?hw=149",
+    "final": "https://www.hpmuseum.net/display_item.php?hw=149",
+    "status": 200,
+    "bytes": 26543,
+    "sha256": "0de19f05d34d68b6a2c849a256efeec1371adeac4b568edbc363044b46135a81"
+  },
+  {
+    "name": "hpm-hw-150",
+    "url": "https://www.hpmuseum.net/display_item.php?hw=150",
+    "final": "https://www.hpmuseum.net/display_item.php?hw=150",
+    "status": 200,
+    "bytes": 28200,
+    "sha256": "134cfbaf550aae4cda85e1d18d73e9d1ba1dd5363dcef9ff8fdecd54d71cf8a8"
+  },
+  {
+    "name": "hpm-hw-171",
+    "url": "https://www.hpmuseum.net/display_item.php?hw=171",
+    "final": "https://www.hpmuseum.net/display_item.php?hw=171",
+    "status": 200,
+    "bytes": 24758,
+    "sha256": "0b5b2db74afcaba11b1d16ef00f4e0fa9fc6e8d99d258e165e082219650cbcc5"
+  },
+  {
+    "name": "hpm-hw-120",
+    "url": "https://www.hpmuseum.net/display_item.php?hw=120",
+    "final": "https://www.hpmuseum.net/display_item.php?hw=120",
+    "status": 200,
+    "bytes": 17072,
+    "sha256": "adf8614c2d24794235a26a3d466d9717521d6ea1fb2afd0298a3e22904f1e772"
+  },
+  {
+    "name": "hpm-hw-121",
+    "url": "https://www.hpmuseum.net/display_item.php?hw=121",
+    "final": "https://www.hpmuseum.net/display_item.php?hw=121",
+    "status": 200,
+    "bytes": 16950,
+    "sha256": "3d036013450e439e0f132aad89ec3500c322329970fd288ca19ffe361ed042b5"
+  },
+  {
+    "name": "hpm-hw-203",
+    "url": "https://www.hpmuseum.net/display_item.php?hw=203",
+    "final": "https://www.hpmuseum.net/display_item.php?hw=203",
+    "status": 200,
+    "bytes": 18116,
+    "sha256": "4ec7416af8e494261d3f5e67299828218f6a98cdb6796a9cbb28d8727ca222cc"
+  },
+  {
+    "name": "hpm-hw-204",
+    "url": "https://www.hpmuseum.net/display_item.php?hw=204",
+    "final": "https://www.hpmuseum.net/display_item.php?hw=204",
+    "status": 200,
+    "bytes": 17204,
+    "sha256": "a7f64bb21c9cb416594bdde189bc3906f745181981e8b0b30b91361ba72b3a16"
+  },
+  {
+    "name": "hpm-hw-205",
+    "url": "https://www.hpmuseum.net/display_item.php?hw=205",
+    "final": "https://www.hpmuseum.net/display_item.php?hw=205",
+    "status": 200,
+    "bytes": 17281,
+    "sha256": "0d964967b3d5cb21eda932b257a103d6d5f24959dd3aa00a002f3c27368fe79f"
+  },
+  {
+    "name": "hpm-hw-206",
+    "url": "https://www.hpmuseum.net/display_item.php?hw=206",
+    "final": "https://www.hpmuseum.net/display_item.php?hw=206",
+    "status": 200,
+    "bytes": 17358,
+    "sha256": "3e4a8cf42a0314799a804a6cc28f67f923501e25ea15c7b372f8622a39f695c2"
+  },
+  {
+    "name": "hpm-hw-1012",
+    "url": "https://www.hpmuseum.net/display_item.php?hw=1012",
+    "final": "https://www.hpmuseum.net/display_item.php?hw=1012",
+    "status": 200,
+    "bytes": 16725,
+    "sha256": "c790e49a4844c991b066ac3bc5b8d9d4ff0f85fa20882423855f9723c7d59a90"
+  },
+  {
+    "name": "hpm-hw-100",
+    "url": "https://www.hpmuseum.net/display_item.php?hw=100",
+    "final": "https://www.hpmuseum.net/display_item.php?hw=100",
+    "status": 200,
+    "bytes": 18048,
+    "sha256": "eae7e17037e7d897075dfee83d7e01e48c2243e90c8050de66630bfa1b4abaf1"
+  },
+  {
+    "name": "hpm-hw-101",
+    "url": "https://www.hpmuseum.net/display_item.php?hw=101",
+    "final": "https://www.hpmuseum.net/display_item.php?hw=101",
+    "status": 200,
+    "bytes": 17067,
+    "sha256": "7b7c5e9c6aaf3bd82e696551fea1984346b2aa1fb82eb9bce006cf5f036191f7"
+  },
+  {
+    "name": "hpm-hw-108",
+    "url": "https://www.hpmuseum.net/display_item.php?hw=108",
+    "final": "https://www.hpmuseum.net/display_item.php?hw=108",
+    "status": 200,
+    "bytes": 18851,
+    "sha256": "cb299e7782eecb0f7a22ca8ad378b0ff84b7db7095742946fa63000cc550c34e"
+  },
+  {
+    "name": "hpm-hw-592",
+    "url": "https://www.hpmuseum.net/display_item.php?hw=592",
+    "final": "https://www.hpmuseum.net/display_item.php?hw=592",
+    "status": 200,
+    "bytes": 19656,
+    "sha256": "314f2960cc75b9db8939a12fc8348ebe848232d8be348a7a0daf23417b308773"
+  },
+  {
+    "name": "hpm-cat-11",
+    "url": "https://www.hpmuseum.net/exhibit.php?class=1&cat=11",
+    "final": "https://www.hpmuseum.net/exhibit.php?class=1&cat=11",
+    "status": 200,
+    "bytes": 20176,
+    "sha256": "7fc6decaa95546e592dcfb433c7bd20d6c079c3a249c578f1b1cd1ac10533aad"
+  },
+  {
+    "name": "hpm-cat-9",
+    "url": "https://www.hpmuseum.net/exhibit.php?class=1&cat=9",
+    "final": "https://www.hpmuseum.net/exhibit.php?class=1&cat=9",
+    "status": 200,
+    "bytes": 22662,
+    "sha256": "104ad7a75b685feba85688c4a7d7b12945a3af419a4728f647db7237054a720e"
+  },
+  {
+    "name": "hpm-cat-1",
+    "url": "https://www.hpmuseum.net/exhibit.php?class=1&cat=1",
+    "final": "https://www.hpmuseum.net/exhibit.php?class=1&cat=1",
+    "status": 200,
+    "bytes": 21337,
+    "sha256": "b2e0f7a6253df17acade00f4a0987d1f3a46e7c6f91ee482da92ce6ef22d2691"
+  },
+  {
+    "name": "hpm-cat-44",
+    "url": "https://www.hpmuseum.net/exhibit.php?class=1&cat=44",
+    "final": "https://www.hpmuseum.net/exhibit.php?class=1&cat=44",
+    "status": 200,
+    "bytes": 18480,
+    "sha256": "a1342dbb3420ad2d78d30d023366503839e7e71c4bf74b48303bc2c7c374fd77"
+  },
+  {
+    "name": "hpm-cat-40",
+    "url": "https://www.hpmuseum.net/exhibit.php?class=1&cat=40",
+    "final": "https://www.hpmuseum.net/exhibit.php?class=1&cat=40",
+    "status": 200,
+    "bytes": 21668,
+    "sha256": "9a8e0a1e718376a2b4140dc5eb98683f3ae17403e0142edfa8882a59371ffc4f"
+  },
+  {
+    "name": "hpm-cat-39",
+    "url": "https://www.hpmuseum.net/exhibit.php?class=1&cat=39",
+    "final": "https://www.hpmuseum.net/exhibit.php?class=1&cat=39",
+    "status": 200,
+    "bytes": 19622,
+    "sha256": "0b71948392604493ff72b2dad8c31044b1a99f4a4cf448001183032cb5ba9aef"
+  },
+  {
+    "name": "hpm-cat-32",
+    "url": "https://www.hpmuseum.net/exhibit.php?class=3&cat=32",
+    "final": "https://www.hpmuseum.net/exhibit.php?class=3&cat=32",
+    "status": 200,
+    "bytes": 24440,
+    "sha256": "a7be936e66f6b52a3013a6bc0e58b0da4c6d61f8ffcf601ead7ba98412e77912"
+  },
+  {
+    "name": "hpm-cat-33",
+    "url": "https://www.hpmuseum.net/exhibit.php?class=3&cat=33",
+    "final": "https://www.hpmuseum.net/exhibit.php?class=3&cat=33",
+    "status": 200,
+    "bytes": 21211,
+    "sha256": "3003081c3b9da8979dc4500f0002fb5f6d22e50fb4a2a65dc11a3064f36a0d29"
+  },
+  {
+    "name": "hpm-cat-37",
+    "url": "https://www.hpmuseum.net/exhibit.php?class=3&cat=37",
+    "final": "https://www.hpmuseum.net/exhibit.php?class=3&cat=37",
+    "status": 200,
+    "bytes": 20772,
+    "sha256": "ca10a858f7c11a36fc35070afa51a6a73da35bee63ad1ae68079183e4a4ffd86"
+  },
+  {
+    "name": "9845-models",
+    "url": "https://www.hp9845.net/9845/hardware/",
+    "final": "https://www.hp9845.net/9845/hardware/",
+    "status": 200,
+    "bytes": 10377,
+    "sha256": "e6a0111d423045e70f0d1b3bbdcacf6c32f7b7818b403b2ea729697d86040186"
+  },
+  {
+    "name": "wiki-jornada",
+    "url": "https://en.wikipedia.org/wiki/Jornada_(PDA)",
+    "final": "https://en.wikipedia.org/wiki/Jornada_(PDA)",
+    "status": 200,
+    "bytes": 180989,
+    "sha256": "7744b1dd77640c0e0579d497beae4555e497ac762ee2140e34401356860ee684"
+  },
+  {
+    "name": "commons-hp-search",
+    "url": "https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=HP%209845&gsrnamespace=6&gsrlimit=20&prop=imageinfo&iiprop=url%7Cextmetadata&iiurlwidth=700",
+    "final": "https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=HP%209845&gsrnamespace=6&gsrlimit=20&prop=imageinfo&iiprop=url%7Cextmetadata&iiurlwidth=700",
+    "status": 200,
+    "bytes": 78296,
+    "sha256": "986d567a27c48df932a0e3c240139511e14a0ffb8b216364d64dd3a5d888f0ac"
+  },
+  {
+    "name": "hpj9825",
+    "url": "https://www.hparchive.com/Journals/HPJ-1976-06.pdf",
+    "status": 200,
+    "bytes": 37497423,
+    "sha256": "593d3b98ff49ed7b63c54de706a2b6c02958176efb02436a5056777776a05804"
+  },
+  {
+    "name": "netbsd",
+    "url": "https://www.netbsd.org/ports/hp300/",
+    "status": 200,
+    "bytes": 19432,
+    "sha256": "87b4c10d3ca3ae878f723b0b550fc2266b672943fe40d1d2a76ff675be822b88"
+  },
+  {
+    "name": "9845-a",
+    "url": "https://www.hp9845.net/9845/hardware/9845a/",
+    "status": 200,
+    "bytes": 43718,
+    "sha256": "9a89f7c05148db16853cf0cedc8689e5d65b977b93f6477c2b40f3b5cbab8285"
+  },
+  {
+    "name": "9845-b",
+    "url": "https://www.hp9845.net/9845/hardware/9845b/",
+    "status": 200,
+    "bytes": 59923,
+    "sha256": "579210d1bcac2d04caf04d009e68e4a499ca3afec875167f5207457f64532ab4"
+  },
+  {
+    "name": "9845-c",
+    "url": "https://www.hp9845.net/9845/hardware/9845c/",
+    "status": 200,
+    "bytes": 47087,
+    "sha256": "9cdf5430e9d0c66a8c8f7d08f074bd0b1b2af5a96cb38b80d9ba36c83368c0e8"
+  },
+  {
+    "name": "9835",
+    "url": "https://www.hp9845.net/9845/hardware/9835/",
+    "status": 200,
+    "bytes": 27257,
+    "sha256": "e46c34f9bcdd1b993cf71776c161c168d51deeaf102df0fb405772f79dd8a85b"
+  }
+]

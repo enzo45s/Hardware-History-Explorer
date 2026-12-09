@@ -1,0 +1,13 @@
+{
+  "version": "hhe-clock-selections-v1",
+  "selections": [
+    {"manufacturer":"Amstrad","model":"Amstrad CPC464","mhz":4,"source_url":"https://www.museopc.it/computer.php?id=3&imgid=1","reason":"Museo del personal computer: «Basato sul classico Z80 a 4Mhz». Clock nominale già censito; 3,3 MHz non lo sostituisce."},
+    {"manufacturer":"Atari","model":"Falcon030","mhz":16,"reason":"Clock CPU riportato nella scheda tecnica 1000bit; non il clock del core MC68000 della precedente rappresentazione."},
+    {"manufacturer":"Atari","model":"TT030","mhz":32,"reason":"Clock CPU riportato nella scheda tecnica 1000bit; non il clock del core MC68000 della precedente rappresentazione."},
+    {"manufacturer":"Commodore","model":"Commodore 64G","mhz":0.985248,"reason":"Il 64G censito è il modello PAL: si conserva il clock del suo mercato originale, senza applicare al modello la frequenza NTSC generica del 6510."},
+    {"manufacturer":"Fujitsu","model":"FM-NEW7","mhz":2,"reason":"Clock CPU riportato da 1000bit, distinto dal clock non diviso della precedente rappresentazione."},
+    {"manufacturer":"Olivetti","model":"PCS 42","mhz":25,"reason":"Brochure Olivetti PCS 42: configurazione 486SX/25 elencata prima delle varianti DX/DX2."},
+    {"manufacturer":"Olivetti","model":"Prodest PC 1","mhz":8,"reason":"Clock CPU di 8 MHz già censito sia da 1000bit sia dalla voce Wikipedia, distinto dal precedente valore di 16 MHz."},
+    {"manufacturer":"Sun Microsystems","model":"SPARCstation 20","mhz":50,"source_url":"https://groups.google.com/g/comp.sys.sun.hardware/c/NfyG1WgGNzM","expected_values":[20,33,200],"reason":"Comunicato Sun del 29 marzo 1994: SPARCstation 20 di ingresso con SuperSPARC a 50 MHz; i modelli superiori usano 60 MHz. Il precedente 20 MHz non è il clock CPU del modello commerciale."}
+  ]
+}

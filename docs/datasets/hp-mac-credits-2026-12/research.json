@@ -1,0 +1,1678 @@
+{
+  "version": "hp-mac-credits-2026-12-v1",
+  "researched_on": "2026-12-08",
+  "base_owner_export": "catalog-20261207-172345-c132def5",
+  "application_base": "catalog-20261207-digital-v1",
+  "sources": {
+    "hp150": {
+      "title": "HP Computer Museum — 150 Touchscreen (45611A)",
+      "url": "https://www.hpmuseum.net/display_item.php?hw=43",
+      "publisher": "HP Computer Museum",
+      "author": null,
+      "source_type": "website",
+      "access_date": "2026-12-08"
+    },
+    "hp150ii": {
+      "title": "HP Computer Museum — 150 Touchscreen II (45849A)",
+      "url": "https://www.hpmuseum.net/display_item.php?hw=44",
+      "publisher": "HP Computer Museum",
+      "author": null,
+      "source_type": "website",
+      "access_date": "2026-12-08"
+    },
+    "hpwiki": {
+      "title": "Wikipedia — HP-150, architettura e touchscreen",
+      "url": "https://en.wikipedia.org/wiki/HP-150",
+      "publisher": "Wikipedia",
+      "author": "Wikipedia contributors",
+      "source_type": "website",
+      "access_date": "2026-12-08"
+    },
+    "aaa": {
+      "title": "All About Apple museum — attribuzione richiesta per le fotografie",
+      "url": "https://www.allaboutapple.com/",
+      "publisher": "All About Apple museum",
+      "author": null,
+      "source_type": "website",
+      "access_date": "2026-12-08"
+    },
+    "museo8": {
+      "title": "El Museo de los 8 Bits — fotografie di Miguel Durán",
+      "url": "http://www.museo8bits.com/",
+      "publisher": "El Museo de los 8 Bits",
+      "author": "Miguel Durán (museo8bits)",
+      "source_type": "website",
+      "access_date": "2026-12-08"
+    },
+    "merlin": {
+      "title": "Chris’s Acorns — licenza di riutilizzo di testi e fotografie",
+      "url": "https://chrisacorns.computinghistory.org.uk/",
+      "publisher": "Chris’s Acorns",
+      "author": "Chris Whytehead",
+      "source_type": "website",
+      "access_date": "2026-12-08"
+    },
+    "5400": {
+      "title": "EveryMac — Power Macintosh 5400/120",
+      "url": "https://everymac.com/systems/apple/powermac/specs/powermac_5400_120.html",
+      "publisher": "EveryMac",
+      "author": null,
+      "source_type": "website",
+      "access_date": "2026-12-08"
+    },
+    "5400wiki": {
+      "title": "Wikipedia — Power Macintosh 5400",
+      "url": "https://en.wikipedia.org/wiki/Power_Macintosh_5400",
+      "publisher": "Wikipedia",
+      "author": "Wikipedia contributors",
+      "source_type": "website",
+      "access_date": "2026-12-08"
+    },
+    "5500": {
+      "title": "EveryMac — Power Macintosh 5500/225",
+      "url": "https://everymac.com/systems/apple/powermac/specs/powermac_5500_225.html",
+      "publisher": "EveryMac",
+      "author": null,
+      "source_type": "website",
+      "access_date": "2026-12-08"
+    },
+    "5500wiki": {
+      "title": "Wikipedia — Power Macintosh 5500",
+      "url": "https://en.wikipedia.org/wiki/Power_Macintosh_5500",
+      "publisher": "Wikipedia",
+      "author": "Wikipedia contributors",
+      "source_type": "website",
+      "access_date": "2026-12-08"
+    },
+    "6400": {
+      "title": "EveryMac — Power Macintosh 6400/200",
+      "url": "https://everymac.com/systems/apple/powermac/specs/powermac_6400_200.html",
+      "publisher": "EveryMac",
+      "author": null,
+      "source_type": "website",
+      "access_date": "2026-12-08"
+    },
+    "6400wiki": {
+      "title": "Wikipedia — Power Macintosh 6400",
+      "url": "https://en.wikipedia.org/wiki/Power_Macintosh_6400",
+      "publisher": "Wikipedia",
+      "author": "Wikipedia contributors",
+      "source_type": "website",
+      "access_date": "2026-12-08"
+    },
+    "6500": {
+      "title": "EveryMac — Power Macintosh 6500/250",
+      "url": "https://everymac.com/systems/apple/powermac/specs/powermac_6500_250.html",
+      "publisher": "EveryMac",
+      "author": null,
+      "source_type": "website",
+      "access_date": "2026-12-08"
+    },
+    "6500wiki": {
+      "title": "Wikipedia — Power Macintosh 6500",
+      "url": "https://en.wikipedia.org/wiki/Power_Macintosh_6500",
+      "publisher": "Wikipedia",
+      "author": "Wikipedia contributors",
+      "source_type": "website",
+      "access_date": "2026-12-08"
+    }
+  },
+  "models": [
+    {
+      "manufacturer": "HP",
+      "model": "150 Touchscreen",
+      "match_names": [
+        "150 Touchscreen",
+        "HP 150 Touchscreen",
+        "HP-150",
+        "HP150",
+        "45611A"
+      ],
+      "configuration": "150 Touchscreen",
+      "description": "Presentato nel 1983, l’HP 150 integrava computer e monitor da 9 pollici in un contenitore compatto. Il cursore poteva essere comandato interrompendo un reticolo di raggi infrarossi davanti allo schermo: una delle prime applicazioni commerciali del touchscreen nei personal computer. Il processore Intel 8088 a 8 MHz e MS-DOS non implicavano piena compatibilità con l’IBM PC, perché video, firmware e periferiche seguivano soluzioni HP. Fu usato anche come terminale per sistemi aziendali. Nel 1984 la denominazione commerciale divenne Touchscreen; Touchscreen MAX identificava le configurazioni con disco rigido, senza costituire una nuova architettura.",
+      "release_date": "1983",
+      "price": 2795,
+      "currency": "USD",
+      "market": "Stati Uniti",
+      "price_type": "listino 1985",
+      "source": "hp150",
+      "description_source": "hp150",
+      "specifications": [
+        {
+          "component_type": "CPU",
+          "component_name": null,
+          "property_name": "Modello",
+          "numeric_value": null,
+          "text_value": "Intel 8088",
+          "unit": null,
+          "sources": [
+            "hp150"
+          ]
+        },
+        {
+          "component_type": "CPU",
+          "component_name": null,
+          "property_name": "Frequenza",
+          "numeric_value": 8,
+          "text_value": null,
+          "unit": "MHz",
+          "sources": [
+            "hpwiki"
+          ]
+        },
+        {
+          "component_type": "CPU",
+          "component_name": null,
+          "property_name": "Architettura",
+          "numeric_value": null,
+          "text_value": "16 bit, bus dati esterno a 8 bit",
+          "unit": null,
+          "sources": [
+            "hpwiki"
+          ]
+        },
+        {
+          "component_type": "RAM",
+          "component_name": null,
+          "property_name": "Capacità",
+          "numeric_value": 256,
+          "text_value": null,
+          "unit": "KiB",
+          "sources": [
+            "hp150"
+          ]
+        },
+        {
+          "component_type": "RAM",
+          "component_name": null,
+          "property_name": "Espansione massima",
+          "numeric_value": 640,
+          "text_value": null,
+          "unit": "KiB",
+          "sources": [
+            "hpwiki"
+          ]
+        },
+        {
+          "component_type": "Video",
+          "component_name": null,
+          "property_name": "Schermo",
+          "numeric_value": null,
+          "text_value": "CRT monocromatico da 9 pollici",
+          "unit": null,
+          "sources": [
+            "hp150"
+          ]
+        },
+        {
+          "component_type": "Input",
+          "component_name": null,
+          "property_name": "Touchscreen",
+          "numeric_value": null,
+          "text_value": "Reticolo di emettitori e ricevitori a infrarossi davanti allo schermo",
+          "unit": null,
+          "sources": [
+            "hp150"
+          ]
+        },
+        {
+          "component_type": "Software",
+          "component_name": null,
+          "property_name": "Sistema operativo",
+          "numeric_value": null,
+          "text_value": "MS-DOS in versione HP; compatibilità software specifica della piattaforma",
+          "unit": null,
+          "sources": [
+            "hpwiki"
+          ]
+        },
+        {
+          "component_type": "Tastiera",
+          "component_name": null,
+          "property_name": "Interfaccia",
+          "numeric_value": null,
+          "text_value": "Tastiera HP 46010A",
+          "unit": null,
+          "sources": [
+            "hp150"
+          ]
+        },
+        {
+          "component_type": "Archiviazione",
+          "component_name": null,
+          "property_name": "Unità",
+          "numeric_value": null,
+          "text_value": "Unità floppy HP-IB esterne; dischi rigidi nelle configurazioni Touchscreen MAX",
+          "unit": null,
+          "sources": [
+            "hp150"
+          ]
+        },
+        {
+          "component_type": "I/O",
+          "component_name": null,
+          "property_name": "Porte",
+          "numeric_value": null,
+          "text_value": "Due seriali RS-232 (una utilizzabile come RS-422) e HP-IB/IEEE-488",
+          "unit": null,
+          "sources": [
+            "hpwiki"
+          ]
+        },
+        {
+          "component_type": "Video",
+          "component_name": null,
+          "property_name": "Formato testo",
+          "numeric_value": null,
+          "text_value": "80 colonne × 27 righe",
+          "unit": null,
+          "sources": [
+            "hpwiki"
+          ]
+        },
+        {
+          "component_type": "Video",
+          "component_name": null,
+          "property_name": "Risoluzione",
+          "numeric_value": null,
+          "text_value": "512 × 390 pixel",
+          "unit": null,
+          "sources": [
+            "hpwiki"
+          ]
+        }
+      ],
+      "photo": {
+        "remote_url": "https://upload.wikimedia.org/wikipedia/commons/2/21/Hp150_touchscreen_20081129.jpg",
+        "thumbnail_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Hp150_touchscreen_20081129.jpg/960px-Hp150_touchscreen_20081129.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Hp150_touchscreen_20081129.jpg",
+        "author": "Cinecol",
+        "license_name": "CC BY 3.0",
+        "license_url": "https://creativecommons.org/licenses/by/3.0",
+        "caption": "Schermo e rilevamento a infrarossi del primo HP 150. Foto Cinecol."
+      },
+      "fact": "HP Computer Museum riporta introduzione nel 1983 e prezzo di 2.795 USD con riferimento al catalogo 1985, pagina 39. Il prezzo non viene dichiarato come listino verificato del giorno di lancio. La denominazione Touchscreen MAX indica le configurazioni con disco rigido."
+    },
+    {
+      "manufacturer": "HP",
+      "model": "150 Touchscreen II",
+      "match_names": [
+        "150 Touchscreen II",
+        "HP 150 Touchscreen II",
+        "HP-150 II",
+        "HP150II",
+        "45849A"
+      ],
+      "configuration": "150 Touchscreen II",
+      "description": "Il 150 Touchscreen II, introdotto da HP nel 1985, ampliava il progetto del primo HP 150 con un monitor da 12 pollici e quattro slot di espansione. Conservava il processore Intel 8088 e la memoria espandibile fino a 640 KB, ma adottava una tastiera HP-HIL e una sistemazione dei cavi nascosta dietro pannelli posteriori. Il rilevamento a infrarossi diventava un’opzione: il nome Touchscreen II non garantisce quindi che ogni esemplare abbia il sensore installato. L’unità floppy esterna HP 9123 riceveva alimentazione dal computer. La famiglia rimase un sistema MS-DOS con caratteristiche HP, prima che la linea Vectra puntasse sulla compatibilità IBM PC.",
+      "release_date": "1985",
+      "price": 2610,
+      "currency": "USD",
+      "market": "Stati Uniti",
+      "price_type": "listino 1986",
+      "source": "hp150ii",
+      "description_source": "hp150ii",
+      "specifications": [
+        {
+          "component_type": "CPU",
+          "component_name": null,
+          "property_name": "Modello",
+          "numeric_value": null,
+          "text_value": "Intel 8088-2",
+          "unit": null,
+          "sources": [
+            "hp150ii"
+          ]
+        },
+        {
+          "component_type": "CPU",
+          "component_name": null,
+          "property_name": "Frequenza",
+          "numeric_value": 8,
+          "text_value": null,
+          "unit": "MHz",
+          "sources": [
+            "hpwiki"
+          ]
+        },
+        {
+          "component_type": "CPU",
+          "component_name": null,
+          "property_name": "Architettura",
+          "numeric_value": null,
+          "text_value": "16 bit, bus dati esterno a 8 bit",
+          "unit": null,
+          "sources": [
+            "hpwiki"
+          ]
+        },
+        {
+          "component_type": "RAM",
+          "component_name": null,
+          "property_name": "Capacità",
+          "numeric_value": 256,
+          "text_value": null,
+          "unit": "KiB",
+          "sources": [
+            "hp150ii"
+          ]
+        },
+        {
+          "component_type": "RAM",
+          "component_name": null,
+          "property_name": "Espansione massima",
+          "numeric_value": 640,
+          "text_value": null,
+          "unit": "KiB",
+          "sources": [
+            "hp150ii"
+          ]
+        },
+        {
+          "component_type": "Video",
+          "component_name": null,
+          "property_name": "Schermo",
+          "numeric_value": null,
+          "text_value": "CRT monocromatico da 12 pollici",
+          "unit": null,
+          "sources": [
+            "hp150ii"
+          ]
+        },
+        {
+          "component_type": "Input",
+          "component_name": null,
+          "property_name": "Touchscreen",
+          "numeric_value": null,
+          "text_value": "Rilevamento a infrarossi opzionale",
+          "unit": null,
+          "sources": [
+            "hp150ii"
+          ]
+        },
+        {
+          "component_type": "Software",
+          "component_name": null,
+          "property_name": "Sistema operativo",
+          "numeric_value": null,
+          "text_value": "MS-DOS in versione HP; compatibilità software specifica della piattaforma",
+          "unit": null,
+          "sources": [
+            "hpwiki"
+          ]
+        },
+        {
+          "component_type": "Tastiera",
+          "component_name": null,
+          "property_name": "Interfaccia",
+          "numeric_value": null,
+          "text_value": "HP-HIL, versione a 12 V",
+          "unit": null,
+          "sources": [
+            "hp150ii"
+          ]
+        },
+        {
+          "component_type": "Archiviazione",
+          "component_name": null,
+          "property_name": "Unità",
+          "numeric_value": null,
+          "text_value": "Floppy esterne HP 9123 e dischi collegati tramite interfacce HP",
+          "unit": null,
+          "sources": [
+            "hp150ii"
+          ]
+        },
+        {
+          "component_type": "Espansione",
+          "component_name": null,
+          "property_name": "Slot",
+          "numeric_value": 4,
+          "text_value": null,
+          "unit": null,
+          "sources": [
+            "hp150ii"
+          ]
+        }
+      ],
+      "photo": {
+        "remote_url": "https://upload.wikimedia.org/wikipedia/commons/a/ae/HP-HP150II_04.jpg",
+        "thumbnail_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/HP-HP150II_04.jpg/960px-HP-HP150II_04.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:HP-HP150II_04.jpg",
+        "author": "Thomas Schanz",
+        "license_name": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "caption": "HP 150 II, con tastiera e monitor da 12 pollici. Foto Thomas Schanz."
+      },
+      "fact": "HP Computer Museum riporta introduzione nel 1985 e prezzo di 2.610 USD riferito al catalogo 1986, pagina 38. Il touchscreen è opzionale. Alcune fonti secondarie datano l’annuncio del successore al 1984; qui si conserva l’anno di commercializzazione riportato dal museo."
+    },
+    {
+      "manufacturer": "Apple",
+      "model": "Power Macintosh 5400",
+      "match_names": [
+        "Power Macintosh 5400",
+        "Power Macintosh 5400/120",
+        "Macintosh Performa 5400",
+        "Performa 5400"
+      ],
+      "configuration": "5400/120, 16 MB RAM",
+      "description": "Il Power Macintosh 5400 portò nel 1996 il bus PCI nei Macintosh all-in-one destinati soprattutto alle scuole. Sostituiva la precedente famiglia 5200 e combinava il monitor da 15 pollici con il processore PowerPC 603e. Alcuni mercati conobbero lo stesso progetto attraverso i nomi Macintosh Performa 5400 e le relative varianti commerciali. La configurazione qui documentata è la 5400/120 con 16 MB di RAM: memoria, dischi e schede potevano essere aggiornati. La successiva famiglia 5500 conservò l’impostazione integrata, aumentando le prestazioni e le capacità multimediali.",
+      "release_date": "1996-04-13",
+      "price": null,
+      "currency": null,
+      "market": "Stati Uniti",
+      "price_type": "prezzo riportato",
+      "source": "5400",
+      "description_source": "5400wiki",
+      "specifications": [
+        {
+          "component_type": "CPU",
+          "component_name": null,
+          "property_name": "Modello",
+          "numeric_value": null,
+          "text_value": "PowerPC 603e",
+          "unit": null,
+          "sources": [
+            "5400"
+          ]
+        },
+        {
+          "component_type": "CPU",
+          "component_name": null,
+          "property_name": "Frequenza",
+          "numeric_value": 120,
+          "text_value": null,
+          "unit": "MHz",
+          "sources": [
+            "5400"
+          ]
+        },
+        {
+          "component_type": "CPU",
+          "component_name": null,
+          "property_name": "Architettura",
+          "numeric_value": null,
+          "text_value": "32 bit, percorso dati a 64 bit",
+          "unit": null,
+          "sources": [
+            "5400"
+          ]
+        },
+        {
+          "component_type": "RAM",
+          "component_name": null,
+          "property_name": "Capacità",
+          "numeric_value": 16,
+          "text_value": null,
+          "unit": "MiB",
+          "sources": [
+            "5400"
+          ]
+        },
+        {
+          "component_type": "RAM",
+          "component_name": null,
+          "property_name": "Espansione massima",
+          "numeric_value": 136,
+          "text_value": null,
+          "unit": "MiB",
+          "sources": [
+            "5400"
+          ]
+        },
+        {
+          "component_type": "ROM",
+          "component_name": null,
+          "property_name": "Capacità",
+          "numeric_value": 4,
+          "text_value": null,
+          "unit": "MiB",
+          "sources": [
+            "5400"
+          ]
+        },
+        {
+          "component_type": "Memoria",
+          "component_name": null,
+          "property_name": "Organizzazione",
+          "numeric_value": null,
+          "text_value": "2 slot DIMM a 168 pin, 70 ns",
+          "unit": null,
+          "sources": [
+            "5400"
+          ]
+        },
+        {
+          "component_type": "Archiviazione",
+          "component_name": null,
+          "property_name": "Disco",
+          "numeric_value": null,
+          "text_value": "Disco IDE da 1,6 GB",
+          "unit": null,
+          "sources": [
+            "5400"
+          ]
+        },
+        {
+          "component_type": "Archiviazione",
+          "component_name": null,
+          "property_name": "Unità ottica",
+          "numeric_value": null,
+          "text_value": "CD-ROM 4× o 8×, secondo allestimento",
+          "unit": null,
+          "sources": [
+            "5400"
+          ]
+        },
+        {
+          "component_type": "Archiviazione",
+          "component_name": null,
+          "property_name": "Floppy",
+          "numeric_value": null,
+          "text_value": "3,5 pollici, 1,44 MB",
+          "unit": null,
+          "sources": [
+            "5400"
+          ]
+        },
+        {
+          "component_type": "Video",
+          "component_name": null,
+          "property_name": "Display",
+          "numeric_value": null,
+          "text_value": "Monitor RGB integrato da 15 pollici; 640 × 480 a 16 bit, 800 × 600 o 832 × 624 a 8 bit",
+          "unit": null,
+          "sources": [
+            "5400"
+          ]
+        },
+        {
+          "component_type": "Espansione",
+          "component_name": null,
+          "property_name": "Slot",
+          "numeric_value": null,
+          "text_value": "1 PCI, Communication Slot, Video I/O e TV",
+          "unit": null,
+          "sources": [
+            "5400"
+          ]
+        },
+        {
+          "component_type": "I/O",
+          "component_name": null,
+          "property_name": "Porte e rete",
+          "numeric_value": null,
+          "text_value": "ADB, SCSI esterna, due GeoPort seriali, Ethernet 10Base-T",
+          "unit": null,
+          "sources": [
+            "5400"
+          ]
+        },
+        {
+          "component_type": "Telaio",
+          "component_name": null,
+          "property_name": "Formato",
+          "numeric_value": null,
+          "text_value": "All-in-one",
+          "unit": null,
+          "sources": [
+            "5400"
+          ]
+        },
+        {
+          "component_type": "Software",
+          "component_name": null,
+          "property_name": "Sistema operativo",
+          "numeric_value": null,
+          "text_value": "System 7.5.3 – Mac OS 9.1",
+          "unit": null,
+          "sources": [
+            "5400"
+          ]
+        }
+      ],
+      "photo": null,
+      "fact": "La scheda usa una configurazione di riferimento specifica. Altri allestimenti della famiglia possono differire per RAM, disco, frequenza e accessori; non sono trattati come modelli duplicati."
+    },
+    {
+      "manufacturer": "Apple",
+      "model": "Power Macintosh 5500",
+      "match_names": [
+        "Power Macintosh 5500",
+        "Power Macintosh 5500/225",
+        "Macintosh Performa 5500",
+        "Performa 5500"
+      ],
+      "configuration": "5500/225, 32 MB RAM",
+      "description": "Presentato nel febbraio 1997, il Power Macintosh 5500 fu uno degli ultimi Macintosh all-in-one della generazione PowerPC precedente al G3. Manteneva il monitor integrato da 15 pollici e puntava su istruzione e multimedia, con CD-ROM, Ethernet e opzioni di acquisizione video e TV. La configurazione di riferimento è la 5500/225, con PowerPC 603e a 225 MHz e 32 MB di RAM. Esistettero anche altre frequenze e versioni con contenitore nero, commercializzate in alcuni paesi come Director Edition. Nel 1998 la linea lasciò spazio ai nuovi sistemi G3.",
+      "release_date": "1997-02-17",
+      "price": 2000,
+      "currency": "USD",
+      "market": "Stati Uniti",
+      "price_type": "prezzo riportato",
+      "source": "5500",
+      "description_source": "5500wiki",
+      "specifications": [
+        {
+          "component_type": "CPU",
+          "component_name": null,
+          "property_name": "Modello",
+          "numeric_value": null,
+          "text_value": "PowerPC 603e",
+          "unit": null,
+          "sources": [
+            "5500"
+          ]
+        },
+        {
+          "component_type": "CPU",
+          "component_name": null,
+          "property_name": "Frequenza",
+          "numeric_value": 225,
+          "text_value": null,
+          "unit": "MHz",
+          "sources": [
+            "5500"
+          ]
+        },
+        {
+          "component_type": "CPU",
+          "component_name": null,
+          "property_name": "Architettura",
+          "numeric_value": null,
+          "text_value": "32 bit, percorso dati a 64 bit",
+          "unit": null,
+          "sources": [
+            "5500"
+          ]
+        },
+        {
+          "component_type": "RAM",
+          "component_name": null,
+          "property_name": "Capacità",
+          "numeric_value": 32,
+          "text_value": null,
+          "unit": "MiB",
+          "sources": [
+            "5500"
+          ]
+        },
+        {
+          "component_type": "RAM",
+          "component_name": null,
+          "property_name": "Espansione massima",
+          "numeric_value": 128,
+          "text_value": null,
+          "unit": "MiB",
+          "sources": [
+            "5500"
+          ]
+        },
+        {
+          "component_type": "ROM",
+          "component_name": null,
+          "property_name": "Capacità",
+          "numeric_value": 4,
+          "text_value": null,
+          "unit": "MiB",
+          "sources": [
+            "5500"
+          ]
+        },
+        {
+          "component_type": "Memoria",
+          "component_name": null,
+          "property_name": "Organizzazione",
+          "numeric_value": null,
+          "text_value": "2 slot DIMM a 168 pin, 70 ns",
+          "unit": null,
+          "sources": [
+            "5500"
+          ]
+        },
+        {
+          "component_type": "Archiviazione",
+          "component_name": null,
+          "property_name": "Disco",
+          "numeric_value": null,
+          "text_value": "Disco IDE da 2 GB",
+          "unit": null,
+          "sources": [
+            "5500"
+          ]
+        },
+        {
+          "component_type": "Archiviazione",
+          "component_name": null,
+          "property_name": "Unità ottica",
+          "numeric_value": null,
+          "text_value": "CD-ROM 12× di riferimento; disponibili allestimenti 24×",
+          "unit": null,
+          "sources": [
+            "5500"
+          ]
+        },
+        {
+          "component_type": "Archiviazione",
+          "component_name": null,
+          "property_name": "Floppy",
+          "numeric_value": null,
+          "text_value": "3,5 pollici, 1,44 MB",
+          "unit": null,
+          "sources": [
+            "5500"
+          ]
+        },
+        {
+          "component_type": "Video",
+          "component_name": null,
+          "property_name": "Display",
+          "numeric_value": null,
+          "text_value": "Monitor Multiscan RGB integrato da 15 pollici; modalità e profondità colore secondo risoluzione",
+          "unit": null,
+          "sources": [
+            "5500"
+          ]
+        },
+        {
+          "component_type": "Espansione",
+          "component_name": null,
+          "property_name": "Slot",
+          "numeric_value": null,
+          "text_value": "1 PCI, Communication Slot, Video I/O e TV",
+          "unit": null,
+          "sources": [
+            "5500"
+          ]
+        },
+        {
+          "component_type": "I/O",
+          "component_name": null,
+          "property_name": "Porte e rete",
+          "numeric_value": null,
+          "text_value": "ADB, SCSI esterna, due GeoPort seriali, Ethernet 10Base-T",
+          "unit": null,
+          "sources": [
+            "5500"
+          ]
+        },
+        {
+          "component_type": "Telaio",
+          "component_name": null,
+          "property_name": "Formato",
+          "numeric_value": null,
+          "text_value": "All-in-one",
+          "unit": null,
+          "sources": [
+            "5500"
+          ]
+        },
+        {
+          "component_type": "Software",
+          "component_name": null,
+          "property_name": "Sistema operativo",
+          "numeric_value": null,
+          "text_value": "System 7.5.5 – Mac OS 9.1",
+          "unit": null,
+          "sources": [
+            "5500"
+          ]
+        }
+      ],
+      "photo": {
+        "remote_url": "https://upload.wikimedia.org/wikipedia/commons/9/99/Power_Macintosh_5500.png",
+        "thumbnail_url": "https://upload.wikimedia.org/wikipedia/commons/9/99/Power_Macintosh_5500.png",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Power_Macintosh_5500.png",
+        "author": "Ben Boldt",
+        "license_name": "Public domain",
+        "license_url": null,
+        "caption": "Power Macintosh 5500/225 di Ben Boldt, donato alla sua collezione da Lee Kinney."
+      },
+      "fact": "La scheda usa una configurazione di riferimento specifica. Altri allestimenti della famiglia possono differire per RAM, disco, frequenza e accessori; non sono trattati come modelli duplicati."
+    },
+    {
+      "manufacturer": "Apple",
+      "model": "Power Macintosh 6400",
+      "match_names": [
+        "Power Macintosh 6400",
+        "Power Macintosh 6400/200",
+        "Macintosh Performa 6400",
+        "Performa 6400"
+      ],
+      "configuration": "6400/200, 16 MB RAM",
+      "description": "La famiglia 6400 nacque nel 1996 come Macintosh Performa, introducendo un contenitore mini-tower arrotondato con altoparlante integrato. La denominazione Power Macintosh 6400 fu usata anche per configurazioni vendute attraverso altri canali commerciali. Il telaio offriva accesso a due slot PCI e poteva ospitare opzioni multimediali; sarebbe stato riutilizzato dal successivo 6500. La scheda documenta il Power Macintosh 6400/200 da 200 MHz, introdotto nell’ottobre 1996, con 16 MB di RAM e disco IDE da 2,4 GB. Non viene creato un duplicato separato per il solo marchio Performa.",
+      "release_date": "1996-10-23",
+      "price": 2200,
+      "currency": "USD",
+      "market": "Stati Uniti",
+      "price_type": "prezzo riportato",
+      "source": "6400",
+      "description_source": "6400wiki",
+      "specifications": [
+        {
+          "component_type": "CPU",
+          "component_name": null,
+          "property_name": "Modello",
+          "numeric_value": null,
+          "text_value": "PowerPC 603e",
+          "unit": null,
+          "sources": [
+            "6400"
+          ]
+        },
+        {
+          "component_type": "CPU",
+          "component_name": null,
+          "property_name": "Frequenza",
+          "numeric_value": 200,
+          "text_value": null,
+          "unit": "MHz",
+          "sources": [
+            "6400"
+          ]
+        },
+        {
+          "component_type": "CPU",
+          "component_name": null,
+          "property_name": "Architettura",
+          "numeric_value": null,
+          "text_value": "32 bit, percorso dati a 64 bit",
+          "unit": null,
+          "sources": [
+            "6400"
+          ]
+        },
+        {
+          "component_type": "RAM",
+          "component_name": null,
+          "property_name": "Capacità",
+          "numeric_value": 16,
+          "text_value": null,
+          "unit": "MiB",
+          "sources": [
+            "6400"
+          ]
+        },
+        {
+          "component_type": "RAM",
+          "component_name": null,
+          "property_name": "Espansione massima",
+          "numeric_value": 136,
+          "text_value": null,
+          "unit": "MiB",
+          "sources": [
+            "6400"
+          ]
+        },
+        {
+          "component_type": "ROM",
+          "component_name": null,
+          "property_name": "Capacità",
+          "numeric_value": 4,
+          "text_value": null,
+          "unit": "MiB",
+          "sources": [
+            "6400"
+          ]
+        },
+        {
+          "component_type": "Memoria",
+          "component_name": null,
+          "property_name": "Organizzazione",
+          "numeric_value": null,
+          "text_value": "2 slot DIMM a 168 pin, 70 ns",
+          "unit": null,
+          "sources": [
+            "6400"
+          ]
+        },
+        {
+          "component_type": "Archiviazione",
+          "component_name": null,
+          "property_name": "Disco",
+          "numeric_value": null,
+          "text_value": "Disco IDE da 2,4 GB",
+          "unit": null,
+          "sources": [
+            "6400"
+          ]
+        },
+        {
+          "component_type": "Archiviazione",
+          "component_name": null,
+          "property_name": "Unità ottica",
+          "numeric_value": null,
+          "text_value": "CD-ROM 8×",
+          "unit": null,
+          "sources": [
+            "6400"
+          ]
+        },
+        {
+          "component_type": "Archiviazione",
+          "component_name": null,
+          "property_name": "Floppy",
+          "numeric_value": null,
+          "text_value": "3,5 pollici, 1,44 MB",
+          "unit": null,
+          "sources": [
+            "6400"
+          ]
+        },
+        {
+          "component_type": "Video",
+          "component_name": null,
+          "property_name": "Display",
+          "numeric_value": null,
+          "text_value": "Monitor esterno; grafica integrata, modalità secondo risoluzione e profondità colore",
+          "unit": null,
+          "sources": [
+            "6400"
+          ]
+        },
+        {
+          "component_type": "Espansione",
+          "component_name": null,
+          "property_name": "Slot",
+          "numeric_value": null,
+          "text_value": "2 PCI, Communication Slot, Video In e TV",
+          "unit": null,
+          "sources": [
+            "6400"
+          ]
+        },
+        {
+          "component_type": "I/O",
+          "component_name": null,
+          "property_name": "Porte e rete",
+          "numeric_value": null,
+          "text_value": "ADB, SCSI esterna, due GeoPort seriali; modem interno, Ethernet opzionale",
+          "unit": null,
+          "sources": [
+            "6400"
+          ]
+        },
+        {
+          "component_type": "Telaio",
+          "component_name": null,
+          "property_name": "Formato",
+          "numeric_value": null,
+          "text_value": "Mini-tower InstaTower con altoparlante integrato",
+          "unit": null,
+          "sources": [
+            "6400"
+          ]
+        },
+        {
+          "component_type": "Software",
+          "component_name": null,
+          "property_name": "Sistema operativo",
+          "numeric_value": null,
+          "text_value": "System 7.5.3 – Mac OS 9.1",
+          "unit": null,
+          "sources": [
+            "6400"
+          ]
+        }
+      ],
+      "photo": {
+        "remote_url": "https://upload.wikimedia.org/wikipedia/commons/5/50/Macintosh_Performa_6400.jpg",
+        "thumbnail_url": "https://upload.wikimedia.org/wikipedia/commons/5/50/Macintosh_Performa_6400.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Macintosh_Performa_6400.jpg",
+        "author": "Danamania",
+        "license_name": "CC BY-SA 2.5",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.5",
+        "caption": "Macintosh Performa 6400, stesso progetto di contenitore della linea Power Macintosh 6400. Elaborazione di Danamania da una propria fotografia."
+      },
+      "fact": "Il 6400 comparve come Performa nell’agosto 1996; la data del 23 ottobre si riferisce al Power Macintosh 6400/200 documentato da EveryMac."
+    },
+    {
+      "manufacturer": "Apple",
+      "model": "Power Macintosh 6500",
+      "match_names": [
+        "Power Macintosh 6500",
+        "Power Macintosh 6500/250",
+        "Macintosh Performa 6500",
+        "Performa 6500"
+      ],
+      "configuration": "6500/250, 32 MB RAM",
+      "description": "Il Power Macintosh 6500 arrivò nel febbraio 1997 come evoluzione del 6400, del quale conservava il contenitore mini-tower con sistema audio integrato. Aggiornava la piattaforma per applicazioni domestiche, didattiche e multimediali, con grafica dedicata e opzioni video e TV. La configurazione qui documentata è la 6500/250, con PowerPC 603e a 250 MHz e 32 MB di RAM, espandibili a 128 MB. La serie comprendeva allestimenti a velocità e dotazioni differenti; i modelli da 275 e 300 MHz arrivarono dopo quelli iniziali. La famiglia fu sostituita dalla generazione Power Macintosh G3.",
+      "release_date": "1997-02-17",
+      "price": 2100,
+      "currency": "USD",
+      "market": "Stati Uniti",
+      "price_type": "prezzo base riportato",
+      "source": "6500",
+      "description_source": "6500wiki",
+      "specifications": [
+        {
+          "component_type": "CPU",
+          "component_name": null,
+          "property_name": "Modello",
+          "numeric_value": null,
+          "text_value": "PowerPC 603e",
+          "unit": null,
+          "sources": [
+            "6500"
+          ]
+        },
+        {
+          "component_type": "CPU",
+          "component_name": null,
+          "property_name": "Frequenza",
+          "numeric_value": 250,
+          "text_value": null,
+          "unit": "MHz",
+          "sources": [
+            "6500"
+          ]
+        },
+        {
+          "component_type": "CPU",
+          "component_name": null,
+          "property_name": "Architettura",
+          "numeric_value": null,
+          "text_value": "32 bit, percorso dati a 64 bit",
+          "unit": null,
+          "sources": [
+            "6500"
+          ]
+        },
+        {
+          "component_type": "RAM",
+          "component_name": null,
+          "property_name": "Capacità",
+          "numeric_value": 32,
+          "text_value": null,
+          "unit": "MiB",
+          "sources": [
+            "6500"
+          ]
+        },
+        {
+          "component_type": "RAM",
+          "component_name": null,
+          "property_name": "Espansione massima",
+          "numeric_value": 128,
+          "text_value": null,
+          "unit": "MiB",
+          "sources": [
+            "6500"
+          ]
+        },
+        {
+          "component_type": "ROM",
+          "component_name": null,
+          "property_name": "Capacità",
+          "numeric_value": 4,
+          "text_value": null,
+          "unit": "MiB",
+          "sources": [
+            "6500"
+          ]
+        },
+        {
+          "component_type": "Memoria",
+          "component_name": null,
+          "property_name": "Organizzazione",
+          "numeric_value": null,
+          "text_value": "2 slot DIMM a 168 pin, 60 ns",
+          "unit": null,
+          "sources": [
+            "6500"
+          ]
+        },
+        {
+          "component_type": "Archiviazione",
+          "component_name": null,
+          "property_name": "Disco",
+          "numeric_value": null,
+          "text_value": "Disco IDE da 3 GB nella configurazione di riferimento; disponibili allestimenti da 4 GB",
+          "unit": null,
+          "sources": [
+            "6500"
+          ]
+        },
+        {
+          "component_type": "Archiviazione",
+          "component_name": null,
+          "property_name": "Unità ottica",
+          "numeric_value": null,
+          "text_value": "CD-ROM 12× o 24×; Zip 100 in allestimenti previsti dalla fonte",
+          "unit": null,
+          "sources": [
+            "6500"
+          ]
+        },
+        {
+          "component_type": "Archiviazione",
+          "component_name": null,
+          "property_name": "Floppy",
+          "numeric_value": null,
+          "text_value": "3,5 pollici, 1,44 MB",
+          "unit": null,
+          "sources": [
+            "6500"
+          ]
+        },
+        {
+          "component_type": "Video",
+          "component_name": null,
+          "property_name": "Display",
+          "numeric_value": null,
+          "text_value": "Monitor esterno; 2 MB di SGRAM video dedicata",
+          "unit": null,
+          "sources": [
+            "6500"
+          ]
+        },
+        {
+          "component_type": "Espansione",
+          "component_name": null,
+          "property_name": "Slot",
+          "numeric_value": null,
+          "text_value": "2 PCI, Communication Slot, Video In e TV",
+          "unit": null,
+          "sources": [
+            "6500"
+          ]
+        },
+        {
+          "component_type": "I/O",
+          "component_name": null,
+          "property_name": "Porte e rete",
+          "numeric_value": null,
+          "text_value": "ADB, SCSI esterna, due GeoPort seriali; modem nelle versioni consumer, Ethernet opzionale",
+          "unit": null,
+          "sources": [
+            "6500"
+          ]
+        },
+        {
+          "component_type": "Telaio",
+          "component_name": null,
+          "property_name": "Formato",
+          "numeric_value": null,
+          "text_value": "Mini-tower derivato dal 6400 con altoparlante/subwoofer integrato",
+          "unit": null,
+          "sources": [
+            "6500"
+          ]
+        },
+        {
+          "component_type": "Software",
+          "component_name": null,
+          "property_name": "Sistema operativo",
+          "numeric_value": null,
+          "text_value": "System 7.5.5 – Mac OS 9.1",
+          "unit": null,
+          "sources": [
+            "6500"
+          ]
+        }
+      ],
+      "photo": {
+        "remote_url": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Power_Macintosh_6500.png",
+        "thumbnail_url": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Power_Macintosh_6500.png",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Power_Macintosh_6500.png",
+        "author": "Ben Boldt",
+        "license_name": "Public domain",
+        "license_url": null,
+        "caption": "Power Macintosh 6500, foto di Ben Boldt. Il contenitore non identifica da solo la frequenza installata."
+      },
+      "fact": "La scheda usa una configurazione di riferimento specifica. Altri allestimenti della famiglia possono differire per RAM, disco, frequenza e accessori; non sono trattati come modelli duplicati. EveryMac riporta 2.100, 2.300 e 2.600 USD per diversi allestimenti del 6500/250: qui si conserva il prezzo base riportato, senza estenderlo agli allestimenti superiori."
+    }
+  ],
+  "credit_updates": [
+    {
+      "image_id": 550,
+      "computer_id": 128,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Apple3.jpg",
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Apple3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "local_filename": null,
+      "expected": {
+        "author": null
+      },
+      "update": {
+        "author": "Alexander Schaelss"
+      },
+      "attribution_links": [],
+      "evidence": "Autore/attribuzione dichiarati nel wikitesto, nella descrizione originale o nel template di autorizzazione Commons."
+    },
+    {
+      "image_id": 573,
+      "computer_id": 303,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Commodore_4032.jpg",
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Commodore_4032.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "local_filename": null,
+      "expected": {
+        "author": null
+      },
+      "update": {
+        "author": "Malcolm Farmer"
+      },
+      "attribution_links": [],
+      "evidence": "Autore/attribuzione dichiarati nel wikitesto, nella descrizione originale o nel template di autorizzazione Commons."
+    },
+    {
+      "image_id": 598,
+      "computer_id": 240,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Atari_Portfolio.jpg",
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Atari_Portfolio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "local_filename": null,
+      "expected": {
+        "author": null
+      },
+      "update": {
+        "author": "Nagyvili"
+      },
+      "attribution_links": [],
+      "evidence": "Autore/attribuzione dichiarati nel wikitesto, nella descrizione originale o nel template di autorizzazione Commons."
+    },
+    {
+      "image_id": 630,
+      "computer_id": 188,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Macplus.jpg",
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/7/77/Macplus.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "local_filename": null,
+      "expected": {
+        "author": null
+      },
+      "update": {
+        "author": "Alexander Schaelss"
+      },
+      "attribution_links": [],
+      "evidence": "Autore/attribuzione dichiarati nel wikitesto, nella descrizione originale o nel template di autorizzazione Commons."
+    },
+    {
+      "image_id": 634,
+      "computer_id": 581,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Enterprise128_01.jpg",
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/0/04/Enterprise128_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "local_filename": null,
+      "expected": {
+        "author": null
+      },
+      "update": {
+        "author": "Miguel Durán (museo8bits) — El Museo de los 8 Bits"
+      },
+      "attribution_links": [
+        "museo8"
+      ],
+      "evidence": "Autore/attribuzione dichiarati nel wikitesto, nella descrizione originale o nel template di autorizzazione Commons. Conservato il collegamento al sito richiesto dall’autore."
+    },
+    {
+      "image_id": 635,
+      "computer_id": 580,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Enterprise128_01.jpg",
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/0/04/Enterprise128_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "local_filename": null,
+      "expected": {
+        "author": null
+      },
+      "update": {
+        "author": "Miguel Durán (museo8bits) — El Museo de los 8 Bits"
+      },
+      "attribution_links": [
+        "museo8"
+      ],
+      "evidence": "Autore/attribuzione dichiarati nel wikitesto, nella descrizione originale o nel template di autorizzazione Commons. Conservato il collegamento al sito richiesto dall’autore."
+    },
+    {
+      "image_id": 681,
+      "computer_id": 220,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Beige_Power_Macintosh_G3_Minitower.jpg",
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Beige_Power_Macintosh_G3_Minitower.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "local_filename": null,
+      "expected": {
+        "author": null
+      },
+      "update": {
+        "author": "AV Monteux (Klodo6975)"
+      },
+      "attribution_links": [],
+      "evidence": "Autore/attribuzione dichiarati nel wikitesto, nella descrizione originale o nel template di autorizzazione Commons."
+    },
+    {
+      "image_id": 697,
+      "computer_id": 167,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Macintosh_Classic_2.jpg",
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/0/01/Macintosh_Classic_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "local_filename": null,
+      "expected": {
+        "author": null
+      },
+      "update": {
+        "author": "Danamania"
+      },
+      "attribution_links": [],
+      "evidence": "Autore/attribuzione dichiarati nel wikitesto, nella descrizione originale o nel template di autorizzazione Commons."
+    },
+    {
+      "image_id": 701,
+      "computer_id": 182,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Macintosh_LC_II.jpg",
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Macintosh_LC_II.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "local_filename": null,
+      "expected": {
+        "author": null
+      },
+      "update": {
+        "author": "All About Apple museum (allaboutapple.com)"
+      },
+      "attribution_links": [
+        "aaa"
+      ],
+      "evidence": "Autore/attribuzione dichiarati nel wikitesto, nella descrizione originale o nel template di autorizzazione Commons. Attribuzione collettiva al museo come indicato nel template con autorizzazione VRT 2010010310012264; nessun fotografo individuale inventato."
+    },
+    {
+      "image_id": 705,
+      "computer_id": 216,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Se30.jpg",
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/d/db/Se30.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "local_filename": null,
+      "expected": {
+        "author": null,
+        "caption": "Se30.jpg"
+      },
+      "update": {
+        "author": "Danamania",
+        "caption": "Illustrazione di Danamania: fotografia di un Macintosh SE modificata digitalmente per rappresentare un SE/30. CC BY-SA 2.5."
+      },
+      "attribution_links": [],
+      "evidence": "Autore/attribuzione dichiarati nel wikitesto, nella descrizione originale o nel template di autorizzazione Commons. La prima revisione del 9 novembre 2006 è di Danamania e contiene la dichiarazione di lavoro proprio."
+    },
+    {
+      "image_id": 706,
+      "computer_id": 178,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Macintosh_IIx.jpg",
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Macintosh_IIx.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "local_filename": null,
+      "expected": {
+        "author": null
+      },
+      "update": {
+        "author": "All About Apple museum (allaboutapple.com)"
+      },
+      "attribution_links": [
+        "aaa"
+      ],
+      "evidence": "Autore/attribuzione dichiarati nel wikitesto, nella descrizione originale o nel template di autorizzazione Commons. Attribuzione collettiva al museo come indicato nel template con autorizzazione VRT 2010010310012264; nessun fotografo individuale inventato."
+    },
+    {
+      "image_id": 707,
+      "computer_id": 176,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Macintosh_IIvi.jpg",
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Macintosh_IIvi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "local_filename": null,
+      "expected": {
+        "author": null
+      },
+      "update": {
+        "author": "All About Apple museum (allaboutapple.com)"
+      },
+      "attribution_links": [
+        "aaa"
+      ],
+      "evidence": "Autore/attribuzione dichiarati nel wikitesto, nella descrizione originale o nel template di autorizzazione Commons. Attribuzione collettiva al museo come indicato nel template con autorizzazione VRT 2010010310012264; nessun fotografo individuale inventato."
+    },
+    {
+      "image_id": 708,
+      "computer_id": 166,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Macintosh_classic.jpg",
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Macintosh_classic.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "local_filename": null,
+      "expected": {
+        "author": null
+      },
+      "update": {
+        "author": "Alexander Schaelss"
+      },
+      "attribution_links": [],
+      "evidence": "Autore/attribuzione dichiarati nel wikitesto, nella descrizione originale o nel template di autorizzazione Commons."
+    },
+    {
+      "image_id": 710,
+      "computer_id": 177,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Macintosh_IIvx.jpg",
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Macintosh_IIvx.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "local_filename": null,
+      "expected": {
+        "author": null
+      },
+      "update": {
+        "author": "All About Apple museum (allaboutapple.com)"
+      },
+      "attribution_links": [
+        "aaa"
+      ],
+      "evidence": "Autore/attribuzione dichiarati nel wikitesto, nella descrizione originale o nel template di autorizzazione Commons. Attribuzione collettiva al museo come indicato nel template con autorizzazione VRT 2010010310012264; nessun fotografo individuale inventato."
+    },
+    {
+      "image_id": 711,
+      "computer_id": 164,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Macintosh_Quadra_610.jpg",
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Macintosh_Quadra_610.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "local_filename": null,
+      "expected": {
+        "author": null
+      },
+      "update": {
+        "author": "All About Apple museum (allaboutapple.com)"
+      },
+      "attribution_links": [
+        "aaa"
+      ],
+      "evidence": "Autore/attribuzione dichiarati nel wikitesto, nella descrizione originale o nel template di autorizzazione Commons. Attribuzione collettiva al museo come indicato nel template con autorizzazione VRT 2010010310012264; nessun fotografo individuale inventato."
+    },
+    {
+      "image_id": 714,
+      "computer_id": 255,
+      "source_url": "https://chrisacorns.computinghistory.org.uk/Computers/BT_MerlinM2105.html",
+      "remote_url": "https://chrisacorns.computinghistory.org.uk/Pics/bt_merlinm2105A.jpg",
+      "local_filename": null,
+      "expected": {
+        "license_name": "",
+        "license_url": null
+      },
+      "update": {
+        "license_name": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/"
+      },
+      "attribution_links": [
+        "merlin"
+      ],
+      "evidence": "La sezione «License to reuse» del sito Chris’s Acorns include esplicitamente testi e fotografie, salvo eccezioni; foto dell’autore già accreditato Chris Whytehead."
+    },
+    {
+      "image_id": 755,
+      "computer_id": 1356,
+      "source_url": "https://www.1000bit.it/scheda.asp?id=576",
+      "remote_url": "https://www.1000bit.it/lista/g/general_processor/gp_mt.jpg",
+      "local_filename": null,
+      "expected": {
+        "author": null
+      },
+      "update": {
+        "author": "Piero Andreini"
+      },
+      "attribution_links": [],
+      "evidence": "Didascalia «Picture by Piero Andreini» accanto alla foto esatta su 1000bit; condizioni di riutilizzo già registrate conservate."
+    },
+    {
+      "image_id": 758,
+      "computer_id": 1358,
+      "source_url": "https://www.1000bit.it/scheda.asp?id=171",
+      "remote_url": "https://www.1000bit.it/lista/g/general_processor/img-20181102-wa0008.jpg",
+      "local_filename": null,
+      "expected": {
+        "author": null
+      },
+      "update": {
+        "author": "Piero Andreini"
+      },
+      "attribution_links": [],
+      "evidence": "Didascalia «Picture by Piero Andreini» accanto alla foto esatta su 1000bit; condizioni di riutilizzo già registrate conservate."
+    },
+    {
+      "image_id": 889,
+      "computer_id": 451,
+      "source_url": "https://retroordenadoresorty.blogspot.com/2024/10/fenner-personal-computer-dpc-200-qwerty.html",
+      "remote_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhkkoiEzxz0unJ9eztDjcP7QhkXlT_IpcZtlqH4OxqUqwwbOf0od80Dv-C2q3gAK-WoCscLC_5CxDCUVClZ97LXR1sAfQtWP2MQt0WlpKj2sVnvUcHHiHSoWWTm38OVKCAaszHeXtqSAF5KpjqVRojqayD1mIlwVSKdzFVEUdlluncdSr5KNl6N1JTD7tzo/w400-h191/Fenner%20DPC%20200%20F1.jpg",
+      "local_filename": null,
+      "expected": {
+        "author": "",
+        "license_name": "",
+        "license_url": null
+      },
+      "update": {
+        "author": "José Antonio Ortigueira Amor",
+        "license_name": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "attribution_links": [],
+      "evidence": "Firma del post, biografia dell’autore e licenza CC BY 4.0 esplicita per le fotografie del blog."
+    },
+    {
+      "image_id": 892,
+      "computer_id": 310,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Cbm710_ta.jpg",
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Cbm710_ta.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "local_filename": null,
+      "expected": {
+        "author": null
+      },
+      "update": {
+        "author": "Taubem"
+      },
+      "attribution_links": [],
+      "evidence": "Autore/attribuzione dichiarati nel wikitesto, nella descrizione originale o nel template di autorizzazione Commons."
+    },
+    {
+      "image_id": 893,
+      "computer_id": 309,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Cbm710_ta.jpg",
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Cbm710_ta.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "local_filename": null,
+      "expected": {
+        "author": null
+      },
+      "update": {
+        "author": "Taubem"
+      },
+      "attribution_links": [],
+      "evidence": "Autore/attribuzione dichiarati nel wikitesto, nella descrizione originale o nel template di autorizzazione Commons."
+    },
+    {
+      "image_id": 901,
+      "computer_id": 1040,
+      "source_url": "https://commons.wikimedia.org/wiki/File:TRS-80_MC-10_Microcomputer.jpg",
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/5/59/TRS-80_MC-10_Microcomputer.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "local_filename": null,
+      "expected": {
+        "author": null
+      },
+      "update": {
+        "author": "Simon South"
+      },
+      "attribution_links": [],
+      "evidence": "Autore/attribuzione dichiarati nel wikitesto, nella descrizione originale o nel template di autorizzazione Commons."
+    },
+    {
+      "image_id": 902,
+      "computer_id": 967,
+      "source_url": "https://commons.wikimedia.org/wiki/File:MSX-Hit_Bit_HB-75P.jpg",
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/9/93/MSX-Hit_Bit_HB-75P.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "local_filename": null,
+      "expected": {
+        "author": null
+      },
+      "update": {
+        "author": "Eike Sauer"
+      },
+      "attribution_links": [],
+      "evidence": "Autore/attribuzione dichiarati nel wikitesto, nella descrizione originale o nel template di autorizzazione Commons."
+    },
+    {
+      "image_id": 903,
+      "computer_id": 968,
+      "source_url": "https://commons.wikimedia.org/wiki/File:MSX-Hit_Bit_HB-75P.jpg",
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/9/93/MSX-Hit_Bit_HB-75P.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "local_filename": null,
+      "expected": {
+        "author": null
+      },
+      "update": {
+        "author": "Eike Sauer"
+      },
+      "attribution_links": [],
+      "evidence": "Autore/attribuzione dichiarati nel wikitesto, nella descrizione originale o nel template di autorizzazione Commons."
+    }
+  ],
+  "unresolved_credits": [
+    {
+      "image_id": 40,
+      "model": "Atom",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Acorn_atom_zx1.jpg",
+      "reason": "Le fonti consultate non identificano con sufficiente certezza il fotografo o una licenza applicabile. Uploader, autore del sito e museo ospitante non vengono equiparati automaticamente al fotografo."
+    },
+    {
+      "image_id": 637,
+      "model": "M240",
+      "source_url": "https://baldi.it/storia-dei-personal-computer-olivetti/",
+      "reason": "Le fonti consultate non identificano con sufficiente certezza il fotografo o una licenza applicabile. Uploader, autore del sito e museo ospitante non vengono equiparati automaticamente al fotografo."
+    },
+    {
+      "image_id": 684,
+      "model": "Do-Do",
+      "source_url": "https://www.facebook.com/groups/5251478676/?multi_permalinks=10161457371078677",
+      "reason": "Fotografo o licenza individuale non documentati nelle fonti consultate. Per Bungo e Do-Do il proprietario conferma reperimento da Facebook e siti vari, senza indicazione di autorizzazione; nessuna licenza inferita."
+    },
+    {
+      "image_id": 685,
+      "model": "Do-Do",
+      "source_url": "https://www.facebook.com/groups/5251478676/posts/10165820958023677/",
+      "reason": "Fotografo o licenza individuale non documentati nelle fonti consultate. Per Bungo e Do-Do il proprietario conferma reperimento da Facebook e siti vari, senza indicazione di autorizzazione; nessuna licenza inferita."
+    },
+    {
+      "image_id": 715,
+      "model": "Bungo mini 5SX",
+      "source_url": null,
+      "reason": "Fotografo o licenza individuale non documentati nelle fonti consultate. Per Bungo e Do-Do il proprietario conferma reperimento da Facebook e siti vari, senza indicazione di autorizzazione; nessuna licenza inferita."
+    },
+    {
+      "image_id": 716,
+      "model": "Etikettendrucker 6240",
+      "source_url": "https://retroport.de/sx64-tesa-etiketten/",
+      "reason": "Le fonti consultate non identificano con sufficiente certezza il fotografo o una licenza applicabile. Uploader, autore del sito e museo ospitante non vengono equiparati automaticamente al fotografo."
+    },
+    {
+      "image_id": 717,
+      "model": "S6000",
+      "source_url": "https://www.museodelcalcolatore.it/singolo.php?cod=593&ord=1",
+      "reason": "Le fonti consultate non identificano con sufficiente certezza il fotografo o una licenza applicabile. Uploader, autore del sito e museo ospitante non vengono equiparati automaticamente al fotografo."
+    },
+    {
+      "image_id": 756,
+      "model": "Modello T",
+      "source_url": "https://www.1000bit.it/scheda.asp?id=1528",
+      "reason": "Le fonti consultate non identificano con sufficiente certezza il fotografo o una licenza applicabile. Uploader, autore del sito e museo ospitante non vengono equiparati automaticamente al fotografo."
+    },
+    {
+      "image_id": 1115,
+      "model": "ThinkPad 600",
+      "source_url": "https://www.thinkwiki.org/w/index.php?title=File:ThinkPad600.jpg&oldid=15650",
+      "reason": "Le fonti consultate non identificano con sufficiente certezza il fotografo o una licenza applicabile. Uploader, autore del sito e museo ospitante non vengono equiparati automaticamente al fotografo."
+    },
+    {
+      "image_id": 1117,
+      "model": "GIGI",
+      "source_url": "https://terminals-wiki.org/wiki/index.php?title=File:DEC_VK100_221638651686-4.jpg&oldid=11896",
+      "reason": "Le fonti consultate non identificano con sufficiente certezza il fotografo o una licenza applicabile. Uploader, autore del sito e museo ospitante non vengono equiparati automaticamente al fotografo."
+    }
+  ],
+  "missing_new_photos": [
+    "Power Macintosh 5400"
+  ],
+  "policy": "Sei nuovi modelli, senza duplicare allestimenti per sola RAM o disco. Una configurazione di riferimento per scheda, CPU e frequenza separate, dati e fotografie con fonti. Correzione dei crediti solo sulle immagini riconosciute, preservando modifiche locali; nessuna licenza o paternità inventata."
+}

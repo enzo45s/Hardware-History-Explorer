@@ -1,0 +1,68 @@
+{
+  "base_release": "catalog-20261207-rs6000-v1",
+  "release": "catalog-20261207-digital-v1",
+  "systems": 1104,
+  "new_alpha_id": 1373,
+  "added_photos": 8,
+  "removed_wrong_auto_images": [
+    744
+  ],
+  "counts": {
+    "categories": 14,
+    "manufacturers": 161,
+    "markets": 19,
+    "sources": 7525,
+    "computers": 1104,
+    "manufacturer_sources": 350,
+    "computer_aliases": 135,
+    "computer_category": 1107,
+    "computer_images": 902,
+    "computer_sources": 5559,
+    "configurations": 1151,
+    "facts": 1050,
+    "releases": 1130,
+    "reviews": 0,
+    "sales": 0,
+    "fact_sources": 1052,
+    "release_sources": 1886,
+    "review_sources": 0,
+    "sale_sources": 0,
+    "specifications": 9082,
+    "specification_sources": 11347
+  },
+  "local_media_files": 5,
+  "external_images": 897,
+  "images_with_incomplete_credits": 34,
+  "pdp11_year": 1970,
+  "pdp11_announcement": "1970-01",
+  "new_alpha_configuration": "200 4/233",
+  "other_systems_unchanged": true,
+  "idempotent": true,
+  "published_data_idempotent_without_private_audit": true,
+  "personal_legacy_photos_preserved": true,
+  "ambiguity_rejected": true,
+  "transaction_rollback_verified": true,
+  "api_verified": true,
+  "unresolved_photos": [
+    "DEC 2000 Model 300 AXP",
+    "DEC 2000 Model 500 AXP",
+    "DECpc AXP 150",
+    "DECmate III",
+    "MicroVAX 3500"
+  ],
+  "gigi_credit_limitation": "Fotografo non identificato; solo politica generale CC BY-SA 3.0 di Terminals Wiki, nessuna dichiarazione specifica per la foto eBay.",
+  "updater_sha256": "2c1096fdf59620b843031f898193d6ec2cbe7cfb949ce84b64eba5e4bd8d3644",
+  "package_tests": {
+    "passed": 12,
+    "database": "SQLite"
+  },
+  "docker": {
+    "image_built": true,
+    "fresh_boot_verified": true,
+    "second_boot_verified": true,
+    "standalone_helper_on_public_catalog_noop": true,
+    "systems": 1104,
+    "images": 902
+  },
+  "catalog_gzip_sha256": "947c010d75747f3b995054501c834ec9d2bbea4b4ee47780fbe11f0b396c52b1"
+}

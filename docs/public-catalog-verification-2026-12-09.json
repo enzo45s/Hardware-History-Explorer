@@ -1,0 +1,1146 @@
+{
+  "date": "2026-12-09",
+  "production_catalog": {
+    "source": "Database locale del proprietario sul Mac",
+    "status": "Ultimo export del Mac copiato integralmente; contenuto identico alla precedente release HP, nessuna correzione riapplicata",
+    "release": "catalog-20261209-121125-8b017c15",
+    "cloud_test_catalog_committed": false,
+    "counts": {
+      "categories": 14,
+      "manufacturers": 161,
+      "markets": 19,
+      "sources": 7529,
+      "computers": 1102,
+      "manufacturer_sources": 350,
+      "computer_aliases": 144,
+      "computer_category": 1105,
+      "computer_images": 908,
+      "computer_sources": 5588,
+      "configurations": 1149,
+      "facts": 1049,
+      "releases": 1127,
+      "reviews": 0,
+      "sales": 0,
+      "fact_sources": 1051,
+      "release_sources": 1876,
+      "review_sources": 0,
+      "sale_sources": 0,
+      "specifications": 9138,
+      "specification_sources": 11403
+    },
+    "base_release": "catalog-20261209-121125-8b017c15",
+    "base_archive_sha256": "dd03e022d51651ca5ef730d711d0a8ab9474b296deaab311197420dbf7eb56b5",
+    "previous_release": "catalog-20261208-hp-completion-v1",
+    "previous_owner_base": {
+      "release": "catalog-20261207-172345-c132def5",
+      "archive_sha256": "45d9c23bcdfc708d870628708fd509674b02487b8974582a4eefcd0c79171d52"
+    }
+  },
+  "checks": {
+    "backend_sqlite_full": {
+      "passed": 846,
+      "skipped": 4
+    },
+    "backend_publication_final_sqlite": {
+      "passed": 11
+    },
+    "backend_postgresql_publication_and_regressions": {
+      "passed": 32
+    },
+    "tool_unit_tests": {
+      "passed": 13
+    },
+    "frontend_tests": {
+      "passed": 91
+    },
+    "frontend_build": "passed",
+    "docker_compose_configuration": "passed",
+    "docker_api_build": "passed",
+    "installed_python_dependencies": "35 packages compatible",
+    "powershell_7_export_end_to_end": {
+      "environment": "Linux Docker, PowerShell 7",
+      "source": "Istanza sintetica isolata",
+      "systems": 10,
+      "manufacturers": 8,
+      "result": "ZIP generato tramite Export-HheCatalog.ps1"
+    },
+    "read_only_cloud_test_roundtrip": {
+      "systems": 1159,
+      "manufacturers": 190,
+      "source_database_changed": false,
+      "public_api_content_differences": 0,
+      "comparison": "Tutte le schede; escluse impronte operative catalog_data, normalizzato solo l'ordine delle relazioni SQL prive di ordinamento",
+      "docker_first_boot": "passed",
+      "artifacts": "Conservati soltanto fuori dai percorsi pubblicati"
+    },
+    "privacy_and_integrity_tests": [
+      "Originali, code, note private delle associazioni e chiavi esclusi",
+      "Crediti di testi e immagini conservati",
+      "Licenze conservate anche alla ripubblicazione",
+      "Fotografie e miniature locali referenziate incluse; file non usati esclusi",
+      "Archivio esistente o svuotato intenzionalmente non sovrascritto",
+      "Avvii successivi idempotenti e sequenze PostgreSQL aggiornate",
+      "Hash, percorsi e URL non validi rifiutati",
+      "Rollback di dati e nuove fotografie in caso di errore",
+      "Pacchetti precedenti mai sovrascritti"
+    ],
+    "owner_catalog_postgresql": {
+      "release": "catalog-20261207-172345-c132def5",
+      "counts": {
+        "categories": 14,
+        "manufacturers": 161,
+        "markets": 19,
+        "sources": 7496,
+        "computers": 1102,
+        "manufacturer_sources": 350,
+        "computer_aliases": 135,
+        "computer_category": 1105,
+        "computer_images": 890,
+        "computer_sources": 5515,
+        "configurations": 1149,
+        "facts": 1039,
+        "releases": 1127,
+        "reviews": 0,
+        "sales": 0,
+        "fact_sources": 1039,
+        "release_sources": 1878,
+        "review_sources": 0,
+        "sale_sources": 0,
+        "specifications": 9029,
+        "specification_sources": 11289
+      },
+      "all_public_rows_equal_to_bundle": true,
+      "api_details_verified": 1102,
+      "local_media_verified": 5,
+      "startup_cycles": 2,
+      "idempotent": true,
+      "private_import_jobs": 0,
+      "postgresql_sequences": "passed",
+      "image_credits_missing": 32
+    },
+    "full_archive_transfer": "passed: synthetic isolated projects, safety recovery, invalid dump rollback, empty archive preserved",
+    "owner_catalog_sqlite_tests": {
+      "passed": 12
+    },
+    "owner_catalog_postgresql_tests": {
+      "passed": 12
+    },
+    "owner_catalog_docker_compose": {
+      "status": "passed",
+      "startup": "automatic from image on empty PostgreSQL",
+      "frontend_http": 200,
+      "api_http": 200,
+      "systems": 1102,
+      "manufacturers": 161,
+      "local_media_verified": 5
+    },
+    "spectrum_update": {
+      "base_release": "catalog-20261207-172345-c132def5",
+      "release": "catalog-20261207-spectrum-v1",
+      "created": 1,
+      "updated": 2,
+      "ids": {
+        "ZX Spectrum +2": 125,
+        "ZX Spectrum +3": 127,
+        "ZX Spectrum+": 1372
+      },
+      "unrelated_public_rows_unchanged": true,
+      "idempotent": true,
+      "api_verified": true,
+      "export": {
+        "release": "catalog-20261207-spectrum-v1",
+        "systems": 1103,
+        "manufacturers": 161,
+        "local_media_files": 5,
+        "external_images": 884,
+        "images_with_incomplete_credits": 32
+      },
+      "counts": {
+        "categories": 14,
+        "manufacturers": 161,
+        "markets": 19,
+        "sources": 7502,
+        "computers": 1103,
+        "manufacturer_sources": 350,
+        "computer_aliases": 135,
+        "computer_category": 1106,
+        "computer_images": 889,
+        "computer_sources": 5521,
+        "configurations": 1150,
+        "facts": 1042,
+        "releases": 1128,
+        "reviews": 0,
+        "sales": 0,
+        "fact_sources": 1042,
+        "release_sources": 1884,
+        "review_sources": 0,
+        "sale_sources": 0,
+        "specifications": 9047,
+        "specification_sources": 11311
+      },
+      "image_count": 889,
+      "local_photos_unchanged": true,
+      "ram_capacities_bytes": {
+        "ZX Spectrum+": 49152,
+        "ZX Spectrum +2": 131072,
+        "ZX Spectrum +3": 131072
+      },
+      "downloadable_update_sha256": "1a054b7a870514ed1793ec35b0ba8a5256e80a10257f676f0e426fde87e4fb97",
+      "live_sources_checked": [
+        "https://it.wikipedia.org/wiki/ZX_Spectrum",
+        "https://en.wikipedia.org/wiki/ZX_Spectrum",
+        "https://worldofspectrum.org/ZXSpectrum128+3Manual/chapter8pt24.html",
+        "https://worldofspectrum.org/ZXSpectrum128+3Manual/chapter5.html",
+        "https://worldofspectrum.org/ZXSpectrum128+3Manual/chapter10.html",
+        "https://worldofspectrum.org/faq/reference/128kreference.htm",
+        "https://commons.wikimedia.org/wiki/File:ZX_Spectrum%2B.jpg"
+      ],
+      "limitations": [
+        "Prezzo +2: 149 GBP riportato per il 1986, non indicato come prezzo di lancio.",
+        "I dati locali sul Mac cambiano soltanto eseguendo l’aggiornamento: il caricatore iniziale non sovrascrive database esistenti."
+      ],
+      "package_tests": {
+        "passed": 12
+      },
+      "docker_first_boot": {
+        "passed": true,
+        "systems": 1103,
+        "spectrum_dates": [
+          1984,
+          1986,
+          1987
+        ]
+      }
+    },
+    "ibm_photos": {
+      "base_release": "catalog-20261207-spectrum-v1",
+      "systems": 1103,
+      "ibm_systems": 33,
+      "initial_missing": 12,
+      "remaining_missing": [
+        "PS/2 Model 35 SX",
+        "IBM RT PC Model 010",
+        "IBM RT PC Model 015",
+        "RS/6000 Type 7009 Model C10 Server",
+        "PS/1 Model 2121",
+        "PS/1 Model 2133",
+        "PS/2 Note N51 SX",
+        "PS/note 182"
+      ],
+      "added_photos": 8,
+      "removed_wrong_auto_photos": [
+        366,
+        733,
+        745
+      ],
+      "hardware_and_non_ibm_rows_unchanged": true,
+      "idempotent": true,
+      "custom_legacy_protection": true,
+      "missing_models_preserved": true,
+      "ambiguity_rollback": true,
+      "api_verified": true,
+      "export": {
+        "release": "catalog-20261207-ibm-photos-v1",
+        "systems": 1103,
+        "manufacturers": 161,
+        "local_media_files": 5,
+        "external_images": 889,
+        "images_with_incomplete_credits": 33
+      },
+      "updater_sha256": "a5b6089004d305df1503c33ce6447090aa73f92841adaea9b604bde30fec0f90",
+      "counts": {
+        "categories": 14,
+        "manufacturers": 161,
+        "markets": 19,
+        "sources": 7513,
+        "computers": 1103,
+        "manufacturer_sources": 350,
+        "computer_aliases": 135,
+        "computer_category": 1106,
+        "computer_images": 894,
+        "computer_sources": 5536,
+        "configurations": 1150,
+        "facts": 1042,
+        "releases": 1128,
+        "reviews": 0,
+        "sales": 0,
+        "fact_sources": 1042,
+        "release_sources": 1884,
+        "review_sources": 0,
+        "sale_sources": 0,
+        "specifications": 9047,
+        "specification_sources": 11311
+      },
+      "image_count": 894,
+      "incomplete_image_credits": [
+        40,
+        550,
+        573,
+        598,
+        630,
+        634,
+        635,
+        637,
+        681,
+        684,
+        685,
+        697,
+        701,
+        705,
+        706,
+        707,
+        708,
+        710,
+        711,
+        714,
+        715,
+        716,
+        717,
+        755,
+        756,
+        758,
+        889,
+        892,
+        893,
+        901,
+        902,
+        903,
+        1115
+      ],
+      "package_tests": {
+        "passed": 12
+      },
+      "docker_first_boot": {
+        "passed": true,
+        "systems": 1103,
+        "ibm_covers_checked": true
+      },
+      "url_checks": {
+        "original_covers": 21,
+        "original_http_200": 21,
+        "selected_distinct_images": 6,
+        "selected_http_200": 6
+      }
+    },
+    "rs6000_update": {
+      "base_release": "catalog-20261207-ibm-photos-v1",
+      "computer_id": 568,
+      "same_computer_id": true,
+      "other_systems_unchanged": true,
+      "specifications": 18,
+      "announcement_date": "1990-02-15",
+      "release_year": 1990,
+      "price_usd": 36935,
+      "photo_scope": "7013 chassis; submodel unidentified",
+      "idempotent": true,
+      "published_data_idempotent_without_private_audit": true,
+      "ambiguity_rejected": true,
+      "transaction_rollback_verified": true,
+      "obsolete_import_identity_and_claims_retired": true,
+      "api_verified": true,
+      "counts": {
+        "categories": 14,
+        "manufacturers": 161,
+        "markets": 19,
+        "sources": 7513,
+        "computers": 1103,
+        "manufacturer_sources": 350,
+        "computer_aliases": 135,
+        "computer_category": 1106,
+        "computer_images": 895,
+        "computer_sources": 5537,
+        "configurations": 1150,
+        "facts": 1045,
+        "releases": 1128,
+        "reviews": 0,
+        "sales": 0,
+        "fact_sources": 1046,
+        "release_sources": 1884,
+        "review_sources": 0,
+        "sale_sources": 0,
+        "specifications": 9063,
+        "specification_sources": 11328
+      },
+      "release": "catalog-20261207-rs6000-v1",
+      "local_media_files": 5,
+      "external_images": 890,
+      "incomplete_image_credits": 33,
+      "updater_sha256": "0af32a61ab1610761f24e3fe30dbadfd9ebc05f6246083b69dc56aa36e84e35b",
+      "package_tests": {
+        "passed": 12,
+        "database": "SQLite"
+      },
+      "docker": {
+        "image_built": true,
+        "fresh_boot_verified": true,
+        "second_boot_verified": true,
+        "standalone_helper_on_public_catalog_noop": true,
+        "systems": 1103,
+        "images": 895
+      },
+      "current_ibm_systems_without_photo": 7,
+      "catalog_gzip_sha256": "458466da334f9babf38a93efd1550a141466d7bc4e899a8113d15ac5cd321c19"
+    },
+    "digital_update": {
+      "base_release": "catalog-20261207-rs6000-v1",
+      "release": "catalog-20261207-digital-v1",
+      "systems": 1104,
+      "new_alpha_id": 1373,
+      "added_photos": 8,
+      "removed_wrong_auto_images": [
+        744
+      ],
+      "counts": {
+        "categories": 14,
+        "manufacturers": 161,
+        "markets": 19,
+        "sources": 7525,
+        "computers": 1104,
+        "manufacturer_sources": 350,
+        "computer_aliases": 135,
+        "computer_category": 1107,
+        "computer_images": 902,
+        "computer_sources": 5559,
+        "configurations": 1151,
+        "facts": 1050,
+        "releases": 1130,
+        "reviews": 0,
+        "sales": 0,
+        "fact_sources": 1052,
+        "release_sources": 1886,
+        "review_sources": 0,
+        "sale_sources": 0,
+        "specifications": 9082,
+        "specification_sources": 11347
+      },
+      "local_media_files": 5,
+      "external_images": 897,
+      "images_with_incomplete_credits": 34,
+      "pdp11_year": 1970,
+      "pdp11_announcement": "1970-01",
+      "new_alpha_configuration": "200 4/233",
+      "other_systems_unchanged": true,
+      "idempotent": true,
+      "published_data_idempotent_without_private_audit": true,
+      "personal_legacy_photos_preserved": true,
+      "ambiguity_rejected": true,
+      "transaction_rollback_verified": true,
+      "api_verified": true,
+      "unresolved_photos": [
+        "DEC 2000 Model 300 AXP",
+        "DEC 2000 Model 500 AXP",
+        "DECpc AXP 150",
+        "DECmate III",
+        "MicroVAX 3500"
+      ],
+      "gigi_credit_limitation": "Fotografo non identificato; solo politica generale CC BY-SA 3.0 di Terminals Wiki, nessuna dichiarazione specifica per la foto eBay.",
+      "updater_sha256": "2c1096fdf59620b843031f898193d6ec2cbe7cfb949ce84b64eba5e4bd8d3644",
+      "package_tests": {
+        "passed": 12,
+        "database": "SQLite"
+      },
+      "docker": {
+        "image_built": true,
+        "fresh_boot_verified": true,
+        "second_boot_verified": true,
+        "standalone_helper_on_public_catalog_noop": true,
+        "systems": 1104,
+        "images": 902
+      },
+      "catalog_gzip_sha256": "947c010d75747f3b995054501c834ec9d2bbea4b4ee47780fbe11f0b396c52b1"
+    },
+    "hp_mac_credits_update": {
+      "base_release": "catalog-20261207-digital-v1",
+      "release": "catalog-20261208-hp-mac-v1",
+      "systems": 1110,
+      "created_systems": 6,
+      "new_specifications": 84,
+      "added_photos": 5,
+      "updated_image_credits": 24,
+      "previous_incomplete_credits": 34,
+      "remaining_incomplete_credits": [
+        40,
+        637,
+        684,
+        685,
+        715,
+        716,
+        717,
+        756,
+        1115,
+        1117
+      ],
+      "counts": {
+        "categories": 14,
+        "manufacturers": 161,
+        "markets": 19,
+        "sources": 7563,
+        "computers": 1110,
+        "manufacturer_sources": 350,
+        "computer_aliases": 135,
+        "computer_category": 1113,
+        "computer_images": 907,
+        "computer_sources": 5606,
+        "configurations": 1157,
+        "facts": 1056,
+        "releases": 1136,
+        "reviews": 0,
+        "sales": 0,
+        "fact_sources": 1058,
+        "release_sources": 1892,
+        "review_sources": 0,
+        "sale_sources": 0,
+        "specifications": 9166,
+        "specification_sources": 11431
+      },
+      "local_media_files": 5,
+      "external_images": 902,
+      "existing_hardware_unchanged": true,
+      "existing_images_pixels_and_selection_unchanged": true,
+      "idempotent": true,
+      "published_data_idempotent_without_private_audit": true,
+      "changed_images_and_curated_systems_preserved": true,
+      "ambiguous_aliases_rejected": true,
+      "transaction_rollback_verified": true,
+      "api_verified": true,
+      "missing_new_photos": [
+        "Power Macintosh 5400"
+      ],
+      "unresolved_credits": [
+        {
+          "image_id": 40,
+          "model": "Atom",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Acorn_atom_zx1.jpg",
+          "reason": "Le fonti consultate non identificano con sufficiente certezza il fotografo o una licenza applicabile. Uploader, autore del sito e museo ospitante non vengono equiparati automaticamente al fotografo."
+        },
+        {
+          "image_id": 637,
+          "model": "M240",
+          "source_url": "https://baldi.it/storia-dei-personal-computer-olivetti/",
+          "reason": "Le fonti consultate non identificano con sufficiente certezza il fotografo o una licenza applicabile. Uploader, autore del sito e museo ospitante non vengono equiparati automaticamente al fotografo."
+        },
+        {
+          "image_id": 684,
+          "model": "Do-Do",
+          "source_url": "https://www.facebook.com/groups/5251478676/?multi_permalinks=10161457371078677",
+          "reason": "Fotografo o licenza individuale non documentati nelle fonti consultate. Per Bungo e Do-Do il proprietario conferma reperimento da Facebook e siti vari, senza indicazione di autorizzazione; nessuna licenza inferita."
+        },
+        {
+          "image_id": 685,
+          "model": "Do-Do",
+          "source_url": "https://www.facebook.com/groups/5251478676/posts/10165820958023677/",
+          "reason": "Fotografo o licenza individuale non documentati nelle fonti consultate. Per Bungo e Do-Do il proprietario conferma reperimento da Facebook e siti vari, senza indicazione di autorizzazione; nessuna licenza inferita."
+        },
+        {
+          "image_id": 715,
+          "model": "Bungo mini 5SX",
+          "source_url": null,
+          "reason": "Fotografo o licenza individuale non documentati nelle fonti consultate. Per Bungo e Do-Do il proprietario conferma reperimento da Facebook e siti vari, senza indicazione di autorizzazione; nessuna licenza inferita."
+        },
+        {
+          "image_id": 716,
+          "model": "Etikettendrucker 6240",
+          "source_url": "https://retroport.de/sx64-tesa-etiketten/",
+          "reason": "Le fonti consultate non identificano con sufficiente certezza il fotografo o una licenza applicabile. Uploader, autore del sito e museo ospitante non vengono equiparati automaticamente al fotografo."
+        },
+        {
+          "image_id": 717,
+          "model": "S6000",
+          "source_url": "https://www.museodelcalcolatore.it/singolo.php?cod=593&ord=1",
+          "reason": "Le fonti consultate non identificano con sufficiente certezza il fotografo o una licenza applicabile. Uploader, autore del sito e museo ospitante non vengono equiparati automaticamente al fotografo."
+        },
+        {
+          "image_id": 756,
+          "model": "Modello T",
+          "source_url": "https://www.1000bit.it/scheda.asp?id=1528",
+          "reason": "Le fonti consultate non identificano con sufficiente certezza il fotografo o una licenza applicabile. Uploader, autore del sito e museo ospitante non vengono equiparati automaticamente al fotografo."
+        },
+        {
+          "image_id": 1115,
+          "model": "ThinkPad 600",
+          "source_url": "https://www.thinkwiki.org/w/index.php?title=File:ThinkPad600.jpg&oldid=15650",
+          "reason": "Le fonti consultate non identificano con sufficiente certezza il fotografo o una licenza applicabile. Uploader, autore del sito e museo ospitante non vengono equiparati automaticamente al fotografo."
+        },
+        {
+          "image_id": 1117,
+          "model": "GIGI",
+          "source_url": "https://terminals-wiki.org/wiki/index.php?title=File:DEC_VK100_221638651686-4.jpg&oldid=11896",
+          "reason": "Le fonti consultate non identificano con sufficiente certezza il fotografo o una licenza applicabile. Uploader, autore del sito e museo ospitante non vengono equiparati automaticamente al fotografo."
+        }
+      ],
+      "updater_sha256": "7bc32bbb70b831a9adccd5e4a5a6f3c89f5b668b6f89d70c4cfb1a65f9a330b6",
+      "package_tests": {
+        "passed": 12,
+        "database": "SQLite"
+      },
+      "docker": {
+        "image_built": true,
+        "fresh_boot_verified": true,
+        "second_boot_verified": true,
+        "standalone_helper_on_public_catalog_noop": true,
+        "systems": 1110,
+        "images": 907
+      },
+      "catalog_gzip_sha256": "f51de0fc0fd983b0a76283a901c9ee13634ae2a8bb6deccae1111e994271394f"
+    },
+    "owner_catalog_refresh_20261208": {
+      "release": "catalog-20261208-171513-cb9d5228",
+      "counts": {
+        "categories": 14,
+        "manufacturers": 161,
+        "markets": 19,
+        "sources": 7563,
+        "computers": 1110,
+        "manufacturer_sources": 350,
+        "computer_aliases": 135,
+        "computer_category": 1113,
+        "computer_images": 904,
+        "computer_sources": 5606,
+        "configurations": 1157,
+        "facts": 1056,
+        "releases": 1136,
+        "reviews": 0,
+        "sales": 0,
+        "fact_sources": 1058,
+        "release_sources": 1892,
+        "review_sources": 0,
+        "sale_sources": 0,
+        "specifications": 9166,
+        "specification_sources": 11431
+      },
+      "all_public_rows_equal_to_bundle": true,
+      "api_details_verified": 1110,
+      "local_media_verified": 5,
+      "startup_cycles": 2,
+      "idempotent": true,
+      "private_import_jobs": 0,
+      "postgresql_sequences": "passed",
+      "image_credits_missing": 11,
+      "source_archive": "catalog-20261208-171513-cb9d5228.hhe-catalog.zip",
+      "source_archive_sha256": "595c9074ddee2e0d3c9dbcf62000c514998e9cd4a55d59a97731a0af963f668a",
+      "previous_release": "catalog-20261208-hp-mac-v1",
+      "archive_paths_and_symlinks_checked": true,
+      "source_bundle_schema_hashes_and_images_valid": true,
+      "source_bundle_bytes_preserved": true,
+      "local_media_unchanged_from_previous_release": true,
+      "description_attributions_unchanged": true,
+      "policies_unchanged": true,
+      "no_previous_updaters_run": true,
+      "computer_changes": [
+        {
+          "computer_id": 125,
+          "model_name": "ZX Spectrum +2",
+          "fields": {
+            "manufacturer_id": {
+              "before": 32,
+              "after": 178
+            }
+          }
+        },
+        {
+          "computer_id": 126,
+          "model_name": "ZX Spectrum +2a",
+          "fields": {
+            "manufacturer_id": {
+              "before": 32,
+              "after": 178
+            }
+          }
+        },
+        {
+          "computer_id": 127,
+          "model_name": "ZX Spectrum +3",
+          "fields": {
+            "manufacturer_id": {
+              "before": 32,
+              "after": 178
+            }
+          }
+        },
+        {
+          "computer_id": 1234,
+          "model_name": "Philos 44",
+          "fields": {
+            "announcement_date": {
+              "before": null,
+              "after": "1993-01-01"
+            },
+            "announcement_precision": {
+              "before": null,
+              "after": "year"
+            }
+          }
+        },
+        {
+          "computer_id": 1319,
+          "model_name": "Philos 20",
+          "fields": {
+            "announcement_date": {
+              "before": null,
+              "after": "1993-01-01"
+            },
+            "announcement_precision": {
+              "before": null,
+              "after": "year"
+            }
+          }
+        },
+        {
+          "computer_id": 1321,
+          "model_name": "Philos 22",
+          "fields": {
+            "announcement_date": {
+              "before": null,
+              "after": "1993-01-01"
+            },
+            "announcement_precision": {
+              "before": null,
+              "after": "year"
+            }
+          }
+        },
+        {
+          "computer_id": 1323,
+          "model_name": "Philos 33",
+          "fields": {
+            "announcement_date": {
+              "before": null,
+              "after": "1992-01-01"
+            },
+            "announcement_precision": {
+              "before": null,
+              "after": "year"
+            }
+          }
+        },
+        {
+          "computer_id": 1327,
+          "model_name": "Philos 45 Color",
+          "fields": {
+            "announcement_date": {
+              "before": null,
+              "after": "1993-01-01"
+            },
+            "announcement_precision": {
+              "before": null,
+              "after": "year"
+            }
+          }
+        }
+      ],
+      "table_diff": {
+        "computer_images": {
+          "before": 907,
+          "after": 904,
+          "added": 5,
+          "removed": 8,
+          "changed": 24
+        },
+        "computers": {
+          "before": 1110,
+          "after": 1110,
+          "added": 0,
+          "removed": 0,
+          "changed": 8
+        }
+      },
+      "external_images": 899,
+      "incomplete_image_credits": [
+        {
+          "image_id": 40,
+          "computer_id": 65,
+          "model_name": "Atom",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Acorn_atom_zx1.jpg"
+        },
+        {
+          "image_id": 637,
+          "computer_id": 754,
+          "model_name": "M240",
+          "source_url": "https://baldi.it/storia-dei-personal-computer-olivetti/"
+        },
+        {
+          "image_id": 684,
+          "computer_id": 491,
+          "model_name": "Do-Do",
+          "source_url": "https://www.facebook.com/groups/5251478676/?multi_permalinks=10161457371078677"
+        },
+        {
+          "image_id": 685,
+          "computer_id": 491,
+          "model_name": "Do-Do",
+          "source_url": "https://www.facebook.com/groups/5251478676/posts/10165820958023677/"
+        },
+        {
+          "image_id": 715,
+          "computer_id": 678,
+          "model_name": "Bungo mini 5SX",
+          "source_url": null
+        },
+        {
+          "image_id": 716,
+          "computer_id": 1069,
+          "model_name": "Etikettendrucker 6240",
+          "source_url": "https://retroport.de/sx64-tesa-etiketten/"
+        },
+        {
+          "image_id": 717,
+          "computer_id": 1201,
+          "model_name": "S6000",
+          "source_url": "https://www.museodelcalcolatore.it/singolo.php?cod=593&ord=1"
+        },
+        {
+          "image_id": 756,
+          "computer_id": 1356,
+          "model_name": "Modello T",
+          "source_url": "https://www.1000bit.it/scheda.asp?id=1528"
+        },
+        {
+          "image_id": 1118,
+          "computer_id": 569,
+          "model_name": "ThinkPad 600",
+          "source_url": "https://www.thinkwiki.org/w/index.php?title=File:ThinkPad600.jpg&oldid=15650"
+        },
+        {
+          "image_id": 1120,
+          "computer_id": 1345,
+          "model_name": "GIGI",
+          "source_url": "https://terminals-wiki.org/wiki/index.php?title=File:DEC_VK100_221638651686-4.jpg&oldid=11896"
+        },
+        {
+          "image_id": 1134,
+          "computer_id": 1377,
+          "model_name": "Power Macintosh 5500",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Power_Macintosh_5500.jpg"
+        }
+      ],
+      "review_notes": [
+        "La scheda Power Macintosh 5400 usa File:Power_Macintosh_5500.png, come nel pacchetto del proprietario. Nessuna sostituzione o nuova attribuzione eseguita.",
+        "Nuova immagine Power_Macintosh_5500.jpg con autore assente: conservato il dato mancante e segnalato dal manifest."
+      ],
+      "catalog_gzip_sha256": "6fe924745ddc0fd242de2df7a778cfff2518016ad86d29326739039e656705e5",
+      "package_tests": {
+        "passed": 12,
+        "database": "SQLite"
+      },
+      "docker": {
+        "image_built": true,
+        "fresh_boot_verified": true,
+        "second_boot_verified": true,
+        "all_public_rows_equal_to_owner_export": true,
+        "systems": 1110,
+        "images": 904,
+        "specific_manual_changes_verified": true
+      }
+    },
+    "hp9000_family_consolidation": {
+      "base_release": "catalog-20261208-171513-cb9d5228",
+      "release": "catalog-20261208-hp9000-v1",
+      "systems": 1102,
+      "survivor_id": 516,
+      "removed_ids": [
+        517,
+        518,
+        519,
+        520,
+        521,
+        522,
+        523,
+        524
+      ],
+      "one_configuration": true,
+      "one_release": true,
+      "reference_model": "9000/310",
+      "reference_ram_bytes": 1048576,
+      "aliases": 9,
+      "source_credit_limitations_preserved": true,
+      "other_models_unchanged": true,
+      "idempotent": true,
+      "published_data_idempotent_without_private_audit": true,
+      "stale_operations_retired": true,
+      "ambiguities_rejected": true,
+      "rollback_after_deletions_verified": true,
+      "api_search_suggestions_comparison_verified": true,
+      "counts": {
+        "categories": 14,
+        "manufacturers": 161,
+        "markets": 19,
+        "sources": 7522,
+        "computers": 1102,
+        "manufacturer_sources": 350,
+        "computer_aliases": 144,
+        "computer_category": 1105,
+        "computer_images": 904,
+        "computer_sources": 5574,
+        "configurations": 1149,
+        "facts": 1049,
+        "releases": 1127,
+        "reviews": 0,
+        "sales": 0,
+        "fact_sources": 1051,
+        "release_sources": 1876,
+        "review_sources": 0,
+        "sale_sources": 0,
+        "specifications": 9138,
+        "specification_sources": 11403
+      },
+      "local_media_files": 5,
+      "external_images": 899,
+      "incomplete_image_credits": 11,
+      "updater_sha256": "6c3ab7cdfccb2b1d3900553b8a2ee7bb76069f08b57d1a4360f3abe3a4818d44",
+      "package_tests": {
+        "passed": 12,
+        "database": "SQLite"
+      },
+      "docker": {
+        "image_built": true,
+        "fresh_boot_verified": true,
+        "second_boot_verified": true,
+        "systems": 1102,
+        "single_hp9000_card_config_release_verified": true,
+        "helper_noop_on_published_catalog": true
+      },
+      "catalog_gzip_sha256": "ac52419bbb2b278d9486a61c4519be16a42c31ea38438ca8b1a6b51531117f73"
+    },
+    "hp_completion": {
+      "base_release": "catalog-20261208-hp9000-v1",
+      "release": "catalog-20261208-hp-completion-v1",
+      "systems": 1102,
+      "hp_models_reviewed": 26,
+      "descriptions_updated": 9,
+      "historical_descriptions": 8,
+      "identity_clarifications": 1,
+      "photos_added": 4,
+      "wrong_generation_photos_replaced": 2,
+      "family_captions_corrected": 2,
+      "missing_hp_photos_before": 7,
+      "missing_hp_photos_after": 3,
+      "new_photo_scope": {
+        "exact_model": 1,
+        "keyboard_detail": 2,
+        "family_not_exact_model": 1
+      },
+      "individual_photographers_unknown_for_external_gallery_images": 3,
+      "other_models_preserved": true,
+      "hp9000_merge_preserved": true,
+      "specifications_dates_prices_aliases_unchanged": true,
+      "existing_source_records_preserved": true,
+      "personal_description_gallery_legacy_cover_preserved": true,
+      "ambiguous_matches_rejected": true,
+      "rollback_after_writes_verified": true,
+      "idempotent": true,
+      "api_details_catalog_comparison_analytics_suggestions_verified": true,
+      "counts": {
+        "categories": 14,
+        "manufacturers": 161,
+        "markets": 19,
+        "sources": 7529,
+        "computers": 1102,
+        "manufacturer_sources": 350,
+        "computer_aliases": 144,
+        "computer_category": 1105,
+        "computer_images": 908,
+        "computer_sources": 5588,
+        "configurations": 1149,
+        "facts": 1049,
+        "releases": 1127,
+        "reviews": 0,
+        "sales": 0,
+        "fact_sources": 1051,
+        "release_sources": 1876,
+        "review_sources": 0,
+        "sale_sources": 0,
+        "specifications": 9138,
+        "specification_sources": 11403
+      },
+      "export": {
+        "directory": "/tmp/hhe-hp-final-20261208/release",
+        "archive": "/tmp/hhe-hp-final-20261208/release.hhe-catalog.zip",
+        "release": "catalog-20261208-hp-completion-v1",
+        "systems": 1102,
+        "manufacturers": 161,
+        "local_media_files": 5,
+        "external_images": 903,
+        "images_with_incomplete_credits": 14
+      },
+      "updater_sha256": "3f26b83440157f854a4303bb26e48ffa1647582616a7887b8885ea49aac88fea",
+      "package_tests": {
+        "passed": 12,
+        "database": "SQLite"
+      },
+      "docker": {
+        "image_built": true,
+        "fresh_boot_verified": true,
+        "second_boot_verified": true,
+        "systems": 1102,
+        "images": 908,
+        "hp_models": 26,
+        "helper_noop_on_published_catalog": true,
+        "published_history_image_api_and_hp9000_preservation_verified": true
+      },
+      "catalog_gzip_sha256": "23402ca32fa5054dfc329e661f50626f38b04a4861223a99f287d9908a936a1e"
+    },
+    "owner_catalog_final_20261209": {
+      "date": "2026-12-09",
+      "source_archive": "catalog-20261209-121125-8b017c15.hhe-catalog.zip",
+      "source_archive_sha256": "dd03e022d51651ca5ef730d711d0a8ab9474b296deaab311197420dbf7eb56b5",
+      "previous_release": "catalog-20261208-hp-completion-v1",
+      "release": "catalog-20261209-121125-8b017c15",
+      "counts": {
+        "categories": 14,
+        "manufacturers": 161,
+        "markets": 19,
+        "sources": 7529,
+        "computers": 1102,
+        "manufacturer_sources": 350,
+        "computer_aliases": 144,
+        "computer_category": 1105,
+        "computer_images": 908,
+        "computer_sources": 5588,
+        "configurations": 1149,
+        "facts": 1049,
+        "releases": 1127,
+        "reviews": 0,
+        "sales": 0,
+        "fact_sources": 1051,
+        "release_sources": 1876,
+        "review_sources": 0,
+        "sale_sources": 0,
+        "specifications": 9138,
+        "specification_sources": 11403
+      },
+      "previous_counts": {
+        "categories": 14,
+        "manufacturers": 161,
+        "markets": 19,
+        "sources": 7529,
+        "computers": 1102,
+        "manufacturer_sources": 350,
+        "computer_aliases": 144,
+        "computer_category": 1105,
+        "computer_images": 908,
+        "computer_sources": 5588,
+        "configurations": 1149,
+        "facts": 1049,
+        "releases": 1127,
+        "reviews": 0,
+        "sales": 0,
+        "fact_sources": 1051,
+        "release_sources": 1876,
+        "review_sources": 0,
+        "sale_sources": 0,
+        "specifications": 9138,
+        "specification_sources": 11403
+      },
+      "local_media_files": 5,
+      "external_images": 903,
+      "image_credits_missing": [
+        40,
+        553,
+        554,
+        637,
+        684,
+        685,
+        715,
+        716,
+        717,
+        756,
+        1118,
+        1120,
+        1134,
+        1135
+      ],
+      "description_attributions": 146,
+      "previous_description_attributions": 146,
+      "differences": {},
+      "files": {
+        "catalog.json.gz": {
+          "size": 654777,
+          "sha256": "23402ca32fa5054dfc329e661f50626f38b04a4861223a99f287d9908a936a1e"
+        },
+        "media/21b3e8ac57854f71977c63d5a69f9bff.webp": {
+          "size": 97288,
+          "sha256": "14fbc9969cc7dc6d63e2b1f5db5bb13085a2f606d0f604f91ab03e04778cf2c1"
+        },
+        "media/9510a2ac6e904ed6a7c57b3006d325d0.webp": {
+          "size": 244840,
+          "sha256": "a6b769f2d404c823061cf76c1caab369cc3634a5a5585deef2cc19f204d80f8f"
+        },
+        "media/a072d72cae384edf9f4119262fc2cdfa.webp": {
+          "size": 99630,
+          "sha256": "2d074254baa819f89eb19ab4dbdb36148b84f52fa3bceebdf1dc9875763cfe72"
+        },
+        "media/a55c2998e3624905874504c35dc27060.webp": {
+          "size": 67994,
+          "sha256": "d380de4526bbc3bc6f1c69af3e3941cb9bac9769d8ad3b28ac9961cf594cf988"
+        },
+        "media/e4a45a80570a4c21a3e9810a4e204bb9.webp": {
+          "size": 90480,
+          "sha256": "f76546067c082e2c089606582189d1b463ef1c637a34589ca140569a5a53ae8b"
+        }
+      },
+      "postgresql": {
+        "isolated_database": true,
+        "all_public_tables_equal_to_owner_export": true,
+        "private_import_jobs": 0,
+        "all_computer_api_pages_verified": 1102,
+        "local_media_sha256_over_http_verified": 5,
+        "fresh_boot": true,
+        "second_boot": true,
+        "existing_archive_not_overwritten": true,
+        "sequence_values_valid": true,
+        "public_tables_unchanged_after_api_reads_and_second_boot": true,
+        "catalogue_analytics_comparison_hp9000_verified": true
+      },
+      "original_zip_not_committed": true,
+      "no_previous_populators_reapplied": true,
+      "catalog_gzip_sha256": "23402ca32fa5054dfc329e661f50626f38b04a4861223a99f287d9908a936a1e",
+      "package_tests": {
+        "passed": 12,
+        "database": "SQLite"
+      },
+      "frontend_tests": {
+        "passed": 93
+      },
+      "frontend_build": "passed",
+      "docker_compose_default_name": "hardware-history-explorer",
+      "docker_api_build": "passed",
+      "docker_web_build": "passed",
+      "docker_api_fresh_and_second_boot_verified": true,
+      "docker_web_original_avatar_sha256": "d575b9773b13c87c07b91f6a5ea05a3ef81c6e82b135aa9f618d559fd9465b7a",
+      "docker_default_and_legacy_explicit_names_validated": true,
+      "full_transfer_roundtrip": {
+        "environment": "Linux Intel/x86-64, Docker e PowerShell 7",
+        "passed": true,
+        "isolated_synthetic_projects": true,
+        "database_all_tables_and_sequences_equal": true,
+        "photos_and_private_imports_preserved": true,
+        "safety_backup_recovery_verified": true,
+        "invalid_dump_does_not_replace_destination": true,
+        "empty_archive_not_reseeded": true,
+        "native_macos_execution": false
+      },
+      "migration_helper_verification": "migration-helper-verification.json",
+      "docker_compose_configuration": "passed",
+      "ci_fixture_connection_regression": {
+        "observed_run": 48290742207,
+        "observed_error": "route.fetch ECONNRESET on GET /api/meta against synthetic 1000bit fixture",
+        "test_only_fix": "Playwright maxRetries=2 for GET/HEAD, 0 for mutations; only ECONNRESET is retried",
+        "fault_injection": {
+          "injected_get_meta_resets": 2,
+          "mutation_resets": 0
+        },
+        "full_bulk_browser_test_with_injected_resets": "passed",
+        "pause_resume_legacy_fujitsu_and_desktop_mobile_assertions": "passed",
+        "application_code_or_owner_database_changed": false
+      }
+    }
+  },
+  "limitations": [
+    "14 associazioni fotografiche hanno autore o licenza incompleti: le 11 già presenti nel Mac più tre associazioni HP da due foto della galleria HP 9845 Project. Per queste ultime il permesso del sito è documentato, ma il fotografo individuale non è indicato e author resta nullo.",
+    "Le immagini esterne restano URL e richiedono rete e disponibilità del sito originale.",
+    "L’export locale è stato ricevuto come ZIP; il database PostgreSQL del Mac non è accessibile direttamente dal cloud.",
+    "La compilazione Vite segnala un bundle superiore alla soglia consigliata; build riuscita.",
+    "Tre schede HP restano prive di foto utilizzabile: 9826A, 9831A e Integral 9808A; dettagli e fotografie di famiglia sono qualificati nelle didascalie. Identità commerciale 9808A non confermata."
+  ],
+  "checks_scope_note": "Ogni blocco di verifica si riferisce alla propria revisione; lo stato corrente è in production_catalog e owner_catalog_final_20261209."
+}

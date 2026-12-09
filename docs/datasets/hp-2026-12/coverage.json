@@ -1,0 +1,480 @@
+[
+  {
+    "model_name": "9835A",
+    "id_in_cloud_copy": 498,
+    "before_specs": 2,
+    "after_specs": 11,
+    "before_images": 1,
+    "after_images": 1,
+    "description_changed": false,
+    "year_before": "1979",
+    "year_after": "1978",
+    "gaps": []
+  },
+  {
+    "model_name": "9835B",
+    "id_in_cloud_copy": 499,
+    "before_specs": 1,
+    "after_specs": 11,
+    "before_images": 1,
+    "after_images": 1,
+    "description_changed": false,
+    "year_before": "1979",
+    "year_after": "1978",
+    "gaps": []
+  },
+  {
+    "model_name": "9845A",
+    "id_in_cloud_copy": 500,
+    "before_specs": 2,
+    "after_specs": 12,
+    "before_images": 1,
+    "after_images": 1,
+    "description_changed": false,
+    "year_before": "1977",
+    "year_after": "1977",
+    "gaps": []
+  },
+  {
+    "model_name": "9845B",
+    "id_in_cloud_copy": 501,
+    "before_specs": 3,
+    "after_specs": 12,
+    "before_images": 1,
+    "after_images": 1,
+    "description_changed": false,
+    "year_before": "1979",
+    "year_after": "1979",
+    "gaps": []
+  },
+  {
+    "model_name": "9845C",
+    "id_in_cloud_copy": 502,
+    "before_specs": 3,
+    "after_specs": 14,
+    "before_images": 0,
+    "after_images": 1,
+    "description_changed": false,
+    "year_before": "1980",
+    "year_after": "1980",
+    "gaps": []
+  },
+  {
+    "model_name": "9845S",
+    "id_in_cloud_copy": 503,
+    "before_specs": 2,
+    "after_specs": 11,
+    "before_images": 1,
+    "after_images": 1,
+    "description_changed": false,
+    "year_before": "1977",
+    "year_after": "1977",
+    "gaps": []
+  },
+  {
+    "model_name": "9845T",
+    "id_in_cloud_copy": 504,
+    "before_specs": 3,
+    "after_specs": 12,
+    "before_images": 0,
+    "after_images": 0,
+    "description_changed": true,
+    "year_before": "1982",
+    "year_after": "1979",
+    "gaps": [
+      {
+        "model_name": "9845T",
+        "field": "fotografia",
+        "reason": "Nessuna fotografia esatta con condizioni di riutilizzo accertate selezionata; le immagini del museo prive di licenza esplicita non sono copiate."
+      }
+    ]
+  },
+  {
+    "model_name": "HP 2100",
+    "id_in_cloud_copy": 505,
+    "before_specs": 0,
+    "after_specs": 2,
+    "before_images": 2,
+    "after_images": 2,
+    "description_changed": false,
+    "year_before": "1966",
+    "year_after": "1966",
+    "gaps": []
+  },
+  {
+    "model_name": "HP 95LX",
+    "id_in_cloud_copy": 506,
+    "before_specs": 11,
+    "after_specs": 16,
+    "before_images": 1,
+    "after_images": 1,
+    "description_changed": false,
+    "year_before": "1991",
+    "year_after": "1991-04",
+    "gaps": []
+  },
+  {
+    "model_name": "HP 9816",
+    "id_in_cloud_copy": 507,
+    "before_specs": 3,
+    "after_specs": 9,
+    "before_images": 0,
+    "after_images": 1,
+    "description_changed": false,
+    "year_before": "1982",
+    "year_after": "1982",
+    "gaps": [
+      {
+        "model_name": "HP 9816",
+        "field": "fotografia del sistema completo",
+        "reason": "Disponibile soltanto una fotografia libera della tastiera, qualificata come dettaglio."
+      }
+    ]
+  },
+  {
+    "model_name": "HP 9816A",
+    "id_in_cloud_copy": 508,
+    "before_specs": 5,
+    "after_specs": 9,
+    "before_images": 0,
+    "after_images": 1,
+    "description_changed": false,
+    "year_before": "1982",
+    "year_after": "1982",
+    "gaps": [
+      {
+        "model_name": "HP 9816A",
+        "field": "fotografia del sistema completo",
+        "reason": "Disponibile soltanto una fotografia libera della tastiera, qualificata come dettaglio."
+      }
+    ]
+  },
+  {
+    "model_name": "HP 9825A",
+    "id_in_cloud_copy": 509,
+    "before_specs": 9,
+    "after_specs": 14,
+    "before_images": 1,
+    "after_images": 1,
+    "description_changed": false,
+    "year_before": "1976",
+    "year_after": "1976",
+    "gaps": []
+  },
+  {
+    "model_name": "HP 9825B",
+    "id_in_cloud_copy": 510,
+    "before_specs": 3,
+    "after_specs": 9,
+    "before_images": 1,
+    "after_images": 1,
+    "description_changed": false,
+    "year_before": "1980",
+    "year_after": "1980",
+    "gaps": []
+  },
+  {
+    "model_name": "HP 9825T",
+    "id_in_cloud_copy": 511,
+    "before_specs": 3,
+    "after_specs": 9,
+    "before_images": 0,
+    "after_images": 0,
+    "description_changed": false,
+    "year_before": "1980",
+    "year_after": "1980",
+    "gaps": [
+      {
+        "model_name": "HP 9825T",
+        "field": "fotografia",
+        "reason": "Nessuna fotografia esatta con condizioni di riutilizzo accertate selezionata; le immagini del museo prive di licenza esplicita non sono copiate."
+      }
+    ]
+  },
+  {
+    "model_name": "HP 9826A",
+    "id_in_cloud_copy": 512,
+    "before_specs": 5,
+    "after_specs": 9,
+    "before_images": 0,
+    "after_images": 0,
+    "description_changed": true,
+    "year_before": "1981",
+    "year_after": "1981",
+    "gaps": [
+      {
+        "model_name": "HP 9826A",
+        "field": "fotografia",
+        "reason": "Nessuna fotografia esatta con condizioni di riutilizzo accertate selezionata; le immagini del museo prive di licenza esplicita non sono copiate."
+      }
+    ]
+  },
+  {
+    "model_name": "HP 9831A",
+    "id_in_cloud_copy": 513,
+    "before_specs": 4,
+    "after_specs": 6,
+    "before_images": 0,
+    "after_images": 0,
+    "description_changed": true,
+    "year_before": "1977",
+    "year_after": "1977",
+    "gaps": [
+      {
+        "model_name": "HP 9831A",
+        "field": "fotografia",
+        "reason": "Nessuna fotografia esatta con condizioni di riutilizzo accertate selezionata; le immagini del museo prive di licenza esplicita non sono copiate."
+      }
+    ]
+  },
+  {
+    "model_name": "HP 9836A",
+    "id_in_cloud_copy": 514,
+    "before_specs": 5,
+    "after_specs": 8,
+    "before_images": 1,
+    "after_images": 1,
+    "description_changed": true,
+    "year_before": "1981",
+    "year_after": "1981",
+    "gaps": []
+  },
+  {
+    "model_name": "HP 9836C",
+    "id_in_cloud_copy": 515,
+    "before_specs": 5,
+    "after_specs": 8,
+    "before_images": 1,
+    "after_images": 1,
+    "description_changed": true,
+    "year_before": "1983",
+    "year_after": "1983-04",
+    "gaps": []
+  },
+  {
+    "model_name": "HP9000/310",
+    "id_in_cloud_copy": 516,
+    "before_specs": 4,
+    "after_specs": 7,
+    "before_images": 1,
+    "after_images": 1,
+    "description_changed": true,
+    "year_before": "1985",
+    "year_after": "1985",
+    "gaps": []
+  },
+  {
+    "model_name": "HP9000/320",
+    "id_in_cloud_copy": 517,
+    "before_specs": 4,
+    "after_specs": 9,
+    "before_images": 1,
+    "after_images": 1,
+    "description_changed": true,
+    "year_before": "1985",
+    "year_after": "1985",
+    "gaps": []
+  },
+  {
+    "model_name": "HP9000/330",
+    "id_in_cloud_copy": 518,
+    "before_specs": 4,
+    "after_specs": 9,
+    "before_images": 0,
+    "after_images": 1,
+    "description_changed": true,
+    "year_before": "1987",
+    "year_after": "1987",
+    "gaps": []
+  },
+  {
+    "model_name": "HP9000/332",
+    "id_in_cloud_copy": 519,
+    "before_specs": 4,
+    "after_specs": 8,
+    "before_images": 0,
+    "after_images": 0,
+    "description_changed": true,
+    "year_before": "1987",
+    "year_after": "1987",
+    "gaps": [
+      {
+        "model_name": "HP9000/332",
+        "field": "data di uscita",
+        "reason": "Il 1989 del controllore R/332 non prova il lancio del modello base; anno originale conservato."
+      },
+      {
+        "model_name": "HP9000/332",
+        "field": "fotografia",
+        "reason": "Nessuna fotografia esatta con condizioni di riutilizzo accertate selezionata; le immagini del museo prive di licenza esplicita non sono copiate."
+      }
+    ]
+  },
+  {
+    "model_name": "HP9000/340",
+    "id_in_cloud_copy": 520,
+    "before_specs": 4,
+    "after_specs": 8,
+    "before_images": 0,
+    "after_images": 0,
+    "description_changed": true,
+    "year_before": "1989",
+    "year_after": "1989",
+    "gaps": [
+      {
+        "model_name": "HP9000/340",
+        "field": "fotografia",
+        "reason": "Nessuna fotografia esatta con condizioni di riutilizzo accertate selezionata; le immagini del museo prive di licenza esplicita non sono copiate."
+      }
+    ]
+  },
+  {
+    "model_name": "HP9000/360",
+    "id_in_cloud_copy": 521,
+    "before_specs": 4,
+    "after_specs": 8,
+    "before_images": 1,
+    "after_images": 1,
+    "description_changed": true,
+    "year_before": "1988",
+    "year_after": "1988",
+    "gaps": []
+  },
+  {
+    "model_name": "HP9000/370",
+    "id_in_cloud_copy": 522,
+    "before_specs": 4,
+    "after_specs": 8,
+    "before_images": 1,
+    "after_images": 2,
+    "description_changed": true,
+    "year_before": "1988",
+    "year_after": "1988",
+    "gaps": []
+  },
+  {
+    "model_name": "HP9000/380",
+    "id_in_cloud_copy": 523,
+    "before_specs": 4,
+    "after_specs": 7,
+    "before_images": 1,
+    "after_images": 2,
+    "description_changed": true,
+    "year_before": "1991",
+    "year_after": "1991",
+    "gaps": []
+  },
+  {
+    "model_name": "HP9000/382",
+    "id_in_cloud_copy": 524,
+    "before_specs": 4,
+    "after_specs": 9,
+    "before_images": 0,
+    "after_images": 0,
+    "description_changed": true,
+    "year_before": "1991",
+    "year_after": "1991",
+    "gaps": [
+      {
+        "model_name": "HP9000/382",
+        "field": "fotografia",
+        "reason": "Nessuna fotografia esatta con condizioni di riutilizzo accertate selezionata; le immagini del museo prive di licenza esplicita non sono copiate."
+      }
+    ]
+  },
+  {
+    "model_name": "Integral Personal Computer 9807A",
+    "id_in_cloud_copy": 525,
+    "before_specs": 5,
+    "after_specs": 13,
+    "before_images": 1,
+    "after_images": 1,
+    "description_changed": true,
+    "year_before": "1985",
+    "year_after": "1985",
+    "gaps": []
+  },
+  {
+    "model_name": "Integral Personal Computer 9808A",
+    "id_in_cloud_copy": 526,
+    "before_specs": 6,
+    "after_specs": 6,
+    "before_images": 0,
+    "after_images": 0,
+    "description_changed": false,
+    "year_before": "1985",
+    "year_after": "1985",
+    "gaps": [
+      {
+        "model_name": "Integral Personal Computer 9808A",
+        "field": "identità, specifiche e fotografia",
+        "reason": "Denominazione 9808A non confermata dalle fonti del modello commerciale 9807A; non trasferiti automaticamente dati o immagini."
+      },
+      {
+        "model_name": "Integral Personal Computer 9808A",
+        "field": "fotografia",
+        "reason": "Nessuna fotografia esatta con condizioni di riutilizzo accertate selezionata; le immagini del museo prive di licenza esplicita non sono copiate."
+      }
+    ]
+  },
+  {
+    "model_name": "Jornada 720",
+    "id_in_cloud_copy": 527,
+    "before_specs": 8,
+    "after_specs": 10,
+    "before_images": 1,
+    "after_images": 1,
+    "description_changed": true,
+    "year_before": "2000",
+    "year_after": "2000",
+    "gaps": []
+  },
+  {
+    "model_name": "HP 85",
+    "id_in_cloud_copy": 538,
+    "before_specs": 4,
+    "after_specs": 12,
+    "before_images": 1,
+    "after_images": 1,
+    "description_changed": false,
+    "year_before": "1980",
+    "year_after": "1980",
+    "gaps": []
+  },
+  {
+    "model_name": "HP 86B",
+    "id_in_cloud_copy": 539,
+    "before_specs": 4,
+    "after_specs": 11,
+    "before_images": 1,
+    "after_images": 1,
+    "description_changed": true,
+    "year_before": "1983",
+    "year_after": "1983",
+    "gaps": []
+  },
+  {
+    "model_name": "HP 86B Opt 001",
+    "id_in_cloud_copy": 540,
+    "before_specs": 4,
+    "after_specs": 11,
+    "before_images": 0,
+    "after_images": 1,
+    "description_changed": true,
+    "year_before": "1983",
+    "year_after": "1983",
+    "gaps": []
+  },
+  {
+    "model_name": "HP 86B Opt 004",
+    "id_in_cloud_copy": 541,
+    "before_specs": 4,
+    "after_specs": 11,
+    "before_images": 0,
+    "after_images": 1,
+    "description_changed": true,
+    "year_before": "1983",
+    "year_after": "1983",
+    "gaps": []
+  }
+]

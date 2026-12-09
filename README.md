@@ -1,191 +1,189 @@
-# Hardware History Explorer — versione 1.1 (fotografie)
+# Hardware History Explorer
 
-Web app per esplorare la storia dei calcolatori commerciali: timeline, catalogo, gallerie fotografiche, schede, confronti, statistiche e assistente AI basato sui dati archiviati.
+Museo digitale dei calcolatori: pagina di benvenuto, catalogo, timeline,
+produttori, schede tecniche e fotografie, confronto, statistiche e assistente AI.
+Frontend React, API FastAPI e database PostgreSQL, distribuiti con Docker Compose.
 
-## Avvio con Docker
+Il **database è l'archivio**: contiene sistemi, produttori, specifiche, prezzi,
+descrizioni, fonti, attribuzioni e cronologia delle importazioni. Le fotografie
+caricate sono nel volume dedicato. Il codice non include più i vecchi pacchetti
+usati per costruire il catalogo e non inserisce computer dimostrativi all'avvio.
 
-1. Installa Docker Desktop / Docker Engine e Docker Compose.
-2. Estrai l'archivio e apri il terminale nella cartella `hardware-history-explorer`.
-3. Facoltativo: copia `.env.example` in `.env` e configura `OPENAI_API_KEY` per l'assistente.
-4. Esegui `docker compose up --build -d`.
-5. Apri **http://localhost:8080**. API e documentazione Swagger: **http://localhost:8000/docs**.
-6. Arresto: `docker compose down` (i dati e le fotografie caricate restano nei volumi Docker).
+## Avvio e aggiornamento
 
-Se stai **aggiornando la versione 1.0**, scompatta la nuova versione in una cartella e assicurati di avviare Compose dallo **stesso progetto/cartella**, così Docker può riutilizzare i precedenti volumi. Per backup e migrazione tra cartelle Compose usa un nome progetto stabile (`docker compose -p hardware-history-explorer ...`) e verifica i volumi. Non eseguire `docker compose down -v` perché elimina i volumi, incluse le immagini.
-
-## Aggiungere le fotografie
-
-1. Apri il **Catalogo** (o la Timeline), poi una scheda con **Dettagli**.
-2. Scorri fino alla sezione **Galleria fotografica** e clicca **Gestisci fotografie**.
-3. Scegli una di tre opzioni:
-   - **Cerca su Commons** — cerca fotografie su [Wikimedia Commons](https://commons.wikimedia.org/), visualizza i risultati con dati su licenza/autore e clicca **Aggiungi** su quella corretta. Richiede connessione Internet al servizio Wikimedia Commons da parte del backend. L'app non scarica il file: salva un URL online e i metadati disponibili.
-   - **Carica un file** — carica un file JPEG, PNG, WebP o GIF (max 10 MB e 20 megapixel); il backend lo verifica, converte in WebP statico (incluso il primo fotogramma di un GIF), rimuove i metadati incorporati e lo salva nel volume Docker `image_uploads`.
-   - **Inserisci URL** — usa il collegamento diretto HTTPS di un'immagine sul Web; puoi aggiungere didascalia, fotografo, fonte e licenza.
-4. Puoi aggiungere **più immagini per sistema**, selezionare una **Copertina** e cancellare quelle non più necessarie. La copertina appare nel Catalogo, nella Timeline e nella tabella di confronto.
-
-**Fonti fotografiche:** le foto non sono per forza utilizzabili liberamente. Controlla che mostrino proprio il modello descritto e verifica diritti, licenza, obblighi di attribuzione, condizioni per modifiche e eventuali requisiti di condivisione allo stesso modo. I metadati estratti automaticamente possono essere incompleti. Il progetto espone il link della fonte originale e quello della licenza quando presenti.
-
-## Sviluppo senza Docker
-
-Backend (Python 3.12+, verificato su Linux e Docker):
+Con Docker Desktop avviato, dalla cartella del repository. Il branch stabile
+è `main` e il progetto Docker è `hardware-history-explorer`.
+Chi usa ancora `hhe-import-test` deve prima seguire il
+[passaggio con trasferimento completo dei dati](docs/DOCKER_PROJECT_MIGRATION.md).
 
 ```bash
-cd backend
-python -m venv .venv
-# attiva il virtualenv
-pip install -r requirements.lock
-uvicorn app.main:app --reload
+# Aggiornare il branch stabile, alla stessa revisione sui due computer
+git switch main
+git pull --ff-only
+
+docker compose up -d --build --wait --wait-timeout 900
 ```
 
-Se hai creato `.env` nella radice del repository, avvia con `uvicorn app.main:app --reload --env-file ../.env`; il comando senza `--env-file` usa solo le variabili già esportate.
+Aprire **http://localhost:8080**. Documentazione API:
+**http://localhost:8000/docs**. Usare il nome Compose dell'istanza con i propri
+volumi se diverso da `hardware-history-explorer`; `docker compose ls -a` elenca le istanze.
+I servizi restano associati all'interfaccia locale.
 
-In assenza di `DATABASE_URL` si usa SQLite (`hardware_history.db`); le fotografie vengono salvate in `backend/uploads` a meno che non sia impostato `UPLOAD_DIR`.
+Questa versione include il [catalogo pubblico](docs/PUBLIC_CATALOG.md) esportato
+dal database locale del proprietario sul Mac il **9 dicembre 2026**:
+**1.102 sistemi, 161 produttori, 9.138 specifiche e 7.529 fonti**.
+Il primo avvio con volumi nuovi lo carica automaticamente, con prezzi,
+attribuzioni, 5 fotografie locali e 903 immagini esterne collegate.
+Il [resoconto finale della sincronizzazione](docs/datasets/owner-catalog-2026-12-09/README.md)
+documenta la corrispondenza con l'export locale. Gli arricchimenti storici
+e tecnici precedenti sono descritti nel catalogo pubblico.
+Aggiornare il codice su un'istanza esistente conserva i dati:
+**non occorre reimportare il database né rieseguire popolamenti**.
+Le correzioni ai dati di un archivio già presente si applicano con i file
+una tantum descritti nei resoconti, come quello del completamento HP.
+Un archivio esistente, anche svuotato intenzionalmente, non viene sovrascritto
+dal catalogo distribuito. `HHE_CATALOG_AUTOLOAD=0` in `.env` disattiva il
+caricamento iniziale per chi preferisce un nuovo archivio vuoto.
+Le migrazioni e la manutenzione incrementale restano automatiche.
 
-Frontend (Node.js 20+):
+Arresto senza cancellare i volumi:
+
+```bash
+docker compose -p hardware-history-explorer down
+```
+
+Per diagnosticare l'avvio:
+
+```bash
+docker compose -p hardware-history-explorer ps -a
+docker compose -p hardware-history-explorer logs --tail=150 api
+```
+
+## Backup e trasferimento fra computer
+
+[Guida completa a backup, ripristino e recupero](docs/BACKUP_TRANSFER.md).
+Lo strumento trasferisce PostgreSQL e fotografie caricate, conservando fonti,
+prezzi, originali e stato delle importazioni. `.env` e chiavi API restano locali.
+I due computer devono utilizzare la stessa versione Git del progetto.
+
+Su Windows, da PowerShell:
+
+```powershell
+powershell -NoProfile -ExecutionPolicy Bypass -File .\tools\Transfer-HheArchive.ps1 -Mode Export -ProjectName hardware-history-explorer
+```
+
+Sul Mac, con PowerShell 7 già installato:
+
+```bash
+pwsh -NoProfile -File ./tools/Transfer-HheArchive.ps1 -Mode Export -ProjectName hardware-history-explorer
+```
+
+Copiare il file creato in `backups/` sul secondo computer. Per ripristinarlo sul Mac:
+
+```bash
+pwsh -NoProfile -File ./tools/Transfer-HheArchive.ps1 -Mode Restore -ProjectName hardware-history-explorer -ArchivePath "./backups/NOME-FILE.hhe-backup.tar.gz" -ConfirmRestore
+```
+
+Su Windows usare lo stesso script con `powershell` e percorsi Windows.
+Il ripristino sostituisce l'archivio di destinazione dopo averne creato un backup
+automatico. Non cancellare i volumi Docker per aggiornare il programma.
+
+## Pubblicare il catalogo locale
+
+L'esportatore legge il database dell'istanza Docker sul proprio computer e
+prepara un pacchetto per la distribuzione, senza modificarlo o pubblicarlo.
+Sul Mac, dopo aver aggiornato e ricompilato i servizi come sopra:
+
+```bash
+pwsh -NoProfile -File ./tools/Export-HheCatalog.ps1 -ProjectName hardware-history-explorer
+```
+
+Il comando stampa il percorso di `exports/catalog-….hhe-catalog.zip`.
+Contiene il catalogo consultabile e le attribuzioni, escludendo originali delle
+importazioni, cronologie operative, note private delle associazioni e chiavi.
+Non sostituisce un backup completo. Le immagini esterne restano collegamenti
+alle rispettive fonti. [Formato, controlli e procedura di rilascio](docs/PUBLIC_CATALOG.md).
+
+## Gestione del catalogo
+
+In **Amministrazione** rimangono disponibili:
+
+- Computer e produttori: inserimento, modifica ed eliminazione, dati aziendali,
+  loghi e relative attribuzioni.
+- Fonti, categorie e gestione delle fotografie; ricerca e associazione
+  automatica tramite Wikimedia Commons.
+- Importazione di CSV, JSON, fogli Excel dei prezzi, descrizioni storiche JSON
+  e materiale 1000bit autorizzato; anteprima, applicazione, conflitti, verifiche
+  umane, esiti e ripresa delle importazioni.
+- Resoconto dei produttori, calcolato sui dati effettivi del database.
+- Svuotamento esplicito dell'archivio quando necessario.
+
+Gli importatori generici restano operativi per nuovi contenuti. Sono stati
+ritirati i comandi e i pulsanti che riapplicavano le raccolte storiche già
+importate: non servono per consultare, modificare o trasferire l'archivio.
+
+Documentazione:
+
+- [Produttori e profili](docs/MANUFACTURERS.md)
+- [Fonti e formati di importazione](docs/IMPORT_SOURCES.md)
+- [Backup e trasferimento](docs/BACKUP_TRANSFER.md)
+- [Catalogo pubblico e prima installazione](docs/PUBLIC_CATALOG.md)
+- [Schede tecniche e RAM](docs/TECHNICAL_SHEETS.md)
+- [Commercializzazione](docs/RELEASE_SUMMARIES.md)
+- [Considerazioni comparative](docs/comparison-insights.md)
+- [Pulizia fisica del catalogo](docs/PHYSICAL_CATALOG_CLEANUP.md)
+- [Normalizzazione CPU](docs/CPU_NORMALIZATION.md) e [clock](docs/CLOCK_NORMALIZATION.md)
+- [Strumenti ritirati e recupero dalla cronologia Git](docs/RETIRED_POPULATION_TOOLS.md)
+
+## Manutenzione dei dati
+
+Le normalizzazioni necessarie a importazioni e modifiche rimangono nel backend:
+nomi CPU, clock, unità, RAM, identità dei modelli, commercializzazioni e fonti.
+Agiscono sulle tabelle principali e conservano gli originali nell'audit.
+Le regole non inventano dati storici né promuovono automaticamente un valore
+a verificato. L'editor e l'assistente leggono lo stesso archivio.
+
+Non sono più distribuiti `app.cpu_cleanup`, `app.clock_cleanup`, gli importatori
+specifici HP/IBM/DEC e gli altri programmi di popolamento una tantum. La logica
+ancora utilizzata risiede in moduli di servizio, senza interfacce CLI di
+popolamento. I vecchi identificativi dell'audit restano validi nel database.
+
+## Assistente AI
+
+Facoltativamente copiare `.env.example` in `.env` e configurare
+`OPENAI_API_KEY`; `OPENAI_MODEL` ha come valore predefinito `gpt-4.1-mini`.
+Ricreare il servizio API dopo una modifica alla configurazione.
+L'assistente consulta i dati locali e le fonti archiviate. Le chiamate al
+fornitore AI dipendono dalla chiave, dalla quota e dal piano API configurati.
+La consultazione del catalogo e le importazioni non richiedono l'assistente.
+
+## Sviluppo e test
+
+Backend:
+
+```bash
+python -m venv .venv
+# Attivare .venv secondo il proprio sistema operativo
+python -m pip install -r backend/requirements.lock
+cd backend
+python -m pytest -q
+```
+
+I test usano un database SQLite temporaneo. Per PostgreSQL impostare
+`HHE_TEST_DATABASE_URL` su un database dedicato il cui nome termini in `_test`.
+I dati dimostrativi esistono solo nei test e vengono caricati esplicitamente
+nella CI browser; non fanno parte dell'immagine dell'applicazione.
+
+Frontend:
 
 ```bash
 cd frontend
 npm ci
-npm run dev
-```
-
-Apri **http://localhost:5173**. Vite inoltra `/api` e `/media` a FastAPI sulla porta 8000.
-
-## API fotografie
-
-| Metodo | Percorso | Scopo |
-|---|---|---|
-| `GET` | `/api/computers/{id}/images` | Elenco immagini |
-| `POST` (JSON) | `/api/computers/{id}/images` | Inserimento da URL HTTPS |
-| `POST` (multipart) | `/api/computers/{id}/images/upload` | Upload e conversione locale |
-| `POST` | `/api/computers/{id}/images/{image_id}/primary` | Imposta la copertina |
-| `DELETE` | `/api/computers/{id}/images/{image_id}` | Elimina un'immagine |
-| `GET` | `/api/images/search?q=...` | Ricerca Wikimedia Commons |
-
-La struttura dati comprende ora **19 tabelle**: le 18 originali più `computer_images`. Il campo storico `computers.image_url` resta per compatibilità con database esistenti. I media vengono restituiti tramite `/media/<nome>.webp` e non sono inclusi nelle risposte testuali dell'assistente AI.
-
-## Altre funzionalità
-
-- Timeline ordinata per primo lancio commerciale, con precisione storica delle date.
-- Catalogo filtrabile per nome, produttore, categoria e anni.
-- Schede con specifiche, configurazioni, mercati, dati di vendita, recensioni, fatti e fonti.
-- Confronti tra 2–5 sistemi, analisi e distribuzioni statistiche.
-- Assistente AI opzionale: solo dati del database, nessun accesso arbitrario a SQL.
-
-## Stato dei dati e sicurezza
-
-I **10 sistemi iniziali sono esempi dimostrativi**, non un corpus storico verificato, e non includono necessariamente fotografie: puoi inserirle dalla nuova interfaccia. I campi che non hanno dati non vengono inventati.
-
-Questo progetto è progettato per uso **locale single-user**: gli endpoint di modifica (compresi upload e cancellazione) **non richiedono autenticazione**. Non esporre la porta API, il frontend o il database a Internet senza autenticazione, autorizzazioni, limiti di richiesta e configurazione di sicurezza adeguati. Per una distribuzione pubblica è necessario aggiungere anche backup e migrazioni database (es. Alembic). `create_all()` crea le tabelle mancanti ma non aggiorna automaticamente tabelle preesistenti con colonne nuove; in questa release si aggiunge soltanto la tabella separata delle immagini.
-
-## Test
-
-```bash
-cd backend
-pytest -q
-```
-
-## Correzioni, dipendenze e verifiche
-
-Vedi [il rapporto tecnico](docs/REVIEW.md) per architettura, correzioni, limiti e risultati. I filtri per anno si riferiscono alla **prima commercializzazione** del sistema; sono validi gli anni da 1 a 9999. Il catalogo legge tutte le pagine API e ignora le risposte di ricerche ormai superate.
-
-Usa `backend/requirements.lock` e `npm ci` per riprodurre le versioni verificate. `backend/requirements.txt` mantiene i requisiti diretti; dopo un aggiornamento intenzionale, aggiorna il lock da un virtualenv pulito e riesegui test e audit. Pillow 13 è richiesto per le correzioni di sicurezza della libreria immagini.
-
-```bash
-cd backend
-python -m pytest -q
-cd ../frontend
 npm test
 npm run build
-npm audit
 ```
 
-I test backend usano database e upload temporanei. Per testare PostgreSQL, crea un database **dedicato** con nome che termina in `_test` e imposta `HHE_TEST_DATABASE_URL` prima di `python -m pytest -q`. La suite ricrea le tabelle in quel database: non indicare il database dell'applicazione. In assenza della variabile usa SQLite. La CI esegue entrambe le modalità, i test/build frontend e la build Docker.
-
-### Database già esistenti
-
-`create_all()` non modifica i vincoli di tabelle già presenti. Per applicare il nuovo controllo sulla scala delle recensioni, fai un backup, ferma l'API ed esegui da `backend`:
-
-```bash
-# DATABASE_URL deve indicare il database da migrare, tramite ambiente sicuro.
-python -m migrations.review_score
-```
-
-La migrazione supporta PostgreSQL e SQLite, è ripetibile e preserva righe e riferimenti. Si ferma senza modificare dati se trova punteggi fuori scala, uno schema inatteso o violazioni di chiave esterna. I punteggi richiedono `max_score` positivo; prima di riprovare, esamina e correggi consapevolmente gli eventuali dati storici invalidi. In Docker il modulo è incluso nell'immagine API: con l'API fermata puoi usare `docker compose run --rm --no-deps api python -m migrations.review_score` mentre il database è avviato. Non usare `down -v`.
-
-### Proxy HTTPS con CA privata
-
-Solo se la rete usa una CA privata affidabile, indica un bundle PEM con radici pubbliche e CA del proxy e usa l'override opzionale:
-
-```bash
-export PROXY_CA_BUNDLE=/percorso/assoluto/ca-bundle.pem
-docker compose -f docker-compose.yml -f docker-compose.proxy.yml up --build -d
-```
-
-Il bundle viene montato come secret durante la build e in sola lettura nell'API; la verifica TLS rimane attiva. L'accesso di rete deve comunque consentire registri npm/PyPI, `commons.wikimedia.org` per la ricerca, `upload.wikimedia.org` per visualizzare le fotografie Commons e `api.openai.com` per l'assistente opzionale.
-
-Le porte Docker sono limitate a localhost. L'app resta single-user, senza autenticazione: prima di un'esposizione remota servono controlli degli accessi e limiti delle richieste. Non inserire chiavi o credenziali nei file versionati.
-
-## Pannello amministrativo
-
-Dal menu **Amministrazione** puoi inserire e modificare calcolatori e fonti bibliografiche, aggiungere produttori/categorie/mercati e aggiornare commercializzazioni e specifiche tecniche. Le schede conservano fotografie e altri dati storici già archiviati. Le modifiche sono applicate con il pulsante Salva; il pannello segnala quelle non salvate.
-
-La gestione delle fotografie resta disponibile nella normale scheda del calcolatore, raggiungibile anche dal pannello. Non serve una migrazione aggiuntiva del database. Vedi [la guida del pannello](docs/ADMIN.md) per campi, date, fonti e API. Il pannello segue la modalità locale single-user del progetto.
-
-### Problemi nella ricerca Wikimedia Commons
-
-La ricerca Commons è gratuita e non usa la chiave OpenAI. Il backend si identifica con lo User-Agent `HardwareHistoryExplorer/1.2 (https://github.com/enzo45s/Hardware-History-Explorer)`, richiede esplicitamente il formato JSON con pagine indicizzate e attende fino a 30 secondi per ciascuna fase della richiesta HTTP.
-
-Gli errori distinguono ora timeout (504), limitazione/sovraccarico Wikimedia (503, conservando `Retry-After` numerico), HTTP 403, problemi del proxy, certificati HTTPS e risposte inattese. Un risultato senza fotografie rimane una ricerca riuscita con elenco vuoto. Non disabilitare la verifica TLS: per una CA privata usa l'override proxy descritto sopra.
-
-Dopo un aggiornamento, ricostruisci e ricrea i servizi con `docker compose up --build -d`. Puoi consultare `docker compose logs --tail=100 api`: i messaggi `Wikimedia search failed` indicano categoria e stato upstream senza includere testo della ricerca, risposte remote o credenziali del proxy.
-
-Una risposta HTTP 200 a una richiesta `siteinfo` conferma la raggiungibilità, ma non prova che una ricerca completa funzioni. Verifica anche l'operazione di ricerca dallo stesso container API: User-Agent, parametri e tempi di risposta possono differire da quelli del browser. Nelle reti con policy restrittive deve essere consentito l'accesso a `commons.wikimedia.org`.
-
-## Ricerca dei sistemi nel confronto
-
-In **Confronta**, usa **Cerca un sistema da aggiungere**: i suggerimenti appaiono mentre scrivi il nome del modello o del produttore. Ogni risultato mostra anche produttore e anno, quando disponibile. Scegli con un clic oppure con le frecce e Invio; Esc chiude i suggerimenti e il pulsante × cancella la ricerca.
-
-I sistemi scelti rimangono visibili sotto la barra, con un pulsante per rimuoverli. Da due sistemi in poi la tabella si aggiorna immediatamente, fino al limite di cinque. La selezione da catalogo e timeline rimane disponibile. La ricerca nel confronto consulta tutto l'archivio, indipendentemente dai filtri lasciati nel catalogo, ed esclude i sistemi già selezionati.
-
-Per evitare un elenco ingestibile, vengono mostrati fino a otto suggerimenti: se ce ne sono altri, affina il testo. Le richieste attendono una breve pausa di digitazione e le risposte obsolete sono ignorate. Sono previsti messaggi per caricamento, nessun risultato ed errore con Riprova.
-
-L'endpoint `GET /api/computers/suggestions?q=...` cerca nel database e restituisce solo ID, nome, produttore e anno, senza caricare specifiche o altre relazioni. Accetta `limit` da 1 a 10 (il pannello usa 8) e fino a cinque `exclude_ids` ripetuti. La query massima è di 180 caratteri; `%` e `_` sono cercati letteralmente. Non sono necessarie migrazioni del database.
-
-Verifiche della modifica: 74 test backend superati su PostgreSQL; 73 superati e 1 specifico PostgreSQL saltato su SQLite; 10 test frontend superati. Build e avvio Docker riusciti. Nel browser sono stati verificati tastiera, aggiunta/rimozione, limite, duplicati, ricerca oltre 100 record, filtri indipendenti, risultati vuoti, errori, risposte fuori ordine e layout mobile.
-
-### Confronto tra configurazioni
-
-Ogni colonna del confronto ha un menu **Configurazione**. L'opzione iniziale **Tutte le configurazioni** raggruppa i valori distinti senza sovrascriverli: per esempio, varianti con RAM da 4, 8 e 48 KB producono `4 / 8 / 48 KB`. Selezionando una configurazione specifica vengono usate esclusivamente le sue specifiche.
-
-I valori comuni compaiono una sola volta; quelli numerici sono ordinati. Unità diverse restano esplicite, senza conversioni implicite. Se una proprietà è presente solo in alcune configurazioni, la cella ne indica il numero: gli altri dati rimangono sconosciuti. I valori raggruppati possono appartenere a combinazioni diverse; scegli una variante per un confronto preciso tra sistemi.
-
-La scelta di ciascun sistema è indipendente e resta valida passando tra le sezioni o aggiungendo/rimuovendo gli altri sistemi nella stessa sessione della pagina. Rimuovere un sistema elimina la sua scelta; ricaricare la pagina azzera la selezione, come già avveniva per il confronto. Se una configurazione scelta non è più disponibile, viene mostrata la vista generale. Un sistema senza configurazioni conserva i dati del modello, con `—` per le specifiche mancanti.
-
-Le configurazioni si inseriscono dal pannello amministrativo. Non è prevista un'ereditarietà automatica: una specifica comune va registrata nelle configurazioni a cui si applica. Fotografie, produttore, categorie e prima commercializzazione restano dati del modello. Questa modifica non altera schema o dati archiviati e non richiede migrazioni.
-
-Verifiche: 16 test frontend superati, build frontend/Compose e prova browser con nove varianti RAM, dati parziali, unità miste, scelte indipendenti, conservazione della scelta, configurazioni rimosse, sistemi senza configurazioni, errori/riprova e layout mobile.
-
-## Tema chiaro e Fosfori verdi
-
-Il marchio nella barra laterale può usare due PNG originali: copia `logo-light.png`
-(lettere blu) e `logo-dark.png` (lettere bianche) in `frontend/public/branding/`.
-Il logo segue il tema effettivo, comprese le variazioni del sistema operativo e
-la scelta manuale. I colori dell'immagine restano invariati; nel tema chiaro
-viene usato un piccolo pannello chiaro e su mobile il logo è ridotto. Se un file
-manca o non è leggibile, rimane disponibile il marchio precedente. I PNG della
-chat non sono inclusi: vedi [le istruzioni dei loghi](frontend/public/branding/README.md).
-
-Il selettore nella barra superiore offre tre modalità:
-
-- **Sistema**: impostazione iniziale; segue la preferenza chiara/scura comunicata dal sistema operativo e dal browser, anche quando cambia durante l'uso.
-- **Chiaro**: mantiene il tema chiaro indipendentemente dal sistema.
-- **Fosfori verdi**: sfondi quasi neri, testi in gradazioni di verde e accenti luminosi. Caratteri, dimensioni e spaziatura dei testi sono gli stessi del tema chiaro. L'alone è limitato a logo e accenti del titolo; non viene applicato ai testi lunghi.
-
-Su schermi piccoli il selettore mostra le icone; i nomi restano disponibili alle tecnologie assistive e nei suggerimenti dei pulsanti. Grafici, tooltip, moduli, autocomplete, confronti e gallerie seguono lo stesso tema. Fotografie e immagini caricate conservano i colori originali, senza filtri o inversioni. Errori e avvisi mantengono colori distinti.
-
-La scelta viene salvata nel browser per l'indirizzo dell'app (`localStorage`, chiave `hardware-history-theme`) e sincronizzata tra schede dello stesso indirizzo. Se il salvataggio è bloccato, il selettore funziona comunque per la pagina corrente. Per riprendere il comportamento automatico basta scegliere **Sistema**. Il cambio di tema non ricarica la pagina e non cancella filtri, selezioni o moduli non salvati.
-
-Il file pubblico `theme.js`, caricato prima dell'interfaccia React, applica la preferenza iniziale per evitare un lampo chiaro. I colori dei componenti usano variabili semantiche `--theme-*` con fallback ai colori chiari originali; la palette scura e i token dei grafici si trovano in `frontend/src/theme.css`. I grafici usano variabili CSS anche negli elementi SVG e nei tooltip. Non sono necessarie modifiche al database, credenziali o migrazioni.
-
-Verifiche: 21 test frontend superati; build Docker/frontend e prove Chromium su avvio prima di React, modalità automatiche/manuali, ripristino dopo ricarica, eventi tra schede, storage bloccato, filtri e bozze conservati, grafici/tooltip, fotografie e viewport da 320 e 390 px. Verificato contrasto di almeno 4,5:1 su corpo del testo, input e pulsanti principali nel tema scuro; non si tratta di una certificazione di accessibilità dell'intera applicazione.
+`npm run test:browser:insights` controlla il confronto con API simulate;
+gli altri test browser usano un'istanza di test. Non indirizzarli all'archivio
+personale. La CI verifica anche PostgreSQL, Docker Compose e il trasferimento
+completo dell'archivio fra istanze isolate.

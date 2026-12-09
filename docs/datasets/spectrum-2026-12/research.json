@@ -1,0 +1,375 @@
+{
+  "version": "spectrum-2026-12-v1",
+  "researched_on": "2026-12-07",
+  "sources": {
+    "it": {
+      "title": "Wikipedia — ZX Spectrum: modelli Sinclair e Amstrad",
+      "url": "https://it.wikipedia.org/wiki/ZX_Spectrum",
+      "author": "Contributori di Wikipedia",
+      "publisher": "Wikipedia",
+      "source_type": "website",
+      "access_date": "2026-12-07"
+    },
+    "plus": {
+      "title": "Wikipedia — ZX Spectrum+: presentazione e prezzo",
+      "url": "https://en.wikipedia.org/wiki/ZX_Spectrum#ZX_Spectrum%2B",
+      "author": "Wikipedia contributors",
+      "publisher": "Wikipedia",
+      "source_type": "website",
+      "access_date": "2026-12-07"
+    },
+    "plus2": {
+      "title": "Wikipedia — ZX Spectrum +2",
+      "url": "https://en.wikipedia.org/wiki/ZX_Spectrum#ZX_Spectrum_%2B2",
+      "author": "Wikipedia contributors",
+      "publisher": "Wikipedia",
+      "source_type": "website",
+      "access_date": "2026-12-07"
+    },
+    "plus3": {
+      "title": "Wikipedia — ZX Spectrum +3",
+      "url": "https://en.wikipedia.org/wiki/ZX_Spectrum#ZX_Spectrum_%2B3",
+      "author": "Wikipedia contributors",
+      "publisher": "Wikipedia",
+      "source_type": "website",
+      "access_date": "2026-12-07"
+    },
+    "memory3": {
+      "title": "Amstrad — ZX Spectrum +3 manual, The memory",
+      "url": "https://worldofspectrum.org/ZXSpectrum128+3Manual/chapter8pt24.html",
+      "author": "Amstrad plc",
+      "publisher": "World of Spectrum",
+      "source_type": "manual",
+      "access_date": "2026-12-07"
+    },
+    "disk3": {
+      "title": "Amstrad — ZX Spectrum +3 manual, The +3 disk drive",
+      "url": "https://worldofspectrum.org/ZXSpectrum128+3Manual/chapter5.html",
+      "author": "Amstrad plc",
+      "publisher": "World of Spectrum",
+      "source_type": "manual",
+      "access_date": "2026-12-07"
+    },
+    "ports3": {
+      "title": "Amstrad — ZX Spectrum +3 manual, Peripherals",
+      "url": "https://worldofspectrum.org/ZXSpectrum128+3Manual/chapter10.html",
+      "author": "Amstrad plc",
+      "publisher": "World of Spectrum",
+      "source_type": "manual",
+      "access_date": "2026-12-07"
+    },
+    "timings": {
+      "title": "comp.sys.sinclair FAQ — 128K ZX Spectrum Technical Information",
+      "url": "https://worldofspectrum.org/faq/reference/128kreference.htm",
+      "publisher": "World of Spectrum",
+      "source_type": "technical_document",
+      "access_date": "2026-12-07"
+    }
+  },
+  "models": [
+    {
+      "manufacturer": "Sinclair",
+      "name": "ZX Spectrum+",
+      "source": "plus",
+      "date": "1984-10-15",
+      "price": 179,
+      "price_type": "prezzo di lancio",
+      "description": "Lo ZX Spectrum+, introdotto nell’ottobre 1984, ripropose lo Spectrum da 48 KB in un contenitore con tastiera a tasti rigidi nello stile del Sinclair QL e un pulsante di reset. L’elettronica rimase sostanzialmente quella dello Spectrum 48K: il cambiamento riguardava soprattutto l’uso quotidiano e l’aspetto della macchina, conservando la biblioteca software già disponibile. Sinclair offrì anche un kit per trasferire gli Spectrum precedenti nel nuovo involucro. Il prezzo iniziale britannico fu di 179 sterline.",
+      "specifications": [
+        {
+          "component_type": "CPU",
+          "property_name": "Modello",
+          "numeric_value": null,
+          "text_value": "Zilog Z80A",
+          "unit": null,
+          "source": "plus"
+        },
+        {
+          "component_type": "RAM",
+          "property_name": "Capacità",
+          "numeric_value": 48,
+          "text_value": null,
+          "unit": "KiB",
+          "source": "plus"
+        },
+        {
+          "component_type": "ROM",
+          "property_name": "Capacità",
+          "numeric_value": 16,
+          "text_value": null,
+          "unit": "KiB",
+          "source": "plus"
+        },
+        {
+          "component_type": "Video",
+          "property_name": "Risoluzione",
+          "numeric_value": null,
+          "text_value": "256 × 192 pixel",
+          "unit": null,
+          "source": "it"
+        },
+        {
+          "component_type": "Video",
+          "property_name": "Colori",
+          "numeric_value": null,
+          "text_value": "8 colori e attributo BRIGHT",
+          "unit": null,
+          "source": "it"
+        },
+        {
+          "component_type": "CPU",
+          "property_name": "Frequenza",
+          "numeric_value": 3.5,
+          "text_value": null,
+          "unit": "MHz",
+          "source": "it"
+        },
+        {
+          "component_type": "Audio",
+          "property_name": "Generatore",
+          "numeric_value": null,
+          "text_value": "Beeper a 1 bit",
+          "unit": null,
+          "source": "it"
+        },
+        {
+          "component_type": "Memorizzazione",
+          "property_name": "Supporto",
+          "numeric_value": null,
+          "text_value": "Registratore a cassette esterno",
+          "unit": null,
+          "source": "it"
+        },
+        {
+          "component_type": "Tastiera",
+          "property_name": "Tipo",
+          "numeric_value": null,
+          "text_value": "Tasti rigidi e pulsante di reset",
+          "unit": null,
+          "source": "plus"
+        },
+        {
+          "component_type": "Sistema operativo",
+          "property_name": "Linguaggio",
+          "numeric_value": null,
+          "text_value": "Sinclair BASIC in ROM",
+          "unit": null,
+          "source": "it"
+        }
+      ],
+      "fact": "Revisione del contenitore e della tastiera dello Spectrum 48K; il kit di aggiornamento non era un modello con diversa RAM.",
+      "photo": {
+        "image_url": "https://upload.wikimedia.org/wikipedia/commons/c/ca/ZX_Spectrum%2B.jpg",
+        "thumbnail_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/ZX_Spectrum%2B.jpg/960px-ZX_Spectrum%2B.jpg",
+        "caption": "Sinclair ZX Spectrum+ (1984)",
+        "author": "Bill Bertram",
+        "license_name": "CC BY-SA 2.5",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.5/",
+        "source_url": "https://commons.wikimedia.org/wiki/File:ZX_Spectrum%2B.jpg"
+      }
+    },
+    {
+      "manufacturer": "Amstrad",
+      "name": "ZX Spectrum +2",
+      "source": "plus2",
+      "date": "1986",
+      "price": 149,
+      "price_type": "prezzo riportato",
+      "description": "Lo ZX Spectrum +2, commercializzato nel 1986, fu il primo Spectrum realizzato da Amstrad dopo l’acquisizione delle attività informatiche Sinclair. Nel contenitore grigio riuniva una tastiera tradizionale, 128 KB di RAM e un registratore a cassette Datacorder, con due porte joystick. Conservava la modalità BASIC 48K e quella 128K, offrendo un sistema più integrato per il mercato domestico. Il marchio Sinclair rimase sul prodotto, mentre il produttore era Amstrad.",
+      "specifications": [
+        {
+          "component_type": "CPU",
+          "property_name": "Modello",
+          "numeric_value": null,
+          "text_value": "Zilog Z80A",
+          "unit": null,
+          "source": "it"
+        },
+        {
+          "component_type": "RAM",
+          "property_name": "Capacità",
+          "numeric_value": 128,
+          "text_value": null,
+          "unit": "KiB",
+          "source": "it"
+        },
+        {
+          "component_type": "ROM",
+          "property_name": "Capacità",
+          "numeric_value": 32,
+          "text_value": null,
+          "unit": "KiB",
+          "source": "it"
+        },
+        {
+          "component_type": "Video",
+          "property_name": "Risoluzione",
+          "numeric_value": null,
+          "text_value": "256 × 192 pixel",
+          "unit": null,
+          "source": "it"
+        },
+        {
+          "component_type": "Video",
+          "property_name": "Colori",
+          "numeric_value": null,
+          "text_value": "8 colori e attributo BRIGHT",
+          "unit": null,
+          "source": "it"
+        },
+        {
+          "component_type": "Audio",
+          "property_name": "Chip audio",
+          "numeric_value": null,
+          "text_value": "General Instrument AY-3-8912",
+          "unit": null,
+          "source": "it"
+        },
+        {
+          "component_type": "Memorizzazione",
+          "property_name": "Supporto",
+          "numeric_value": null,
+          "text_value": "Registratore a cassette Datacorder incorporato",
+          "unit": null,
+          "source": "plus2"
+        },
+        {
+          "component_type": "Porte",
+          "property_name": "Joystick",
+          "numeric_value": 2,
+          "text_value": null,
+          "unit": null,
+          "source": "plus2"
+        },
+        {
+          "component_type": "Sistema operativo",
+          "property_name": "Linguaggio",
+          "numeric_value": null,
+          "text_value": "Sinclair BASIC 48K e 128K",
+          "unit": null,
+          "source": "plus2"
+        },
+        {
+          "component_type": "CPU",
+          "property_name": "Frequenza",
+          "numeric_value": 3.5469,
+          "text_value": null,
+          "unit": "MHz",
+          "source": "timings"
+        }
+      ],
+      "fact": "Marchio commerciale Sinclair, produttore Amstrad. Il prezzo di 149 GBP è un prezzo riportato per il 1986, non viene presentato come prezzo di lancio; la fonte italiana distingue il prezzo iniziale dal ribasso di fine anno.",
+      "photo": {
+        "image_url": "https://upload.wikimedia.org/wikipedia/commons/8/89/ZX_Spectrum_Plus2_%28retouched%29.jpg",
+        "thumbnail_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/ZX_Spectrum_Plus2_%28retouched%29.jpg/960px-ZX_Spectrum_Plus2_%28retouched%29.jpg",
+        "caption": "Sinclair ZX Spectrum +2, prodotto da Amstrad",
+        "author": "StuartBrady (attribuzione indicata da Commons)",
+        "license_name": "Public domain",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:ZX_Spectrum_Plus2_(retouched).jpg"
+      }
+    },
+    {
+      "manufacturer": "Amstrad",
+      "name": "ZX Spectrum +3",
+      "source": "plus3",
+      "date": "1987",
+      "price": 249,
+      "price_type": "prezzo di lancio",
+      "description": "Lo ZX Spectrum +3, presentato da Amstrad nel 1987 con il marchio Sinclair, sostituì il registratore incorporato del +2 con un floppy da 3 pollici. La macchina manteneva 128 KB di RAM e integrava il sistema +3DOS, sviluppato da Locomotive Software; l’organizzazione della memoria permetteva anche l’uso di CP/M. Il contenitore tornò nero. Le modifiche a ROM, temporizzazioni e bus introdussero incompatibilità con parte del software e con alcune periferiche precedenti, tra cui ZX Interface 1. Il prezzo iniziale britannico fu di 249 sterline.",
+      "specifications": [
+        {
+          "component_type": "CPU",
+          "property_name": "Modello",
+          "numeric_value": null,
+          "text_value": "Zilog Z80A",
+          "unit": null,
+          "source": "memory3"
+        },
+        {
+          "component_type": "RAM",
+          "property_name": "Capacità",
+          "numeric_value": 128,
+          "text_value": null,
+          "unit": "KiB",
+          "source": "memory3"
+        },
+        {
+          "component_type": "ROM",
+          "property_name": "Capacità",
+          "numeric_value": 64,
+          "text_value": null,
+          "unit": "KiB",
+          "source": "memory3"
+        },
+        {
+          "component_type": "Video",
+          "property_name": "Risoluzione",
+          "numeric_value": null,
+          "text_value": "256 × 192 pixel",
+          "unit": null,
+          "source": "it"
+        },
+        {
+          "component_type": "Video",
+          "property_name": "Colori",
+          "numeric_value": null,
+          "text_value": "8 colori e attributo BRIGHT",
+          "unit": null,
+          "source": "it"
+        },
+        {
+          "component_type": "Audio",
+          "property_name": "Chip audio",
+          "numeric_value": null,
+          "text_value": "General Instrument AY-3-8912",
+          "unit": null,
+          "source": "it"
+        },
+        {
+          "component_type": "Memorizzazione",
+          "property_name": "Supporto",
+          "numeric_value": null,
+          "text_value": "Floppy da 3 pollici incorporato",
+          "unit": null,
+          "source": "disk3"
+        },
+        {
+          "component_type": "Porte",
+          "property_name": "Stampante",
+          "numeric_value": null,
+          "text_value": "Centronics parallela; collegamento seriale RS-232",
+          "unit": null,
+          "source": "ports3"
+        },
+        {
+          "component_type": "Sistema operativo",
+          "property_name": "Sistema",
+          "numeric_value": null,
+          "text_value": "Sinclair BASIC e +3DOS; supporto CP/M",
+          "unit": null,
+          "source": "it"
+        },
+        {
+          "component_type": "CPU",
+          "property_name": "Frequenza",
+          "numeric_value": 3.5469,
+          "text_value": null,
+          "unit": "MHz",
+          "source": "timings"
+        }
+      ],
+      "fact": "Marchio commerciale Sinclair, produttore Amstrad. La modalità 48K per la compatibilità software non è una dotazione RAM alternativa: la RAM installata è 128 KB.",
+      "photo": {
+        "image_url": "https://upload.wikimedia.org/wikipedia/commons/7/77/ZX_Spectrum_Plus3.jpeg",
+        "thumbnail_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/ZX_Spectrum_Plus3.jpeg/960px-ZX_Spectrum_Plus3.jpeg",
+        "caption": "Sinclair ZX Spectrum +3, prodotto da Amstrad",
+        "author": "Frode Tennebø",
+        "license_name": "Public domain",
+        "license_url": null,
+        "source_url": "https://commons.wikimedia.org/wiki/File:ZX_Spectrum_Plus3.jpeg"
+      }
+    }
+  ],
+  "notice": "Sintesi italiane adattate da Wikipedia, CC BY-SA 4.0; manuale Amstrad consultato per dati fattuali, non redistribuito. Foto con attribuzioni e licenze individuali. Nessun dato promosso automaticamente a verificato."
+}

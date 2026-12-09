@@ -1,0 +1,2679 @@
+{
+  "checked_on": "2026-12-03",
+  "basis": "Copia cloud del database dopo il supplemento MSX/Olivetti/TI/Rockwell; nessun accesso al database locale del Mac.",
+  "result": {
+    "version": "olivetti-victor-photos-2026-12-v1",
+    "checksum": "67d8cfd81e287c9b50cfccfc2812762aec6deab9a1598e4b97d4fbe86358d9f8",
+    "images_added": 49,
+    "incorrect_images_retired": 9,
+    "legacy_covers_retired": 0,
+    "created_computers": 0,
+    "skipped": [],
+    "changes": [
+      {
+        "computer_id": 1222,
+        "model_name": "A12",
+        "manufacturer": "Olivetti",
+        "before": {
+          "image_url": null,
+          "images": []
+        },
+        "retired_image_ids": [],
+        "added_image_id": 927,
+        "record": {
+          "manufacturer": "Olivetti",
+          "model_name": "A12",
+          "source": {
+            "title": "Museo del Calcolatore di Prato — Olivetti A12 — immagine",
+            "url": "https://www.museodelcalcolatore.it/oli_singolo.php?cod=348&ord=2",
+            "publisher": "Museo del Calcolatore di Prato",
+            "source_type": "image",
+            "access_date": "2026-12-03"
+          },
+          "evidence": "Immagine selezionata dalla scheda o dal depliant specifico e controllata visivamente; didascalia: Olivetti A12.",
+          "photo": {
+            "image_url": "https://www.museodelcalcolatore.it/dati/img_oli/a12.png",
+            "caption": "Olivetti A12",
+            "author": "Museo del Calcolatore di Prato; autore della fotografia non indicato",
+            "license_name": "Diritti dei titolari; licenza libera non indicata",
+            "license_url": "https://www.museodelcalcolatore.it/oli_singolo.php?cod=348&ord=2",
+            "source_url": "https://www.museodelcalcolatore.it/oli_singolo.php?cod=348&ord=2"
+          },
+          "image_kind": "photograph",
+          "match_kind": "exact_model",
+          "usage_basis": "Collegamento remoto per consultazione personale locale, con attribuzione e condizioni della fonte; nessuna licenza di pubblicazione esterna presunta.",
+          "image_sha256": "1f77419a0d3dae4a0e529d4abeb7e3493bc277e7f875b1b158b334270bcf3567",
+          "original_dimensions": [
+            800,
+            652
+          ],
+          "http_status": 200
+        }
+      },
+      {
+        "computer_id": 1185,
+        "model_name": "Audit 7",
+        "manufacturer": "Olivetti",
+        "before": {
+          "image_url": null,
+          "images": [
+            {
+              "id": 649,
+              "computer_id": 1185,
+              "remote_url": "https://upload.wikimedia.org/wikipedia/commons/4/49/Olivetti_Audit_513_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+              "thumbnail_url": "https://upload.wikimedia.org/wikipedia/commons/4/49/Olivetti_Audit_513_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+              "local_filename": null,
+              "caption": "Scelta automatica Commons · File:Olivetti Audit 513 (2).jpg",
+              "author": "Jean-Pierre Dalbéra",
+              "license_name": "CC BY 2.0",
+              "license_url": "https://creativecommons.org/licenses/by/2.0",
+              "source_url": "https://commons.wikimedia.org/wiki/File:Olivetti_Audit_513_(2).jpg",
+              "is_primary": true,
+              "display_order": 0,
+              "created_at": "2026-11-20T16:22:24.210161+00:00"
+            }
+          ]
+        },
+        "retired_image_ids": [
+          649
+        ],
+        "added_image_id": 928,
+        "record": {
+          "manufacturer": "Olivetti",
+          "model_name": "Audit 7",
+          "source": {
+            "title": "Museo del Calcolatore di Prato — Olivetti Audit 7 — immagine",
+            "url": "https://www.museodelcalcolatore.it/oli_singolo.php?cod=150&ord=2",
+            "publisher": "Museo del Calcolatore di Prato",
+            "source_type": "image",
+            "access_date": "2026-12-03"
+          },
+          "evidence": "Immagine selezionata dalla scheda o dal depliant specifico e controllata visivamente; didascalia: Olivetti Audit 7.",
+          "photo": {
+            "image_url": "https://www.museodelcalcolatore.it/dati/img_oli/a7.png",
+            "caption": "Olivetti Audit 7",
+            "author": "Museo del Calcolatore di Prato; autore della fotografia non indicato",
+            "license_name": "Diritti dei titolari; licenza libera non indicata",
+            "license_url": "https://www.museodelcalcolatore.it/oli_singolo.php?cod=150&ord=2",
+            "source_url": "https://www.museodelcalcolatore.it/oli_singolo.php?cod=150&ord=2"
+          },
+          "image_kind": "photograph",
+          "match_kind": "exact_model",
+          "usage_basis": "Collegamento remoto per consultazione personale locale, con attribuzione e condizioni della fonte; nessuna licenza di pubblicazione esterna presunta.",
+          "image_sha256": "7fa86e39c8678fc0a2881155e70a9b0e4dcf5c01138bbed9a4126415bf4fa50d",
+          "original_dimensions": [
+            800,
+            617
+          ],
+          "http_status": 200,
+          "retire_images": [
+            {
+              "expected": {
+                "remote_url": "https://upload.wikimedia.org/wikipedia/commons/4/49/Olivetti_Audit_513_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+                "thumbnail_url": "https://upload.wikimedia.org/wikipedia/commons/4/49/Olivetti_Audit_513_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+                "caption": "Scelta automatica Commons · File:Olivetti Audit 513 (2).jpg",
+                "author": "Jean-Pierre Dalbéra",
+                "license_name": "CC BY 2.0",
+                "license_url": "https://creativecommons.org/licenses/by/2.0",
+                "source_url": "https://commons.wikimedia.org/wiki/File:Olivetti_Audit_513_(2).jpg",
+                "is_primary": true,
+                "display_order": 0
+              },
+              "reason": "Immagine di un modello diverso: Audit 513 invece di Audit 7."
+            }
+          ]
+        }
+      },
+      {
+        "computer_id": 1195,
+        "model_name": "BCS 2010",
+        "manufacturer": "Olivetti",
+        "before": {
+          "image_url": null,
+          "images": []
+        },
+        "retired_image_ids": [],
+        "added_image_id": 929,
+        "record": {
+          "manufacturer": "Olivetti",
+          "model_name": "BCS 2010",
+          "source": {
+            "title": "Museo del Calcolatore di Prato — Olivetti BCS 2010 — immagine",
+            "url": "https://www.museodelcalcolatore.it/oli_singolo.php?cod=357&ord=2",
+            "publisher": "Museo del Calcolatore di Prato",
+            "source_type": "image",
+            "access_date": "2026-12-03"
+          },
+          "evidence": "Immagine selezionata dalla scheda o dal depliant specifico e controllata visivamente; didascalia: Olivetti BCS 2010.",
+          "photo": {
+            "image_url": "https://www.museodelcalcolatore.it/dati/img_oli/olivetti_bcs_2010.png",
+            "caption": "Olivetti BCS 2010",
+            "author": "Museo del Calcolatore di Prato; autore della fotografia non indicato",
+            "license_name": "Diritti dei titolari; licenza libera non indicata",
+            "license_url": "https://www.museodelcalcolatore.it/oli_singolo.php?cod=357&ord=2",
+            "source_url": "https://www.museodelcalcolatore.it/oli_singolo.php?cod=357&ord=2"
+          },
+          "image_kind": "photograph",
+          "match_kind": "exact_model",
+          "usage_basis": "Collegamento remoto per consultazione personale locale, con attribuzione e condizioni della fonte; nessuna licenza di pubblicazione esterna presunta.",
+          "image_sha256": "675f6a8cb1e9dfcb41dac5a8f49f8a9d2f26986115c5a0bef7f87ab132bc0666",
+          "original_dimensions": [
+            800,
+            668
+          ],
+          "http_status": 200
+        }
+      },
+      {
+        "computer_id": 1196,
+        "model_name": "BCS 2020",
+        "manufacturer": "Olivetti",
+        "before": {
+          "image_url": null,
+          "images": []
+        },
+        "retired_image_ids": [],
+        "added_image_id": 930,
+        "record": {
+          "manufacturer": "Olivetti",
+          "model_name": "BCS 2020",
+          "source": {
+            "title": "Museo del Calcolatore di Prato — Olivetti BCS 2020 — immagine",
+            "url": "https://www.museodelcalcolatore.it/oli_singolo.php?cod=167&ord=2",
+            "publisher": "Museo del Calcolatore di Prato",
+            "source_type": "image",
+            "access_date": "2026-12-03"
+          },
+          "evidence": "Immagine selezionata dalla scheda o dal depliant specifico e controllata visivamente; didascalia: Olivetti BCS 2020.",
+          "photo": {
+            "image_url": "https://www.museodelcalcolatore.it/dati/img_oli/bcs%202020.png",
+            "caption": "Olivetti BCS 2020",
+            "author": "Museo del Calcolatore di Prato; autore della fotografia non indicato",
+            "license_name": "Diritti dei titolari; licenza libera non indicata",
+            "license_url": "https://www.museodelcalcolatore.it/oli_singolo.php?cod=167&ord=2",
+            "source_url": "https://www.museodelcalcolatore.it/oli_singolo.php?cod=167&ord=2"
+          },
+          "image_kind": "photograph",
+          "match_kind": "exact_model",
+          "usage_basis": "Collegamento remoto per consultazione personale locale, con attribuzione e condizioni della fonte; nessuna licenza di pubblicazione esterna presunta.",
+          "image_sha256": "097e02f22202314e4509bdf7bc7509ef7e89678712c1889632f5c97e86e630e7",
+          "original_dimensions": [
+            800,
+            622
+          ],
+          "http_status": 200
+        }
+      },
+      {
+        "computer_id": 1197,
+        "model_name": "BCS 2025",
+        "manufacturer": "Olivetti",
+        "before": {
+          "image_url": null,
+          "images": []
+        },
+        "retired_image_ids": [],
+        "added_image_id": 931,
+        "record": {
+          "manufacturer": "Olivetti",
+          "model_name": "BCS 2025",
+          "source": {
+            "title": "Museo del Calcolatore di Prato — Olivetti BCS 2025 — immagine",
+            "url": "https://www.museodelcalcolatore.it/oli_singolo.php?cod=164&ord=2",
+            "publisher": "Museo del Calcolatore di Prato",
+            "source_type": "image",
+            "access_date": "2026-12-03"
+          },
+          "evidence": "Immagine selezionata dalla scheda o dal depliant specifico e controllata visivamente; didascalia: Olivetti BCS 2025.",
+          "photo": {
+            "image_url": "https://www.museodelcalcolatore.it/dati/img/olivetti_bcs.png",
+            "caption": "Olivetti BCS 2025",
+            "author": "Museo del Calcolatore di Prato; autore della fotografia non indicato",
+            "license_name": "Diritti dei titolari; licenza libera non indicata",
+            "license_url": "https://www.museodelcalcolatore.it/oli_singolo.php?cod=164&ord=2",
+            "source_url": "https://www.museodelcalcolatore.it/oli_singolo.php?cod=164&ord=2"
+          },
+          "image_kind": "photograph",
+          "match_kind": "exact_model",
+          "usage_basis": "Collegamento remoto per consultazione personale locale, con attribuzione e condizioni della fonte; nessuna licenza di pubblicazione esterna presunta.",
+          "image_sha256": "5af41d68b0e346d152f7ba0e6f2b558f85f97f69b2f5679a36dcdddda3c3fe59",
+          "original_dimensions": [
+            800,
+            864
+          ],
+          "http_status": 200
+        }
+      },
+      {
+        "computer_id": 1198,
+        "model_name": "BCS 2030",
+        "manufacturer": "Olivetti",
+        "before": {
+          "image_url": null,
+          "images": []
+        },
+        "retired_image_ids": [],
+        "added_image_id": 932,
+        "record": {
+          "manufacturer": "Olivetti",
+          "model_name": "BCS 2030",
+          "source": {
+            "title": "Museo del Calcolatore di Prato — Olivetti BCS 2030 — immagine",
+            "url": "https://www.museodelcalcolatore.it/oli_singolo.php?cod=202&ord=2",
+            "publisher": "Museo del Calcolatore di Prato",
+            "source_type": "image",
+            "access_date": "2026-12-03"
+          },
+          "evidence": "Immagine selezionata dalla scheda o dal depliant specifico e controllata visivamente; didascalia: Olivetti BCS 2030.",
+          "photo": {
+            "image_url": "https://www.museodelcalcolatore.it/dati/img_oli/bcs%202030.png",
+            "caption": "Olivetti BCS 2030",
+            "author": "Museo del Calcolatore di Prato; autore della fotografia non indicato",
+            "license_name": "Diritti dei titolari; licenza libera non indicata",
+            "license_url": "https://www.museodelcalcolatore.it/oli_singolo.php?cod=202&ord=2",
+            "source_url": "https://www.museodelcalcolatore.it/oli_singolo.php?cod=202&ord=2"
+          },
+          "image_kind": "photograph",
+          "match_kind": "exact_model",
+          "usage_basis": "Collegamento remoto per consultazione personale locale, con attribuzione e condizioni della fonte; nessuna licenza di pubblicazione esterna presunta.",
+          "image_sha256": "6ddc19fb8c4bf280cb1b8fe7c5cc7c8f69b78289502119648a7a488d82427b52",
+          "original_dimensions": [
+            800,
+            632
+          ],
+          "http_status": 200
+        }
+      },
+      {
+        "computer_id": 1249,
+        "model_name": "CP486",
+        "manufacturer": "Olivetti",
+        "before": {
+          "image_url": null,
+          "images": []
+        },
+        "retired_image_ids": [],
+        "added_image_id": 933,
+        "record": {
+          "manufacturer": "Olivetti",
+          "model_name": "CP486",
+          "source": {
+            "title": "Olivrea — Olivetti CP486 — immagine",
+            "url": "https://olivrea.de/wp-content/uploads/PDF/Brochures/olivetti-Computing-Platform-CP486_OCR-high.pdf",
+            "publisher": "Olivrea",
+            "source_type": "image",
+            "access_date": "2026-12-03"
+          },
+          "evidence": "Immagine selezionata dalla scheda o dal depliant specifico e controllata visivamente; didascalia: Olivetti Computing Platform CP486 — copertina del depliant.",
+          "photo": {
+            "image_url": "https://olivrea.de/wp-content/uploads/PDF/Brochures/Thumbnail/olivetti-Computing-Platform-CP486_OCR-high.jpg",
+            "caption": "Olivetti Computing Platform CP486 — copertina del depliant — anteprima del depliant in bassa risoluzione",
+            "author": "Olivetti; depliant originale conservato da Olivrea",
+            "license_name": "Depliant storico; diritti dei rispettivi titolari",
+            "license_url": "https://olivrea.de/wp-content/uploads/PDF/Brochures/olivetti-Computing-Platform-CP486_OCR-high.pdf",
+            "source_url": "https://olivrea.de/wp-content/uploads/PDF/Brochures/olivetti-Computing-Platform-CP486_OCR-high.pdf"
+          },
+          "image_kind": "catalog_illustration",
+          "match_kind": "documented_catalog",
+          "usage_basis": "Collegamento remoto per consultazione personale locale, con attribuzione e condizioni della fonte; nessuna licenza di pubblicazione esterna presunta.",
+          "image_sha256": "630e06fd214ae546f187ce2fee8be7a132bc8aa26a859cc05afef9fd252a2085",
+          "original_dimensions": [
+            130,
+            180
+          ],
+          "http_status": 200
+        }
+      },
+      {
+        "computer_id": 1223,
+        "model_name": "D33/C",
+        "manufacturer": "Olivetti",
+        "before": {
+          "image_url": null,
+          "images": []
+        },
+        "retired_image_ids": [],
+        "added_image_id": 934,
+        "record": {
+          "manufacturer": "Olivetti",
+          "model_name": "D33/C",
+          "source": {
+            "title": "Olivrea — Olivetti D33/C — immagine",
+            "url": "https://olivrea.de/wp-content/uploads/PDF/Brochures/olivetti-Personal-Computer-Laptop-D33-C_OCR-high.pdf",
+            "publisher": "Olivrea",
+            "source_type": "image",
+            "access_date": "2026-12-03"
+          },
+          "evidence": "Immagine selezionata dalla scheda o dal depliant specifico e controllata visivamente; didascalia: Olivetti Personal Computer, Laptop D33/C — depliant.",
+          "photo": {
+            "image_url": "https://olivrea.de/wp-content/uploads/PDF/Brochures/Thumbnail/olivetti-Personal-Computer-Laptop-D33-C_OCR-high.jpg",
+            "caption": "Olivetti Personal Computer, Laptop D33/C — depliant — anteprima del depliant in bassa risoluzione",
+            "author": "Olivetti; depliant originale conservato da Olivrea",
+            "license_name": "Depliant storico; diritti dei rispettivi titolari",
+            "license_url": "https://olivrea.de/wp-content/uploads/PDF/Brochures/olivetti-Personal-Computer-Laptop-D33-C_OCR-high.pdf",
+            "source_url": "https://olivrea.de/wp-content/uploads/PDF/Brochures/olivetti-Personal-Computer-Laptop-D33-C_OCR-high.pdf"
+          },
+          "image_kind": "catalog_illustration",
+          "match_kind": "documented_catalog",
+          "usage_basis": "Collegamento remoto per consultazione personale locale, con attribuzione e condizioni della fonte; nessuna licenza di pubblicazione esterna presunta.",
+          "image_sha256": "d0a8236de0e7cd90280800b3ca24d5dbcada81da05672c6f86f771cc22b1a0b3",
+          "original_dimensions": [
+            127,
+            175
+          ],
+          "http_status": 200
+        }
+      },
+      {
+        "computer_id": 1241,
+        "model_name": "Echos 20",
+        "manufacturer": "Olivetti",
+        "before": {
+          "image_url": null,
+          "images": []
+        },
+        "retired_image_ids": [],
+        "added_image_id": 935,
+        "record": {
+          "manufacturer": "Olivetti",
+          "model_name": "Echos 20",
+          "source": {
+            "title": "MacDat — Olivetti Echos 20 — immagine",
+            "url": "https://www.macdat.net/laptops/details.php?brand=Olivetti&model=Echos_20_Series",
+            "publisher": "MacDat",
+            "source_type": "image",
+            "access_date": "2026-12-03"
+          },
+          "evidence": "Immagine selezionata dalla scheda o dal depliant specifico e controllata visivamente; didascalia: Olivetti Echos 20.",
+          "photo": {
+            "image_url": "https://www.macdat.net/images/laptops/olivetti/echos_20_nobg_2.png",
+            "caption": "Olivetti Echos 20",
+            "author": "MacDat; autore dell’immagine introduttiva non indicato",
+            "license_name": "Diritti dei titolari; licenza libera non indicata",
+            "license_url": "https://www.macdat.net/laptops/details.php?brand=Olivetti&model=Echos_20_Series",
+            "source_url": "https://www.macdat.net/laptops/details.php?brand=Olivetti&model=Echos_20_Series"
+          },
+          "image_kind": "photograph",
+          "match_kind": "exact_model",
+          "usage_basis": "Collegamento remoto per consultazione personale locale, con attribuzione e condizioni della fonte; nessuna licenza di pubblicazione esterna presunta.",
+          "image_sha256": "dc26f704effd8a76559190761546cb6a49f6f8ddd4619d9cbc2566a38498f17a",
+          "original_dimensions": [
+            1133,
+            1113
+          ],
+          "http_status": 200
+        }
+      },
+      {
+        "computer_id": 1236,
+        "model_name": "Echos 42",
+        "manufacturer": "Olivetti",
+        "before": {
+          "image_url": null,
+          "images": []
+        },
+        "retired_image_ids": [],
+        "added_image_id": 936,
+        "record": {
+          "manufacturer": "Olivetti",
+          "model_name": "Echos 42",
+          "source": {
+            "title": "1000bit — Olivetti Echos 42 — immagine",
+            "url": "https://www.1000bit.it/scheda.asp?id=2085",
+            "publisher": "1000bit",
+            "source_type": "image",
+            "access_date": "2026-12-03"
+          },
+          "evidence": "Immagine selezionata dalla scheda o dal depliant specifico e controllata visivamente; didascalia: Olivetti Echos 42.",
+          "photo": {
+            "image_url": "https://www.1000bit.it/lista/o/olivetti/echos42.jpg",
+            "caption": "Olivetti Echos 42",
+            "author": "Archivio 1000bit; fotografo non indicato",
+            "license_name": "Diritti riservati; consultazione per studio e ricerca personale",
+            "license_url": "https://www.1000bit.it/scheda.asp?id=2085",
+            "source_url": "https://www.1000bit.it/scheda.asp?id=2085"
+          },
+          "image_kind": "photograph",
+          "match_kind": "exact_model",
+          "usage_basis": "Collegamento remoto per consultazione personale locale, con attribuzione e condizioni della fonte; nessuna licenza di pubblicazione esterna presunta.",
+          "image_sha256": "eb5c1688b80c3f60a7f04b16a5f03fada5e9438eb0e87775e820b9286060bc92",
+          "original_dimensions": [
+            720,
+            677
+          ],
+          "http_status": 200
+        }
+      },
+      {
+        "computer_id": 1237,
+        "model_name": "Echos 43 Color",
+        "manufacturer": "Olivetti",
+        "before": {
+          "image_url": null,
+          "images": []
+        },
+        "retired_image_ids": [],
+        "added_image_id": 937,
+        "record": {
+          "manufacturer": "Olivetti",
+          "model_name": "Echos 43 Color",
+          "source": {
+            "title": "MacDat — Olivetti Echos 43 Color — immagine",
+            "url": "https://www.macdat.net/laptops/details.php?brand=Olivetti&model=Echos_40_Series",
+            "publisher": "MacDat",
+            "source_type": "image",
+            "access_date": "2026-12-03"
+          },
+          "evidence": "Immagine selezionata dalla scheda o dal depliant specifico e controllata visivamente; didascalia: Gamma Olivetti Echos 40 — allestimento non identificato separatamente.",
+          "photo": {
+            "image_url": "https://www.macdat.net/images/laptops/olivetti/echos_40_nobg.png",
+            "caption": "Gamma Olivetti Echos 40 — allestimento non identificato separatamente",
+            "author": "MacDat; autore dell’immagine introduttiva non indicato",
+            "license_name": "Diritti dei titolari; licenza libera non indicata",
+            "license_url": "https://www.macdat.net/laptops/details.php?brand=Olivetti&model=Echos_40_Series",
+            "source_url": "https://www.macdat.net/laptops/details.php?brand=Olivetti&model=Echos_40_Series"
+          },
+          "image_kind": "photograph",
+          "match_kind": "family_context",
+          "usage_basis": "Collegamento remoto per consultazione personale locale, con attribuzione e condizioni della fonte; nessuna licenza di pubblicazione esterna presunta.",
+          "image_sha256": "d7a0653d2bd6dc672e166551113ce82b1ca7369fa98fd90819e80341f8ea6808",
+          "original_dimensions": [
+            512,
+            487
+          ],
+          "http_status": 200,
+          "family_note": "Immagine introduttiva della famiglia indicata dalla fonte; il singolo allestimento Echos 43 Color non è identificato o attestato dalla fotografia."
+        }
+      },
+      {
+        "computer_id": 1175,
+        "model_name": "Elea 4001",
+        "manufacturer": "Olivetti",
+        "before": {
+          "image_url": null,
+          "images": []
+        },
+        "retired_image_ids": [],
+        "added_image_id": 938,
+        "record": {
+          "manufacturer": "Olivetti",
+          "model_name": "Elea 4001",
+          "source": {
+            "title": "Archivio Storico Olivetti — Olivetti Elea 4001 — immagine",
+            "url": "https://www.storiaolivetti.it/immagine/1083",
+            "publisher": "Archivio Storico Olivetti",
+            "source_type": "image",
+            "access_date": "2026-12-03"
+          },
+          "evidence": "Immagine selezionata dalla scheda o dal depliant specifico e controllata visivamente; didascalia: Olivetti Elea 4001 — Archivio Storico Olivetti.",
+          "photo": {
+            "image_url": "https://www.storiaolivetti.it/media/cache/f5/0f/f50f7fad384f000dff1ffe14ce092c98.jpg",
+            "caption": "Olivetti Elea 4001 — Archivio Storico Olivetti",
+            "author": "Archivio Storico Olivetti",
+            "license_name": "Riproduzione vietata; collegamento alla risorsa dell’archivio",
+            "license_url": "https://www.storiaolivetti.it/immagine/1083",
+            "source_url": "https://www.storiaolivetti.it/immagine/1083"
+          },
+          "image_kind": "photograph",
+          "match_kind": "exact_model",
+          "usage_basis": "Collegamento remoto per consultazione personale locale, con attribuzione e condizioni della fonte; nessuna licenza di pubblicazione esterna presunta.",
+          "image_sha256": "c74973776974a3b944db28dea83365086f590347855adcca87ba33b3ce3c2076",
+          "original_dimensions": [
+            800,
+            755
+          ],
+          "http_status": 200
+        }
+      },
+      {
+        "computer_id": 1252,
+        "model_name": "LSX 5000",
+        "manufacturer": "Olivetti",
+        "before": {
+          "image_url": null,
+          "images": []
+        },
+        "retired_image_ids": [],
+        "added_image_id": 939,
+        "record": {
+          "manufacturer": "Olivetti",
+          "model_name": "LSX 5000",
+          "source": {
+            "title": "Olivrea — Olivetti LSX 5000 — immagine",
+            "url": "https://olivrea.de/wp-content/uploads/PDF/Brochures/olivetti-LSX-5000-in-OSA_OCR-high.pdf",
+            "publisher": "Olivrea",
+            "source_type": "image",
+            "access_date": "2026-12-03"
+          },
+          "evidence": "Immagine selezionata dalla scheda o dal depliant specifico e controllata visivamente; didascalia: Olivetti LSX 5000 in OSA — depliant.",
+          "photo": {
+            "image_url": "https://olivrea.de/wp-content/uploads/PDF/Brochures/Thumbnail/olivetti-LSX-5000-in-OSA_OCR-high.jpg",
+            "caption": "Olivetti LSX 5000 in OSA — depliant — anteprima del depliant in bassa risoluzione",
+            "author": "Olivetti; depliant originale conservato da Olivrea",
+            "license_name": "Depliant storico; diritti dei rispettivi titolari",
+            "license_url": "https://olivrea.de/wp-content/uploads/PDF/Brochures/olivetti-LSX-5000-in-OSA_OCR-high.pdf",
+            "source_url": "https://olivrea.de/wp-content/uploads/PDF/Brochures/olivetti-LSX-5000-in-OSA_OCR-high.pdf"
+          },
+          "image_kind": "catalog_illustration",
+          "match_kind": "documented_catalog",
+          "usage_basis": "Collegamento remoto per consultazione personale locale, con attribuzione e condizioni della fonte; nessuna licenza di pubblicazione esterna presunta.",
+          "image_sha256": "204151efaf65460a9fd506bbf0201201d28a124354731e31c7dfc332a7a9ddd7",
+          "original_dimensions": [
+            127,
+            169
+          ],
+          "http_status": 200
+        }
+      },
+      {
+        "computer_id": 1212,
+        "model_name": "M111",
+        "manufacturer": "Olivetti",
+        "before": {
+          "image_url": null,
+          "images": []
+        },
+        "retired_image_ids": [],
+        "added_image_id": 940,
+        "record": {
+          "manufacturer": "Olivetti",
+          "model_name": "M111",
+          "source": {
+            "title": "Museo del Calcolatore di Prato — Olivetti M111 — immagine",
+            "url": "https://www.museodelcalcolatore.it/oli_singolo.php?cod=340&ord=2",
+            "publisher": "Museo del Calcolatore di Prato",
+            "source_type": "image",
+            "access_date": "2026-12-03"
+          },
+          "evidence": "Immagine selezionata dalla scheda o dal depliant specifico e controllata visivamente; didascalia: Olivetti M111.",
+          "photo": {
+            "image_url": "https://www.museodelcalcolatore.it/dati/img/olivetti%20m111.png",
+            "caption": "Olivetti M111",
+            "author": "Museo del Calcolatore di Prato; autore della fotografia non indicato",
+            "license_name": "Diritti dei titolari; licenza libera non indicata",
+            "license_url": "https://www.museodelcalcolatore.it/oli_singolo.php?cod=340&ord=2",
+            "source_url": "https://www.museodelcalcolatore.it/oli_singolo.php?cod=340&ord=2"
+          },
+          "image_kind": "photograph",
+          "match_kind": "exact_model",
+          "usage_basis": "Collegamento remoto per consultazione personale locale, con attribuzione e condizioni della fonte; nessuna licenza di pubblicazione esterna presunta.",
+          "image_sha256": "2881eb76474d35bef70af930fc87c60a5975777d8671ee3edd30004b7dfe34fd",
+          "original_dimensions": [
+            650,
+            640
+          ],
+          "http_status": 200
+        }
+      },
+      {
+        "computer_id": 1257,
+        "model_name": "M15 Plus",
+        "manufacturer": "Olivetti",
+        "before": {
+          "image_url": null,
+          "images": []
+        },
+        "retired_image_ids": [],
+        "added_image_id": 941,
+        "record": {
+          "manufacturer": "Olivetti",
+          "model_name": "M15 Plus",
+          "source": {
+            "title": "1000bit — Olivetti M15 Plus — immagine",
+            "url": "https://www.1000bit.it/ad/bro/olivetti/olivettim15en.pdf",
+            "publisher": "1000bit",
+            "source_type": "image",
+            "access_date": "2026-12-03"
+          },
+          "evidence": "Immagine selezionata dalla scheda o dal depliant specifico e controllata visivamente; didascalia: Olivetti M15 Plus — copertina del depliant.",
+          "photo": {
+            "image_url": "https://www.1000bit.it/ad/bro/olivetti/OlivettiM15en_b.jpg",
+            "caption": "Olivetti M15 Plus — copertina del depliant — anteprima del depliant in bassa risoluzione",
+            "author": "Olivetti; depliant originale conservato da 1000bit",
+            "license_name": "Diritti riservati; consultazione per studio e ricerca personale",
+            "license_url": "https://www.1000bit.it/ad/bro/olivetti/olivettim15en.pdf",
+            "source_url": "https://www.1000bit.it/ad/bro/olivetti/olivettim15en.pdf"
+          },
+          "image_kind": "catalog_illustration",
+          "match_kind": "documented_catalog",
+          "usage_basis": "Collegamento remoto per consultazione personale locale, con attribuzione e condizioni della fonte; nessuna licenza di pubblicazione esterna presunta.",
+          "image_sha256": "bca7c72fa8ce638cdfd6f47a1e0fa9ca4d867a3f4a90be83459c47d5c9fa5401",
+          "original_dimensions": [
+            160,
+            240
+          ],
+          "http_status": 200
+        }
+      },
+      {
+        "computer_id": 1203,
+        "model_name": "M20 ST",
+        "manufacturer": "Olivetti",
+        "before": {
+          "image_url": null,
+          "images": []
+        },
+        "retired_image_ids": [],
+        "added_image_id": 942,
+        "record": {
+          "manufacturer": "Olivetti",
+          "model_name": "M20 ST",
+          "source": {
+            "title": "1000bit — Olivetti M20 ST — immagine",
+            "url": "https://www.1000bit.it/scheda.asp?id=49",
+            "publisher": "1000bit",
+            "source_type": "image",
+            "access_date": "2026-12-03"
+          },
+          "evidence": "Immagine selezionata dalla scheda o dal depliant specifico e controllata visivamente; didascalia: Olivetti M20 ST.",
+          "photo": {
+            "image_url": "https://www.1000bit.it/lista/o/olivetti/m20/m20cri/m20_002.jpg",
+            "caption": "Olivetti M20 ST",
+            "author": "Archivio 1000bit; fotografo non indicato",
+            "license_name": "Diritti riservati; consultazione per studio e ricerca personale",
+            "license_url": "https://www.1000bit.it/scheda.asp?id=49",
+            "source_url": "https://www.1000bit.it/scheda.asp?id=49"
+          },
+          "image_kind": "photograph",
+          "match_kind": "exact_model",
+          "usage_basis": "Collegamento remoto per consultazione personale locale, con attribuzione e condizioni della fonte; nessuna licenza di pubblicazione esterna presunta.",
+          "image_sha256": "8d517fbdf29dbc00bebf162c1475859f05138e4a9bd43ea0aebcfeab5c0dcf2a",
+          "original_dimensions": [
+            360,
+            480
+          ],
+          "http_status": 200
+        }
+      },
+      {
+        "computer_id": 1213,
+        "model_name": "M211",
+        "manufacturer": "Olivetti",
+        "before": {
+          "image_url": null,
+          "images": []
+        },
+        "retired_image_ids": [],
+        "added_image_id": 943,
+        "record": {
+          "manufacturer": "Olivetti",
+          "model_name": "M211",
+          "source": {
+            "title": "Museo del Calcolatore di Prato — Olivetti M211 — immagine",
+            "url": "https://www.museodelcalcolatore.it/oli_singolo.php?cod=346&ord=2",
+            "publisher": "Museo del Calcolatore di Prato",
+            "source_type": "image",
+            "access_date": "2026-12-03"
+          },
+          "evidence": "Immagine selezionata dalla scheda o dal depliant specifico e controllata visivamente; didascalia: Olivetti M211.",
+          "photo": {
+            "image_url": "https://www.museodelcalcolatore.it/dati/img_oli/olivetti%20m211.png",
+            "caption": "Olivetti M211",
+            "author": "Museo del Calcolatore di Prato; autore della fotografia non indicato",
+            "license_name": "Diritti dei titolari; licenza libera non indicata",
+            "license_url": "https://www.museodelcalcolatore.it/oli_singolo.php?cod=346&ord=2",
+            "source_url": "https://www.museodelcalcolatore.it/oli_singolo.php?cod=346&ord=2"
+          },
+          "image_kind": "photograph",
+          "match_kind": "exact_model",
+          "usage_basis": "Collegamento remoto per consultazione personale locale, con attribuzione e condizioni della fonte; nessuna licenza di pubblicazione esterna presunta.",
+          "image_sha256": "af75426bb7a350c8c6f9b2f9bb0f92c8a45a426f48b696253c35a77f4d17809d",
+          "original_dimensions": [
+            800,
+            819
+          ],
+          "http_status": 200
+        }
+      },
+      {
+        "computer_id": 1206,
+        "model_name": "M22",
+        "manufacturer": "Olivetti",
+        "before": {
+          "image_url": null,
+          "images": []
+        },
+        "retired_image_ids": [],
+        "added_image_id": 944,
+        "record": {
+          "manufacturer": "Olivetti",
+          "model_name": "M22",
+          "source": {
+            "title": "Museo del Calcolatore di Prato — Olivetti M22 — immagine",
+            "url": "https://www.museodelcalcolatore.it/oli_singolo.php?cod=350&ord=2",
+            "publisher": "Museo del Calcolatore di Prato",
+            "source_type": "image",
+            "access_date": "2026-12-03"
+          },
+          "evidence": "Immagine selezionata dalla scheda o dal depliant specifico e controllata visivamente; didascalia: Olivetti M22.",
+          "photo": {
+            "image_url": "https://www.museodelcalcolatore.it/dati/img_oli/m22.png",
+            "caption": "Olivetti M22",
+            "author": "Museo del Calcolatore di Prato; autore della fotografia non indicato",
+            "license_name": "Diritti dei titolari; licenza libera non indicata",
+            "license_url": "https://www.museodelcalcolatore.it/oli_singolo.php?cod=350&ord=2",
+            "source_url": "https://www.museodelcalcolatore.it/oli_singolo.php?cod=350&ord=2"
+          },
+          "image_kind": "photograph",
+          "match_kind": "exact_model",
+          "usage_basis": "Collegamento remoto per consultazione personale locale, con attribuzione e condizioni della fonte; nessuna licenza di pubblicazione esterna presunta.",
+          "image_sha256": "4314a3da7375701a4c101bd1d23695054ebe05537a8ed144c5adbafd11480502",
+          "original_dimensions": [
+            800,
+            725
+          ],
+          "http_status": 200
+        }
+      },
+      {
+        "computer_id": 1259,
+        "model_name": "M28 SP",
+        "manufacturer": "Olivetti",
+        "before": {
+          "image_url": null,
+          "images": []
+        },
+        "retired_image_ids": [],
+        "added_image_id": 945,
+        "record": {
+          "manufacturer": "Olivetti",
+          "model_name": "M28 SP",
+          "source": {
+            "title": "Olivrea — Olivetti M28 SP — immagine",
+            "url": "https://olivrea.de/wp-content/uploads/PDF/Brochures/olivetti-Personal-Computer-M28-SP_OCR-high.pdf",
+            "publisher": "Olivrea",
+            "source_type": "image",
+            "access_date": "2026-12-03"
+          },
+          "evidence": "Immagine selezionata dalla scheda o dal depliant specifico e controllata visivamente; didascalia: Olivetti Personal Computer M28 SP — copertina del depliant.",
+          "photo": {
+            "image_url": "https://olivrea.de/wp-content/uploads/PDF/Brochures/Thumbnail/olivetti-Personal-Computer-M28-SP_OCR-high.jpg",
+            "caption": "Olivetti Personal Computer M28 SP — copertina del depliant — anteprima del depliant in bassa risoluzione",
+            "author": "Olivetti; depliant originale conservato da Olivrea",
+            "license_name": "Depliant storico; diritti dei rispettivi titolari",
+            "license_url": "https://olivrea.de/wp-content/uploads/PDF/Brochures/olivetti-Personal-Computer-M28-SP_OCR-high.pdf",
+            "source_url": "https://olivrea.de/wp-content/uploads/PDF/Brochures/olivetti-Personal-Computer-M28-SP_OCR-high.pdf"
+          },
+          "image_kind": "catalog_illustration",
+          "match_kind": "documented_catalog",
+          "usage_basis": "Collegamento remoto per consultazione personale locale, con attribuzione e condizioni della fonte; nessuna licenza di pubblicazione esterna presunta.",
+          "image_sha256": "0904904aebbd4ad285d3275a01006e47076751d43c5b0558dffad5651ac03a07",
+          "original_dimensions": [
+            130,
+            180
+          ],
+          "http_status": 200
+        }
+      },
+      {
+        "computer_id": 1209,
+        "model_name": "M280",
+        "manufacturer": "Olivetti",
+        "before": {
+          "image_url": null,
+          "images": []
+        },
+        "retired_image_ids": [],
+        "added_image_id": 946,
+        "record": {
+          "manufacturer": "Olivetti",
+          "model_name": "M280",
+          "source": {
+            "title": "Museo del Calcolatore di Prato — Olivetti M280 — immagine",
+            "url": "https://www.museodelcalcolatore.it/oli_singolo.php?cod=337&ord=2",
+            "publisher": "Museo del Calcolatore di Prato",
+            "source_type": "image",
+            "access_date": "2026-12-03"
+          },
+          "evidence": "Immagine selezionata dalla scheda o dal depliant specifico e controllata visivamente; didascalia: Olivetti M280.",
+          "photo": {
+            "image_url": "https://www.museodelcalcolatore.it/dati/img/olivetti%20m280%20COMPLETO.png",
+            "caption": "Olivetti M280",
+            "author": "Museo del Calcolatore di Prato; autore della fotografia non indicato",
+            "license_name": "Diritti dei titolari; licenza libera non indicata",
+            "license_url": "https://www.museodelcalcolatore.it/oli_singolo.php?cod=337&ord=2",
+            "source_url": "https://www.museodelcalcolatore.it/oli_singolo.php?cod=337&ord=2"
+          },
+          "image_kind": "photograph",
+          "match_kind": "exact_model",
+          "usage_basis": "Collegamento remoto per consultazione personale locale, con attribuzione e condizioni della fonte; nessuna licenza di pubblicazione esterna presunta.",
+          "image_sha256": "0d630c11b5fb776fa36b96b77be15db72650ed3bb6f8942b4d275d7c25fe9d9b",
+          "original_dimensions": [
+            800,
+            951
+          ],
+          "http_status": 200
+        }
+      },
+      {
+        "computer_id": 1211,
+        "model_name": "M290",
+        "manufacturer": "Olivetti",
+        "before": {
+          "image_url": null,
+          "images": []
+        },
+        "retired_image_ids": [],
+        "added_image_id": 947,
+        "record": {
+          "manufacturer": "Olivetti",
+          "model_name": "M290",
+          "source": {
+            "title": "Museo del Calcolatore di Prato — Olivetti M290 — immagine",
+            "url": "https://www.museodelcalcolatore.it/oli_singolo.php?cod=332&ord=2",
+            "publisher": "Museo del Calcolatore di Prato",
+            "source_type": "image",
+            "access_date": "2026-12-03"
+          },
+          "evidence": "Immagine selezionata dalla scheda o dal depliant specifico e controllata visivamente; didascalia: Olivetti M290.",
+          "photo": {
+            "image_url": "https://www.museodelcalcolatore.it/dati/img/olivetti_m290.png",
+            "caption": "Olivetti M290",
+            "author": "Museo del Calcolatore di Prato; autore della fotografia non indicato",
+            "license_name": "Diritti dei titolari; licenza libera non indicata",
+            "license_url": "https://www.museodelcalcolatore.it/oli_singolo.php?cod=332&ord=2",
+            "source_url": "https://www.museodelcalcolatore.it/oli_singolo.php?cod=332&ord=2"
+          },
+          "image_kind": "photograph",
+          "match_kind": "exact_model",
+          "usage_basis": "Collegamento remoto per consultazione personale locale, con attribuzione e condizioni della fonte; nessuna licenza di pubblicazione esterna presunta.",
+          "image_sha256": "8ccc14e2c6055d6b15b2b876ad79a3576bc7f5a4d8cabb9e55b858de2027d945",
+          "original_dimensions": [
+            800,
+            921
+          ],
+          "http_status": 200
+        }
+      },
+      {
+        "computer_id": 1215,
+        "model_name": "M290S",
+        "manufacturer": "Olivetti",
+        "before": {
+          "image_url": null,
+          "images": []
+        },
+        "retired_image_ids": [],
+        "added_image_id": 948,
+        "record": {
+          "manufacturer": "Olivetti",
+          "model_name": "M290S",
+          "source": {
+            "title": "Museo del Calcolatore di Prato — Olivetti M290S — immagine",
+            "url": "https://www.museodelcalcolatore.it/oli_singolo.php?cod=338&ord=2",
+            "publisher": "Museo del Calcolatore di Prato",
+            "source_type": "image",
+            "access_date": "2026-12-03"
+          },
+          "evidence": "Immagine selezionata dalla scheda o dal depliant specifico e controllata visivamente; didascalia: Olivetti M290S.",
+          "photo": {
+            "image_url": "https://www.museodelcalcolatore.it/dati/img/olivetti%20m290s.png",
+            "caption": "Olivetti M290S",
+            "author": "Museo del Calcolatore di Prato; autore della fotografia non indicato",
+            "license_name": "Diritti dei titolari; licenza libera non indicata",
+            "license_url": "https://www.museodelcalcolatore.it/oli_singolo.php?cod=338&ord=2",
+            "source_url": "https://www.museodelcalcolatore.it/oli_singolo.php?cod=338&ord=2"
+          },
+          "image_kind": "photograph",
+          "match_kind": "exact_model",
+          "usage_basis": "Collegamento remoto per consultazione personale locale, con attribuzione e condizioni della fonte; nessuna licenza di pubblicazione esterna presunta.",
+          "image_sha256": "bdcbde3ba7a6b02b16975ec3edb827931913db1eaf374214024ad3ef00008699",
+          "original_dimensions": [
+            639,
+            710
+          ],
+          "http_status": 200
+        }
+      },
+      {
+        "computer_id": 1216,
+        "model_name": "M300",
+        "manufacturer": "Olivetti",
+        "before": {
+          "image_url": null,
+          "images": []
+        },
+        "retired_image_ids": [],
+        "added_image_id": 949,
+        "record": {
+          "manufacturer": "Olivetti",
+          "model_name": "M300",
+          "source": {
+            "title": "Museo del Calcolatore di Prato — Olivetti M300 — immagine",
+            "url": "https://www.museodelcalcolatore.it/oli_singolo.php?cod=352&ord=2",
+            "publisher": "Museo del Calcolatore di Prato",
+            "source_type": "image",
+            "access_date": "2026-12-03"
+          },
+          "evidence": "Immagine selezionata dalla scheda o dal depliant specifico e controllata visivamente; didascalia: Olivetti M300.",
+          "photo": {
+            "image_url": "https://www.museodelcalcolatore.it/dati/img_oli/m300.png",
+            "caption": "Olivetti M300",
+            "author": "Museo del Calcolatore di Prato; autore della fotografia non indicato",
+            "license_name": "Diritti dei titolari; licenza libera non indicata",
+            "license_url": "https://www.museodelcalcolatore.it/oli_singolo.php?cod=352&ord=2",
+            "source_url": "https://www.museodelcalcolatore.it/oli_singolo.php?cod=352&ord=2"
+          },
+          "image_kind": "photograph",
+          "match_kind": "exact_model",
+          "usage_basis": "Collegamento remoto per consultazione personale locale, con attribuzione e condizioni della fonte; nessuna licenza di pubblicazione esterna presunta.",
+          "image_sha256": "99145033ad54e9db0ac6dba754b8c66c1c7a80dc112ef4cd13fc6b7f4f51ef2b",
+          "original_dimensions": [
+            800,
+            854
+          ],
+          "http_status": 200
+        }
+      },
+      {
+        "computer_id": 1220,
+        "model_name": "M316",
+        "manufacturer": "Olivetti",
+        "before": {
+          "image_url": null,
+          "images": []
+        },
+        "retired_image_ids": [],
+        "added_image_id": 950,
+        "record": {
+          "manufacturer": "Olivetti",
+          "model_name": "M316",
+          "source": {
+            "title": "Museo del Calcolatore di Prato — Olivetti M316 — immagine",
+            "url": "https://www.museodelcalcolatore.it/oli_singolo.php?cod=351&ord=2",
+            "publisher": "Museo del Calcolatore di Prato",
+            "source_type": "image",
+            "access_date": "2026-12-03"
+          },
+          "evidence": "Immagine selezionata dalla scheda o dal depliant specifico e controllata visivamente; didascalia: Olivetti M316.",
+          "photo": {
+            "image_url": "https://www.museodelcalcolatore.it/dati/img_oli/m316.png",
+            "caption": "Olivetti M316",
+            "author": "Museo del Calcolatore di Prato; autore della fotografia non indicato",
+            "license_name": "Diritti dei titolari; licenza libera non indicata",
+            "license_url": "https://www.museodelcalcolatore.it/oli_singolo.php?cod=351&ord=2",
+            "source_url": "https://www.museodelcalcolatore.it/oli_singolo.php?cod=351&ord=2"
+          },
+          "image_kind": "photograph",
+          "match_kind": "exact_model",
+          "usage_basis": "Collegamento remoto per consultazione personale locale, con attribuzione e condizioni della fonte; nessuna licenza di pubblicazione esterna presunta.",
+          "image_sha256": "bbe1d00b6882d210313305b5331090dc11fb3be8502163bc1d12be0211f27303",
+          "original_dimensions": [
+            800,
+            800
+          ],
+          "http_status": 200
+        }
+      },
+      {
+        "computer_id": 1217,
+        "model_name": "M380",
+        "manufacturer": "Olivetti",
+        "before": {
+          "image_url": null,
+          "images": []
+        },
+        "retired_image_ids": [],
+        "added_image_id": 951,
+        "record": {
+          "manufacturer": "Olivetti",
+          "model_name": "M380",
+          "source": {
+            "title": "Museo del Calcolatore di Prato — Olivetti M380 — immagine",
+            "url": "https://www.museodelcalcolatore.it/oli_singolo.php?cod=353&ord=2",
+            "publisher": "Museo del Calcolatore di Prato",
+            "source_type": "image",
+            "access_date": "2026-12-03"
+          },
+          "evidence": "Immagine selezionata dalla scheda o dal depliant specifico e controllata visivamente; didascalia: Olivetti M380.",
+          "photo": {
+            "image_url": "https://www.museodelcalcolatore.it/dati/img_oli/m380.png",
+            "caption": "Olivetti M380",
+            "author": "Museo del Calcolatore di Prato; autore della fotografia non indicato",
+            "license_name": "Diritti dei titolari; licenza libera non indicata",
+            "license_url": "https://www.museodelcalcolatore.it/oli_singolo.php?cod=353&ord=2",
+            "source_url": "https://www.museodelcalcolatore.it/oli_singolo.php?cod=353&ord=2"
+          },
+          "image_kind": "photograph",
+          "match_kind": "exact_model",
+          "usage_basis": "Collegamento remoto per consultazione personale locale, con attribuzione e condizioni della fonte; nessuna licenza di pubblicazione esterna presunta.",
+          "image_sha256": "8bd7c4ad322ec0735b38c507ee75d807ca640acbac648eec22890bac970cece2",
+          "original_dimensions": [
+            800,
+            910
+          ],
+          "http_status": 200
+        }
+      },
+      {
+        "computer_id": 1277,
+        "model_name": "M4 40 Modulo",
+        "manufacturer": "Olivetti",
+        "before": {
+          "image_url": null,
+          "images": []
+        },
+        "retired_image_ids": [],
+        "added_image_id": 952,
+        "record": {
+          "manufacturer": "Olivetti",
+          "model_name": "M4 40 Modulo",
+          "source": {
+            "title": "Olivrea — Olivetti M4 40 Modulo — immagine",
+            "url": "https://olivrea.de/wp-content/uploads/PDF/Brochures/olivetti-Personal-Computer-M4-40_46-Modulo.pdf",
+            "publisher": "Olivrea",
+            "source_type": "image",
+            "access_date": "2026-12-03"
+          },
+          "evidence": "Immagine selezionata dalla scheda o dal depliant specifico e controllata visivamente; didascalia: Olivetti Personal Computer M4-40/46 Modulo — copertina del depliant.",
+          "photo": {
+            "image_url": "https://olivrea.de/wp-content/uploads/PDF/Brochures/Thumbnail/olivetti-Personal-Computer-M4-40_46-Modulo.jpg",
+            "caption": "Olivetti Personal Computer M4-40/46 Modulo — copertina del depliant — anteprima del depliant in bassa risoluzione",
+            "author": "Olivetti; depliant originale conservato da Olivrea",
+            "license_name": "Depliant storico; diritti dei rispettivi titolari",
+            "license_url": "https://olivrea.de/wp-content/uploads/PDF/Brochures/olivetti-Personal-Computer-M4-40_46-Modulo.pdf",
+            "source_url": "https://olivrea.de/wp-content/uploads/PDF/Brochures/olivetti-Personal-Computer-M4-40_46-Modulo.pdf"
+          },
+          "image_kind": "catalog_illustration",
+          "match_kind": "documented_catalog",
+          "usage_basis": "Collegamento remoto per consultazione personale locale, con attribuzione e condizioni della fonte; nessuna licenza di pubblicazione esterna presunta.",
+          "image_sha256": "239234ce9dd0bd295f10960c717baa7f7c99188100a2b009287fb9e096442ec8",
+          "original_dimensions": [
+            128,
+            180
+          ],
+          "http_status": 200
+        }
+      },
+      {
+        "computer_id": 1225,
+        "model_name": "M700-10",
+        "manufacturer": "Olivetti",
+        "before": {
+          "image_url": null,
+          "images": []
+        },
+        "retired_image_ids": [],
+        "added_image_id": 953,
+        "record": {
+          "manufacturer": "Olivetti",
+          "model_name": "M700-10",
+          "source": {
+            "title": "Computer History Wiki — Olivetti M700-10 — immagine",
+            "url": "https://gunkies.org/wiki/File:Olivetti-m700-10.jpg",
+            "publisher": "Computer History Wiki",
+            "source_type": "image",
+            "access_date": "2026-12-03"
+          },
+          "evidence": "Immagine selezionata dalla scheda o dal depliant specifico e controllata visivamente; didascalia: Olivetti M700-10.",
+          "photo": {
+            "image_url": "https://gunkies.org/w/images/e/e6/Olivetti-m700-10.jpg",
+            "caption": "Olivetti M700-10",
+            "author": "Tor (Computer History Wiki; descrizione originale: My R4000-based Olivetti M700-10)",
+            "license_name": "Attribuzione alla pagina originale; licenza fotografica specifica non indicata",
+            "license_url": "https://gunkies.org/wiki/File:Olivetti-m700-10.jpg",
+            "source_url": "https://gunkies.org/wiki/File:Olivetti-m700-10.jpg"
+          },
+          "image_kind": "photograph",
+          "match_kind": "exact_model",
+          "usage_basis": "Collegamento remoto per consultazione personale locale, con attribuzione e condizioni della fonte; nessuna licenza di pubblicazione esterna presunta.",
+          "image_sha256": "dd698b6142cf686fcb5d2a2ffdc4802b048f0a5288fba160164579d40c48dae9",
+          "original_dimensions": [
+            1593,
+            756
+          ],
+          "http_status": 200
+        }
+      },
+      {
+        "computer_id": 1299,
+        "model_name": "P500",
+        "manufacturer": "Olivetti",
+        "before": {
+          "image_url": null,
+          "images": []
+        },
+        "retired_image_ids": [],
+        "added_image_id": 954,
+        "record": {
+          "manufacturer": "Olivetti",
+          "model_name": "P500",
+          "source": {
+            "title": "Olivrea — Olivetti P500 — immagine",
+            "url": "https://olivrea.de/wp-content/uploads/PDF/Brochures/olivetti-Personal-Computer-P500.pdf",
+            "publisher": "Olivrea",
+            "source_type": "image",
+            "access_date": "2026-12-03"
+          },
+          "evidence": "Immagine selezionata dalla scheda o dal depliant specifico e controllata visivamente; didascalia: Olivetti Personal Computer P500 — copertina del depliant.",
+          "photo": {
+            "image_url": "https://olivrea.de/wp-content/uploads/PDF/Brochures/Thumbnail/olivetti-Personal-Computer-P500.jpg",
+            "caption": "Olivetti Personal Computer P500 — copertina del depliant — anteprima del depliant in bassa risoluzione",
+            "author": "Olivetti; depliant originale conservato da Olivrea",
+            "license_name": "Depliant storico; diritti dei rispettivi titolari",
+            "license_url": "https://olivrea.de/wp-content/uploads/PDF/Brochures/olivetti-Personal-Computer-P500.pdf",
+            "source_url": "https://olivrea.de/wp-content/uploads/PDF/Brochures/olivetti-Personal-Computer-P500.pdf"
+          },
+          "image_kind": "catalog_illustration",
+          "match_kind": "documented_catalog",
+          "usage_basis": "Collegamento remoto per consultazione personale locale, con attribuzione e condizioni della fonte; nessuna licenza di pubblicazione esterna presunta.",
+          "image_sha256": "a48c60e27d3395bec3ddde927936137a018ab49c0969852ceea17cb3915d7c1a",
+          "original_dimensions": [
+            130,
+            180
+          ],
+          "http_status": 200
+        }
+      },
+      {
+        "computer_id": 1179,
+        "model_name": "P602",
+        "manufacturer": "Olivetti",
+        "before": {
+          "image_url": null,
+          "images": []
+        },
+        "retired_image_ids": [],
+        "added_image_id": 955,
+        "record": {
+          "manufacturer": "Olivetti",
+          "model_name": "P602",
+          "source": {
+            "title": "Museo del Calcolatore di Prato — Olivetti P602 — immagine",
+            "url": "https://www.museodelcalcolatore.it/oli_singolo.php?cod=324&ord=2",
+            "publisher": "Museo del Calcolatore di Prato",
+            "source_type": "image",
+            "access_date": "2026-12-03"
+          },
+          "evidence": "Immagine selezionata dalla scheda o dal depliant specifico e controllata visivamente; didascalia: Olivetti P602.",
+          "photo": {
+            "image_url": "https://www.museodelcalcolatore.it/dati/img_oli/olivetti%20p602.png",
+            "caption": "Olivetti P602",
+            "author": "Museo del Calcolatore di Prato; autore della fotografia non indicato",
+            "license_name": "Diritti dei titolari; licenza libera non indicata",
+            "license_url": "https://www.museodelcalcolatore.it/oli_singolo.php?cod=324&ord=2",
+            "source_url": "https://www.museodelcalcolatore.it/oli_singolo.php?cod=324&ord=2"
+          },
+          "image_kind": "photograph",
+          "match_kind": "exact_model",
+          "usage_basis": "Collegamento remoto per consultazione personale locale, con attribuzione e condizioni della fonte; nessuna licenza di pubblicazione esterna presunta.",
+          "image_sha256": "6c1985fe0b5a261c5e882bfe71fff2a2743d036e7f74c1b9908782aef6c60792",
+          "original_dimensions": [
+            800,
+            675
+          ],
+          "http_status": 200
+        }
+      },
+      {
+        "computer_id": 1190,
+        "model_name": "P6040 SBS",
+        "manufacturer": "Olivetti",
+        "before": {
+          "image_url": null,
+          "images": []
+        },
+        "retired_image_ids": [],
+        "added_image_id": 956,
+        "record": {
+          "manufacturer": "Olivetti",
+          "model_name": "P6040 SBS",
+          "source": {
+            "title": "Museo del Calcolatore di Prato — Olivetti P6040 SBS — immagine",
+            "url": "https://www.museodelcalcolatore.it/oli_singolo.php?cod=321&ord=2",
+            "publisher": "Museo del Calcolatore di Prato",
+            "source_type": "image",
+            "access_date": "2026-12-03"
+          },
+          "evidence": "Immagine selezionata dalla scheda o dal depliant specifico e controllata visivamente; didascalia: Olivetti P6040 SBS.",
+          "photo": {
+            "image_url": "https://www.museodelcalcolatore.it/dati/img_oli/p6040%20sbs.png",
+            "caption": "Olivetti P6040 SBS",
+            "author": "Museo del Calcolatore di Prato; autore della fotografia non indicato",
+            "license_name": "Diritti dei titolari; licenza libera non indicata",
+            "license_url": "https://www.museodelcalcolatore.it/oli_singolo.php?cod=321&ord=2",
+            "source_url": "https://www.museodelcalcolatore.it/oli_singolo.php?cod=321&ord=2"
+          },
+          "image_kind": "photograph",
+          "match_kind": "exact_model",
+          "usage_basis": "Collegamento remoto per consultazione personale locale, con attribuzione e condizioni della fonte; nessuna licenza di pubblicazione esterna presunta.",
+          "image_sha256": "fd4c24182be0dfffd82e90476ed70253d2149f949c85b53e819c4bf6c799b6f1",
+          "original_dimensions": [
+            800,
+            796
+          ],
+          "http_status": 200
+        }
+      },
+      {
+        "computer_id": 1233,
+        "model_name": "PCS 11",
+        "manufacturer": "Olivetti",
+        "before": {
+          "image_url": null,
+          "images": []
+        },
+        "retired_image_ids": [],
+        "added_image_id": 957,
+        "record": {
+          "manufacturer": "Olivetti",
+          "model_name": "PCS 11",
+          "source": {
+            "title": "Museo del Calcolatore di Prato — Olivetti PCS 11 — immagine",
+            "url": "https://www.museodelcalcolatore.it/oli_singolo.php?cod=339&ord=2",
+            "publisher": "Museo del Calcolatore di Prato",
+            "source_type": "image",
+            "access_date": "2026-12-03"
+          },
+          "evidence": "Immagine selezionata dalla scheda o dal depliant specifico e controllata visivamente; didascalia: Olivetti PCS 11.",
+          "photo": {
+            "image_url": "https://www.museodelcalcolatore.it/dati/img/olivetti%20pcs11.png",
+            "caption": "Olivetti PCS 11",
+            "author": "Museo del Calcolatore di Prato; autore della fotografia non indicato",
+            "license_name": "Diritti dei titolari; licenza libera non indicata",
+            "license_url": "https://www.museodelcalcolatore.it/oli_singolo.php?cod=339&ord=2",
+            "source_url": "https://www.museodelcalcolatore.it/oli_singolo.php?cod=339&ord=2"
+          },
+          "image_kind": "photograph",
+          "match_kind": "exact_model",
+          "usage_basis": "Collegamento remoto per consultazione personale locale, con attribuzione e condizioni della fonte; nessuna licenza di pubblicazione esterna presunta.",
+          "image_sha256": "edc9f87a61294ac5828be263aadc74ae06b8a7149df4d22ce45ae43b8b550cca",
+          "original_dimensions": [
+            800,
+            310
+          ],
+          "http_status": 200
+        }
+      },
+      {
+        "computer_id": 1218,
+        "model_name": "PCS 286",
+        "manufacturer": "Olivetti",
+        "before": {
+          "image_url": null,
+          "images": []
+        },
+        "retired_image_ids": [],
+        "added_image_id": 958,
+        "record": {
+          "manufacturer": "Olivetti",
+          "model_name": "PCS 286",
+          "source": {
+            "title": "Museo del Calcolatore di Prato — Olivetti PCS 286 — immagine",
+            "url": "https://www.museodelcalcolatore.it/oli_singolo.php?cod=355&ord=2",
+            "publisher": "Museo del Calcolatore di Prato",
+            "source_type": "image",
+            "access_date": "2026-12-03"
+          },
+          "evidence": "Immagine selezionata dalla scheda o dal depliant specifico e controllata visivamente; didascalia: Olivetti PCS 286.",
+          "photo": {
+            "image_url": "https://www.museodelcalcolatore.it/dati/img_oli/pcs%20286.png",
+            "caption": "Olivetti PCS 286",
+            "author": "Museo del Calcolatore di Prato; autore della fotografia non indicato",
+            "license_name": "Diritti dei titolari; licenza libera non indicata",
+            "license_url": "https://www.museodelcalcolatore.it/oli_singolo.php?cod=355&ord=2",
+            "source_url": "https://www.museodelcalcolatore.it/oli_singolo.php?cod=355&ord=2"
+          },
+          "image_kind": "photograph",
+          "match_kind": "exact_model",
+          "usage_basis": "Collegamento remoto per consultazione personale locale, con attribuzione e condizioni della fonte; nessuna licenza di pubblicazione esterna presunta.",
+          "image_sha256": "2081dee9941fd7d3cabefe7756289cfba1ab77f0c418aa0f0b406175fbcb8406",
+          "original_dimensions": [
+            800,
+            906
+          ],
+          "http_status": 200
+        }
+      },
+      {
+        "computer_id": 1221,
+        "model_name": "PCS 386",
+        "manufacturer": "Olivetti",
+        "before": {
+          "image_url": null,
+          "images": []
+        },
+        "retired_image_ids": [],
+        "added_image_id": 959,
+        "record": {
+          "manufacturer": "Olivetti",
+          "model_name": "PCS 386",
+          "source": {
+            "title": "Olivrea — Olivetti PCS 386 — immagine",
+            "url": "https://olivrea.de/wp-content/uploads/PDF/Brochures/olivetti-Personal-Computer-PCS-386-SX.pdf",
+            "publisher": "Olivrea",
+            "source_type": "image",
+            "access_date": "2026-12-03"
+          },
+          "evidence": "Immagine selezionata dalla scheda o dal depliant specifico e controllata visivamente; didascalia: Famiglia Olivetti PCS 386 — depliant PCS 386 SX; altri allestimenti non identificati.",
+          "photo": {
+            "image_url": "https://olivrea.de/wp-content/uploads/PDF/Brochures/Thumbnail/olivetti-Personal-Computer-PCS-386-SX.jpg",
+            "caption": "Famiglia Olivetti PCS 386 — depliant PCS 386 SX; altri allestimenti non identificati — anteprima del depliant in bassa risoluzione",
+            "author": "Olivetti; depliant originale conservato da Olivrea",
+            "license_name": "Depliant storico; diritti dei rispettivi titolari",
+            "license_url": "https://olivrea.de/wp-content/uploads/PDF/Brochures/olivetti-Personal-Computer-PCS-386-SX.pdf",
+            "source_url": "https://olivrea.de/wp-content/uploads/PDF/Brochures/olivetti-Personal-Computer-PCS-386-SX.pdf"
+          },
+          "image_kind": "catalog_illustration",
+          "match_kind": "family_context",
+          "usage_basis": "Collegamento remoto per consultazione personale locale, con attribuzione e condizioni della fonte; nessuna licenza di pubblicazione esterna presunta.",
+          "image_sha256": "09948096215121afe78434b2c7cc4d3097b307f1ba86f0d6bb06e3a5987c159a",
+          "original_dimensions": [
+            128,
+            180
+          ],
+          "http_status": 200,
+          "family_note": "Immagine introduttiva della famiglia indicata dalla fonte; il singolo allestimento PCS 386 non è identificato o attestato dalla fotografia."
+        }
+      },
+      {
+        "computer_id": 1315,
+        "model_name": "PCS 42",
+        "manufacturer": "Olivetti",
+        "before": {
+          "image_url": null,
+          "images": []
+        },
+        "retired_image_ids": [],
+        "added_image_id": 960,
+        "record": {
+          "manufacturer": "Olivetti",
+          "model_name": "PCS 42",
+          "source": {
+            "title": "Olivrea — Olivetti PCS 42 — immagine",
+            "url": "https://olivrea.de/wp-content/uploads/PDF/Brochures/olivetti-Personal-Computer-PCS-42_OCR-high.pdf",
+            "publisher": "Olivrea",
+            "source_type": "image",
+            "access_date": "2026-12-03"
+          },
+          "evidence": "Immagine selezionata dalla scheda o dal depliant specifico e controllata visivamente; didascalia: Olivetti Personal Computer PCS 42 — copertina del depliant.",
+          "photo": {
+            "image_url": "https://olivrea.de/wp-content/uploads/PDF/Brochures/Thumbnail/olivetti-Personal-Computer-PCS-42_OCR-high.jpg",
+            "caption": "Olivetti Personal Computer PCS 42 — copertina del depliant — anteprima del depliant in bassa risoluzione",
+            "author": "Olivetti; depliant originale conservato da Olivrea",
+            "license_name": "Depliant storico; diritti dei rispettivi titolari",
+            "license_url": "https://olivrea.de/wp-content/uploads/PDF/Brochures/olivetti-Personal-Computer-PCS-42_OCR-high.pdf",
+            "source_url": "https://olivrea.de/wp-content/uploads/PDF/Brochures/olivetti-Personal-Computer-PCS-42_OCR-high.pdf"
+          },
+          "image_kind": "catalog_illustration",
+          "match_kind": "documented_catalog",
+          "usage_basis": "Collegamento remoto per consultazione personale locale, con attribuzione e condizioni della fonte; nessuna licenza di pubblicazione esterna presunta.",
+          "image_sha256": "a8fa3f98f49c7a4a9a81d66c77a6e2622c5eb8882e176aec784dc14ef8e30567",
+          "original_dimensions": [
+            127,
+            175
+          ],
+          "http_status": 200
+        }
+      },
+      {
+        "computer_id": 1219,
+        "model_name": "PCS 86",
+        "manufacturer": "Olivetti",
+        "before": {
+          "image_url": null,
+          "images": []
+        },
+        "retired_image_ids": [],
+        "added_image_id": 961,
+        "record": {
+          "manufacturer": "Olivetti",
+          "model_name": "PCS 86",
+          "source": {
+            "title": "Museo del Calcolatore di Prato — Olivetti PCS 86 — immagine",
+            "url": "https://www.museodelcalcolatore.it/oli_singolo.php?cod=354&ord=2",
+            "publisher": "Museo del Calcolatore di Prato",
+            "source_type": "image",
+            "access_date": "2026-12-03"
+          },
+          "evidence": "Immagine selezionata dalla scheda o dal depliant specifico e controllata visivamente; didascalia: Olivetti PCS 86.",
+          "photo": {
+            "image_url": "https://www.museodelcalcolatore.it/dati/img_oli/pcs%2086.png",
+            "caption": "Olivetti PCS 86",
+            "author": "Museo del Calcolatore di Prato; autore della fotografia non indicato",
+            "license_name": "Diritti dei titolari; licenza libera non indicata",
+            "license_url": "https://www.museodelcalcolatore.it/oli_singolo.php?cod=354&ord=2",
+            "source_url": "https://www.museodelcalcolatore.it/oli_singolo.php?cod=354&ord=2"
+          },
+          "image_kind": "photograph",
+          "match_kind": "exact_model",
+          "usage_basis": "Collegamento remoto per consultazione personale locale, con attribuzione e condizioni della fonte; nessuna licenza di pubblicazione esterna presunta.",
+          "image_sha256": "28608eec565a208a91680af03441cfa80ad4fe6a10cdf476dbb0c42dda5bf9e7",
+          "original_dimensions": [
+            800,
+            906
+          ],
+          "http_status": 200
+        }
+      },
+      {
+        "computer_id": 1317,
+        "model_name": "PCX 386",
+        "manufacturer": "Olivetti",
+        "before": {
+          "image_url": null,
+          "images": []
+        },
+        "retired_image_ids": [],
+        "added_image_id": 962,
+        "record": {
+          "manufacturer": "Olivetti",
+          "model_name": "PCX 386",
+          "source": {
+            "title": "Olivrea — Olivetti PCX 386 — immagine",
+            "url": "https://olivrea.de/wp-content/uploads/PDF/Brochures/olivetti-PCX-386-der-UNIX-PC-fuer-den-kleinen-Betrieb.pdf",
+            "publisher": "Olivrea",
+            "source_type": "image",
+            "access_date": "2026-12-03"
+          },
+          "evidence": "Immagine selezionata dalla scheda o dal depliant specifico e controllata visivamente; didascalia: Olivetti PCX 386 der UNIX PC für den kleinen Betrieb — copertina del depliant.",
+          "photo": {
+            "image_url": "https://olivrea.de/wp-content/uploads/PDF/Brochures/Thumbnail/olivetti-PCX-386-der-UNIX-PC-fuer-den-kleinen-Betrieb.jpg",
+            "caption": "Olivetti PCX 386 der UNIX PC für den kleinen Betrieb — copertina del depliant — anteprima del depliant in bassa risoluzione",
+            "author": "Olivetti; depliant originale conservato da Olivrea",
+            "license_name": "Depliant storico; diritti dei rispettivi titolari",
+            "license_url": "https://olivrea.de/wp-content/uploads/PDF/Brochures/olivetti-PCX-386-der-UNIX-PC-fuer-den-kleinen-Betrieb.pdf",
+            "source_url": "https://olivrea.de/wp-content/uploads/PDF/Brochures/olivetti-PCX-386-der-UNIX-PC-fuer-den-kleinen-Betrieb.pdf"
+          },
+          "image_kind": "catalog_illustration",
+          "match_kind": "documented_catalog",
+          "usage_basis": "Collegamento remoto per consultazione personale locale, con attribuzione e condizioni della fonte; nessuna licenza di pubblicazione esterna presunta.",
+          "image_sha256": "0c923d1d34adf6c634122907376b6a197962cdb76e9d328c5b8e3821413f4d11",
+          "original_dimensions": [
+            130,
+            180
+          ],
+          "http_status": 200
+        }
+      },
+      {
+        "computer_id": 1318,
+        "model_name": "Philos 11",
+        "manufacturer": "Olivetti",
+        "before": {
+          "image_url": null,
+          "images": [
+            {
+              "id": 666,
+              "computer_id": 1318,
+              "remote_url": "https://upload.wikimedia.org/wikipedia/commons/2/27/Macchina_per_scrivere_a_martelletti_portacaratteri_-_Museo_scienza_tecnologia_Milano_03121_dia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+              "thumbnail_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Macchina_per_scrivere_a_martelletti_portacaratteri_-_Museo_scienza_tecnologia_Milano_03121_dia.jpg/500px-Macchina_per_scrivere_a_martelletti_portacaratteri_-_Museo_scienza_tecnologia_Milano_03121_dia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "local_filename": null,
+              "caption": "Scelta automatica Commons · File:Macchina per scrivere a martelletti portacaratteri - Museo scienza tecnologia Milano 03121 dia.jpg",
+              "author": "Wyckoff, Seamans & Benedict (costruttore), Sholes Christopher Latham (inventore), Glidden Carlos (inventore)",
+              "license_name": "CC BY-SA 4.0",
+              "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+              "source_url": "https://commons.wikimedia.org/wiki/File:Macchina_per_scrivere_a_martelletti_portacaratteri_-_Museo_scienza_tecnologia_Milano_03121_dia.jpg",
+              "is_primary": true,
+              "display_order": 0,
+              "created_at": "2026-11-20T16:25:15.039556+00:00"
+            }
+          ]
+        },
+        "retired_image_ids": [
+          666
+        ],
+        "added_image_id": 963,
+        "record": {
+          "manufacturer": "Olivetti",
+          "model_name": "Philos 11",
+          "source": {
+            "title": "MacDat — Olivetti Philos 11 — immagine",
+            "url": "https://www.macdat.net/laptops/details.php?brand=Olivetti&model=Philos_Series",
+            "publisher": "MacDat",
+            "source_type": "image",
+            "access_date": "2026-12-03"
+          },
+          "evidence": "Immagine selezionata dalla scheda o dal depliant specifico e controllata visivamente; didascalia: Famiglia Olivetti Philos — il singolo allestimento Philos 11 non è identificato dalla fotografia.",
+          "photo": {
+            "image_url": "https://www.macdat.net/images/laptops/olivetti/philos_nobg.png",
+            "caption": "Famiglia Olivetti Philos — il singolo allestimento Philos 11 non è identificato dalla fotografia",
+            "author": "MacDat; autore dell’immagine introduttiva non indicato",
+            "license_name": "Diritti dei titolari; licenza libera non indicata",
+            "license_url": "https://www.macdat.net/laptops/details.php?brand=Olivetti&model=Philos_Series",
+            "source_url": "https://www.macdat.net/laptops/details.php?brand=Olivetti&model=Philos_Series"
+          },
+          "image_kind": "photograph",
+          "match_kind": "family_context",
+          "usage_basis": "Collegamento remoto per consultazione personale locale, con attribuzione e condizioni della fonte; nessuna licenza di pubblicazione esterna presunta.",
+          "image_sha256": "2e41d472687b3ba796de73e07f0318b74179c733b06f2a52d3650b2e14cbe127",
+          "original_dimensions": [
+            487,
+            480
+          ],
+          "http_status": 200,
+          "family_note": "Immagine introduttiva della famiglia indicata dalla fonte; il singolo allestimento Philos 11 non è identificato o attestato dalla fotografia.",
+          "retire_images": [
+            {
+              "expected": {
+                "remote_url": "https://upload.wikimedia.org/wikipedia/commons/2/27/Macchina_per_scrivere_a_martelletti_portacaratteri_-_Museo_scienza_tecnologia_Milano_03121_dia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+                "thumbnail_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Macchina_per_scrivere_a_martelletti_portacaratteri_-_Museo_scienza_tecnologia_Milano_03121_dia.jpg/500px-Macchina_per_scrivere_a_martelletti_portacaratteri_-_Museo_scienza_tecnologia_Milano_03121_dia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+                "caption": "Scelta automatica Commons · File:Macchina per scrivere a martelletti portacaratteri - Museo scienza tecnologia Milano 03121 dia.jpg",
+                "author": "Wyckoff, Seamans & Benedict (costruttore), Sholes Christopher Latham (inventore), Glidden Carlos (inventore)",
+                "license_name": "CC BY-SA 4.0",
+                "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+                "source_url": "https://commons.wikimedia.org/wiki/File:Macchina_per_scrivere_a_martelletti_portacaratteri_-_Museo_scienza_tecnologia_Milano_03121_dia.jpg",
+                "is_primary": true,
+                "display_order": 0
+              },
+              "reason": "Abbinamento automatico a un soggetto omonimo estraneo al computer."
+            }
+          ]
+        }
+      },
+      {
+        "computer_id": 1319,
+        "model_name": "Philos 20",
+        "manufacturer": "Olivetti",
+        "before": {
+          "image_url": null,
+          "images": []
+        },
+        "retired_image_ids": [],
+        "added_image_id": 964,
+        "record": {
+          "manufacturer": "Olivetti",
+          "model_name": "Philos 20",
+          "source": {
+            "title": "MacDat — Olivetti Philos 20 — immagine",
+            "url": "https://www.macdat.net/laptops/details.php?brand=Olivetti&model=Philos_Series",
+            "publisher": "MacDat",
+            "source_type": "image",
+            "access_date": "2026-12-03"
+          },
+          "evidence": "Immagine selezionata dalla scheda o dal depliant specifico e controllata visivamente; didascalia: Famiglia Olivetti Philos — il singolo allestimento Philos 20 non è identificato dalla fotografia.",
+          "photo": {
+            "image_url": "https://www.macdat.net/images/laptops/olivetti/philos_nobg.png",
+            "caption": "Famiglia Olivetti Philos — il singolo allestimento Philos 20 non è identificato dalla fotografia",
+            "author": "MacDat; autore dell’immagine introduttiva non indicato",
+            "license_name": "Diritti dei titolari; licenza libera non indicata",
+            "license_url": "https://www.macdat.net/laptops/details.php?brand=Olivetti&model=Philos_Series",
+            "source_url": "https://www.macdat.net/laptops/details.php?brand=Olivetti&model=Philos_Series"
+          },
+          "image_kind": "photograph",
+          "match_kind": "family_context",
+          "usage_basis": "Collegamento remoto per consultazione personale locale, con attribuzione e condizioni della fonte; nessuna licenza di pubblicazione esterna presunta.",
+          "image_sha256": "2e41d472687b3ba796de73e07f0318b74179c733b06f2a52d3650b2e14cbe127",
+          "original_dimensions": [
+            487,
+            480
+          ],
+          "http_status": 200,
+          "family_note": "Immagine introduttiva della famiglia indicata dalla fonte; il singolo allestimento Philos 20 non è identificato o attestato dalla fotografia."
+        }
+      },
+      {
+        "computer_id": 1321,
+        "model_name": "Philos 22",
+        "manufacturer": "Olivetti",
+        "before": {
+          "image_url": null,
+          "images": []
+        },
+        "retired_image_ids": [],
+        "added_image_id": 965,
+        "record": {
+          "manufacturer": "Olivetti",
+          "model_name": "Philos 22",
+          "source": {
+            "title": "MacDat — Olivetti Philos 22 — immagine",
+            "url": "https://www.macdat.net/laptops/details.php?brand=Olivetti&model=Philos_Series",
+            "publisher": "MacDat",
+            "source_type": "image",
+            "access_date": "2026-12-03"
+          },
+          "evidence": "Immagine selezionata dalla scheda o dal depliant specifico e controllata visivamente; didascalia: Famiglia Olivetti Philos — il singolo allestimento Philos 22 non è identificato dalla fotografia.",
+          "photo": {
+            "image_url": "https://www.macdat.net/images/laptops/olivetti/philos_nobg.png",
+            "caption": "Famiglia Olivetti Philos — il singolo allestimento Philos 22 non è identificato dalla fotografia",
+            "author": "MacDat; autore dell’immagine introduttiva non indicato",
+            "license_name": "Diritti dei titolari; licenza libera non indicata",
+            "license_url": "https://www.macdat.net/laptops/details.php?brand=Olivetti&model=Philos_Series",
+            "source_url": "https://www.macdat.net/laptops/details.php?brand=Olivetti&model=Philos_Series"
+          },
+          "image_kind": "photograph",
+          "match_kind": "family_context",
+          "usage_basis": "Collegamento remoto per consultazione personale locale, con attribuzione e condizioni della fonte; nessuna licenza di pubblicazione esterna presunta.",
+          "image_sha256": "2e41d472687b3ba796de73e07f0318b74179c733b06f2a52d3650b2e14cbe127",
+          "original_dimensions": [
+            487,
+            480
+          ],
+          "http_status": 200,
+          "family_note": "Immagine introduttiva della famiglia indicata dalla fonte; il singolo allestimento Philos 22 non è identificato o attestato dalla fotografia."
+        }
+      },
+      {
+        "computer_id": 1323,
+        "model_name": "Philos 33",
+        "manufacturer": "Olivetti",
+        "before": {
+          "image_url": null,
+          "images": []
+        },
+        "retired_image_ids": [],
+        "added_image_id": 966,
+        "record": {
+          "manufacturer": "Olivetti",
+          "model_name": "Philos 33",
+          "source": {
+            "title": "MacDat — Olivetti Philos 33 — immagine",
+            "url": "https://www.macdat.net/laptops/details.php?brand=Olivetti&model=Philos_Series",
+            "publisher": "MacDat",
+            "source_type": "image",
+            "access_date": "2026-12-03"
+          },
+          "evidence": "Immagine selezionata dalla scheda o dal depliant specifico e controllata visivamente; didascalia: Famiglia Olivetti Philos — il singolo allestimento Philos 33 non è identificato dalla fotografia.",
+          "photo": {
+            "image_url": "https://www.macdat.net/images/laptops/olivetti/philos_nobg.png",
+            "caption": "Famiglia Olivetti Philos — il singolo allestimento Philos 33 non è identificato dalla fotografia",
+            "author": "MacDat; autore dell’immagine introduttiva non indicato",
+            "license_name": "Diritti dei titolari; licenza libera non indicata",
+            "license_url": "https://www.macdat.net/laptops/details.php?brand=Olivetti&model=Philos_Series",
+            "source_url": "https://www.macdat.net/laptops/details.php?brand=Olivetti&model=Philos_Series"
+          },
+          "image_kind": "photograph",
+          "match_kind": "family_context",
+          "usage_basis": "Collegamento remoto per consultazione personale locale, con attribuzione e condizioni della fonte; nessuna licenza di pubblicazione esterna presunta.",
+          "image_sha256": "2e41d472687b3ba796de73e07f0318b74179c733b06f2a52d3650b2e14cbe127",
+          "original_dimensions": [
+            487,
+            480
+          ],
+          "http_status": 200,
+          "family_note": "Immagine introduttiva della famiglia indicata dalla fonte; il singolo allestimento Philos 33 non è identificato o attestato dalla fotografia."
+        }
+      },
+      {
+        "computer_id": 1327,
+        "model_name": "Philos 45 Color",
+        "manufacturer": "Olivetti",
+        "before": {
+          "image_url": null,
+          "images": []
+        },
+        "retired_image_ids": [],
+        "added_image_id": 967,
+        "record": {
+          "manufacturer": "Olivetti",
+          "model_name": "Philos 45 Color",
+          "source": {
+            "title": "MacDat — Olivetti Philos 45 Color — immagine",
+            "url": "https://www.macdat.net/laptops/details.php?brand=Olivetti&model=Philos_Series",
+            "publisher": "MacDat",
+            "source_type": "image",
+            "access_date": "2026-12-03"
+          },
+          "evidence": "Immagine selezionata dalla scheda o dal depliant specifico e controllata visivamente; didascalia: Famiglia Olivetti Philos — il singolo allestimento Philos 45 Color non è identificato dalla fotografia.",
+          "photo": {
+            "image_url": "https://www.macdat.net/images/laptops/olivetti/philos_nobg.png",
+            "caption": "Famiglia Olivetti Philos — il singolo allestimento Philos 45 Color non è identificato dalla fotografia",
+            "author": "MacDat; autore dell’immagine introduttiva non indicato",
+            "license_name": "Diritti dei titolari; licenza libera non indicata",
+            "license_url": "https://www.macdat.net/laptops/details.php?brand=Olivetti&model=Philos_Series",
+            "source_url": "https://www.macdat.net/laptops/details.php?brand=Olivetti&model=Philos_Series"
+          },
+          "image_kind": "photograph",
+          "match_kind": "family_context",
+          "usage_basis": "Collegamento remoto per consultazione personale locale, con attribuzione e condizioni della fonte; nessuna licenza di pubblicazione esterna presunta.",
+          "image_sha256": "2e41d472687b3ba796de73e07f0318b74179c733b06f2a52d3650b2e14cbe127",
+          "original_dimensions": [
+            487,
+            480
+          ],
+          "http_status": 200,
+          "family_note": "Immagine introduttiva della famiglia indicata dalla fonte; il singolo allestimento Philos 45 Color non è identificato o attestato dalla fotografia."
+        }
+      },
+      {
+        "computer_id": 1201,
+        "model_name": "S6000",
+        "manufacturer": "Olivetti",
+        "before": {
+          "image_url": null,
+          "images": []
+        },
+        "retired_image_ids": [],
+        "added_image_id": 968,
+        "record": {
+          "manufacturer": "Olivetti",
+          "model_name": "S6000",
+          "source": {
+            "title": "1000bit — Olivetti S6000 — immagine",
+            "url": "https://www.1000bit.it/ad/bro/olivetti/s6000/s6000_bro.asp",
+            "publisher": "1000bit",
+            "source_type": "image",
+            "access_date": "2026-12-03"
+          },
+          "evidence": "Immagine selezionata dalla scheda o dal depliant specifico e controllata visivamente; didascalia: Olivetti S6000 — depliant originale.",
+          "photo": {
+            "image_url": "https://www.1000bit.it/ad/bro/olivetti/s6000/bro1.jpg",
+            "caption": "Olivetti S6000 — depliant originale",
+            "author": "Olivetti; depliant originale conservato da 1000bit",
+            "license_name": "Diritti riservati; consultazione per studio e ricerca personale",
+            "license_url": "https://www.1000bit.it/ad/bro/olivetti/s6000/s6000_bro.asp",
+            "source_url": "https://www.1000bit.it/ad/bro/olivetti/s6000/s6000_bro.asp"
+          },
+          "image_kind": "catalog_illustration",
+          "match_kind": "documented_catalog",
+          "usage_basis": "Collegamento remoto per consultazione personale locale, con attribuzione e condizioni della fonte; nessuna licenza di pubblicazione esterna presunta.",
+          "image_sha256": "13763b7dc65e10ed78a3f282a5628e9870241f777838ad9810d6401872e742db",
+          "original_dimensions": [
+            816,
+            1149
+          ],
+          "http_status": 200
+        }
+      },
+      {
+        "computer_id": 1126,
+        "model_name": "HC-5",
+        "manufacturer": "Victor",
+        "before": {
+          "image_url": null,
+          "images": [
+            {
+              "id": 541,
+              "computer_id": 1126,
+              "remote_url": "https://upload.wikimedia.org/wikipedia/commons/d/df/HC_Vi%C3%A8ge_-_Lausanne_Hockey_Club_vs._HC_Vi%C3%A8ge%2C_01.04.2010.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+              "thumbnail_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/HC_Vi%C3%A8ge_-_Lausanne_Hockey_Club_vs._HC_Vi%C3%A8ge%2C_01.04.2010.jpg/500px-HC_Vi%C3%A8ge_-_Lausanne_Hockey_Club_vs._HC_Vi%C3%A8ge%2C_01.04.2010.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "local_filename": null,
+              "caption": "Scelta automatica Commons · File:HC Viège - Lausanne Hockey Club vs. HC Viège, 01.04.2010.jpg",
+              "author": "Fanny Schertzer",
+              "license_name": "CC BY-SA 3.0",
+              "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+              "source_url": "https://commons.wikimedia.org/wiki/File:HC_Vi%C3%A8ge_-_Lausanne_Hockey_Club_vs._HC_Vi%C3%A8ge,_01.04.2010.jpg",
+              "is_primary": true,
+              "display_order": 0,
+              "created_at": "2026-11-14T19:39:22.334385+00:00"
+            }
+          ]
+        },
+        "retired_image_ids": [
+          541
+        ],
+        "added_image_id": 969,
+        "record": {
+          "manufacturer": "Victor",
+          "model_name": "HC-5",
+          "source": {
+            "title": "MSX Resource Center — Victor HC-5 — immagine",
+            "url": "https://www.msx.org/wiki/Victor_HC-5",
+            "publisher": "MSX Resource Center",
+            "source_type": "image",
+            "access_date": "2026-12-03"
+          },
+          "evidence": "Immagine selezionata dalla scheda o dal depliant specifico e controllata visivamente; didascalia: Victor HC-5 version 1.",
+          "photo": {
+            "image_url": "https://www.msx.org/wiki/images/b/bd/Hc5a.jpg",
+            "caption": "Victor HC-5 version 1",
+            "author": "MSX Resource Center; fotografo non identificato (uploader: Mars2000you)",
+            "license_name": "Diritti dei rispettivi titolari; licenza libera non documentata",
+            "license_url": "https://www.msx.org/node/3",
+            "source_url": "https://www.msx.org/wiki/File:Hc5a.jpg"
+          },
+          "image_kind": "photograph",
+          "match_kind": "exact_model",
+          "usage_basis": "Collegamento remoto per consultazione personale locale, con attribuzione e condizioni della fonte; nessuna licenza di pubblicazione esterna presunta.",
+          "image_sha256": "f8862b870cf60e4e85267110c11c2e96f9413ba5212e3f7c73d59995cb704f01",
+          "original_dimensions": [
+            1121,
+            605
+          ],
+          "http_status": 200,
+          "retire_images": [
+            {
+              "expected": {
+                "remote_url": "https://upload.wikimedia.org/wikipedia/commons/d/df/HC_Vi%C3%A8ge_-_Lausanne_Hockey_Club_vs._HC_Vi%C3%A8ge%2C_01.04.2010.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+                "thumbnail_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/HC_Vi%C3%A8ge_-_Lausanne_Hockey_Club_vs._HC_Vi%C3%A8ge%2C_01.04.2010.jpg/500px-HC_Vi%C3%A8ge_-_Lausanne_Hockey_Club_vs._HC_Vi%C3%A8ge%2C_01.04.2010.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+                "caption": "Scelta automatica Commons · File:HC Viège - Lausanne Hockey Club vs. HC Viège, 01.04.2010.jpg",
+                "author": "Fanny Schertzer",
+                "license_name": "CC BY-SA 3.0",
+                "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+                "source_url": "https://commons.wikimedia.org/wiki/File:HC_Vi%C3%A8ge_-_Lausanne_Hockey_Club_vs._HC_Vi%C3%A8ge,_01.04.2010.jpg",
+                "is_primary": true,
+                "display_order": 0
+              },
+              "reason": "Abbinamento automatico a un soggetto omonimo estraneo al computer."
+            }
+          ]
+        }
+      },
+      {
+        "computer_id": 1127,
+        "model_name": "HC-6",
+        "manufacturer": "Victor",
+        "before": {
+          "image_url": null,
+          "images": [
+            {
+              "id": 542,
+              "computer_id": 1127,
+              "remote_url": "https://upload.wikimedia.org/wikipedia/commons/5/59/Victor_Margueritte_1918.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+              "thumbnail_url": "https://upload.wikimedia.org/wikipedia/commons/5/59/Victor_Margueritte_1918.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+              "local_filename": null,
+              "caption": "Scelta automatica Commons · File:Victor Margueritte 1918.jpg",
+              "author": "Agence de presse Meurisse",
+              "license_name": "Public domain",
+              "license_url": null,
+              "source_url": "https://commons.wikimedia.org/wiki/File:Victor_Margueritte_1918.jpg",
+              "is_primary": true,
+              "display_order": 0,
+              "created_at": "2026-11-14T19:39:26.366967+00:00"
+            }
+          ]
+        },
+        "retired_image_ids": [
+          542
+        ],
+        "added_image_id": 970,
+        "record": {
+          "manufacturer": "Victor",
+          "model_name": "HC-6",
+          "source": {
+            "title": "MSX Resource Center — Victor HC-6 — immagine",
+            "url": "https://www.msx.org/wiki/Victor_HC-6",
+            "publisher": "MSX Resource Center",
+            "source_type": "image",
+            "access_date": "2026-12-03"
+          },
+          "evidence": "Immagine selezionata dalla scheda o dal depliant specifico e controllata visivamente; didascalia: Victor HC-6.",
+          "photo": {
+            "image_url": "https://www.msx.org/wiki/images/b/b4/Hc6a.jpg",
+            "caption": "Victor HC-6",
+            "author": "MSX Resource Center; fotografo non identificato (uploader: Mars2000you)",
+            "license_name": "Diritti dei rispettivi titolari; licenza libera non documentata",
+            "license_url": "https://www.msx.org/node/3",
+            "source_url": "https://www.msx.org/wiki/File:Hc6a.jpg"
+          },
+          "image_kind": "photograph",
+          "match_kind": "exact_model",
+          "usage_basis": "Collegamento remoto per consultazione personale locale, con attribuzione e condizioni della fonte; nessuna licenza di pubblicazione esterna presunta.",
+          "image_sha256": "a5d77e1c0b11b84960a550bad9843077b05ed7271810584b02e1c64c8091ff99",
+          "original_dimensions": [
+            900,
+            675
+          ],
+          "http_status": 200,
+          "retire_images": [
+            {
+              "expected": {
+                "remote_url": "https://upload.wikimedia.org/wikipedia/commons/5/59/Victor_Margueritte_1918.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+                "thumbnail_url": "https://upload.wikimedia.org/wikipedia/commons/5/59/Victor_Margueritte_1918.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+                "caption": "Scelta automatica Commons · File:Victor Margueritte 1918.jpg",
+                "author": "Agence de presse Meurisse",
+                "license_name": "Public domain",
+                "license_url": null,
+                "source_url": "https://commons.wikimedia.org/wiki/File:Victor_Margueritte_1918.jpg",
+                "is_primary": true,
+                "display_order": 0
+              },
+              "reason": "Abbinamento automatico a un soggetto omonimo estraneo al computer."
+            }
+          ]
+        }
+      },
+      {
+        "computer_id": 1128,
+        "model_name": "HC-7",
+        "manufacturer": "Victor",
+        "before": {
+          "image_url": null,
+          "images": [
+            {
+              "id": 543,
+              "computer_id": 1128,
+              "remote_url": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Victor_Hugo%2C_1510%287%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+              "thumbnail_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Victor_Hugo%2C_1510%287%29.jpg/500px-Victor_Hugo%2C_1510%287%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "local_filename": null,
+              "caption": "Scelta automatica Commons · File:Victor Hugo, 1510(7).jpg",
+              "author": "Barrias, Louis-Ernest (Paris, 13–04–1841 - Paris, 04–02–1905)",
+              "license_name": "CC0",
+              "license_url": null,
+              "source_url": "https://commons.wikimedia.org/wiki/File:Victor_Hugo,_1510(7).jpg",
+              "is_primary": true,
+              "display_order": 0,
+              "created_at": "2026-11-14T19:39:30.150692+00:00"
+            }
+          ]
+        },
+        "retired_image_ids": [
+          543
+        ],
+        "added_image_id": 971,
+        "record": {
+          "manufacturer": "Victor",
+          "model_name": "HC-7",
+          "source": {
+            "title": "MSX Resource Center — Victor HC-7 — immagine",
+            "url": "https://www.msx.org/wiki/Victor_HC-7",
+            "publisher": "MSX Resource Center",
+            "source_type": "image",
+            "access_date": "2026-12-03"
+          },
+          "evidence": "Immagine selezionata dalla scheda o dal depliant specifico e controllata visivamente; didascalia: Victor HC-7.",
+          "photo": {
+            "image_url": "https://www.msx.org/wiki/images/d/d0/Hc7a.jpg",
+            "caption": "Victor HC-7",
+            "author": "MSX Resource Center; fotografo non identificato (uploader: Mars2000you)",
+            "license_name": "Diritti dei rispettivi titolari; licenza libera non documentata",
+            "license_url": "https://www.msx.org/node/3",
+            "source_url": "https://www.msx.org/wiki/File:Hc7a.jpg"
+          },
+          "image_kind": "photograph",
+          "match_kind": "exact_model",
+          "usage_basis": "Collegamento remoto per consultazione personale locale, con attribuzione e condizioni della fonte; nessuna licenza di pubblicazione esterna presunta.",
+          "image_sha256": "f2a4b3effe4b64aa2bb2db452b0036f0aa745c0ddb28560692e07cc9a81b3e80",
+          "original_dimensions": [
+            1200,
+            900
+          ],
+          "http_status": 200,
+          "retire_images": [
+            {
+              "expected": {
+                "remote_url": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Victor_Hugo%2C_1510%287%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+                "thumbnail_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Victor_Hugo%2C_1510%287%29.jpg/500px-Victor_Hugo%2C_1510%287%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+                "caption": "Scelta automatica Commons · File:Victor Hugo, 1510(7).jpg",
+                "author": "Barrias, Louis-Ernest (Paris, 13–04–1841 - Paris, 04–02–1905)",
+                "license_name": "CC0",
+                "license_url": null,
+                "source_url": "https://commons.wikimedia.org/wiki/File:Victor_Hugo,_1510(7).jpg",
+                "is_primary": true,
+                "display_order": 0
+              },
+              "reason": "Abbinamento automatico a un soggetto omonimo estraneo al computer."
+            }
+          ]
+        }
+      },
+      {
+        "computer_id": 1129,
+        "model_name": "HC-80",
+        "manufacturer": "Victor",
+        "before": {
+          "image_url": null,
+          "images": [
+            {
+              "id": 544,
+              "computer_id": 1129,
+              "remote_url": "https://upload.wikimedia.org/wikipedia/commons/1/1e/80-G-186876_Naval_Aviation_Pioneers.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+              "thumbnail_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/80-G-186876_Naval_Aviation_Pioneers.jpg/500px-80-G-186876_Naval_Aviation_Pioneers.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "local_filename": null,
+              "caption": "Scelta automatica Commons · File:80-G-186876 Naval Aviation Pioneers.jpg",
+              "author": "Photograph Curator",
+              "license_name": "Public domain",
+              "license_url": null,
+              "source_url": "https://commons.wikimedia.org/wiki/File:80-G-186876_Naval_Aviation_Pioneers.jpg",
+              "is_primary": true,
+              "display_order": 0,
+              "created_at": "2026-11-14T19:39:33.916796+00:00"
+            }
+          ]
+        },
+        "retired_image_ids": [
+          544
+        ],
+        "added_image_id": 972,
+        "record": {
+          "manufacturer": "Victor",
+          "model_name": "HC-80",
+          "source": {
+            "title": "MSX Resource Center — Victor HC-80 — immagine",
+            "url": "https://www.msx.org/wiki/Victor_HC-80",
+            "publisher": "MSX Resource Center",
+            "source_type": "image",
+            "access_date": "2026-12-03"
+          },
+          "evidence": "Immagine selezionata dalla scheda o dal depliant specifico e controllata visivamente; didascalia: Victor HC-80.",
+          "photo": {
+            "image_url": "https://www.msx.org/wiki/images/8/83/Victor_HC-80.jpg",
+            "caption": "Victor HC-80",
+            "author": "MSX Resource Center; fotografo non identificato (uploader: Jorito)",
+            "license_name": "Diritti dei rispettivi titolari; licenza libera non documentata",
+            "license_url": "https://www.msx.org/node/3",
+            "source_url": "https://www.msx.org/wiki/File:Victor_HC-80.jpg"
+          },
+          "image_kind": "photograph",
+          "match_kind": "exact_model",
+          "usage_basis": "Collegamento remoto per consultazione personale locale, con attribuzione e condizioni della fonte; nessuna licenza di pubblicazione esterna presunta.",
+          "image_sha256": "ad006d0639b41e83ed8c2069140f156df1d7de4b53f427cff35b12061cfacc90",
+          "original_dimensions": [
+            3084,
+            2191
+          ],
+          "http_status": 200,
+          "retire_images": [
+            {
+              "expected": {
+                "remote_url": "https://upload.wikimedia.org/wikipedia/commons/1/1e/80-G-186876_Naval_Aviation_Pioneers.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+                "thumbnail_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/80-G-186876_Naval_Aviation_Pioneers.jpg/500px-80-G-186876_Naval_Aviation_Pioneers.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+                "caption": "Scelta automatica Commons · File:80-G-186876 Naval Aviation Pioneers.jpg",
+                "author": "Photograph Curator",
+                "license_name": "Public domain",
+                "license_url": null,
+                "source_url": "https://commons.wikimedia.org/wiki/File:80-G-186876_Naval_Aviation_Pioneers.jpg",
+                "is_primary": true,
+                "display_order": 0
+              },
+              "reason": "Abbinamento automatico a un soggetto omonimo estraneo al computer."
+            }
+          ]
+        }
+      },
+      {
+        "computer_id": 1130,
+        "model_name": "HC-90",
+        "manufacturer": "Victor",
+        "before": {
+          "image_url": null,
+          "images": [
+            {
+              "id": 545,
+              "computer_id": 1130,
+              "remote_url": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Catalogue_of_Life_-_Classes_of_Eukaryota_-_Voronoi_Treemap.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+              "thumbnail_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Catalogue_of_Life_-_Classes_of_Eukaryota_-_Voronoi_Treemap.png/500px-Catalogue_of_Life_-_Classes_of_Eukaryota_-_Voronoi_Treemap.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "local_filename": null,
+              "caption": "Scelta automatica Commons · File:Catalogue of Life - Classes of Eukaryota - Voronoi Treemap.png",
+              "author": "Podbrushkin",
+              "license_name": "CC BY-SA 4.0",
+              "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+              "source_url": "https://commons.wikimedia.org/wiki/File:Catalogue_of_Life_-_Classes_of_Eukaryota_-_Voronoi_Treemap.png",
+              "is_primary": true,
+              "display_order": 0,
+              "created_at": "2026-11-14T19:39:37.223646+00:00"
+            }
+          ]
+        },
+        "retired_image_ids": [
+          545
+        ],
+        "added_image_id": 973,
+        "record": {
+          "manufacturer": "Victor",
+          "model_name": "HC-90",
+          "source": {
+            "title": "MSX Resource Center — Victor HC-90 — immagine",
+            "url": "https://www.msx.org/wiki/Victor_HC-90",
+            "publisher": "MSX Resource Center",
+            "source_type": "image",
+            "access_date": "2026-12-03"
+          },
+          "evidence": "Immagine selezionata dalla scheda o dal depliant specifico e controllata visivamente; didascalia: Victor HC-90 with disk and manuals.",
+          "photo": {
+            "image_url": "https://www.msx.org/wiki/images/d/d7/Hc90g.jpg",
+            "caption": "Victor HC-90 with disk and manuals",
+            "author": "MSX Resource Center; fotografo non identificato (uploader: Gdx, Mars2000you)",
+            "license_name": "Diritti dei rispettivi titolari; licenza libera non documentata",
+            "license_url": "https://www.msx.org/node/3",
+            "source_url": "https://www.msx.org/wiki/File:Hc90g.jpg"
+          },
+          "image_kind": "photograph",
+          "match_kind": "exact_model",
+          "usage_basis": "Collegamento remoto per consultazione personale locale, con attribuzione e condizioni della fonte; nessuna licenza di pubblicazione esterna presunta.",
+          "image_sha256": "1b4f85f51af2c3e6447062171e91d5b2332a39d9ae70240542292a6472616c2b",
+          "original_dimensions": [
+            800,
+            600
+          ],
+          "http_status": 200,
+          "retire_images": [
+            {
+              "expected": {
+                "remote_url": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Catalogue_of_Life_-_Classes_of_Eukaryota_-_Voronoi_Treemap.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+                "thumbnail_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Catalogue_of_Life_-_Classes_of_Eukaryota_-_Voronoi_Treemap.png/500px-Catalogue_of_Life_-_Classes_of_Eukaryota_-_Voronoi_Treemap.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+                "caption": "Scelta automatica Commons · File:Catalogue of Life - Classes of Eukaryota - Voronoi Treemap.png",
+                "author": "Podbrushkin",
+                "license_name": "CC BY-SA 4.0",
+                "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+                "source_url": "https://commons.wikimedia.org/wiki/File:Catalogue_of_Life_-_Classes_of_Eukaryota_-_Voronoi_Treemap.png",
+                "is_primary": true,
+                "display_order": 0
+              },
+              "reason": "Abbinamento automatico a un soggetto omonimo estraneo al computer."
+            }
+          ]
+        }
+      },
+      {
+        "computer_id": 1132,
+        "model_name": "HC-95",
+        "manufacturer": "Victor",
+        "before": {
+          "image_url": null,
+          "images": [
+            {
+              "id": 546,
+              "computer_id": 1132,
+              "remote_url": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Catalogue_of_Life_-_Classes_of_Eukaryota_-_Voronoi_Treemap.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+              "thumbnail_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Catalogue_of_Life_-_Classes_of_Eukaryota_-_Voronoi_Treemap.png/500px-Catalogue_of_Life_-_Classes_of_Eukaryota_-_Voronoi_Treemap.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "local_filename": null,
+              "caption": "Scelta automatica Commons · File:Catalogue of Life - Classes of Eukaryota - Voronoi Treemap.png",
+              "author": "Podbrushkin",
+              "license_name": "CC BY-SA 4.0",
+              "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+              "source_url": "https://commons.wikimedia.org/wiki/File:Catalogue_of_Life_-_Classes_of_Eukaryota_-_Voronoi_Treemap.png",
+              "is_primary": true,
+              "display_order": 0,
+              "created_at": "2026-11-14T19:39:44.126015+00:00"
+            }
+          ]
+        },
+        "retired_image_ids": [
+          546
+        ],
+        "added_image_id": 974,
+        "record": {
+          "manufacturer": "Victor",
+          "model_name": "HC-95",
+          "source": {
+            "title": "MSX Resource Center — Victor HC-95 — immagine",
+            "url": "https://www.msx.org/wiki/Victor_HC-95",
+            "publisher": "MSX Resource Center",
+            "source_type": "image",
+            "access_date": "2026-12-03"
+          },
+          "evidence": "Immagine selezionata dalla scheda o dal depliant specifico e controllata visivamente; didascalia: Victor HC-95.",
+          "photo": {
+            "image_url": "https://www.msx.org/wiki/images/5/5c/Victor_HC-95.jpg",
+            "caption": "Victor HC-95",
+            "author": "MSX Resource Center; fotografo non identificato (uploader: Mars2000you)",
+            "license_name": "Diritti dei rispettivi titolari; licenza libera non documentata",
+            "license_url": "https://www.msx.org/node/3",
+            "source_url": "https://www.msx.org/wiki/File:Victor_HC-95.jpg"
+          },
+          "image_kind": "photograph",
+          "match_kind": "exact_model",
+          "usage_basis": "Collegamento remoto per consultazione personale locale, con attribuzione e condizioni della fonte; nessuna licenza di pubblicazione esterna presunta.",
+          "image_sha256": "a56e7a33a1d1414edaa384ffa03c5399380a2af3f7f23991cce75ba924039300",
+          "original_dimensions": [
+            494,
+            400
+          ],
+          "http_status": 200,
+          "retire_images": [
+            {
+              "expected": {
+                "remote_url": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Catalogue_of_Life_-_Classes_of_Eukaryota_-_Voronoi_Treemap.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+                "thumbnail_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Catalogue_of_Life_-_Classes_of_Eukaryota_-_Voronoi_Treemap.png/500px-Catalogue_of_Life_-_Classes_of_Eukaryota_-_Voronoi_Treemap.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+                "caption": "Scelta automatica Commons · File:Catalogue of Life - Classes of Eukaryota - Voronoi Treemap.png",
+                "author": "Podbrushkin",
+                "license_name": "CC BY-SA 4.0",
+                "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+                "source_url": "https://commons.wikimedia.org/wiki/File:Catalogue_of_Life_-_Classes_of_Eukaryota_-_Voronoi_Treemap.png",
+                "is_primary": true,
+                "display_order": 0
+              },
+              "reason": "Abbinamento automatico a un soggetto omonimo estraneo al computer."
+            }
+          ]
+        }
+      },
+      {
+        "computer_id": 1134,
+        "model_name": "VPC II",
+        "manufacturer": "Victor",
+        "before": {
+          "image_url": null,
+          "images": []
+        },
+        "retired_image_ids": [],
+        "added_image_id": 975,
+        "record": {
+          "manufacturer": "Victor",
+          "model_name": "VPC II",
+          "source": {
+            "title": "1000bit — Victor VPC II — immagine",
+            "url": "https://www.1000bit.it/scheda.asp?id=338",
+            "publisher": "1000bit",
+            "source_type": "image",
+            "access_date": "2026-12-03"
+          },
+          "evidence": "Immagine selezionata dalla scheda o dal depliant specifico e controllata visivamente; didascalia: Victor Victor VPC II.",
+          "photo": {
+            "image_url": "https://www.1000bit.it/lista/s/sirius/victor_vpcii.jpg",
+            "caption": "Victor Victor VPC II",
+            "author": "Archivio 1000bit; fotografo non indicato",
+            "license_name": "Diritti riservati; consultazione per studio e ricerca personale",
+            "license_url": "https://www.1000bit.it/scheda.asp?id=338",
+            "source_url": "https://www.1000bit.it/scheda.asp?id=338"
+          },
+          "image_kind": "photograph",
+          "match_kind": "exact_model",
+          "usage_basis": "Collegamento remoto per consultazione personale locale, con attribuzione e condizioni della fonte; nessuna licenza di pubblicazione esterna presunta.",
+          "image_sha256": "d4ac1cb9ade7f72503e132ad96ce14514d853f19283e15b70ffc95f6113d4ed8",
+          "original_dimensions": [
+            800,
+            405
+          ],
+          "http_status": 200
+        }
+      },
+      {
+        "computer_id": 757,
+        "model_name": "Olivetti L1 M44",
+        "manufacturer": "Olivetti",
+        "before": {
+          "image_url": null,
+          "images": [
+            {
+              "id": 638,
+              "computer_id": 757,
+              "remote_url": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Olivetti_L1M40ST.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+              "thumbnail_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Olivetti_L1M40ST.jpg/500px-Olivetti_L1M40ST.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "local_filename": null,
+              "caption": "Olivetti L1M40ST.jpg",
+              "author": "OnlySoft",
+              "license_name": "CC BY-SA 4.0",
+              "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+              "source_url": "https://commons.wikimedia.org/wiki/File:Olivetti_L1M40ST.jpg",
+              "is_primary": true,
+              "display_order": 0,
+              "created_at": "2026-11-20T12:23:53.053599+00:00"
+            }
+          ]
+        },
+        "retired_image_ids": [
+          638
+        ],
+        "added_image_id": null,
+        "record": {
+          "manufacturer": "Olivetti",
+          "model_name": "Olivetti L1 M44",
+          "source": {
+            "title": "Olivetti — M34/M44, manuale per l’assistenza",
+            "url": "https://archive.org/details/m-34-m-44",
+            "publisher": "Olivetti",
+            "source_type": "manual",
+            "access_date": "2026-12-03"
+          },
+          "evidence": "La vecchia fotografia è identificata dalla propria pagina Commons come L1 M40 ST, non M44. Rettifica limitata a quel file e ai suoi metadati originali.",
+          "photo": null,
+          "retire_images": [
+            {
+              "expected": {
+                "remote_url": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Olivetti_L1M40ST.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+                "thumbnail_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Olivetti_L1M40ST.jpg/500px-Olivetti_L1M40ST.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+                "caption": "Olivetti L1M40ST.jpg",
+                "author": "OnlySoft",
+                "license_name": "CC BY-SA 4.0",
+                "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+                "source_url": "https://commons.wikimedia.org/wiki/File:Olivetti_L1M40ST.jpg",
+                "is_primary": true,
+                "display_order": 0
+              },
+              "reason": "Immagine L1 M40 ST invece di L1 M44."
+            }
+          ]
+        }
+      }
+    ],
+    "import_job_id": 3074
+  },
+  "replay": {
+    "version": "olivetti-victor-photos-2026-12-v1",
+    "already_applied": true,
+    "images_added": 0,
+    "incorrect_images_retired": 0
+  },
+  "all_computers_manufacturers_technical_historical_financial_rows_identical": true,
+  "all_existing_source_rows_identical": true,
+  "all_other_photos_and_curated_metadata_identical": true,
+  "replay_all_tables_identical": true,
+  "remaining_without_photo": [
+    {
+      "manufacturer": "Olivetti",
+      "model_name": "Olivetti L1 M44"
+    },
+    {
+      "manufacturer": "Olivetti",
+      "model_name": "BCS 2005"
+    },
+    {
+      "manufacturer": "Olivetti",
+      "model_name": "PCS 33"
+    },
+    {
+      "manufacturer": "Olivetti",
+      "model_name": "Notebook S20"
+    },
+    {
+      "manufacturer": "Olivetti",
+      "model_name": "PCS 44"
+    }
+  ],
+  "requested_victors": [
+    {
+      "model_name": "HC-5",
+      "computer_id": 1126,
+      "url": "https://www.msx.org/wiki/images/b/bd/Hc5a.jpg"
+    },
+    {
+      "model_name": "HC-6",
+      "computer_id": 1127,
+      "url": "https://www.msx.org/wiki/images/b/b4/Hc6a.jpg"
+    },
+    {
+      "model_name": "HC-7",
+      "computer_id": 1128,
+      "url": "https://www.msx.org/wiki/images/d/d0/Hc7a.jpg"
+    },
+    {
+      "model_name": "HC-80",
+      "computer_id": 1129,
+      "url": "https://www.msx.org/wiki/images/8/83/Victor_HC-80.jpg"
+    },
+    {
+      "model_name": "HC-90",
+      "computer_id": 1130,
+      "url": "https://www.msx.org/wiki/images/d/d7/Hc90g.jpg"
+    },
+    {
+      "model_name": "HC-95",
+      "computer_id": 1132,
+      "url": "https://www.msx.org/wiki/images/5/5c/Victor_HC-95.jpg"
+    },
+    {
+      "model_name": "VPC II",
+      "computer_id": 1134,
+      "url": "https://www.1000bit.it/lista/s/sirius/victor_vpcii.jpg"
+    }
+  ],
+  "tables": {
+    "archive_resets": {
+      "before": 2,
+      "after": 2,
+      "unchanged": true
+    },
+    "bit1000_bulk_jobs": {
+      "before": 3,
+      "after": 3,
+      "unchanged": true
+    },
+    "bit1000_bulk_pages": {
+      "before": 7696,
+      "after": 7696,
+      "unchanged": true
+    },
+    "bit1000_bulk_targets": {
+      "before": 3315,
+      "after": 3315,
+      "unchanged": true
+    },
+    "catalog_dirty": {
+      "before": 0,
+      "after": 0,
+      "unchanged": true
+    },
+    "catalog_metric_assertions": {
+      "before": 0,
+      "after": 0,
+      "unchanged": true
+    },
+    "catalog_metric_sources": {
+      "before": 0,
+      "after": 0,
+      "unchanged": true
+    },
+    "catalog_metrics": {
+      "before": 0,
+      "after": 0,
+      "unchanged": true
+    },
+    "catalog_reconciliations": {
+      "before": 306,
+      "after": 307,
+      "unchanged": false
+    },
+    "catalog_snapshots": {
+      "before": 0,
+      "after": 0,
+      "unchanged": true
+    },
+    "categories": {
+      "before": 13,
+      "after": 13,
+      "unchanged": true
+    },
+    "commons_photo_items": {
+      "before": 5203,
+      "after": 5203,
+      "unchanged": false
+    },
+    "commons_photo_jobs": {
+      "before": 6,
+      "after": 6,
+      "unchanged": true
+    },
+    "computer_aliases": {
+      "before": 142,
+      "after": 142,
+      "unchanged": true
+    },
+    "computer_category": {
+      "before": 1161,
+      "after": 1161,
+      "unchanged": true
+    },
+    "computer_images": {
+      "before": 849,
+      "after": 889,
+      "unchanged": false
+    },
+    "computer_sources": {
+      "before": 5608,
+      "after": 5654,
+      "unchanged": false
+    },
+    "computers": {
+      "before": 1159,
+      "after": 1159,
+      "unchanged": true
+    },
+    "configurations": {
+      "before": 1197,
+      "after": 1197,
+      "unchanged": true
+    },
+    "fact_sources": {
+      "before": 1037,
+      "after": 1037,
+      "unchanged": true
+    },
+    "facts": {
+      "before": 1037,
+      "after": 1037,
+      "unchanged": true
+    },
+    "import_claims": {
+      "before": 76247,
+      "after": 76247,
+      "unchanged": true
+    },
+    "import_identities": {
+      "before": 2616,
+      "after": 2616,
+      "unchanged": true
+    },
+    "import_jobs": {
+      "before": 3060,
+      "after": 3061,
+      "unchanged": false
+    },
+    "import_rows": {
+      "before": 11508,
+      "after": 11558,
+      "unchanged": false
+    },
+    "manufacturer_sources": {
+      "before": 382,
+      "after": 382,
+      "unchanged": true
+    },
+    "manufacturers": {
+      "before": 190,
+      "after": 190,
+      "unchanged": true
+    },
+    "markets": {
+      "before": 19,
+      "after": 19,
+      "unchanged": true
+    },
+    "release_sources": {
+      "before": 1930,
+      "after": 1930,
+      "unchanged": true
+    },
+    "releases": {
+      "before": 1176,
+      "after": 1176,
+      "unchanged": true
+    },
+    "review_sources": {
+      "before": 0,
+      "after": 0,
+      "unchanged": true
+    },
+    "reviews": {
+      "before": 0,
+      "after": 0,
+      "unchanged": true
+    },
+    "sale_sources": {
+      "before": 0,
+      "after": 0,
+      "unchanged": true
+    },
+    "sales": {
+      "before": 0,
+      "after": 0,
+      "unchanged": true
+    },
+    "sources": {
+      "before": 8215,
+      "after": 8257,
+      "unchanged": false
+    },
+    "specification_sources": {
+      "before": 11231,
+      "after": 11231,
+      "unchanged": true
+    },
+    "specifications": {
+      "before": 8950,
+      "after": 8950,
+      "unchanged": true
+    }
+  },
+  "tests": {
+    "sqlite": {
+      "passed": 87
+    },
+    "postgresql": {
+      "passed": 87
+    },
+    "frontend": {
+      "passed": 47
+    },
+    "react_build": "passed; avviso preesistente sul bundle JavaScript oltre 500 KB",
+    "docker_build": "passed",
+    "services": "database, api e web healthy",
+    "docker_cli_replay": {
+      "version": "olivetti-victor-photos-2026-12-v1",
+      "already_applied": true,
+      "images_added": 0,
+      "incorrect_images_retired": 0
+    },
+    "browser": {
+      "results": [
+        {
+          "name": "HC-5",
+          "width": 1440,
+          "theme": "light",
+          "verified_photo_source_and_credits": true
+        },
+        {
+          "name": "HC-6",
+          "width": 390,
+          "theme": "dark",
+          "verified_photo_source_and_credits": true
+        },
+        {
+          "name": "HC-7",
+          "width": 1440,
+          "theme": "light",
+          "verified_photo_source_and_credits": true
+        },
+        {
+          "name": "HC-80",
+          "width": 390,
+          "theme": "dark",
+          "verified_photo_source_and_credits": true
+        },
+        {
+          "name": "HC-90",
+          "width": 1440,
+          "theme": "light",
+          "verified_photo_source_and_credits": true
+        },
+        {
+          "name": "HC-95",
+          "width": 390,
+          "theme": "dark",
+          "verified_photo_source_and_credits": true
+        },
+        {
+          "name": "VPC II",
+          "width": 1440,
+          "theme": "light",
+          "verified_photo_source_and_credits": true
+        },
+        {
+          "name": "Audit 7",
+          "width": 390,
+          "theme": "dark",
+          "verified_photo_source_and_credits": true
+        },
+        {
+          "name": "M700-10",
+          "width": 1440,
+          "theme": "light",
+          "verified_photo_source_and_credits": true
+        },
+        {
+          "name": "M211",
+          "width": 390,
+          "theme": "dark",
+          "verified_photo_source_and_credits": true
+        },
+        {
+          "name": "Philos 11",
+          "width": 1440,
+          "theme": "light",
+          "verified_photo_source_and_credits": true
+        },
+        {
+          "name": "PCS 42",
+          "width": 390,
+          "theme": "dark",
+          "verified_photo_source_and_credits": true
+        },
+        {
+          "name": "Elea 4001",
+          "width": 1440,
+          "theme": "light",
+          "verified_photo_source_and_credits": true
+        },
+        {
+          "name": "Olivetti L1 M44",
+          "wrong_M40_image_removed": true,
+          "no_substitute_photo": true
+        }
+      ],
+      "page_errors": [],
+      "verified_originals_rendered": 14,
+      "network": "Byte originali e metadati verificati separatamente via HTTP; caricamento browser dalla cache locale dei file esaminati. Il test non attesta l’accesso diretto ai siti esterni da Chromium."
+    }
+  }
+}

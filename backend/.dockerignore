@@ -1,9 +1,15 @@
 .venv
 __pycache__
+**/__pycache__
 .pytest_cache
 *.pyc
+**/*.pyc
 *.db
 uploads
 .env
 .env.*
 .git
+tests
+.coverage
+*.dump
+*.log

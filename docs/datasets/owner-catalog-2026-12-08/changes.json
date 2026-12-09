@@ -1,0 +1,122 @@
+{
+  "source_release": "catalog-20261208-171513-cb9d5228",
+  "previous_release": "catalog-20261208-hp-mac-v1",
+  "tables": {
+    "computer_images": {
+      "before": 907,
+      "after": 904,
+      "added": 5,
+      "removed": 8,
+      "changed": 24
+    },
+    "computers": {
+      "before": 1110,
+      "after": 1110,
+      "added": 0,
+      "removed": 0,
+      "changed": 8
+    }
+  },
+  "computer_changes": [
+    {
+      "computer_id": 125,
+      "model_name": "ZX Spectrum +2",
+      "fields": {
+        "manufacturer_id": {
+          "before": 32,
+          "after": 178
+        }
+      }
+    },
+    {
+      "computer_id": 126,
+      "model_name": "ZX Spectrum +2a",
+      "fields": {
+        "manufacturer_id": {
+          "before": 32,
+          "after": 178
+        }
+      }
+    },
+    {
+      "computer_id": 127,
+      "model_name": "ZX Spectrum +3",
+      "fields": {
+        "manufacturer_id": {
+          "before": 32,
+          "after": 178
+        }
+      }
+    },
+    {
+      "computer_id": 1234,
+      "model_name": "Philos 44",
+      "fields": {
+        "announcement_date": {
+          "before": null,
+          "after": "1993-01-01"
+        },
+        "announcement_precision": {
+          "before": null,
+          "after": "year"
+        }
+      }
+    },
+    {
+      "computer_id": 1319,
+      "model_name": "Philos 20",
+      "fields": {
+        "announcement_date": {
+          "before": null,
+          "after": "1993-01-01"
+        },
+        "announcement_precision": {
+          "before": null,
+          "after": "year"
+        }
+      }
+    },
+    {
+      "computer_id": 1321,
+      "model_name": "Philos 22",
+      "fields": {
+        "announcement_date": {
+          "before": null,
+          "after": "1993-01-01"
+        },
+        "announcement_precision": {
+          "before": null,
+          "after": "year"
+        }
+      }
+    },
+    {
+      "computer_id": 1323,
+      "model_name": "Philos 33",
+      "fields": {
+        "announcement_date": {
+          "before": null,
+          "after": "1992-01-01"
+        },
+        "announcement_precision": {
+          "before": null,
+          "after": "year"
+        }
+      }
+    },
+    {
+      "computer_id": 1327,
+      "model_name": "Philos 45 Color",
+      "fields": {
+        "announcement_date": {
+          "before": null,
+          "after": "1993-01-01"
+        },
+        "announcement_precision": {
+          "before": null,
+          "after": "year"
+        }
+      }
+    }
+  ]
+}

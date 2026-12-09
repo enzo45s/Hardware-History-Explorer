@@ -1,0 +1,33 @@
+{
+  "retrieved_on": "2026-12-07",
+  "sources": [
+    {
+      "url": "https://www.ardent-tool.com/RS6000/190-021.txt",
+      "http_status": 200,
+      "sha256": "e9d2a2026dcccf04dd578474497ae90a2d8c046431660be5e0db5e8d7981d072",
+      "scope": "IBM announcement 190-021; machine type 7013, model 530"
+    },
+    {
+      "url": "https://www.ibm.com/history/risc",
+      "http_status": 200,
+      "scope": "IBM history, POWER and RS/6000 origins"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/IBM_RS/6000",
+      "http_status": 200,
+      "scope": "model identification and POWER1 designation; previously retrieved in the same research session"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:IBM_RS6000_type_7013.jpg",
+      "api_status": 200,
+      "scope": "Commons imageinfo/revisions; author epc, CC BY-SA 2.0; chassis, not submodel"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/ab/IBM_RS6000_type_7013.jpg",
+      "http_status": 200,
+      "bytes": 174690,
+      "sha256": "1cac63a6b3f8bced9784c51888ff3c5daa48355e73cf0a0fc745c961dbfb29e2",
+      "visually_inspected": true
+    }
+  ]
+}

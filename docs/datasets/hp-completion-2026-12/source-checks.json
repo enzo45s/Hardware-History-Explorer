@@ -1,0 +1,96 @@
+{
+  "date": "2026-12-08",
+  "live_hp_museum": "Pagine 2, 3, 4, 35, 148, 171 HTTP 200 con identificazione HHE; la precedente indisponibilità non si è ripetuta.",
+  "external_photo_permissions": "HP 9845 Project home/terms.html HTTP 200, riutilizzo ammesso salvo diritti di terzi. Solo foto della galleria tecnica; autore individuale non attestato.",
+  "blocked_or_unusable": [
+    "Google: pagina priva di risultati leggibili",
+    "DuckDuckGo: dopo alcune ricerche challenge anti-bot, nessun aggiramento",
+    "hp9831.com: HTTP 503",
+    "hp9825.com: HTTP 503",
+    "Computermuseum Stuttgart: HTTP 503",
+    "old-computers.com: HTTP 503",
+    "Bukošek: HTTP 200, All rights reserved",
+    "Flickr jkeller-ch/4824289220: HTTP 200, All rights reserved"
+  ],
+  "previously_consulted_sources": "Contesto Integral e Jornada e testi HP 9845 da cache documentata del 7 dicembre 2026; URL e revisioni conservati in research.json. Non dichiarata una nuova verifica di tali revisioni.",
+  "cache_checksums": [
+    {
+      "cache": "hpm9816.html",
+      "sha256": "554583d58c8387cc39de121a43fcdc17151360d487e4d8e880afd30c6b2e4e87",
+      "bytes": 18177,
+      "purpose": "Fonti tecniche o verifica dei diritti; i risultati di ricerca non sono fonti dei dati storici."
+    },
+    {
+      "cache": "hpm9826.html",
+      "sha256": "d2b99aca417018292bfc99f6b6abcd0d26a8a959260f9d4ec655c88c8b42fd7a",
+      "bytes": 22626,
+      "purpose": "Fonti tecniche o verifica dei diritti; i risultati di ricerca non sono fonti dei dati storici."
+    },
+    {
+      "cache": "hpm9831.html",
+      "sha256": "534c0f9caf5e7e531775d890b1f08a7ad0b5c310e1774ff0b657f724ad527443",
+      "bytes": 20571,
+      "purpose": "Fonti tecniche o verifica dei diritti; i risultati di ricerca non sono fonti dei dati storici."
+    },
+    {
+      "cache": "hpm9836.html",
+      "sha256": "f63e530066506af77925b82c41d6abf01d6d86a31aeb6f0192993a585f249f13",
+      "bytes": 20138,
+      "purpose": "Fonti tecniche o verifica dei diritti; i risultati di ricerca non sono fonti dei dati storici."
+    },
+    {
+      "cache": "hpm86.html",
+      "sha256": "0251674f3db42358d481c5f16628fac5f1d621a78c435d77ff5c6844414c1454",
+      "bytes": 17869,
+      "purpose": "Fonti tecniche o verifica dei diritti; i risultati di ricerca non sono fonti dei dati storici."
+    },
+    {
+      "cache": "hpm9825t.html",
+      "sha256": "e0944bcb5aa3bb1a940dbd3ea0faee96fed4c7409bffb2a85d0dda645ed17f0d",
+      "bytes": 24391,
+      "purpose": "Fonti tecniche o verifica dei diritti; i risultati di ricerca non sono fonti dei dati storici."
+    },
+    {
+      "cache": "9845-terms.html",
+      "sha256": "5ae0af262998485b5f67ce3587b9be793c8f4dd0ad2b53451eb1bedbdd260f8a",
+      "bytes": 8569,
+      "purpose": "Fonti tecniche o verifica dei diritti; i risultati di ricerca non sono fonti dei dati storici."
+    },
+    {
+      "cache": "buko.html",
+      "sha256": "3c091d5e9674c4b48c8510cdc4eb12110365c5322c1606dde60974c8232c8c52",
+      "bytes": 16452,
+      "purpose": "Fonti tecniche o verifica dei diritti; i risultati di ricerca non sono fonti dei dati storici."
+    },
+    {
+      "cache": "flickr9816.html",
+      "sha256": "820ef2e404b8dcf31a16306ff3941962e4b8c1bf1782f5f3b9b5871d4803fb67",
+      "bytes": 486411,
+      "purpose": "Fonti tecniche o verifica dei diritti; i risultati di ricerca non sono fonti dei dati storici."
+    },
+    {
+      "cache": "hp9831.html",
+      "sha256": "33fbc61ad080ef68dd7a6479f8c53f1bf864dba2930567dbbc4ceb47490a1909",
+      "bytes": 98,
+      "purpose": "Fonti tecniche o verifica dei diritti; i risultati di ricerca non sono fonti dei dati storici."
+    },
+    {
+      "cache": "stuttgart.html",
+      "sha256": "33fbc61ad080ef68dd7a6479f8c53f1bf864dba2930567dbbc4ceb47490a1909",
+      "bytes": 98,
+      "purpose": "Fonti tecniche o verifica dei diritti; i risultati di ricerca non sono fonti dei dati storici."
+    },
+    {
+      "cache": "9825.html",
+      "sha256": "33fbc61ad080ef68dd7a6479f8c53f1bf864dba2930567dbbc4ceb47490a1909",
+      "bytes": 98,
+      "purpose": "Fonti tecniche o verifica dei diritti; i risultati di ricerca non sono fonti dei dati storici."
+    },
+    {
+      "cache": "old9826.html",
+      "sha256": "33fbc61ad080ef68dd7a6479f8c53f1bf864dba2930567dbbc4ceb47490a1909",
+      "bytes": 98,
+      "purpose": "Fonti tecniche o verifica dei diritti; i risultati di ricerca non sono fonti dei dati storici."
+    }
+  ]
+}

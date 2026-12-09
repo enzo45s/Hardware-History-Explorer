@@ -1,0 +1,203 @@
+computer_id,manufacturer,computer,configuration_id,specification_id,before,after,separated_assertions
+43,Acorn,Acorn Briefcase Communicator,58,144,WDC W65C816 / - Mhz,WDC W65C816,
+44,Acorn,Acorn Communicator,59,147,WDC W65C816 (Italian) / 65816 - Mhz,WDC W65C816 / 65816,Contesto: Italian
+50,Acorn,Acorn System 1,66,168,MOS Technology 6502 / 6502,MOS Technology 6502,
+55,Acorn,Acorn System 5,71,178,"MOS Technology 6502 / 6502a, 6809",MOS Technology 6502 / 6502A / 6809,
+70,Acorn,BBC Master 512,86,220,"GTE G65SC12 / 65C102, 80186",GTE G65SC12 / 65C102 / 80186,
+72,Acorn,BBC Master Compact,88,226,GTE G65SC12 (Arabic) / 65C12,GTE G65SC12 / 65C12,Contesto: Arabic
+74,Acorn,BBC Master Turbo,91,235,"GTE G65SC12 / 65C02, 65C102",GTE G65SC12 / 65C02 / 65C102,
+82,Acorn,Risc PC 600,102,267,ARM7 (little) / ARM 600 - Mhz,ARM7 / ARM 600,Ordine dei byte: little-endian
+92,Amaterske RADIO,Mistrum,112,294,UA880D (compatibile Z80A),UA880D,Compatibilità: compatibile Z80A
+95,Amstrad,Amstrad CPC6128,115,303,"Zilog Z80 (Europa, Europa · Spain) / Z80A",Zilog Z80 / Z80A,"Contesto: Europa, Europa · Spain"
+99,Amstrad,Amstrad CPC664,120,318,Zilog Z80 / Z80,Zilog Z80,
+100,Amstrad,Amstrad PC20,121,321,Intel 8086 / 8086,Intel 8086,
+106,Amstrad,NC100,127,339,Zilog Z80 (Europa · Germany) / Z80,Zilog Z80,Contesto: Europa · Germany
+107,Amstrad,NC150,131,351,Zilog Z80 (Europa · France) / Z80 - Mhz,Zilog Z80,Contesto: Europa · France
+161,Apple,Macintosh 128k,197,545,Motorola MC68000 / Motorola 68000,Motorola MC68000,
+162,Apple,Macintosh 512k,198,548,Motorola MC68000 / Motorola 68000,Motorola MC68000,
+163,Apple,Macintosh 512ke,199,551,Motorola MC68000 / Motorola 68000,Motorola MC68000,
+166,Apple,Macintosh Classic,202,560,Motorola MC68000 / Motorola 68000,Motorola MC68000,
+188,Apple,Macintosh Plus,224,626,Motorola MC68000 / Motorola 68000,Motorola MC68000,
+214,Apple,Macintosh SE,250,704,Motorola MC68000 / Motorola 68000,Motorola MC68000,
+225,Atari,Atari 1200XL,261,736,MOS Technology 6502 / 6502C - 1.79 (NTSC) 1.77 (PAL) Mhz,MOS Technology 6502 / 6502C,Frequenze riportate: 1.79 (NTSC) 1.77 (PAL) MHz
+227,Atari,Atari 400,263,742,MOS Technology 6502 / 6502A - 1.79 (NTSC) 1.77 (PAL) Mhz,MOS Technology 6502 / 6502A,Frequenze riportate: 1.79 (NTSC) 1.77 (PAL) MHz
+228,Atari,Atari 600XL,265,748,MOS Technology 6502 / 6502C - 1.79 (NTSC) 1.77 (PAL) Mhz,MOS Technology 6502 / 6502C,Frequenze riportate: 1.79 (NTSC) 1.77 (PAL) MHz
+229,Atari,Atari 65XE,266,751,MOS Technology 6502 (Arabic) / 6502C,MOS Technology 6502 / 6502C,Contesto: Arabic
+230,Atari,Atari 800,268,757,MOS Technology 6502 / 6502 - 1.79 (NTSC) 1.77 (PAL) Mhz,MOS Technology 6502,Frequenze riportate: 1.79 (NTSC) 1.77 (PAL) MHz
+231,Atari,Atari 800XE,270,763,MOS Technology 6502 / 6502c,MOS Technology 6502 / 6502C,
+238,Atari,PC1,288,816,Intel 8088 / 8088,Intel 8088,
+239,Atari,PC3,289,819,Intel 8088 / Intel 8088 - 4.77,Intel 8088,Annotazioni: Valore aggiuntivo riportato: 4.77 (unità non indicata).
+257,Cambridge Computers,Z88,322,915,"Zilog Z80 (Danish, Finnish, French, German, Italian, Norwegian, Spanish, Swedish) / CMOS Z80",Zilog Z80,"Contesto: Danish, Finnish, French, German, Italian, Norwegian, Spanish, Swedish; Tecnologia: CMOS"
+263,Canon,V-10,336,957,Zilog Z80 / Z80,Zilog Z80,
+264,Canon,V-20,337,959,Zilog Z80 / Z80,Zilog Z80,
+269,Canon,V-25,342,969,Zilog Z80 / Z80,Zilog Z80,
+282,Commodore,Amiga 1000,355,998,Motorola MC68000 / 68000,Motorola MC68000,
+283,Commodore,Amiga 1200,357,1002,Motorola MC68EC020 / 68EC020,Motorola MC68EC020,
+284,Commodore,Amiga 2000,359,1006,Motorola MC68000 / 68000,Motorola MC68000,
+285,Commodore,Amiga 3000,361,1010,Motorola MC68030 / 68030 - 16,Motorola MC68030,Annotazioni: Valore aggiuntivo riportato: 16 (unità non indicata).
+288,Commodore,Amiga 4000T,367,1022,Motorola MC68040 / 68040,Motorola MC68040,
+289,Commodore,Amiga 500,369,1026,Motorola MC68000 / 68000,Motorola MC68000,
+290,Commodore,Amiga 500 Plus,371,1030,Motorola MC68000 / 68000,Motorola MC68000,
+291,Commodore,Amiga 600,373,1034,Motorola MC68000 / 68000,Motorola MC68000,
+334,Commodore,Commodore PC 10,430,1197,Intel 8088 / 8088,Intel 8088,
+365,Compaq,Compaq Portable,464,1295,Intel 8088 / 8088,Intel 8088,
+406,Digital Equipment Corporation,MicroVAX 3100 Model 10,505,1398,DEC DC341 CVAX CPU,DEC DC341,Altri identificativi: CVAX
+407,Digital Equipment Corporation,MicroVAX 3400,506,1400,DEC DC341 CVAX CPU,DEC DC341,Altri identificativi: CVAX
+408,Digital Equipment Corporation,MicroVAX 3500,507,1402,DEC DC341 CVAX CPU,DEC DC341,Altri identificativi: CVAX
+409,Digital Equipment Corporation,MicroVAX I,508,1404,DEC KD32-A MicroVAX I CPU,DEC KD32-A,Altri identificativi: MicroVAX I
+410,Digital Equipment Corporation,MicroVAX II,509,1406,DEC MicroVAX 78032 (DC333),DEC MicroVAX 78032,Altri identificativi: DC333
+411,Digital Equipment Corporation,PDP-1,510,1408,DEC PDP-1 Central Processor,DEC PDP-1,
+418,Digital Equipment Corporation,VAX-11/785,517,1425,"DEC KA785, CPU microprogrammata TTL FAST",DEC KA785,Tecnologia: CPU microprogrammata TTL FAST
+419,Dragon Data,Dragon 32,518,1427,Motorola MC6809E / 6809E,Motorola MC6809E,
+420,Dragon Data,Dragon 64,519,1430,Motorola MC6809E / 6809E,Motorola MC6809E,
+440,Epson,PC-386M,540,1482,Intel I386SX,Intel 80386SX,
+441,Epson,PC-486MU,541,1485,Intel I486,Intel 80486,
+442,Epson,PC-486SE,542,1488,Intel I486,Intel 80486,
+443,Epson,PX-4,543,1491,Zilog Z80 / Z80,Zilog Z80,
+444,Epson,PX-4+,544,1494,Zilog Z80 / Z80 compatible,Zilog Z80,Compatibilità: Z80 compatible
+462,Fujitsu,FM-11 EX,562,1541,Motorola MC6809E / 8088 - 68B09E - 8,Motorola MC6809E / 8088 / 68B09E,Annotazioni: Valore aggiuntivo riportato: 8 (unità non indicata).
+467,Fujitsu,FM-NEW7,567,1551,Motorola MC6809 / 68B09 x 2,Motorola MC6809 / 68B09,Numero di processori: 2
+468,Fujitsu,FM-Towns,568,1553,Intel I386,Intel 80386,
+470,Fujitsu,FM-Towns II FreshTV,570,1559,Intel I486,Intel 80486,
+471,Fujitsu,FM-Towns II HR,571,1562,Intel I486,Intel 80486,
+472,Fujitsu,FM-Towns II MX,572,1565,Intel I486,Intel 80486,
+473,Fujitsu,FM-Towns II SJ,573,1568,Intel I486,Intel 80486,
+474,Fujitsu,FM-Towns II UX,574,1571,Intel I386SX,Intel 80386SX,
+506,HP,HP 95LX,609,1635,NEC V20 / NEC V20H (8086 compatible),NEC V20 / NEC V20H,Compatibilità: 8086 compatible
+509,HP,HP 9825A,612,1643,"HP NMOS-II, processore ibrido a 16 bit",HP NMOS-II,Tecnologia: processore ibrido a 16 bit
+538,HP,HP 85,641,1708,HP-Capricorn,HP Capricorn,
+539,HP,HP 86B,642,1710,HP-Capricorn,HP Capricorn,
+540,HP,HP 86B Opt 001,643,1713,HP-Capricorn,HP Capricorn,
+541,HP,HP 86B Opt 004,644,1716,HP-Capricorn,HP Capricorn,
+637,Mitsubishi,ML-F110,740,1970,Zilog Z80 / Z80,Zilog Z80,
+638,Mitsubishi,ML-F120,741,1972,Zilog Z80 / Z80,Zilog Z80,
+639,Mitsubishi,ML-F48,742,1974,Zilog Z80 (Europa) / Z80,Zilog Z80,Contesto: Europa
+640,Mitsubishi,ML-F80,743,1976,Zilog Z80 (Europa) / Z80A,Zilog Z80 / Z80A,Contesto: Europa
+641,Mitsubishi,ML-FX1,744,1978,Zilog Z80 (Europa) / Z80A,Zilog Z80 / Z80A,Contesto: Europa
+642,Mitsubishi,ML-G1,745,1980,Zilog Z80 (Europa) / Z80A,Zilog Z80 / Z80A,Contesto: Europa
+644,Mitsubishi,ML-G3,747,1984,Zilog Z80 (Europa) / Z80A,Zilog Z80 / Z80A,Contesto: Europa
+653,MOS Technology,KIM-1,756,2005,MOS Technology 6502 / 6502,MOS Technology 6502,
+661,National,CF-1200,764,2028,Zilog Z80 / Z80,Zilog Z80,
+705,NEC,PC-9801BX2/U2,808,2123,Intel 486SX,Intel 80486SX,
+708,NEC,PC-9801FS,811,2132,Intel i386SX,Intel 80386SX,
+709,NEC,PC-9801RS,812,2135,Intel i386SX,Intel 80386SX,
+711,NEC,PC-9801US,814,2141,Intel i386SX,Intel 80386SX,
+715,NEC,PC-9821,818,2153,Intel I486,Intel 80486,
+716,NEC,PC-9821Ap2/U8W,819,2156,Intel i486DX2,Intel 80486DX2,
+717,NEC,PC-9821As,820,2159,Intel i486DX,Intel 80486DX,
+718,NEC,PC-9821Ce2,821,2162,Intel i486SX,Intel 80486SX,
+720,NEC,PC-9821Ne,823,2168,Intel i486SX,Intel 80486SX,
+730,NEC,PC-9821Xs,833,2198,Intel i486DX2,Intel 80486DX2,
+733,NEC,PC-H98S model 8/U8,836,2205,Intel I486,Intel 80486,
+736,Next Software Inc,NeXT Computer,839,2213,Motorola 68030,Motorola MC68030,
+737,Next Software Inc,NeXTcube,840,2215,Motorola 68040,Motorola MC68040,
+738,Next Software Inc,NeXTcube Turbo,841,2217,Motorola 68040,Motorola MC68040,
+739,Next Software Inc,NeXTcube Turbo con NeXTdimension,842,2219,Motorola 68040,Motorola MC68040,
+740,Next Software Inc,NeXTstation,843,2221,Motorola 68040,Motorola MC68040,
+742,Next Software Inc,NeXTstation Color,845,2225,Motorola 68040,Motorola MC68040,
+743,Next Software Inc,NeXTstation Turbo,846,2227,Motorola 68040,Motorola MC68040,
+744,Next Software Inc,NeXTstation Turbo Color,847,2229,Motorola 68040,Motorola MC68040,
+752,Olivetti,M21,855,2249,Intel 8086 / 8086,Intel 8086,
+753,Olivetti,M24,856,2252,Intel 8086 / 8086,Intel 8086,
+754,Olivetti,M240,857,2255,Intel 8086 / 8086,Intel 8086,
+756,Olivetti,Olivetti L1 M40,859,2261,Zilog Z8001 / Z8001,Zilog Z8001,
+758,Olivetti,Prodest PC 1,861,2267,"NEC V40 / NEC V40 - 4,77",NEC V40,"Annotazioni: Valore aggiuntivo riportato: 4,77 (unità non indicata)."
+760,Olivetti,Prodest PC 128,863,2273,Motorola MC6809E / 6809E,Motorola MC6809E,
+775,Panasonic,FS-A1GT,880,2311,ASCII R800 + Z80 (alternativo),ASCII R800,Processore alternativo: Z80
+777,Panasonic,FS-A1ST,882,2315,ASCII R800 + Z80 (alternativo),ASCII R800,Processore alternativo: Z80
+822,Sakhr,AX-150,928,2421,Sharp LH0080A (Z80A),Sharp LH0080A,Altri identificativi: Z80A
+823,Sakhr,AX-170,929,2423,Z80A integrato nel Toshiba T7937/T7937A,Z80A,Integrazione: Toshiba T7937/T7937A
+824,Sakhr,AX-200,930,2425,Sharp LH0080A (Z80A),Sharp LH0080A,Altri identificativi: Z80A
+825,Sakhr,AX-200M,931,2427,Sharp LH0080A (Z80A),Sharp LH0080A,Altri identificativi: Z80A
+826,Sakhr,AX-230,932,2429,Z80A integrato nel Toshiba T7937A,Z80A,Integrazione: Toshiba T7937A
+830,Sakhr,AX-370,936,2437,Z80A integrato nel Toshiba T9769B,Z80A,Integrazione: Toshiba T9769B
+831,Sakhr,AX-500,937,2439,Sharp LH0080A (Z80A),Sharp LH0080A,Altri identificativi: Z80A
+886,Sharp,MZ-6500,993,2576,Intel 8086 / 8086,Intel 8086,
+889,Sharp,MZ-80A,997,2587,Zilog Z80 / Z80,Zilog Z80,
+891,Sharp,MZ-80K,999,2591,Zilog Z80 (Japanese) / LH-0080,Zilog Z80 / LH-0080,Contesto: Japanese
+892,Sharp,PC-7000,1001,2595,Intel 8086 / 8086,Intel 8086,
+893,Sharp,PC-E220,1002,2598,Zilog Z80 / Z-80,Zilog Z80,
+914,Sharp,X68000,1023,2645,Motorola MC68000 / 68000,Motorola MC68000,
+915,Sharp,X68000 Super,1024,2648,Motorola MC68000 / 68000,Motorola MC68000,
+916,Sharp,X68000 XVI,1025,2651,Motorola MC68000 / 68000,Motorola MC68000,
+917,Sharp,X68030,1026,2654,Motorola MC68030 / 68030,Motorola MC68030,
+940,Silicon Graphics,Crimson,1049,2699,MIPS R4000 (big),MIPS R4000,Ordine dei byte: big-endian
+941,Silicon Graphics,Indigo2,1050,2701,MIPS R4400 (big),MIPS R4400,Ordine dei byte: big-endian
+942,Silicon Graphics,Indy,1051,2703,MIPS R4600 (big),MIPS R4600,Ordine dei byte: big-endian
+942,Silicon Graphics,Indy,1052,2705,MIPS R4600 (big),MIPS R4600,Ordine dei byte: big-endian
+942,Silicon Graphics,Indy,1053,2707,MIPS R5000 (big),MIPS R5000,Ordine dei byte: big-endian
+945,Silicon Graphics,IRIS 3130,1054,2709,Motorola 68020,Motorola MC68020,
+946,Silicon Graphics,Octane,1055,2711,MIPS R5000 (big),MIPS R5000,Ordine dei byte: big-endian
+947,Silicon Graphics,O2,1056,2713,MIPS R5000 (big),MIPS R5000,Ordine dei byte: big-endian
+956,Sony,HB-101,1072,2741,Zilog Z80 / Z80,Zilog Z80,
+958,Sony,HB-10P,1074,2745,Zilog Z80 (Europa) / D780C,Zilog Z80 / D780C,Contesto: Europa
+966,Sony,HB-701FD,1082,2761,Zilog Z80 / Z80A - Mhz,Zilog Z80 / Z80A,
+1023,Sun Microsystems,Sun 3/80,1147,2920,Motorola MC68030 / 68030,Motorola MC68030,
+1092,Toshiba,FS-TM1,1218,3112,Zilog Z80 (Europa) / Z80A,Zilog Z80 / Z80A,Contesto: Europa
+1101,Toshiba,HX-20E,1227,3130,Zilog Z80 (Europa) / Z80A,Zilog Z80 / Z80A,Contesto: Europa
+1130,Victor,HC-90,1256,3197,Z80A + Hitachi HD64180 (Z180) alternativo,Z80A,Processore alternativo: Hitachi HD64180; Altri identificativi (processore alternativo): Z180
+1131,Victor,HC-90A,1257,3199,Z80A + Hitachi HD64180 (Z180) alternativo,Z80A,Processore alternativo: Hitachi HD64180; Altri identificativi (processore alternativo): Z180
+1132,Victor,HC-95,1258,3201,Z80A + Hitachi HD64180 (Z180) alternativo,Z80A,Processore alternativo: Hitachi HD64180; Altri identificativi (processore alternativo): Z180
+1133,Victor,HC-95A,1259,3203,Z80A + Hitachi HD64180 (Z180) alternativo,Z80A,Processore alternativo: Hitachi HD64180; Altri identificativi (processore alternativo): Z180
+315,Commodore,CBM 8096,401,7327,6502,MOS Technology 6502,
+299,Commodore,CBM 3016,382,7346,6502,MOS Technology 6502,
+306,Commodore,CBM 610,389,7356,6509 - Mhz,6509,
+298,Commodore,CBM 3008,381,7363,6502,MOS Technology 6502,
+310,Commodore,CBM 720,393,7369,MOS 6509,MOS Technology 6509,
+340,Commodore,P500,436,7378,MOS 6509,MOS Technology 6509,
+300,Commodore,CBM 3032,383,7388,6502,MOS Technology 6502,
+318,Commodore,CBM 8296-D,404,7418,MOS 6502,MOS Technology 6502,
+356,Commodore,Plus/4,453,7429,7501,MOS Technology 7501,
+313,Commodore,CBM 8032,397,7448,6502,MOS Technology 6502,
+303,Commodore,CBM 4032,386,7458,6502,MOS Technology 6502,
+322,Commodore,Commodore 128,409,7483,8510 - Z80 - 0.5,8510 / Zilog Z80,Annotazioni: Valore aggiuntivo riportato: 0.5 (unità non indicata).
+325,Commodore,Commodore 128DCR,414,7491,8510 - Z80 - 0.5,8510 / Zilog Z80,Annotazioni: Valore aggiuntivo riportato: 0.5 (unità non indicata).
+324,Commodore,Commodore 128D,413,7499,8510 - Z80 - 0.5,8510 / Zilog Z80,Annotazioni: Valore aggiuntivo riportato: 0.5 (unità non indicata).
+327,Commodore,Commodore 16,418,7507,7501,MOS Technology 7501,
+321,Commodore,Commodore 116,408,7514,"7501 - 0,89",MOS Technology 7501,"Annotazioni: Valore aggiuntivo riportato: 0,89 (unità non indicata)."
+329,Commodore,Commodore 64,421,7525,"6510 - 1.02 NTSC, 0.985 PAL Mhz",MOS Technology 6510,"Frequenze riportate: 1.02 NTSC, 0.985 PAL MHz"
+360,Commodore,VIC-1001,459,7532,6502 - Mhz,MOS Technology 6502,
+331,Commodore,Commodore 64C,425,7542,"6510 - 1.02 NTSC, 0.985 PAL Mhz",MOS Technology 6510,"Frequenze riportate: 1.02 NTSC, 0.985 PAL MHz"
+333,Commodore,Commodore 64G,429,7549,"6510 - 1.02 NTSC, 0.985 PAL Mhz",MOS Technology 6510,"Frequenze riportate: 1.02 NTSC, 0.985 PAL MHz"
+361,Commodore,VIC-20,460,7556,6502,MOS Technology 6502,
+65,Acorn,Atom,81,7870,6502,MOS Technology 6502,
+235,Atari,MEGA ST,275,8308,68000,Motorola MC68000,
+237,Atari,MEGA STe,281,8361,68000,Motorola MC68000,
+1202,Olivetti,M20 BC,1536,9009,"Zilog Z8000 (famiglia) / Z8001, 8086 on optional card",Zilog Z8000 / Z8001,Processore opzionale: 8086; Classificazione: Famiglia di processori.
+1203,Olivetti,M20 ST,1537,9010,"Zilog Z8001 / Z8001, 8086 on optional card",Zilog Z8001,Processore opzionale: 8086
+1208,Olivetti,M28,1538,9011,Intel 80286 / 80286,Intel 80286,
+1218,Olivetti,PCS 286,1540,9013,Intel 80286 (famiglia) / 80286,Intel 80286,Classificazione: Famiglia di processori.
+1221,Olivetti,PCS 386,1541,9014,Intel 80386 (famiglia),Intel 80386,Classificazione: Famiglia di processori.
+1236,Olivetti,Echos 42,1543,9017,Intel 486SX / 486SX,Intel 80486SX,
+1237,Olivetti,Echos 43 Color,1544,9021,Intel 486SX / 486,Intel 80486SX / 486,
+1241,Olivetti,Echos 20,1547,9031,Intel 486SX,Intel 80486SX,
+1244,Olivetti,Envision 400,1550,9042,Intel 486DX4 / Intel 486 DX4,Intel 80486DX4,
+1249,Olivetti,CP486,1552,9045,Intel 80486 (famiglia) / Intel 80486DX,Intel 80486 / Intel 80486DX,Classificazione: Famiglia di processori.
+1318,Olivetti,Philos 11,1560,9057,Intel 386SL / 386 Slc,Intel 80386SL / 386SLC,
+1319,Olivetti,Philos 20,1561,9060,Intel 486SL,Intel 80486SL,
+1321,Olivetti,Philos 22,1563,9066,Intel 486SL,Intel 80486SL,
+1327,Olivetti,Philos 45 Color,1565,9072,Intel 486SL,Intel 80486SL,
+1184,Olivetti,Audit 5,1578,9122,MOS Micro 8,MOS Technology Micro 8,
+1197,Olivetti,BCS 2025,1585,9172,Nec 8080,NEC 8080,
+1198,Olivetti,BCS 2030,1586,9177,Nec 8080,NEC 8080,
+1216,Olivetti,M300,1605,9342,486 SX,486SX,
+1216,Olivetti,M300,1606,9351,486 DX2,486DX2,
+1217,Olivetti,M380,1609,9379,Intel 386,Intel 80386,
+1234,Olivetti,Philos 44,1616,9431,Intel 486 SL,Intel 80486SL,
+1252,Olivetti,LSX 5000,1623,9494,Intel 486 DX2,Intel 80486DX2,
+1252,Olivetti,LSX 5000,1624,9501,Intel 486 DX2,Intel 80486DX2,
+1257,Olivetti,M15 Plus,1626,9525,80C88 CMOS,80C88,Tecnologia: CMOS
+1299,Olivetti,P500,1627,9534,Intel 386,Intel 80386,
+1340,Digital Equipment Corporation,VAX-11/780,1777,9849,"DEC KA780, CPU microprogrammata TTL",DEC KA780,Tecnologia: CPU microprogrammata TTL
+1341,Digital Equipment Corporation,VAX-11/750,1778,9860,"DEC KA750, CPU a gate array",DEC KA750,Tecnologia: CPU a gate array
+1352,General Processor,Child Z,1792,10050,Z80 (Zilog/Mostek),Z80,Produttori riportati: Zilog / Mostek
+1315,Olivetti,PCS 42,1817,12071,"Intel 486SX / 486DX / 486DX2, secondo allestimento",Intel 80486SX / 486DX / 486DX2,Allestimento: Processori alternativi secondo allestimento.
+1316,Olivetti,PCS 44,1819,12104,Intel 486SX,Intel 80486SX,
+1323,Olivetti,Philos 33,1820,12126,Intel 386SL,Intel 80386SL,
+498,HP,9835A,598,12200,HP ibrido BPC/IOC/EMC/AEC,HP BPC / IOC / EMC / AEC,Tecnologia: Processore ibrido.
+499,HP,9835B,599,12210,HP ibrido BPC/IOC/EMC/AEC,HP BPC / IOC / EMC / AEC,Tecnologia: Processore ibrido.
+500,HP,9845A,600,12221,HP LPU + PPU,HP LPU / PPU,
+503,HP,9845S,605,12231,HP LPU + PPU,HP LPU / PPU,
+501,HP,9845B,601,12240,HP LPU + PPU,HP LPU / PPU,
+504,HP,9845T,606,12249,HP LPU + PPU,HP LPU / PPU,
+502,HP,9845C,603,12258,HP LPU + PPU,HP LPU / PPU,

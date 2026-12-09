@@ -1,0 +1,169 @@
+{
+  "checked_on": "2026-12-07",
+  "original_cover_checks": [
+    {
+      "id": 545,
+      "model": "IBM 5100",
+      "status": 200,
+      "content_type": "image/jpeg"
+    },
+    {
+      "id": 546,
+      "model": "IBM 5110",
+      "status": 200,
+      "content_type": "image/jpeg"
+    },
+    {
+      "id": 547,
+      "model": "IBM 6580 Displaywriter",
+      "status": 200,
+      "content_type": "image/jpeg"
+    },
+    {
+      "id": 548,
+      "model": "IBM PC 5140 Convertible",
+      "status": 200,
+      "content_type": "image/jpeg"
+    },
+    {
+      "id": 549,
+      "model": "IBM PC 5150",
+      "status": 200,
+      "content_type": "image/jpeg"
+    },
+    {
+      "id": 550,
+      "model": "IBM PC 5155",
+      "status": 200,
+      "content_type": "image/jpeg"
+    },
+    {
+      "id": 551,
+      "model": "IBM PC Jr",
+      "status": 200,
+      "content_type": "image/jpeg"
+    },
+    {
+      "id": 552,
+      "model": "IBM PC JX",
+      "status": 200,
+      "content_type": "image/jpeg"
+    },
+    {
+      "id": 554,
+      "model": "PS/2 Model 35 SX",
+      "status": 200,
+      "content_type": "image/jpeg"
+    },
+    {
+      "id": 555,
+      "model": "PS/2 Model 50",
+      "status": 200,
+      "content_type": "image/jpeg"
+    },
+    {
+      "id": 556,
+      "model": "PS/2 Model 50 Z",
+      "status": 200,
+      "content_type": "image/jpeg"
+    },
+    {
+      "id": 557,
+      "model": "PS/2 Model 55 SX",
+      "status": 200,
+      "content_type": "image/jpeg"
+    },
+    {
+      "id": 558,
+      "model": "PS/2 Model 80",
+      "status": 200,
+      "content_type": "image/jpeg"
+    },
+    {
+      "id": 560,
+      "model": "PS/2 Model 30-286",
+      "status": 200,
+      "content_type": "image/jpeg"
+    },
+    {
+      "id": 566,
+      "model": "IBM XT 5160",
+      "status": 200,
+      "content_type": "image/jpeg"
+    },
+    {
+      "id": 569,
+      "model": "ThinkPad 600",
+      "status": 200,
+      "content_type": "image/jpeg"
+    },
+    {
+      "id": 570,
+      "model": "ThinkPad 600E",
+      "status": 200,
+      "content_type": "image/jpeg"
+    },
+    {
+      "id": 571,
+      "model": "ThinkPad 850",
+      "status": 200,
+      "content_type": "image/png"
+    },
+    {
+      "id": 1346,
+      "model": "PS/1 Model 2011",
+      "status": 200,
+      "content_type": "image/jpeg"
+    },
+    {
+      "id": 1350,
+      "model": "PS/2 Note N33 SX",
+      "status": 200,
+      "content_type": "image/jpeg"
+    },
+    {
+      "id": 1353,
+      "model": "PS/note 425",
+      "status": 200,
+      "content_type": "image/jpeg"
+    }
+  ],
+  "selected_unique_photos": [
+    {
+      "model": "IBM RT PC Model 020",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/IBM_RT_PC_at_Vintage_Computer_Festival_Soutwest_%281%29.jpg/960px-IBM_RT_PC_at_Vintage_Computer_Festival_Soutwest_%281%29.jpg",
+      "status": 200,
+      "content_type": "image/jpeg"
+    },
+    {
+      "model": "Multistation 5550",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/IBM_5550.jpg/960px-IBM_5550.jpg",
+      "status": 200,
+      "content_type": "image/jpeg"
+    },
+    {
+      "model": "PS/1 Model 2011",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/IBM_PS1_2011%2C_ValorosoIT_collection_1.jpg/960px-IBM_PS1_2011%2C_ValorosoIT_collection_1.jpg",
+      "status": 200,
+      "content_type": "image/jpeg"
+    },
+    {
+      "model": "PS/1 Model 2168",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/IBM_PS_1_Front_%282954638472%29_%28cropped%29.jpg/960px-IBM_PS_1_Front_%282954638472%29_%28cropped%29.jpg",
+      "status": 200,
+      "content_type": "image/jpeg"
+    },
+    {
+      "model": "IBM PC Jr",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Ibm_pcjr_with_display.jpg/960px-Ibm_pcjr_with_display.jpg",
+      "status": 200,
+      "content_type": "image/jpeg"
+    },
+    {
+      "model": "ThinkPad 600",
+      "url": "https://www.thinkwiki.org/w/images/4/46/ThinkPad600.jpg",
+      "status": 200,
+      "content_type": "image/jpeg"
+    }
+  ]
+}

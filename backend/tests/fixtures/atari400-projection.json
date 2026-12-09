@@ -1,0 +1,168 @@
+{
+  "records": [
+    {
+      "external_id": "mame:a400",
+      "manufacturer": "Atari",
+      "model_name": "Atari 400",
+      "categories": [
+        "Calcolatore"
+      ],
+      "source": {
+        "title": "MAME — Atari 400",
+        "url": "https://github.com/mamedev/mame/blob/758c8a169a44f0ce3abfd28e8b5c44cc49148eba/src/mame/atari/atari400.cpp#L2429",
+        "author": "MAMEdev and contributors",
+        "publisher": "MAME",
+        "source_type": "dataset",
+        "license": "GPL-2.0+; copyright e testi di licenza conservati nel blocco _metadata del lotto.",
+        "access_date": "2026-11-12"
+      },
+      "evidence": "Metadati di registrazione MAME. Fonte tecnica secondaria; commercializzazione, anno e hardware non verificati indipendentemente.",
+      "configurations": [
+        {
+          "variant_name": "MAME a400 — NTSC",
+          "description": "Configurazione emulata MAME; registrazione: Atari 400 (NTSC). Anno dichiarato: 1979. Non attesta opzioni ordinabili. Opzioni RAM nell’emulatore: 4K, 48K, 16K.",
+          "source": {
+            "title": "MAME — Atari 400 (NTSC)",
+            "url": "https://github.com/mamedev/mame/blob/758c8a169a44f0ce3abfd28e8b5c44cc49148eba/src/mame/atari/atari400.cpp#L2429",
+            "author": "MAMEdev and contributors",
+            "publisher": "MAME",
+            "source_type": "dataset",
+            "license": "GPL-2.0+; copyright e testi di licenza conservati nel blocco _metadata del lotto.",
+            "access_date": "2026-11-12"
+          },
+          "specifications": [
+            {
+              "component_type": "CPU",
+              "component_name": "maincpu",
+              "property_name": "Modello emulato (MAME)",
+              "text_value": "MOS Technology 6502",
+              "source": {
+                "title": "MAME — Atari 400 (NTSC) — CPU emulata",
+                "url": "https://github.com/mamedev/mame/blob/758c8a169a44f0ce3abfd28e8b5c44cc49148eba/src/mame/atari/atari400.cpp#L2429",
+                "author": "MAMEdev and contributors",
+                "publisher": "MAME",
+                "source_type": "dataset",
+                "license": "GPL-2.0+; copyright e testi di licenza conservati nel blocco _metadata del lotto.",
+                "access_date": "2026-11-12"
+              },
+              "evidence": "{\"mame_build\": \"0.276 (unknown)\", \"machine\": \"a400\", \"chip\": {\"type\": \"cpu\", \"tag\": \"maincpu\", \"name\": \"MOS Technology 6502\", \"clock\": \"1789790\"}, \"note\": \"Tipo e clock risolti da MAME -listxml, non verifica del chip montato nel calcolatore reale.\"}"
+            },
+            {
+              "component_type": "CPU",
+              "component_name": "maincpu",
+              "property_name": "Frequenza emulata (MAME)",
+              "numeric_value": 1.78979,
+              "unit": "MHz",
+              "source": {
+                "title": "MAME — Atari 400 (NTSC) — clock emulato",
+                "url": "https://github.com/mamedev/mame/blob/758c8a169a44f0ce3abfd28e8b5c44cc49148eba/src/mame/atari/atari400.cpp#L2429",
+                "author": "MAMEdev and contributors",
+                "publisher": "MAME",
+                "source_type": "dataset",
+                "license": "GPL-2.0+; copyright e testi di licenza conservati nel blocco _metadata del lotto.",
+                "access_date": "2026-11-12"
+              },
+              "evidence": "{\"mame_build\": \"0.276 (unknown)\", \"machine\": \"a400\", \"chip\": {\"type\": \"cpu\", \"tag\": \"maincpu\", \"name\": \"MOS Technology 6502\", \"clock\": \"1789790\"}, \"note\": \"Tipo e clock risolti da MAME -listxml, non verifica del chip montato nel calcolatore reale.\"}"
+            },
+            {
+              "component_type": "RAM",
+              "property_name": "Capacità predefinita (MAME)",
+              "numeric_value": 16.0,
+              "unit": "KiB",
+              "source": {
+                "title": "MAME — Atari 400 (NTSC) — RAM emulata",
+                "url": "https://github.com/mamedev/mame/blob/758c8a169a44f0ce3abfd28e8b5c44cc49148eba/src/mame/atari/atari400.cpp#L2429",
+                "author": "MAMEdev and contributors",
+                "publisher": "MAME",
+                "source_type": "dataset",
+                "license": "GPL-2.0+; copyright e testi di licenza conservati nel blocco _metadata del lotto.",
+                "access_date": "2026-11-12"
+              },
+              "evidence": "{\"mame_build\": \"0.276 (unknown)\", \"machine\": \"a400\", \"ram_option\": {\"attributes\": {\"name\": \"16K\", \"default\": \"yes\"}, \"bytes\": \"16384\"}, \"note\": \"Quantità in byte nell’export ufficiale. RAM predefinita nell’emulatore, non configurazione commerciale certificata.\"}"
+            }
+          ]
+        },
+        {
+          "variant_name": "MAME a400pal — PAL",
+          "description": "Configurazione emulata MAME; registrazione: Atari 400 (PAL). Anno dichiarato: 1979. Non attesta opzioni ordinabili. Opzioni RAM nell’emulatore: 4K, 48K, 16K.",
+          "source": {
+            "title": "MAME — Atari 400 (PAL)",
+            "url": "https://github.com/mamedev/mame/blob/758c8a169a44f0ce3abfd28e8b5c44cc49148eba/src/mame/atari/atari400.cpp#L2430",
+            "author": "MAMEdev and contributors",
+            "publisher": "MAME",
+            "source_type": "dataset",
+            "license": "GPL-2.0+; copyright e testi di licenza conservati nel blocco _metadata del lotto.",
+            "access_date": "2026-11-12"
+          },
+          "specifications": [
+            {
+              "component_type": "CPU",
+              "component_name": "maincpu",
+              "property_name": "Modello emulato (MAME)",
+              "text_value": "MOS Technology 6502",
+              "source": {
+                "title": "MAME — Atari 400 (PAL) — CPU emulata",
+                "url": "https://github.com/mamedev/mame/blob/758c8a169a44f0ce3abfd28e8b5c44cc49148eba/src/mame/atari/atari400.cpp#L2430",
+                "author": "MAMEdev and contributors",
+                "publisher": "MAME",
+                "source_type": "dataset",
+                "license": "GPL-2.0+; copyright e testi di licenza conservati nel blocco _metadata del lotto.",
+                "access_date": "2026-11-12"
+              },
+              "evidence": "{\"mame_build\": \"0.276 (unknown)\", \"machine\": \"a400pal\", \"chip\": {\"type\": \"cpu\", \"tag\": \"maincpu\", \"name\": \"MOS Technology 6502\", \"clock\": \"1789790\"}, \"note\": \"Tipo e clock risolti da MAME -listxml, non verifica del chip montato nel calcolatore reale.\"}"
+            },
+            {
+              "component_type": "CPU",
+              "component_name": "maincpu",
+              "property_name": "Frequenza emulata (MAME)",
+              "numeric_value": 1.78979,
+              "unit": "MHz",
+              "source": {
+                "title": "MAME — Atari 400 (PAL) — clock emulato",
+                "url": "https://github.com/mamedev/mame/blob/758c8a169a44f0ce3abfd28e8b5c44cc49148eba/src/mame/atari/atari400.cpp#L2430",
+                "author": "MAMEdev and contributors",
+                "publisher": "MAME",
+                "source_type": "dataset",
+                "license": "GPL-2.0+; copyright e testi di licenza conservati nel blocco _metadata del lotto.",
+                "access_date": "2026-11-12"
+              },
+              "evidence": "{\"mame_build\": \"0.276 (unknown)\", \"machine\": \"a400pal\", \"chip\": {\"type\": \"cpu\", \"tag\": \"maincpu\", \"name\": \"MOS Technology 6502\", \"clock\": \"1789790\"}, \"note\": \"Tipo e clock risolti da MAME -listxml, non verifica del chip montato nel calcolatore reale.\"}"
+            },
+            {
+              "component_type": "RAM",
+              "property_name": "Capacità predefinita (MAME)",
+              "numeric_value": 16.0,
+              "unit": "KiB",
+              "source": {
+                "title": "MAME — Atari 400 (PAL) — RAM emulata",
+                "url": "https://github.com/mamedev/mame/blob/758c8a169a44f0ce3abfd28e8b5c44cc49148eba/src/mame/atari/atari400.cpp#L2430",
+                "author": "MAMEdev and contributors",
+                "publisher": "MAME",
+                "source_type": "dataset",
+                "license": "GPL-2.0+; copyright e testi di licenza conservati nel blocco _metadata del lotto.",
+                "access_date": "2026-11-12"
+              },
+              "evidence": "{\"mame_build\": \"0.276 (unknown)\", \"machine\": \"a400pal\", \"ram_option\": {\"attributes\": {\"name\": \"16K\", \"default\": \"yes\"}, \"bytes\": \"16384\"}, \"note\": \"Quantità in byte nell’export ufficiale. RAM predefinita nell’emulatore, non configurazione commerciale certificata.\"}"
+            }
+          ]
+        }
+      ],
+      "releases": [
+        {
+          "market": "Non specificato dalla fonte",
+          "release_date": "1979",
+          "source": {
+            "title": "MAME — Atari 400 (NTSC) — anno registrato",
+            "url": "https://github.com/mamedev/mame/blob/758c8a169a44f0ce3abfd28e8b5c44cc49148eba/src/mame/atari/atari400.cpp#L2429",
+            "author": "MAMEdev and contributors",
+            "publisher": "MAME",
+            "source_type": "dataset",
+            "license": "GPL-2.0+; copyright e testi di licenza conservati nel blocco _metadata del lotto.",
+            "access_date": "2026-11-12"
+          },
+          "evidence": "Anno della registrazione COMP MAME, precisione annuale; non è una verifica della prima disponibilità commerciale. COMP( 1979, a400,    0,      0,      a400,      a800,   a400_state,   empty_init, \"Atari\", \"Atari 400 (NTSC)\",     0)"
+        }
+      ]
+    }
+  ]
+}

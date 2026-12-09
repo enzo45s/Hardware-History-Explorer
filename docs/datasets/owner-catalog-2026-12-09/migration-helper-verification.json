@@ -1,0 +1,26 @@
+{
+  "bash_syntax": "passed",
+  "mocked_command_scenarios": [
+    {
+      "case": "success",
+      "passed": true
+    },
+    {
+      "case": "export_failure",
+      "passed": true
+    },
+    {
+      "case": "restore_failure",
+      "passed": true
+    },
+    {
+      "case": "count_failure",
+      "passed": true
+    }
+  ],
+  "source_backup_precedes_stop": true,
+  "source_restarts_after_failed_cutover": true,
+  "no_volume_deletion": true,
+  "native_macos_execution": false,
+  "script_sha256": "e3b27668dd07a2eece62e8ed46f58fc3d4c65833f9f66ca4a97985d9d2002f05"
+}

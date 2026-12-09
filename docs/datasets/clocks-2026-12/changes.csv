@@ -1,0 +1,153 @@
+manufacturer,computer,configuration_id,target_id,before,after_mhz,retired_ids,reason
+Acorn,Acorn Electron,61,154,Frequenza: 2 MHz / 1.79 MHz,2.0,,"Primo clock documentato disponibile; scelta editoriale, non attestazione del modello base"
+Acorn,Acorn System 1,66,169,Frequenza: 1.008 MHz / 1 MHz,1.008,,"Primo clock documentato disponibile; scelta editoriale, non attestazione del modello base"
+Acorn,Acorn System 2,67,171,Frequenza: 2 MHz / 1 MHz,2.0,,"Primo clock documentato disponibile; scelta editoriale, non attestazione del modello base"
+Acorn,Acorn System 4,70,177,Frequenza: 2 MHz / 1 MHz,2.0,,"Primo clock documentato disponibile; scelta editoriale, non attestazione del modello base"
+Acorn,Atom,81,206,Frequenza: 1.0 MHz; Frequenza: 1.0 MHz,1.0,9555,"Primo clock documentato disponibile; scelta editoriale, non attestazione del modello base"
+Acorn,BBC Master 512,86,221,Frequenza: 2 MHz / 8 MHz,2.0,,"Primo clock documentato disponibile; scelta editoriale, non attestazione del modello base"
+Amstrad,Amstrad CPC464,113,298,Frequenza: 4 MHz / 3.3 MHz,4.0,,"Museo del personal computer: «Basato sul classico Z80 a 4Mhz». Clock nominale già censito; 3,3 MHz non lo sostituisce."
+Amstrad,NC100,127,340,Frequenza: 4.606 MHz (Europa · Germany) / 6 MHz,4.606,,"Primo clock documentato disponibile; scelta editoriale, non attestazione del modello base"
+Amstrad,NC200,133,358,Frequenza: 4.606 MHz / 6 MHz,4.606,,"Primo clock documentato disponibile; scelta editoriale, non attestazione del modello base"
+Amstrad,PCW8256,144,391,Frequenza: 4 MHz / 3.95 MHz,4.0,,"Primo clock documentato disponibile; scelta editoriale, non attestazione del modello base"
+Atari,Atari 1200XL,261,737,Frequenza: 1.78979 MHz; Frequenze riportate: 1.79 (NTSC) 1.77 (PAL) MHz,1.78979,12405,Mercato documentato / preferenza USA-NTSC
+Atari,Atari 130XE,262,740,Frequenza: 1.78979 MHz / 1.79 MHz,1.78979,,"Primo clock documentato disponibile; scelta editoriale, non attestazione del modello base"
+Atari,Atari 400,263,743,Frequenza: 1.78979 MHz; Frequenze riportate: 1.79 (NTSC) 1.77 (PAL) MHz,1.78979,12406,Mercato documentato / preferenza USA-NTSC
+Atari,Atari 600XL,265,749,Frequenza: 1.78979 MHz; Frequenze riportate: 1.79 (NTSC) 1.77 (PAL) MHz,1.78979,12407,Mercato documentato / preferenza USA-NTSC
+Atari,Atari 65XE,266,752,Frequenza: 1.78979 MHz (Arabic) / 1.77 MHz,1.78979,,"Primo clock documentato disponibile; scelta editoriale, non attestazione del modello base"
+Atari,Atari 800,268,758,Frequenza: 1.78979 MHz; Frequenze riportate: 1.79 (NTSC) 1.77 (PAL) MHz,1.78979,12409,Mercato documentato / preferenza USA-NTSC
+Atari,Atari 800XE,270,764,Frequenza: 1.78979 MHz / 1.79 MHz,1.78979,,"Primo clock documentato disponibile; scelta editoriale, non attestazione del modello base"
+Atari,Atari 800XL,271,767,Frequenza: 1.78979 MHz / 1.773 MHz / 1.7 MHz,1.78979,,Mercato documentato / preferenza USA-NTSC
+Atari,Falcon030,274,775,Frequenza: 8.021247 MHz; Frequenza: 16.0 MHz,16.0,8374,Clock CPU riportato nella scheda tecnica 1000bit; non il clock del core MC68000 della precedente rappresentazione.
+Atari,MEGA ST,275,778,Frequenza: 8.021247 MHz; Frequenza: 8.0 MHz,8.021247,8309,Mercato documentato / preferenza USA-NTSC
+Atari,MEGA STe,281,796,Frequenza: 8.021247 MHz; Frequenze riportate: 8 - 16 MHz,8.021247,9558,Mercato documentato / preferenza USA-NTSC
+Atari,PC1,288,817,Frequenza: 4.772727 MHz; Frequenze riportate: 4.77 / 8 MHz,4.772727,9557,"Primo clock documentato disponibile; scelta editoriale, non attestazione del modello base"
+Atari,PC3,289,820,Frequenza: 4.772727 MHz / 8 MHz,4.772727,,"Primo clock documentato disponibile; scelta editoriale, non attestazione del modello base"
+Atari,Portfolio,290,823,Frequenza: 4.9152 MHz; Frequenza: 4.9152 MHz,4.9152,8396,"Primo clock documentato disponibile; scelta editoriale, non attestazione del modello base"
+Atari,TT030,307,874,Frequenza: 8.021247 MHz; Frequenza: 32.0 MHz,32.0,8331,Clock CPU riportato nella scheda tecnica 1000bit; non il clock del core MC68000 della precedente rappresentazione.
+Cambridge Computers,Z88,322,916,"Frequenza: 3.2768 MHz (Danish, Finnish, French, German, Italian, Norwegian, Spanish, Swedish) / 3.28 MHz",3.2768,,"Primo clock documentato disponibile; scelta editoriale, non attestazione del modello base"
+Canon,V-10,336,958,Frequenza: 3.579545 MHz / 3.579 MHz,3.579545,,Mercato documentato / preferenza USA-NTSC
+Canon,V-20,337,960,Frequenza: 3.579545 MHz / 3.579 MHz,3.579545,,Mercato documentato / preferenza USA-NTSC
+Canon,V-25,342,970,Frequenza: 3.579545 MHz / 3.579 MHz,3.579545,,Mercato documentato / preferenza USA-NTSC
+Canon,V-30F,343,972,Frequenza: 3.579545 MHz / 3.579 MHz,3.579545,,Mercato documentato / preferenza USA-NTSC
+Canon,V-8,344,974,Frequenza: 3.579545 MHz / 3.579 MHz,3.579545,,Mercato documentato / preferenza USA-NTSC
+Casio,MX-10,345,976,Frequenza: 3.579545 MHz / 3.59 MHz,3.579545,,Mercato documentato / preferenza USA-NTSC
+Casio,MX-101,346,978,Frequenza: 3.579545 MHz / 3.59 MHz,3.579545,,Mercato documentato / preferenza USA-NTSC
+Casio,PV-16,348,982,Frequenza: 3.579545 MHz / 3.579 MHz,3.579545,,Mercato documentato / preferenza USA-NTSC
+Casio,PV-7,349,984,Frequenza: 3.579545 MHz / 3.579 MHz,3.579545,,Mercato documentato / preferenza USA-NTSC
+Commodore,Amiga 1000,355,999,Frequenza: 7.09379 MHz / 7.15909 MHz / 7.16 MHz,7.15909,,Mercato documentato / preferenza USA-NTSC
+Commodore,Amiga 1200,357,1003,Frequenza: 14.18758 MHz / 14.318181 MHz / 14.4 MHz,14.318181,,Mercato documentato / preferenza USA-NTSC
+Commodore,Amiga 2000,359,1007,Frequenza: 7.09379 MHz / 7.15909 MHz / 7.14 MHz,7.15909,,Mercato documentato / preferenza USA-NTSC
+Commodore,Amiga 3000,361,1011,Frequenza: 16 MHz / 25 MHz,16.0,,Mercato documentato / preferenza USA-NTSC
+Commodore,Amiga 500,369,1027,Frequenza: 7.09379 MHz / 7.15909 MHz / 7.16 MHz,7.15909,,Mercato documentato / preferenza USA-NTSC
+Commodore,Amiga 500 Plus,371,1031,Frequenza: 7.09379 MHz / 7.15909 MHz / 7.16 MHz,7.15909,,Mercato documentato / preferenza USA-NTSC
+Commodore,Amiga 600,373,1035,Frequenza: 7.09379 MHz / 7.15909 MHz / 7.59 MHz,7.15909,,Mercato documentato / preferenza USA-NTSC
+Commodore,CBM 3008,381,1047,Frequenza: 1.0 MHz; Frequenza: 1.0 MHz,1.0,7364,"Primo clock documentato disponibile; scelta editoriale, non attestazione del modello base"
+Commodore,CBM 3016,382,1050,Frequenza: 1.0 MHz; Frequenza: 1.0 MHz,1.0,7347,"Primo clock documentato disponibile; scelta editoriale, non attestazione del modello base"
+Commodore,CBM 3032,383,1053,Frequenza: 1.0 MHz; Frequenza: 1.0 MHz,1.0,7389,"Primo clock documentato disponibile; scelta editoriale, non attestazione del modello base"
+Commodore,CBM 4016,385,1059,Frequenza: 1.0 MHz; Frequenza: 1.0 MHz,1.0,7339,"Primo clock documentato disponibile; scelta editoriale, non attestazione del modello base"
+Commodore,CBM 4032,386,1062,Frequenza: 1.0 MHz; Frequenza: 1.0 MHz,1.0,7459,"Primo clock documentato disponibile; scelta editoriale, non attestazione del modello base"
+Commodore,CBM 8032,397,1081,Frequenza: 1.0 MHz; Frequenza: 2.0 MHz,1.0,7449,"Primo clock documentato disponibile; scelta editoriale, non attestazione del modello base"
+Commodore,CBM 8096,401,1093,Frequenza: 1.0 MHz; Frequenza: 1.0 MHz,1.0,7328,"Primo clock documentato disponibile; scelta editoriale, non attestazione del modello base"
+Commodore,CBM 8296-D,404,1102,Frequenza: 1.0 MHz; Frequenza: 1.0 MHz,1.0,7419,"Primo clock documentato disponibile; scelta editoriale, non attestazione del modello base"
+Commodore,Commodore 116,408,1114,Frequenza: 0.886723 MHz; Frequenza: 1.76 MHz,0.886723,7515,"Primo clock documentato disponibile; scelta editoriale, non attestazione del modello base"
+Commodore,Commodore 128,409,1117,Frequenza: 4.090908 MHz / 3.940993 MHz (Europa · Germany); Frequenza: 4.0 MHz,4.090908,7484,Mercato documentato / preferenza USA-NTSC
+Commodore,Commodore 128,409,1119,Frequenza: 1.022727 MHz / 0.985248 MHz (Europa · Germany),1.022727,,Mercato documentato / preferenza USA-NTSC
+Commodore,Commodore 128D,413,1137,Frequenza: 3.940993 MHz; Frequenza: 4.0 MHz,3.940993,7500,"Primo clock documentato disponibile; scelta editoriale, non attestazione del modello base"
+Commodore,Commodore 128DCR,414,1142,Frequenza: 4.090908 MHz / 3.940993 MHz (Europa · Germany); Frequenza: 4.0 MHz,4.090908,7492,Mercato documentato / preferenza USA-NTSC
+Commodore,Commodore 128DCR,414,1144,Frequenza: 1.022727 MHz / 0.985248 MHz (Europa · Germany),1.022727,,Mercato documentato / preferenza USA-NTSC
+Commodore,Commodore 16,418,1162,Frequenza: 0.894886 MHz / 0.886723 MHz (Europa); Frequenze riportate: 0.89 : 1.76 MHz,0.894886,9551,Mercato documentato / preferenza USA-NTSC
+Commodore,Commodore 64,421,1171,"Frequenza: 1.022727 MHz (Japan) / 0.985248 MHz; Frequenze riportate: 1.02 NTSC, 0.985 PAL MHz",1.022727,12463,Mercato documentato / preferenza USA-NTSC
+Commodore,Commodore 64C,425,1183,"Frequenza: 1.022727 MHz / 0.985248 MHz (Europa · Spain); Frequenze riportate: 1.02 NTSC, 0.985 PAL MHz",1.022727,12464,Mercato documentato / preferenza USA-NTSC
+Commodore,Commodore 64G,429,1195,"Frequenza: 0.985248 MHz; Frequenze riportate: 1.02 NTSC, 0.985 PAL MHz",0.985248,12465,"Il 64G censito è il modello PAL: si conserva il clock del suo mercato originale, senza applicare al modello la frequenza NTSC generica del 6510."
+Commodore,Commodore PC 10,430,1198,Frequenza: 9.54544 MHz / 4.77 MHz,9.54544,,"Primo clock documentato disponibile; scelta editoriale, non attestazione del modello base"
+Commodore,Plus/4,453,1263,Frequenza: 0.894886 MHz / 0.886723 MHz; Frequenze riportate: 0.89 : 1.76 MHz,0.894886,9550,Mercato documentato / preferenza USA-NTSC
+Commodore,SX-64 / Executive 64,456,1272,Frequenza: 1.022727 MHz / 0.985248 MHz,1.022727,,Mercato documentato / preferenza USA-NTSC
+Commodore,VIC-20,460,1284,Frequenza: 1.022727 MHz / 1.108404 MHz (Europa); Frequenza: 1.01 MHz,1.022727,7557,Mercato documentato / preferenza USA-NTSC
+Compaq,Compaq Portable,464,1296,Frequenza: 4.772727 MHz / 4.77 MHz,4.772727,,"Primo clock documentato disponibile; scelta editoriale, non attestazione del modello base"
+Compaq,Deskpro,465,1299,"Frequenza: 4.77272 MHz; Frequenze riportate: 4.77 , 7.14 MHz",4.77272,9552,"Primo clock documentato disponibile; scelta editoriale, non attestazione del modello base"
+Dragon Data,Dragon 32,518,1428,Frequenza: 0.888625 MHz / 0.894 MHz,0.888625,,"Primo clock documentato disponibile; scelta editoriale, non attestazione del modello base"
+Dragon Data,Dragon 64,519,1431,Frequenza: 0.888625 MHz / 0.894 MHz,0.888625,,"Primo clock documentato disponibile; scelta editoriale, non attestazione del modello base"
+EACA Computers,System-80,524,1446,Frequenza: 1.746666 MHz / 1.774083 MHz,1.774083,,Mercato documentato / preferenza USA-NTSC
+Epson,PX-4,543,1492,Frequenza: 3.6864 MHz / 3.7 MHz,3.6864,,"Primo clock documentato disponibile; scelta editoriale, non attestazione del modello base"
+Epson,PX-4+,544,1495,Frequenza: 3.6864 MHz / 3.7 MHz,3.6864,,"Primo clock documentato disponibile; scelta editoriale, non attestazione del modello base"
+Epson,QX-10,546,1501,Frequenza: 3.9936 MHz / 4 MHz,3.9936,,"Primo clock documentato disponibile; scelta editoriale, non attestazione del modello base"
+Fujitsu,FM-NEW7,567,1552,Frequenza: 8.064 MHz / 2 MHz,2.0,,"Clock CPU riportato da 1000bit, distinto dal clock non diviso della precedente rappresentazione."
+Fujitsu,FM-X,575,1575,Frequenza: 3.579545 MHz / 3.579 MHz,3.579545,,Mercato documentato / preferenza USA-NTSC
+Gradiente,Expert DDPlus,586,1600,Frequenza: 3.579545 MHz / 3.59 MHz,3.579545,,"Primo clock documentato disponibile; scelta editoriale, non attestazione del modello base"
+Gradiente,Expert Plus,588,1604,Frequenza: 3.579545 MHz / 3.59 MHz,3.579545,,"Primo clock documentato disponibile; scelta editoriale, non attestazione del modello base"
+Mitsubishi,ML-8000,739,1969,Frequenza: 3.579545 MHz / 3.579 MHz,3.579545,,Mercato documentato / preferenza USA-NTSC
+Mitsubishi,ML-F110,740,1971,Frequenza: 3.579545 MHz / 3.579 MHz,3.579545,,Mercato documentato / preferenza USA-NTSC
+Mitsubishi,ML-F120,741,1973,Frequenza: 3.579545 MHz / 3.579 MHz,3.579545,,Mercato documentato / preferenza USA-NTSC
+Mitsubishi,ML-F48,742,1975,Frequenza: 3.579545 MHz (Europa) / 3.579 MHz,3.579545,,"Primo clock documentato disponibile; scelta editoriale, non attestazione del modello base"
+Mitsubishi,ML-F80,743,1977,Frequenza: 3.579545 MHz (Europa) / 3.579 MHz,3.579545,,"Primo clock documentato disponibile; scelta editoriale, non attestazione del modello base"
+Mitsubishi,ML-FX1,744,1979,Frequenza: 3.579545 MHz (Europa) / 3.579 MHz,3.579545,,"Primo clock documentato disponibile; scelta editoriale, non attestazione del modello base"
+Mitsubishi,ML-G1,745,1981,Frequenza: 3.579545 MHz (Europa) / 3.579 MHz,3.579545,,"Primo clock documentato disponibile; scelta editoriale, non attestazione del modello base"
+Mitsubishi,ML-G10,746,1983,Frequenza: 3.579545 MHz / 3.579 MHz,3.579545,,Mercato documentato / preferenza USA-NTSC
+Mitsubishi,ML-G3,747,1985,Frequenza: 3.579545 MHz (Europa) / 3.579 MHz,3.579545,,"Primo clock documentato disponibile; scelta editoriale, non attestazione del modello base"
+National,CF-1200,764,2029,Frequenza: 3.579545 MHz / 3.579 MHz,3.579545,,Mercato documentato / preferenza USA-NTSC
+National,CF-2000,765,2031,Frequenza: 3.579545 MHz / 3.579 MHz,3.579545,,Mercato documentato / preferenza USA-NTSC
+National,CF-2700,766,2033,Frequenza: 3.579545 MHz / 3.579 MHz,3.579545,,Mercato documentato / preferenza USA-NTSC
+National,CF-3000,767,2035,Frequenza: 3.579545 MHz / 3.579 MHz,3.579545,,Mercato documentato / preferenza USA-NTSC
+National,CF-3300,768,2037,Frequenza: 3.579545 MHz / 3.579 MHz,3.579545,,Mercato documentato / preferenza USA-NTSC
+National,FS-1300,769,2039,Frequenza: 3.579545 MHz / 3.579 MHz,3.579545,,Mercato documentato / preferenza USA-NTSC
+National,FS-4500,772,2045,Frequenza: 3.579545 MHz / 3.579 MHz,3.579545,,Mercato documentato / preferenza USA-NTSC
+National,FS-5500F1,776,2053,Frequenza: 3.579545 MHz / 3.579 MHz,3.579545,,Mercato documentato / preferenza USA-NTSC
+National,FS-5500F2,777,2055,Frequenza: 3.579545 MHz / 3.579 MHz,3.579545,,Mercato documentato / preferenza USA-NTSC
+Olivetti,M15,854,2247,Frequenza: 4.772727 MHz / 4.77 MHz; Frequenza riportata: 4.77 MHz,4.772727,9515,"Primo clock documentato disponibile; scelta editoriale, non attestazione del modello base"
+Olivetti,M21,855,2250,Frequenza: 8.0 MHz; Frequenza riportata: 8.0 MHz,8.0,9238,"Primo clock documentato disponibile; scelta editoriale, non attestazione del modello base"
+Olivetti,Olivetti L1 M20,858,2259,Frequenza: 4.0 MHz; Frequenza riportata: 4.0 MHz,4.0,9188,"Primo clock documentato disponibile; scelta editoriale, non attestazione del modello base"
+Olivetti,Olivetti L1 M44,860,2265,Frequenza: 4 MHz / 8 MHz,4.0,,"Primo clock documentato disponibile; scelta editoriale, non attestazione del modello base"
+Olivetti,Prodest PC 1,861,2268,Frequenza: 16 MHz / 8 MHz; Frequenza riportata: 8.0 MHz,8.0,9305,"Clock CPU di 8 MHz già censito sia da 1000bit sia dalla voce Wikipedia, distinto dal precedente valore di 16 MHz."
+Olivetti,Prodest PC 128S,862,2271,Frequenza: 2.0 MHz; Frequenza riportata: 2.0 MHz,2.0,9306,"Primo clock documentato disponibile; scelta editoriale, non attestazione del modello base"
+Olivetti,Prodest PC 128,863,2274,Frequenza: 1.0 MHz; Frequenza riportata: 1.0 MHz,1.0,9280,"Primo clock documentato disponibile; scelta editoriale, non attestazione del modello base"
+Sharp,MZ-1500,987,2562,Frequenza: 3.546894 MHz / 3.58 MHz,3.546894,,"Primo clock documentato disponibile; scelta editoriale, non attestazione del modello base"
+Sharp,MZ-2000,988,2565,Frequenza: 3.546894 MHz / 4 MHz,3.546894,,"Primo clock documentato disponibile; scelta editoriale, non attestazione del modello base"
+Sharp,MZ-3500,992,2573,Frequenza: 4.0 MHz; Frequenza: 4.0 MHz,4.0,7792,"Primo clock documentato disponibile; scelta editoriale, non attestazione del modello base"
+Sharp,MZ-800,996,2585,Frequenza: 3.546894 MHz / 3.55 MHz,3.546894,,"Primo clock documentato disponibile; scelta editoriale, non attestazione del modello base"
+Sharp,MZ-80B,998,2590,Frequenza: 3.546894 MHz / 4 MHz,3.546894,,"Primo clock documentato disponibile; scelta editoriale, non attestazione del modello base"
+Sharp,PC-7000,1001,2596,Frequenza: 8.0 MHz; Frequenze riportate: 4.77 - 7.37 MHz,8.0,9553,"Primo clock documentato disponibile; scelta editoriale, non attestazione del modello base"
+Sharp,X68000 XVI,1025,2652,Frequenza: 16.665 MHz / 10 MHz,16.665,,"Primo clock documentato disponibile; scelta editoriale, non attestazione del modello base"
+Sony,HB-10,1071,2740,Frequenza: 3.579545 MHz / 3.579 MHz,3.579545,,Mercato documentato / preferenza USA-NTSC
+Sony,HB-101,1072,2742,Frequenza: 3.579545 MHz / 3.579 MHz,3.579545,,Mercato documentato / preferenza USA-NTSC
+Sony,HB-10P,1074,2746,Frequenza: 3.579545 MHz (Europa) / 3.5795 MHz,3.579545,,"Primo clock documentato disponibile; scelta editoriale, non attestazione del modello base"
+Sony,HB-201,1075,2748,Frequenza: 3.579545 MHz / 3.579 MHz,3.579545,,Mercato documentato / preferenza USA-NTSC
+Sony,HB-55,1079,2756,Frequenza: 3.579545 MHz / 3.579 MHz,3.579545,,Mercato documentato / preferenza USA-NTSC
+Sony,HB-75,1083,2764,Frequenza: 3.579545 MHz / 3.5 MHz,3.579545,,Mercato documentato / preferenza USA-NTSC
+Sony,HB-F1,1086,2770,Frequenza: 3.579545 MHz / 3.579 MHz,3.579545,,Mercato documentato / preferenza USA-NTSC
+Sony,HB-F1II,1087,2772,Frequenza: 3.579545 MHz / 3.579 MHz,3.579545,,Mercato documentato / preferenza USA-NTSC
+Sony,HB-F1XD,1088,2774,Frequenza: 3.579545 MHz / 3.579 MHz,3.579545,,Mercato documentato / preferenza USA-NTSC
+Sony,HB-F1XDJ,1089,2776,Frequenza: 3.579545 MHz / 3.579 MHz,3.579545,,Mercato documentato / preferenza USA-NTSC
+Sony,HB-F1XV,1090,2778,Frequenza: 3.579545 MHz / 3.579 MHz,3.579545,,Mercato documentato / preferenza USA-NTSC
+Sony,HB-F5,1091,2780,Frequenza: 3.579545 MHz / 3.579 MHz,3.579545,,Mercato documentato / preferenza USA-NTSC
+Sony,HB-F500,1092,2782,Frequenza: 3.579545 MHz / 3.579 MHz,3.579545,,Mercato documentato / preferenza USA-NTSC
+Sony,SMC-777,1113,2831,Frequenza: 4.027975 MHz / 4.028 MHz,4.027975,,"Primo clock documentato disponibile; scelta editoriale, non attestazione del modello base"
+Sun Microsystems,SPARCstation 20,1134,2883,Frequenza: 20.0 MHz; Frequenze riportate: 33 - 200 MHz,50,9559,Comunicato Sun del 29 marzo 1994: SPARCstation 20 di ingresso con SuperSPARC a 50 MHz; i modelli superiori usano 60 MHz. Il precedente 20 MHz non è il clock CPU del modello commerciale.
+Tandy,Color Computer 3,1162,2955,Frequenza: 0.894886 MHz / 0.889843 MHz,0.894886,,Mercato documentato / preferenza USA-NTSC
+Toshiba,FS-TM1,1218,3113,Frequenza: 3.579545 MHz (Europa) / 3.579 MHz,3.579545,,"Primo clock documentato disponibile; scelta editoriale, non attestazione del modello base"
+Toshiba,HX-10S,1224,3125,Frequenza: 3.579545 MHz / 3.579 MHz,3.579545,,Mercato documentato / preferenza USA-NTSC
+Toshiba,HX-20,1226,3129,Frequenza: 3.579545 MHz / 3.579 MHz,3.579545,,Mercato documentato / preferenza USA-NTSC
+Toshiba,HX-20E,1227,3131,Frequenza: 3.579545 MHz (Europa) / 3.579 MHz,3.579545,,"Primo clock documentato disponibile; scelta editoriale, non attestazione del modello base"
+Toshiba,HX-21,1229,3135,Frequenza: 3.579545 MHz / 3.579 MHz,3.579545,,Mercato documentato / preferenza USA-NTSC
+Toshiba,HX-22,1231,3139,Frequenza: 3.579545 MHz / 3.579 MHz,3.579545,,Mercato documentato / preferenza USA-NTSC
+Toshiba,HX-23,1233,3143,Frequenza: 3.579545 MHz / 4 MHz,3.579545,,Mercato documentato / preferenza USA-NTSC
+Toshiba,HX-23F,1234,3145,Frequenza: 3.579545 MHz / 4 MHz,3.579545,,Mercato documentato / preferenza USA-NTSC
+Toshiba,HX-32,1235,3147,Frequenza: 3.579545 MHz / 3.579 MHz,3.579545,,Mercato documentato / preferenza USA-NTSC
+Toshiba,Toshiba T1000,1243,3163,Frequenza: 5 MHz / 4.77 MHz,5.0,,"Primo clock documentato disponibile; scelta editoriale, non attestazione del modello base"
+Yamaha,CX7M/128,1275,3245,Frequenza: 3.579545 MHz / 3.579 MHz,3.579545,,Mercato documentato / preferenza USA-NTSC
+Yamaha,SX-100,1276,3247,Frequenza: 3.579545 MHz / 3.579 MHz,3.579545,,Mercato documentato / preferenza USA-NTSC
+Yamaha,YIS303,1279,3253,Frequenza: 3.579545 MHz / 3.579 MHz,3.579545,,Mercato documentato / preferenza USA-NTSC
+Yamaha,YIS503,1280,3255,Frequenza: 3.579545 MHz / 3.579 MHz,3.579545,,Mercato documentato / preferenza USA-NTSC
+Yamaha,YIS503II,1282,3259,Frequenza: 3.579545 MHz / 3.579 MHz,3.579545,,Mercato documentato / preferenza USA-NTSC
+Yamaha,YIS604/128,1285,3265,Frequenza: 3.579545 MHz / 3.579 MHz,3.579545,,Mercato documentato / preferenza USA-NTSC
+Yamaha,YIS805/128,1286,3267,Frequenza: 3.579545 MHz / 3.579 MHz,3.579545,,Mercato documentato / preferenza USA-NTSC
+Yamaha,YIS805/256,1289,3273,Frequenza: 3.579545 MHz / 3.579 MHz,3.579545,,Mercato documentato / preferenza USA-NTSC
+Olivetti,BCS 2025,1585,9170,Frequenza: 2.0 MHz; Frequenza riportata: 2.0 MHz,2.0,9171,"Primo clock documentato disponibile; scelta editoriale, non attestazione del modello base"
+Olivetti,M10,1592,9223,Frequenza riportata: 3.0 MHz,3.0,,"Primo clock documentato disponibile; scelta editoriale, non attestazione del modello base"
+Olivetti,M19,1593,9242,Frequenza: 4.77 MHz; Frequenza riportata: 4.77 MHz,4.77,9243,"Primo clock documentato disponibile; scelta editoriale, non attestazione del modello base"
+Olivetti,D33/C,1612,9399,Frequenza: 33.0 MHz; Frequenze selezionabili: 33 / 16 / 11 / 8 MHz,33.0,9400,"Primo clock documentato disponibile; scelta editoriale, non attestazione del modello base"
+Olivetti,Quaderno 33,1617,9440,Frequenza riportata: 20.0 MHz,20.0,,"Primo clock documentato disponibile; scelta editoriale, non attestazione del modello base"
+Olivetti,A12,1814,12033,Frequenza: 12.0 MHz; Frequenze selezionabili: 12 / 6 MHz,12.0,12034,"Primo clock documentato disponibile; scelta editoriale, non attestazione del modello base"
+Olivetti,M316,1815,12046,Frequenza: 16.0 MHz; Frequenze selezionabili: 16 / 8 MHz,16.0,12047,"Primo clock documentato disponibile; scelta editoriale, non attestazione del modello base"
+Olivetti,Notebook S20,1816,12059,Frequenza: 20.0 MHz; Frequenze selezionabili: 20 / 10 / 6 / 5 MHz,20.0,12060,"Primo clock documentato disponibile; scelta editoriale, non attestazione del modello base"
+Olivetti,PCS 42,1817,12072,"Frequenze disponibili: 25 / 33 / 50 / 66 MHz, secondo processore",25.0,,Brochure Olivetti PCS 42: configurazione 486SX/25 elencata prima delle varianti DX/DX2.
+Olivetti,Philos 33,1820,12127,Frequenze disponibili: 20 o 25 MHz,20.0,,"Primo clock documentato disponibile; scelta editoriale, non attestazione del modello base"

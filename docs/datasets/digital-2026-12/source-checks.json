@@ -1,0 +1,86 @@
+{
+  "researched_on": "2026-12-07",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/PDP-11",
+      "http_status": 200,
+      "sha256": "2584305ae4f8e5c1226959ccff5d396de0b11d80fa9bdb4e45c8929fb18c1214",
+      "scope": "Family announced January 1970; first commercial generation 1970"
+    },
+    {
+      "url": "https://www.zx.net.nz/computers/dec/astn200/",
+      "http_status": 200,
+      "scope": "November 1994 introduction with 166/233 MHz; PCI/ISA, Ethernet and supported OS"
+    },
+    {
+      "url": "https://www.zx.net.nz/computers/dec/astn200/doc/ek-pcdta-ui-e01.pdf",
+      "http_status": 200,
+      "sha256": "ea0d30377867c01563b31d0bceb29aa6d92436b719366230d7928ad0d867ea52",
+      "scope": "Digital July 1995 manual; CPU/cache/chipset; 233 MHz/32 MB example; conditional memory ceiling, chassis dimensions"
+    },
+    {
+      "url": "https://commons.wikimedia.org/w/api.php",
+      "http_status": 200,
+      "scope": "imageinfo and original revision content for five selected files; author/license metadata checked"
+    },
+    {
+      "url": "https://terminals-wiki.org/wiki/index.php?title=File:DEC_VK100_221638651686-4.jpg&oldid=11896",
+      "http_status": 200,
+      "scope": "Correct VK100 photo; eBay provenance, photographer not named; only site-wide CC BY-SA 3.0 notice, no individual photographic grant documented"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/DECstation",
+      "http_status": 200,
+      "scope": "2100/3100 shared chassis; 5000/133 visually identified from photo badge"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/DECpc_AXP_150",
+      "scope": "Previously retrieved Digital research retained in cache; exact three Jensen/Culzean introduction dates reread"
+    },
+    {
+      "url": "https://bitsavers.org/pdf/dec/pdp11/handbooks/EB-29317_PDP-11_Systems_Handbook_1987.pdf",
+      "scope": "Previously retrieved Digital research manual reread; architecture, word/byte and DMA"
+    }
+  ],
+  "visually_checked_images": [
+    "DEC VK100 221638651686-4.jpg",
+    "DECstation 2100 (01).jpg",
+    "DECStation 5000 (white bg).jpg",
+    "DEC Rainbow 100 floor model.JPG",
+    "Digital AlphaStation 200 (1).jpg",
+    "VAX-11 785 console.jpg"
+  ],
+  "photo_http_200": 6,
+  "rejected_matches": [
+    {
+      "file": "Dr David S Burbank portrait.jpg",
+      "reason": "Human portrait unrelated to GIGI, removed known automatic association."
+    },
+    {
+      "file": "Augmentvk100 580.jpg",
+      "reason": "Medical image (vertebral augmentation), not a VK100 terminal."
+    }
+  ],
+  "unresolved": [
+    {
+      "model": "DEC 2000 Model 300 AXP",
+      "reason": "Nessuna fotografia con identificazione e condizioni di riutilizzo sufficientemente documentate trovata nella ricerca; non viene sostituita con immagini di modelli diversi."
+    },
+    {
+      "model": "DEC 2000 Model 500 AXP",
+      "reason": "Nessuna fotografia con identificazione e condizioni di riutilizzo sufficientemente documentate trovata nella ricerca; non viene sostituita con immagini di modelli diversi."
+    },
+    {
+      "model": "DECpc AXP 150",
+      "reason": "Nessuna fotografia con identificazione e condizioni di riutilizzo sufficientemente documentate trovata nella ricerca; non viene sostituita con immagini di modelli diversi."
+    },
+    {
+      "model": "DECmate III",
+      "reason": "Nessuna fotografia con identificazione e condizioni di riutilizzo sufficientemente documentate trovata nella ricerca; non viene sostituita con immagini di modelli diversi."
+    },
+    {
+      "model": "MicroVAX 3500",
+      "reason": "Nessuna fotografia con identificazione e condizioni di riutilizzo sufficientemente documentate trovata nella ricerca; non viene sostituita con immagini di modelli diversi."
+    }
+  ]
+}
