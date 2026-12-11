@@ -20,7 +20,8 @@ In **Amministrazione → Produttori**, scegli un'azienda oppure premi
 
 - Nome, paese, denominazione storica, sede, fondatori e testo storico italiano.
 - Fondazione e cessazione con precisione `AAAA`, `AAAA-MM` o `AAAA-MM-GG`.
-- Sito web e URL HTTP(S) del logo, autore, condizioni d'uso e pagina della fonte.
+- Sito web, URL HTTP(S) o percorso locale `/media/nomefile` del logo, autore,
+  condizioni d'uso e pagina della fonte.
 - Fonti aziendali, ricercabili fra quelle presenti nella sezione **Fonti**.
 - Autore/attribuzione, fonte e licenza del testo, quando necessari. Se riscrivi
   una descrizione, controlla anche questi campi; le citazioni della scheda
@@ -34,8 +35,10 @@ automaticamente i fatti. Un logo viene mostrato nei colori originali su un
 riquadro bianco, in entrambi i temi; se manca o non è raggiungibile, viene
 usato un segnaposto riconoscibile.
 
-I loghi sono attualmente collegati tramite URL: non vengono scaricati nel
-volume delle fotografie. Backup e trasferimenti conservano URL, attribuzioni
+I loghi possono essere collegati a URL esterni oppure a file locali del volume
+multimediale (`/media/nomefile`). Il logo LTM ridisegnato su fondo bianco è
+incluso nel catalogo distribuito con i crediti della foto sorgente, del ridisegno
+e la licenza CC BY-SA 3.0. Backup e trasferimenti conservano file locali, URL e attribuzioni
 e fonti, mentre la disponibilità dell'immagine dipende dal sito remoto.
 
 ## Aggiornamento del progetto

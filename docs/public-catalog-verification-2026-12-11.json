@@ -651,5 +651,10 @@
       "second_apply": "already_applied",
       "previous_ci": "verify and powershell-syntax pass on v1 commit 3ba7a08; v2 checks will run on push"
     }
+  },
+  "followup_v3": {
+    "release": "catalog-20261211-olympia-lawrie-v3",
+    "verification": "lawrie-logo-verification-2026-12-11.json",
+    "delta": "One local logo for Manufacturer 112 and one photograph source link. No system data, images, dates or prices changed."
   }
 }

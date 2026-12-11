@@ -3,6 +3,7 @@ import { ArrowLeft, ChevronRight, ExternalLink, Factory, Search, BookOpen } from
 import { api, allComputers, latestRequest } from './api.js';
 import ComputerCard from './ComputerCard.jsx';
 import './manufacturers.css';
+import { manufacturerLogoUrl } from './manufacturer-logo.js';
 
 const httpUrl = value => { try { const u = new URL(value); return ['http:', 'https:'].includes(u.protocol) && !u.username && !u.password ? u.href : null; } catch { return null; } };
 const normalized = value => (value || '').normalize('NFKD').replace(/\p{Diacritic}/gu, '').toLocaleLowerCase('it');
@@ -12,7 +13,7 @@ const years = range => range?.length === 2 ? range[0] === range[1] ? String(rang
 export function ManufacturerLogo({ manufacturer, large = false }) {
   const [broken, setBroken] = useState(false);
   useEffect(() => setBroken(false), [manufacturer.logo_url]);
-  const src = httpUrl(manufacturer.logo_url);
+  const src = manufacturerLogoUrl(manufacturer.logo_url);
   return <div className={'manufacturer-logo' + (large ? ' large' : '')}>
     {src && !broken ? <img src={src} alt={'Logo di ' + manufacturer.name} loading="lazy" referrerPolicy="no-referrer" onError={() => setBroken(true)} />
       : <div className="manufacturer-placeholder" aria-label={'Produttore ' + manufacturer.name}><Factory size={large ? 44 : 32} /><span>{manufacturer.name.slice(0, 2).toLocaleUpperCase('it')}</span></div>}

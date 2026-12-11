@@ -1,9 +1,9 @@
 # Olympia BOSS e Lawrie LTM Portable — 11 dicembre 2026
 
 Revisione del catalogo `catalog-20261209-architecture-v1`, derivato dall’ultimo
-export del proprietario. Pacchetto corrente: `catalog-20261211-olympia-lawrie-v2`.
+export del proprietario. Pacchetto corrente: `catalog-20261211-olympia-lawrie-v3`.
 **1.108 sistemi, 163 produttori, 10.359 specifiche, 1.131 commercializzazioni,
-7.603 fonti e 915 immagini** (5 locali, 910 esterne).
+7.604 fonti e 915 immagini** (5 locali, 910 esterne).
 
 La ricerca fattuale revisionata è in [research.json](research.json). Il
 [resoconto verificabile](../../public-catalog-verification-2026-12-11.json)
@@ -89,10 +89,9 @@ Aggiunta la [foto del Master](https://chrisacorns.computinghistory.org.uk/Pics/L
 con autore Chris Whytehead, pagina originale e licenza. Testi italiani
 sintetizzati e adattati dall’archivio, con la stessa attribuzione e licenza.
 L’etichetta RISHQ riguarda quell’esemplare: non prova una destinazione
-universale della produzione. Il logo aziendale Lawrie separato, sede, fondatori, date societarie e prezzo
-rimangono ignoti. La foto G mostra un marchio LTM originale sulla tastiera;
-è stato proposto al proprietario di usarne un ritaglio fotografico, senza
-ridisegno. In attesa della scelta, il logo esistente non viene sostituito. Il sito 8bs era in timeout/503; la ricerca Stardot richiedeva
+universale della produzione. Sede, fondatori, date societarie e prezzo rimangono ignoti. La foto G mostra
+il marchio LTM sulla tastiera, ora usato per il produttore nella riproduzione
+grafica descritta qui sotto. Non è stato reperito un logo Lawrie indipendente. Il sito 8bs era in timeout/503; la ricerca Stardot richiedeva
 login: nessun accesso aggirato o scraping massivo.
 
 ## Installazioni già popolate
@@ -157,3 +156,38 @@ della normalizzazione fisica e dei pacchetti coprono il nuovo `price_sources`.
 La ricerca non ha aggirato challenge: FAU news e Mojeek hanno restituito pagine
 antibot; Brave un HTTP 429; Yahoo HTTP 500. Usati i cataloghi e gli archivi
 pubblici accessibili, senza scraping massivo o contatti esterni.
+
+## Marchio LTM su fondo bianco — revisione v3
+
+Su richiesta del proprietario è stata preparata una riproduzione grafica
+su fondo bianco del marchio LTM presente nella fotografia G di Chris Whytehead.
+Il ritaglio originale è stato estratto senza ricampionare i pixel; la successiva
+riproduzione è stata generata con IA. Non è un vettoriale originale ufficiale.
+Autore della fotografia, pagina originale, foto G e licenza **CC BY-SA 3.0**
+rimangono associati al profilo. I crediti dichiarano il ridisegno.
+
+La [scheda di provenienza](lawrie-logo.json) registra hash della foto sorgente,
+coordinate del ritaglio, trasformazione e hash del PNG finale. Il file viene
+conservato in `backend/catalog/media`, incluso nel pacchetto e nei trasferimenti
+locali. Restano 915 fotografie (5 locali/910 esterne), alle quali si aggiunge
+il logo locale: sei file multimediali locali complessivi, 7.604 fonti.
+Gli altri dati e loghi non vengono modificati.
+
+Le immagini locali `/media/nomefile` sono ora ammesse come logo anche
+nell’editor amministrativo e nella visualizzazione; gli altri URL aziendali
+restano HTTP(S). Traversal, credenziali, protocolli eseguibili e percorsi con
+query/frammenti non sono ammessi come loghi locali.
+
+Per il Mac aggiornato allo stesso branch, scaricare `importa-logo-lawrie.py`
+consegnato separatamente. Dopo un backup e l’aggiornamento Docker:
+
+```bash
+docker compose -p hardware-history-explorer exec -T api python < ~/Downloads/importa-logo-lawrie.py
+```
+
+Lo script incorpora il PNG, verifica l’hash, riutilizza le fonti e registra
+l’audit. Non richiede connessioni esterne. Un logo personale già presente viene
+conservato. La ripetizione non crea duplicati; un file mancante viene ripristinato;
+un file omonimo differente viene preservato. Un errore annulla la transazione
+e rimuove soltanto il file appena creato dallo script. Non serve rieseguire
+l’aggiornamento v2 se è già stato applicato.

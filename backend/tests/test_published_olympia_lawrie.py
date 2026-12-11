@@ -48,7 +48,10 @@ def test_lawrie_master_enrichment_does_not_copy_specimen_hardware_to_bplus():
     assert len(maker['description']) > 400
     assert maker['description_author'].startswith('Chris Whytehead')
     assert maker['description_license_url'] == 'https://creativecommons.org/licenses/by-sa/3.0/'
-    assert maker['founded'] is None and maker['logo_url'] is None
+    assert maker['founded'] is None
+    assert maker['logo_url'].startswith('/media/lawrie-ltm-redraw-')
+    assert maker['logo_license_url'] == 'https://creativecommons.org/licenses/by-sa/3.0/'
+    assert 'generata con IA' in maker['logo_author']
     configurations = {c['variant_name']: c for c in tables['configurations'] if c['computer_id'] == lawrie['id']}
     assert set(configurations) == {'BBC B+', 'BBC Master'}
     master = [s for s in tables['specifications'] if s['configuration_id'] == configurations['BBC Master']['id']]

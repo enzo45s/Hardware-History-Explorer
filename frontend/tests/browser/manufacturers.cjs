@@ -65,6 +65,13 @@ const {chromium}=require('playwright');
   assert(await page.getByRole('region',{name:'Profilo dell’azienda'}).getByRole('link',{name:'Autore testo sintetico',exact:true}).isVisible());
   assert(await page.getByRole('link',{name:'Licenza del testo',exact:true}).isVisible());
   assert(await page.getByRole('img',{name:'Logo di '+name,exact:true}).isVisible());
+  // Local catalog logos remain editable and render from the same origin.
+  const localLogo='/media/synthetic-company-local-logo.svg';
+  await page.route('**'+localLogo,route=>route.fulfill({contentType:'image/svg+xml',body:'<svg xmlns="http://www.w3.org/2000/svg" width="180" height="70"><rect width="180" height="70" fill="white"/><text x="25" y="46" fill="black" font-size="30">LOCAL</text></svg>'}));
+  const localUpdate=await page.request.put(api('/manufacturers/'+maker.id),{data:{name,logo_url:localLogo}});
+  assert.equal(localUpdate.status(),200,await localUpdate.text());
+  await page.waitForFunction(({name,localLogo})=>{const im=[...document.images].find(i=>i.alt==='Logo di '+name);return im?.getAttribute('src')===localLogo&&im.complete&&im.naturalWidth===180;},{name,localLogo});
+
   if(process.env.HHE_MANUFACTURER_SCREENSHOT)await page.screenshot({path:process.env.HHE_MANUFACTURER_SCREENSHOT,fullPage:true});
   assert(await page.getByRole('region',{name:'Fonti del produttore'}).getByRole('link',{name:new RegExp(source.title)}).isVisible());
   await page.locator('.catalog-card').filter({has:page.getByRole('heading',{name:model+'A',exact:true})}).getByRole('button',{name:'Dettagli',exact:true}).click();

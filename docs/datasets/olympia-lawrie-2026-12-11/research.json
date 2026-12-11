@@ -1,6 +1,6 @@
 {
-  "version": "olympia-lawrie-20261211-v2",
-  "base_release": "catalog-20261211-olympia-lawrie-v1",
+  "version": "olympia-lawrie-20261211-v3",
+  "base_release": "catalog-20261211-olympia-lawrie-v2",
   "researched_on": "2026-12-11",
   "sources": {
     "boss_manual": {
@@ -76,6 +76,14 @@
       "url": "https://harzretro.de/sammlung/homecomputer/cpm/olympia-boss/",
       "publisher": "Harzretro",
       "source_type": "collection",
+      "access_date": "2026-12-11"
+    },
+    "ltm_logo": {
+      "title": "Chris’s Acorns — marchio LTM nella foto originale G",
+      "url": "https://chrisacorns.computinghistory.org.uk/Pics/LTMPortableG.jpg",
+      "author": "Chris Whytehead",
+      "publisher": "Chris’s Acorns / Centre for Computing History",
+      "source_type": "photograph",
       "access_date": "2026-12-11"
     }
   },
@@ -498,12 +506,20 @@
         "statement": "L’esemplare Master documentato da Chris Whytehead porta un’etichetta “RISHQ No. 560”, riferita al Radio Investigation Service HQ. Il riscontro riguarda questo esemplare, non tutti i computer LTM Portable prodotti.",
         "source": "ltm_archive"
       }
-    ]
+    ],
+    "logo": {
+      "url": "/media/lawrie-ltm-redraw-859eebd43187b9411bc3.png",
+      "author": "Chris Whytehead / Chris’s Acorns, foto sorgente; riproduzione grafica su fondo bianco generata con IA",
+      "license": "CC BY-SA 3.0 · adattamento grafico",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "source_url": "https://chrisacorns.computinghistory.org.uk/Computers/LTMPortable.html",
+      "proof": "lawrie-logo.json"
+    }
   },
   "limits": {
     "boss_photo": "Digitalizzato ISER I1974, licenza specifica CC BY-NC-SA 4.0 dichiarata nell’impressum. Vietato presumere un permesso commerciale o applicare questa licenza alle immagini di terzi del sito.",
     "boss_price": "Circa 8.000 DM riportati da Harzretro: dato secondario approssimativo, senza configurazione, mercato o prima vendita confermati. Registrato come prezzo indicativo, non come prezzo di lancio verificato.",
-    "lawrie_company": "Nessun logo autonomo, sede, fondatori o date societarie verificabili; campi lasciati ignoti.",
+    "lawrie_company": "Usato il marchio LTM documentato sul Portable, ridisegnato su fondo bianco per richiesta del proprietario, con credito della modifica e CC BY-SA 3.0. Non è stato reperito un logo aziendale Lawrie autonomo. Sede, fondatori e date societarie restano ignoti.",
     "lawrie_bplus": "La fonte documenta l’esistenza della versione B+, ma le specifiche misurate riguardano il Master: nessuna copia indiscriminata dei valori."
   }
 }

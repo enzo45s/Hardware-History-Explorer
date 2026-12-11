@@ -1,0 +1,41 @@
+{
+  "source_url": "https://chrisacorns.computinghistory.org.uk/Pics/LTMPortableG.jpg",
+  "page_url": "https://chrisacorns.computinghistory.org.uk/Computers/LTMPortable.html",
+  "terms_url": "https://chrisacorns.computinghistory.org.uk/",
+  "author": "Chris Whytehead / Chris’s Acorns",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "source_sha256": "3c972111ea43a25f3087e283a7a69500db2efd2f8fd6a99a8f46d3096ce2d0fe",
+  "source_dimensions": [
+    640,
+    422
+  ],
+  "crop_box": [
+    47,
+    349,
+    125,
+    385
+  ],
+  "output_dimensions": [
+    1846,
+    852
+  ],
+  "sha256": "859eebd43187b9411bc3175ee8d291daf9406c4f5fa7204686d93b339af12f04",
+  "filename": "lawrie-ltm-redraw-859eebd43187b9411bc3.png",
+  "scope": "LTM product brand documented on the Portable; not an independently documented Lawrie corporate logo.",
+  "source_crop": {
+    "crop_box": [
+      47,
+      349,
+      125,
+      385
+    ],
+    "output_dimensions": [
+      78,
+      36
+    ],
+    "sha256": "af4eb000335bc232e61e5d37bfb4f18fffba52a34f66659f28b16743ba26780c",
+    "pixel_preservation": "PNG matches the original decoded RGB crop exactly; no resampling, redrawing or background removal."
+  },
+  "adaptation": "Riproduzione grafica su fondo bianco generata con IA dal dettaglio fotografico, su richiesta del proprietario. Non è un vettoriale originale ufficiale."
+}

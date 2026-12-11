@@ -33,9 +33,9 @@ Questa versione include il [catalogo pubblico](docs/PUBLIC_CATALOG.md), basato
 sul database del proprietario esportato dal Mac il **9 dicembre 2026** e
 arricchito con Aquarius, quattro sistemi Xerox, le architetture CPU, Olympia
 BOSS e la revisione Lawrie LTM:
-**1.108 sistemi, 163 produttori, 10.359 specifiche e 7.603 fonti**.
+**1.108 sistemi, 163 produttori, 10.359 specifiche e 7.604 fonti**.
 Il primo avvio con volumi nuovi lo carica automaticamente, con prezzi,
-attribuzioni, 5 fotografie locali e 910 immagini esterne collegate.
+attribuzioni, 5 fotografie locali, il logo LTM locale e 910 immagini esterne collegate.
 La [revisione corrente](docs/datasets/olympia-lawrie-2026-12-11/README.md)
 documenta fonti e limiti dei nuovi dati; la
 [classificazione dei processori](docs/datasets/catalog-architecture-2026-12-09/README.md)

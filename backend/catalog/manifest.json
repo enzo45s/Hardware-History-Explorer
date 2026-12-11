@@ -1,15 +1,15 @@
 {
   "format": "hhe-public-catalog-v1",
-  "release": "catalog-20261211-olympia-lawrie-v2",
-  "created_at": "2026-12-11T17:02:21.771523+00:00",
+  "release": "catalog-20261211-olympia-lawrie-v3",
+  "created_at": "2026-12-11T17:54:19.552756+00:00",
   "schema_sha256": "9114244c041c454ff92d0d71aa42c24aa36e7bc919e68b440451a0e77532462e",
   "counts": {
     "categories": 14,
     "manufacturers": 163,
     "markets": 19,
-    "sources": 7603,
+    "sources": 7604,
     "computers": 1108,
-    "manufacturer_sources": 360,
+    "manufacturer_sources": 361,
     "computer_aliases": 144,
     "computer_category": 1111,
     "computer_images": 915,
@@ -28,8 +28,8 @@
   },
   "files": {
     "catalog.json.gz": {
-      "size": 681524,
-      "sha256": "bc58200f25de0a1932ebbbbc28fe5a498265dc3054acfd113f8e52e9f149a148"
+      "size": 681667,
+      "sha256": "9d16aa6892611f2768ab090c7cb1901d1a2b28fe6cf5ae20ca008007138cbe6c"
     },
     "media/21b3e8ac57854f71977c63d5a69f9bff.webp": {
       "size": 97288,
@@ -50,9 +50,13 @@
     "media/e4a45a80570a4c21a3e9810a4e204bb9.webp": {
       "size": 90480,
       "sha256": "f76546067c082e2c089606582189d1b463ef1c637a34589ca140569a5a53ae8b"
+    },
+    "media/lawrie-ltm-redraw-859eebd43187b9411bc3.png": {
+      "size": 1035310,
+      "sha256": "859eebd43187b9411bc3175ee8d291daf9406c4f5fa7204686d93b339af12f04"
     }
   },
-  "local_media_files": 5,
+  "local_media_files": 6,
   "external_images": 910,
   "image_credits_missing": [
     40,
