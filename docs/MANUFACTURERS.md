@@ -38,8 +38,9 @@ usato un segnaposto riconoscibile.
 I loghi possono essere collegati a URL esterni oppure a file locali del volume
 multimediale (`/media/nomefile`). Il logo LTM ridisegnato su fondo bianco è
 incluso nel catalogo distribuito con i crediti della foto sorgente, del ridisegno
-e la licenza CC BY-SA 3.0. Backup e trasferimenti conservano file locali, URL e attribuzioni
-e fonti, mentre la disponibilità dell'immagine dipende dal sito remoto.
+e la licenza CC BY-SA 3.0. Backup e trasferimenti conservano file locali, URL,
+attribuzioni e fonti. La disponibilità dei soli loghi esterni dipende dal sito
+remoto.
 
 ## Aggiornamento del progetto
 
