@@ -442,8 +442,6 @@ async def assistant(data:Question,db:Session=Depends(get_db)):
 
 from .admin import create_admin_router
 app.include_router(create_admin_router(get_db))
-from .manufacturer_reports import create_router as create_manufacturer_report_router
-app.include_router(create_manufacturer_report_router(get_db))
 from .importing.router import create_import_router
 app.include_router(create_import_router(get_db))
 from .archive import create_archive_router

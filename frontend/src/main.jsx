@@ -22,7 +22,7 @@ import ComparisonPicker from './ComparisonPicker.jsx';
 import ComparisonTable from './ComparisonTable.jsx';
 import ReleasePanels from './ReleasePanels.jsx';
 import { comparisonSummary } from './comparison-api.js';
-import { computerSources } from './computer-sources.js';
+import { computerSources, descriptionCredit } from './computer-sources.js';
 import { displaySpecification, displayDescription, displayConfigurationName, displayConfigurations, displayComputerDate } from './catalog-display.js';
 import { memorySpecifications, visibleMemoryNotes } from './ram-display.js';
 import { orderSpecifications } from './specification-order.js';
@@ -209,13 +209,14 @@ function Filters({ meta, filters, setFilters }) {
 }
 
 function ComputerDetail({ computer, onClose, onChanged, onOpenManufacturer }) {
+  const credit = descriptionCredit(computer);
   return <>
     <button className="back" onClick={onClose}><ArrowLeft size={16} /> Torna all'esplorazione</button>
     <div className="eyebrow">SCHEDA SISTEMA · #{computer.id}</div>
     <h1>{computer.model_name}</h1>
     <p className="lead"><button className="manufacturer-link" onClick={() => onOpenManufacturer(computer.manufacturer_id)}>{computer.manufacturer}</button> · {displayComputerDate(computer)}</p>
     <p>{displayDescription(computer)}</p><div className="tag-row">{computer.categories.map(x => <span className="tag" key={x}>{x}</span>)}</div>
-    {computer.description_attribution && <p className="muted">{computer.description_attribution.method === 'estratto introduttivo italiano' ? 'Estratto da ' : computer.description_attribution.method === 'passaggi italiani dedicati al modello' ? 'Passaggi da ' : 'Sintesi da '}<a href={computer.description_attribution.url} target="_blank" rel="noopener noreferrer">{computer.description_attribution.title}</a> · Collaboratori di Wikipedia · <a href={computer.description_attribution.license_url} target="_blank" rel="noopener noreferrer">CC BY-SA 4.0</a></p>}
+    {credit && <p className="muted">{credit.method === 'estratto introduttivo italiano' ? 'Estratto da ' : credit.method === 'passaggi italiani dedicati al modello' ? 'Passaggi da ' : 'Sintesi da '}<a href={credit.url} target="_blank" rel="noopener noreferrer">{credit.title}</a>{credit.author && <> · {credit.author}</>}{credit.license_url && <> · <a href={credit.license_url} target="_blank" rel="noopener noreferrer">{credit.license_label}</a></>}</p>}
     <div className="section-title">Galleria fotografica <span>{computer.images?.length || 0} fotografie</span></div>
     <Gallery computer={computer} />
     <ImageManager computer={computer} onChanged={onChanged} />
@@ -235,6 +236,7 @@ function ComputerDetail({ computer, onClose, onChanged, onOpenManufacturer }) {
 function App() {
   const detailRequest = useRef(0);
   const listPosition = useRef(0);
+  const manufacturerListPosition = useRef(0);
   const previousView = useRef(null);
   const wasDetail = useRef(false);
   const [tab, setTab] = useState('home');
@@ -256,7 +258,9 @@ function App() {
   useLayoutEffect(() => {
     const view = tab + ':' + manufacturerId;
     const restoring = wasDetail.current && !selected && previousView.current === view;
-    window.scrollTo({ top: restoring ? listPosition.current : 0, left: 0, behavior: 'instant' });
+    const returningToManufacturers = view === 'manufacturers:null' && !selected
+      && previousView.current?.startsWith('manufacturers:') && previousView.current !== view;
+    window.scrollTo({ top: restoring ? listPosition.current : returningToManufacturers ? manufacturerListPosition.current : 0, left: 0, behavior: 'instant' });
     previousView.current = view; wasDetail.current = Boolean(selected);
   }, [tab, selected?.id, manufacturerId]);
   useEffect(() => watchCatalog(signal => api('/catalog/revision', { signal }).then(r => r.revision),
@@ -265,9 +269,15 @@ function App() {
     const restoration = history.scrollRestoration;
     history.scrollRestoration = 'manual';
     // Ignore stale detail markers after a full document reload.
-    if (history.state?.hheDetail) history.replaceState(null, '');
+    if (history.state?.hheDetail || history.state?.hheManufacturer || history.state?.hheManufacturerList) history.replaceState(null, '');
     const back = event => {
       const request = ++detailRequest.current;
+      if (event.state?.hheManufacturer || event.state?.hheManufacturerList) {
+        manufacturerListPosition.current = event.state.manufacturerListPosition;
+        setSelected(null); setTab('manufacturers');
+        setManufacturerId(event.state.hheManufacturer ? event.state.manufacturerId : null);
+        return;
+      }
       if (!event.state?.hheDetail) { setSelected(null); return; }
       const view = event.state;
       api('/computers/' + view.computerId).then(computer => {
@@ -324,12 +334,30 @@ function App() {
     detailRequest.current += 1;
     if (history.state?.hheDetail) history.back(); else setSelected(null);
   };
-  const openManufacturer = id => { detailRequest.current += 1; history.replaceState(null, ''); setSelected(null); setManufacturerId(id); setTab('manufacturers'); };
+  const openManufacturer = id => {
+    if (tab === 'manufacturers' && manufacturerId === id && selected && history.state?.hheDetail) { closeComputer(); return; }
+    detailRequest.current += 1;
+    if (tab !== 'manufacturers') manufacturerListPosition.current = 0;
+    history.replaceState(null, ''); setSelected(null); setManufacturerId(id); setTab('manufacturers');
+  };
+  const openManufacturerFromList = id => {
+    detailRequest.current += 1;
+    manufacturerListPosition.current = window.scrollY;
+    const position = { manufacturerListPosition: manufacturerListPosition.current };
+    history.replaceState({ hheManufacturerList: true, ...position }, '');
+    history.pushState({ hheManufacturer: true, manufacturerId: id, ...position }, '');
+    setManufacturerId(id);
+  };
+  const closeManufacturer = () => {
+    detailRequest.current += 1;
+    if (history.state?.hheManufacturer) history.back(); else setManufacturerId(null);
+  };
   const navigate = (id, period = null) => {
     if (id === tab && !selected && manufacturerId == null && !period) { detailRequest.current += 1; return; }
     if (tab === 'admin' && adminDirty && !window.confirm('Ci sono modifiche non salvate. Vuoi abbandonarle?')) return;
     detailRequest.current += 1;
     history.replaceState(null, '');
+    manufacturerListPosition.current = 0;
     setAdminDirty(false); setTab(id); setSelected(null); setManufacturerId(null);
     if (period) setFilters({ q: '', category_id: '', manufacturer_id: '', year_from: period.year_from, year_to: period.year_to });
   };
@@ -362,7 +390,7 @@ function App() {
           onArchiveReset={() => { setCompare([]); setComparisonConfigurations({}); setSelected(null); setItems([]);
             setFilters({ q: '', category_id: '', manufacturer_id: '', year_from: '', year_to: '' });
             setAnswer(''); setRevision(v => v + 1); }} />}
-        {tab === 'manufacturers' && <ManufacturerProfiles id={manufacturerId} onOpen={setManufacturerId} onBack={() => setManufacturerId(null)} onOpenComputer={openComputer} revision={revision} Cover={SystemCover} />}
+        {tab === 'manufacturers' && <ManufacturerProfiles id={manufacturerId} onOpen={openManufacturerFromList} onBack={closeManufacturer} onOpenComputer={openComputer} revision={revision} Cover={SystemCover} />}
         {tab === 'timeline' && <><div className="eyebrow">UN VIAGGIO NELL'EVOLUZIONE TECNOLOGICA</div><h1>La storia dei <em>calcolatori.</em></h1><p className="lead">Esplora i sistemi che hanno definito l'informatica, dai mainframe ai personal computer.</p><Stats analytics={analytics} /><div className="section-title">Timeline delle innovazioni <span>{items.length} sistemi</span></div><Filters meta={meta} filters={filters} setFilters={setFilters} />
           <div className="timeline">{items.map(c => <div className="time-item" key={c.id}><div className="time-year">{c.year || '—'}</div><div className="time-line"><i /></div>
             <div className="time-card" onClick={() => openComputer(c.id)}><div className="time-top"><span className="tag">{c.categories[0]}</span><button className="manufacturer-link" onClick={e => { e.stopPropagation(); openManufacturer(c.manufacturer_id); }}>{c.manufacturer}</button></div><div className="time-content"><SystemCover src={c.image_url} name={c.model_name} year={c.year} className="time-photo" /><div className="time-info"><h3>{c.model_name}</h3><p>{displayDescription(c)}</p></div></div>

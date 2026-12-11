@@ -27,25 +27,22 @@ def test_fresh_release_does_not_inject_models_or_manufacturers(client):
 def test_population_modules_are_absent_but_runtime_services_remain():
     for name in ['app.seed','app.manufacturer_enrichment','app.cpu_cleanup','app.clock_cleanup',
                  'app.importing.hp_catalog','app.importing.catalog_research',
-                 'app.importing.mame','app.importing.enrichment','app.importing.__main__']:
+                 'app.importing.mame','app.importing.enrichment','app.importing.__main__','app.manufacturer_reports']:
         assert importlib.util.find_spec(name) is None
     for name in ['app.cpu_normalization','app.clock_normalization','app.importing.engine',
-                 'app.importing.bulk1000bit','app.archive','app.manufacturer_reports']:
+                 'app.importing.bulk1000bit','app.archive']:
         assert importlib.util.find_spec(name) is not None
 
 
-def test_live_manufacturer_report_is_read_only_and_reflects_manual_changes(client):
+def test_retired_manufacturer_report_is_absent_and_manual_profiles_remain_editable(client):
     with SessionLocal() as db:
         maker=Manufacturer(name='Synthetic release company',country='Italia',
             sources=[Source(title='Synthetic company source',url='https://example.org/company')])
         db.add(maker);db.commit();mid=maker.id
-    report=client.get('/api/admin/manufacturers/report').json()
-    assert report['total']==1 and report['version']=='database-v1'
-    assert report['coverage']['country']==1 and report['coverage']['description']==0
-    assert report['manufacturers'][0]['sources']==['https://example.org/company']
+    assert client.get('/api/admin/manufacturers/report').status_code==404
     response=client.put(f'/api/manufacturers/{mid}',json={'name':'Synthetic release company','description':'Testo curato'})
     assert response.status_code==200
-    assert client.get('/api/admin/manufacturers/report').json()['coverage']['description']==1
+    assert client.get(f'/api/manufacturers/{mid}/profile').json()['description']=='Testo curato'
     with SessionLocal() as db:
         assert db.scalar(select(func.count()).select_from(CatalogReconciliation).where(
             CatalogReconciliation.entity=='manufacturer_profile'))==0

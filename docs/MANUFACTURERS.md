@@ -93,12 +93,15 @@ I nuovi collegamenti alle fonti sono conservati anche nelle riconciliazioni
 e negli snapshot di eliminazione. Un produttore con computer associati non
 può essere eliminato.
 
-## Resoconto dei profili
+## Gestione manuale
 
-In Amministrazione → Produttori, **Scarica resoconto produttori** legge le
-informazioni mancanti e le fonti direttamente dal database. Non riapplica
-una raccolta di dati. L'API è `GET /api/admin/manufacturers/report`.
+La sezione «Stato dei profili» e il download del relativo resoconto sono stati
+rimossi dall’amministrazione, insieme all’endpoint
+`GET /api/admin/manufacturers/report`. La gestione manuale di produttori,
+loghi, descrizioni e fonti rimane disponibile.
 
-Il vecchio pulsante «Completa profili documentati», il relativo endpoint
-di applicazione e i pacchetti offline sono stati ritirati. I loghi, i testi
-e le fonti già importati restano nel database e sono modificabili normalmente.
+Il ritorno da un profilo alla lista pubblica conserva filtri, ordinamento e
+posizione verticale, sia con «Tutti i produttori» sia con Indietro del browser.
+Le schede dei computer aperte dentro un profilo conservano una posizione di
+ritorno distinta da quella della lista dei produttori. La navigazione esplicita
+verso una sezione continua invece a partire dall’alto.

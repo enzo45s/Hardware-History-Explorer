@@ -180,16 +180,6 @@ export default function AdminPanel({ revision = 0, onSaved, onDirtyChange, onOpe
   }
   function receive([computers, bibliography, metadata, makers]) { setRecords(computers); setSources(bibliography); setMeta(metadata); setManufacturers(makers); setLoading(false); }
   async function reload() { receive(await loadData()); }
-  async function downloadManufacturerReport() {
-    setBusy(true); setError('');
-    try {
-      const report = await api('/admin/manufacturers/report');
-      const url = URL.createObjectURL(new Blob([JSON.stringify(report, null, 2) + '\n'], { type: 'application/json' }));
-      const link = document.createElement('a'); link.href = url; link.download = 'profili-produttori.json'; link.click();
-      setTimeout(() => URL.revokeObjectURL(url), 1000);
-    } catch (e) { setError(e.message); }
-    finally { setBusy(false); }
-  }
   useEffect(() => latestRequest(loadData, receive, e => { setError(e.message); setLoading(false); }), [revision]);
   useEffect(() => {
     if (!draft?.id || dirty || busy || !['computers','manufacturers','sources'].includes(section)) return;
@@ -279,11 +269,6 @@ export default function AdminPanel({ revision = 0, onSaved, onDirtyChange, onOpe
     </div>
     {error && <p className="inline-error" role="alert">{error}</p>}
     {message && <p className="inline-success" role="status">{message}</p>}
-    {section === 'manufacturers' && <section className="panel" aria-label="Stato dei produttori"><h2>Stato dei profili</h2>
-      <p>Il resoconto elenca le informazioni mancanti e le fonti presenti nel database. Puoi completare i profili con la gestione manuale dei produttori.</p>
-      <div className="admin-save-bar">
-        <button disabled={busy || loading} onClick={downloadManufacturerReport}>Scarica resoconto produttori</button></div>
-    </section>}
     {section === 'classification' ? <ClassificationPanel revision={revision} onEditComputer={editClassifiedComputer} onSaved={() => { onSaved(); reload().catch(e => setError(e.message)); }} /> : section === 'photos' ? <PhotoPanel onSaved={() => { onSaved(); reload().catch(e => setError(e.message)); }} /> : section === 'imports' ? <ImportPanel revision={revision} onSaved={() => { onSaved(); reload().catch(e => setError(e.message)); }}
       onArchiveReset={() => { setDraft(null); setDirty(false); setQuery(''); setMessage(''); onArchiveReset(); reload().catch(e => setError(e.message)); }} /> : <div className="admin-layout"><aside className="panel admin-list">
       <button className="admin-primary" disabled={busy || loading} onClick={create}><Plus size={16} />{entity.create}</button>

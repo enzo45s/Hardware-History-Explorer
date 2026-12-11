@@ -119,6 +119,11 @@ jobs:
         env:
           HHE_BASE_URL: http://127.0.0.1:8080/
         run: npm run test:browser:manufacturers
+      - name: Browser manufacturer navigation and retired report (read only)
+        working-directory: frontend
+        env:
+          HHE_BASE_URL: http://127.0.0.1:8080/
+        run: npm run test:browser:manufacturer-navigation
       - name: Browser deterministic comparison insights (synthetic responses, no writes)
         working-directory: frontend
         env:
