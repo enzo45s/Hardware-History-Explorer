@@ -4,9 +4,9 @@ HHE può distribuire su GitHub un'istantanea del catalogo già compilato. Al
 primo avvio l'API la installa nelle tabelle PostgreSQL esistenti, con gli stessi
 identificativi e collegamenti. Non serve rieseguire le ricerche o i popolamenti
 storici. La versione corrente include il pacchetto
-`catalog-20261211-olympia-lawrie-v1`: **1.108 sistemi, 163 produttori,
-10.359 specifiche, 1.131 commercializzazioni e 7.601 fonti**. Include 5 immagini
-locali e 909 esterne. È derivato dall’ultimo export del Mac, con cinque nuove
+`catalog-20261211-olympia-lawrie-v2`: **1.108 sistemi, 163 produttori,
+10.359 specifiche, 1.131 commercializzazioni e 7.603 fonti**. Include 5 immagini
+locali e 910 esterne. È derivato dall’ultimo export del Mac, con cinque nuove
 schede Mattel/Xerox, il campo CPU · Architettura, Olympia BOSS e
 l’arricchimento del Lawrie LTM Portable e del produttore. Conserva le scelte personali,
 l’accorpamento HP 9000 e i 14 crediti fotografici incompleti già presenti.

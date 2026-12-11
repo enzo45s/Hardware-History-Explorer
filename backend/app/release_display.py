@@ -357,6 +357,12 @@ def release_summaries(releases):
         summary['field_sources']['market'] = sorted({source['id'] for row in originals if market_key(row) for source in row['sources']})
         if summary.get('date_evidence'):
             summary['field_sources']['release_date']=summary['date_evidence'].get('source_ids',[])
+        if summary.get('price') is not None and any('price_sources' in row for row in originals):
+            summary['field_sources']['price'] = sorted({identifier
+                for row in originals if row.get('price') == summary['price']
+                for identifier in row.get('price_sources', [source['id'] for source in row['sources']])
+                if identifier in {source['id'] for source in row['sources']}})
+            summary['price_sources'] = summary['field_sources']['price']
         sources = {source['id']: source for row in originals for source in row['sources']}
         summary['sources'] = [sources[identifier] for identifier in sorted(sources)]
         result.append(summary)

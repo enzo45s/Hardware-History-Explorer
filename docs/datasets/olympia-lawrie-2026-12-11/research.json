@@ -1,6 +1,6 @@
 {
-  "version": "olympia-lawrie-20261211-v1",
-  "base_release": "catalog-20261209-architecture-v1",
+  "version": "olympia-lawrie-20261211-v2",
+  "base_release": "catalog-20261211-olympia-lawrie-v1",
   "researched_on": "2026-12-11",
   "sources": {
     "boss_manual": {
@@ -63,6 +63,20 @@
       "publisher": "Wikipedia",
       "source_type": "encyclopedia",
       "access_date": "2026-12-09"
+    },
+    "boss_terms": {
+      "title": "ISER — licenza dei digitalizzati CC BY-NC-SA 4.0",
+      "url": "https://iser.wisski.data.fau.de/impressum",
+      "publisher": "Friedrich-Alexander-Universität Erlangen-Nürnberg",
+      "source_type": "website",
+      "access_date": "2026-12-11"
+    },
+    "boss_price": {
+      "title": "Harzretro — Olympia Boss, prezzo indicativo",
+      "url": "https://harzretro.de/sammlung/homecomputer/cpm/olympia-boss/",
+      "publisher": "Harzretro",
+      "source_type": "collection",
+      "access_date": "2026-12-11"
     }
   },
   "boss": {
@@ -240,8 +254,29 @@
         "type": "Contesto cronologico",
         "statement": "La collezione ISER data al 1980 il proprio esemplare BOSS D/Z80. È una datazione dell’esemplare, non una conferma del giorno di annuncio o del prezzo al lancio.",
         "source": "boss_museum"
+      },
+      {
+        "type": "Prezzo indicativo",
+        "statement": "Circa 8.000 DM secondo Harzretro, fonte secondaria. Allestimento e mercato non precisati; non è un prezzo di lancio verificato né un prezzo certo del BOSS D/Z80. L’anno resta il riferimento museale già censito.",
+        "source": "boss_price"
       }
-    ]
+    ],
+    "photo": {
+      "remote_url": "https://iser.wisski.data.fau.de/sites/default/files/wisski_original/f02fe52eeedd6e35b90d2b567185bcca.jpg",
+      "thumbnail_url": null,
+      "caption": "Olympia BOSS D/Z80, esemplare ISER I1974. Digitalizzato della Informatiksammlung Erlangen; riuso non commerciale CC BY-NC-SA 4.0.",
+      "author": "Informatiksammlung Erlangen (ISER), FAU; fotografo non indicato",
+      "license_name": "CC BY-NC-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "source_url": "https://iser.wisski.data.fau.de/wisski/navigate/9350/view"
+    },
+    "price": {
+      "amount": 8000,
+      "currency": "DEM",
+      "price_type": "prezzo indicativo (circa)",
+      "source": "boss_price",
+      "note": "Circa 8.000 DM secondo Harzretro, fonte secondaria. Allestimento e mercato non precisati; non è un prezzo di lancio verificato né un prezzo certo del BOSS D/Z80. L’anno resta il riferimento museale già censito."
+    }
   },
   "lawrie": {
     "manufacturer": "Lawrie T&M Ltd.",
@@ -466,8 +501,8 @@
     ]
   },
   "limits": {
-    "boss_photo": "Nessuna immagine identificata con condizioni aperte verificate; ISER richiede consenso per ripubblicare immagini. Non viene sostituita con una foto Olympia People o di una macchina per scrivere.",
-    "boss_price": "I prezzi secondari non documentano un listino univoco della configurazione D/Z80; nessun prezzo inventato.",
+    "boss_photo": "Digitalizzato ISER I1974, licenza specifica CC BY-NC-SA 4.0 dichiarata nell’impressum. Vietato presumere un permesso commerciale o applicare questa licenza alle immagini di terzi del sito.",
+    "boss_price": "Circa 8.000 DM riportati da Harzretro: dato secondario approssimativo, senza configurazione, mercato o prima vendita confermati. Registrato come prezzo indicativo, non come prezzo di lancio verificato.",
     "lawrie_company": "Nessun logo autonomo, sede, fondatori o date societarie verificabili; campi lasciati ignoti.",
     "lawrie_bplus": "La fonte documenta l’esistenza della versione B+, ma le specifiche misurate riguardano il Master: nessuna copia indiscriminata dei valori."
   }

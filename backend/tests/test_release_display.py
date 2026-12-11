@@ -358,3 +358,19 @@ def test_same_sourced_offer_prefers_documented_date_to_an_old_reference_year():
     assert result['release_ids']==[900,1617] and result['reference_dates']==['1985']
     assert result['field_sources']['release_date']==[6530]
     assert result['original_releases']==rows
+
+
+def test_qualified_price_has_its_own_citation_distinct_from_reference_date():
+    original = reference(1, '1980', price=8000, currency='DEM', price_type='prezzo indicativo (circa)',
+        date_scope='reference', reference_note='Anno dell’esemplare museale; lancio ignoto.')
+    original['sources'].append({'id': 2, 'title': 'Synthetic approximate price', 'url': 'https://example.org/price'})
+    original['price_sources'] = [2, 999]  # An unlinked source cannot support this price.
+    before = deepcopy(original)
+    summary, = release_summaries([original])
+    assert summary['field_sources']['release_date'] == [1]
+    assert summary['field_sources']['price'] == [2]
+    assert summary['price_sources'] == [2]
+    assert summary['date_scope'] == 'reference'
+    assert original == before
+    repeated, = release_summaries([summary])
+    assert repeated['field_sources']['price'] == [2]

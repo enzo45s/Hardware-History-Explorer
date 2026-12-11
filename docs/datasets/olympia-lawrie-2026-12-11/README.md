@@ -1,16 +1,17 @@
 # Olympia BOSS e Lawrie LTM Portable — 11 dicembre 2026
 
 Revisione del catalogo `catalog-20261209-architecture-v1`, derivato dall’ultimo
-export del proprietario. Nuovo pacchetto: `catalog-20261211-olympia-lawrie-v1`.
+export del proprietario. Pacchetto corrente: `catalog-20261211-olympia-lawrie-v2`.
 **1.108 sistemi, 163 produttori, 10.359 specifiche, 1.131 commercializzazioni,
-7.601 fonti e 914 immagini** (5 locali, 909 esterne).
+7.603 fonti e 915 immagini** (5 locali, 910 esterne).
 
 La ricerca fattuale revisionata è in [research.json](research.json). Il
 [resoconto verificabile](../../public-catalog-verification-2026-12-11.json)
 riporta le differenze per tabella. Nessuna tabella o scheda è stata eliminata;
-i soli record esistenti rettificati sono Computer 609, Manufacturer 112,
-Configuration 712/713 e Specification 1899. Le foto personali e tutti i
-prezzi, le commercializzazioni e le fonti preesistenti restano identici.
+i soli record esistenti della base architetture rettificati sono Computer 609,
+Manufacturer 112, Configuration 712/713 e Specification 1899. La revisione v2
+aggiunge al nuovo BOSS una foto, un prezzo qualificato e una nota. Foto personali,
+prezzi e fonti degli altri modelli restano identici.
 
 ## Olympia
 
@@ -31,12 +32,31 @@ Fonti consultate con HTTP 200:
   Università di Erlangen: anno di costruzione 1980. Nel DB è un anno di
   riferimento qualificato, non una data di annuncio o prima vendita.
 
-Alcune fonti secondarie mescolano 8085/Z80, risoluzioni e prezzi di versioni
-non identificabili. Non sono state usate per sovrascrivere il manuale.
-Nessun prezzo di lancio inventato. La foto museale non viene ripubblicata:
-[l’istituto richiede consenso](https://iser.wisski.data.fau.de/impressum).
-La ricerca Commons non ha individuato una foto BOSS corretta con licenza
-verificabile: macchine per scrivere e Olympia People sono modelli diversi.
+La revisione v2 recupera un prezzo **indicativo di circa 8.000 DM (DEM)** da
+[Harzretro](https://harzretro.de/sammlung/homecomputer/cpm/olympia-boss/),
+che scrive «1980 Preis: ca. 8000DM». È una fonte secondaria: non documenta
+configurazione, mercato di vendita o un listino di lancio. Il valore viene
+salvato come `prezzo indicativo (circa)`, con una nota esplicita nella
+commercializzazione. Non è attribuito alla configurazione D/Z80 come prezzo
+certo. Il mercato rimane non documentato; nessun paese viene dedotto dalla
+valuta. L’anno rimane un riferimento, senza promozione a data di lancio.
+
+La [foto ISER I1974](https://iser.wisski.data.fau.de/sites/default/files/wisski_original/f02fe52eeedd6e35b90d2b567185bcca.jpg)
+mostra proprio il BOSS D/Z80. L’[impressum](https://iser.wisski.data.fau.de/impressum)
+contiene una dichiarazione specifica, inizialmente trascurata:
+«Digitalisate unterliegen den Lizenzbedingungen CC BY-NC-SA 4.0».
+La restrizione generale per altre parti del sito non sostituisce questa
+licenza esplicita dei digitalizzati. La foto è associata con attribuzione
+istituzionale **Informatiksammlung Erlangen (ISER), FAU**, fotografo personale
+non indicato, pagina sorgente e **CC BY-NC-SA 4.0**. Il riuso è non commerciale;
+non è una licenza accettabile per caricare la foto su Wikimedia Commons.
+Nessuna licenza del museo viene estesa a immagini di altri siti.
+
+La citazione del prezzo e quella della data sono distinte anche nel DB:
+`releases.catalog_details.price_sources` contiene soltanto la fonte del prezzo,
+mentre `date_sources` conserva il museo. Normalizzazione fisica, export,
+installazione e riepilogo API conservano la distinzione. Non servono nuove
+colonne o tabelle e non vengono ritoccati gli altri prezzi.
 
 ## Lawrie
 
@@ -69,15 +89,17 @@ Aggiunta la [foto del Master](https://chrisacorns.computinghistory.org.uk/Pics/L
 con autore Chris Whytehead, pagina originale e licenza. Testi italiani
 sintetizzati e adattati dall’archivio, con la stessa attribuzione e licenza.
 L’etichetta RISHQ riguarda quell’esemplare: non prova una destinazione
-universale della produzione. Logo, sede, fondatori, date societarie e prezzo
-rimangono ignoti. Il sito 8bs era in timeout/503; la ricerca Stardot richiedeva
+universale della produzione. Il logo aziendale Lawrie separato, sede, fondatori, date societarie e prezzo
+rimangono ignoti. La foto G mostra un marchio LTM originale sulla tastiera;
+è stato proposto al proprietario di usarne un ritaglio fotografico, senza
+ridisegno. In attesa della scelta, il logo esistente non viene sostituito. Il sito 8bs era in timeout/503; la ricerca Stardot richiedeva
 login: nessun accesso aggirato o scraping massivo.
 
 ## Installazioni già popolate
 
 Il pacchetto viene installato solo su DB vuoti. Aggiornare il codice non
 sostituisce il database personale. Per il Mac è fornito separatamente
-`aggiorna-olympia-lawrie.py`, da scaricare e applicare una volta dopo un backup:
+`aggiorna-olympia-lawrie-v2.py`, da scaricare e applicare una volta dopo un backup:
 
 ```bash
 pwsh -NoProfile -File ./tools/Transfer-HheArchive.ps1 -Mode Export -ProjectName hardware-history-explorer
@@ -85,7 +107,7 @@ git fetch origin
 git switch feat/catalog-cpu-architecture
 git pull --ff-only
 docker compose -p hardware-history-explorer up -d --build --wait --wait-timeout 900
-docker compose -p hardware-history-explorer exec -T api python < ~/Downloads/aggiorna-olympia-lawrie.py
+docker compose -p hardware-history-explorer exec -T api python < ~/Downloads/aggiorna-olympia-lawrie-v2.py
 ```
 
 Lo script contiene i dati e non richiede chiamate a servizi esterni. Una sola
@@ -124,3 +146,14 @@ CA attendibile. Non servono modifiche TLS nell’installazione locale del Mac.
 Il confronto integrale delle tabelle è stato eseguito prima dei fixture dei
 test browser. Nessun accesso diretto al Mac: il suo database cambia soltanto
 quando il proprietario applica lo script oppure condivide un nuovo export.
+
+## Controllo aggiuntivo della revisione v2
+
+Foto BOSS verificata visivamente e tramite scheda museale; licenza controllata
+sull’impressum. Price/source mapping verificato sulla risposta della scheda
+reale. Sei test dell’updater includono prezzo e foto personali preservati,
+qualificazioni del prezzo e sorgenti separate. I test delle commercializzazioni,
+della normalizzazione fisica e dei pacchetti coprono il nuovo `price_sources`.
+La ricerca non ha aggirato challenge: FAU news e Mojeek hanno restituito pagine
+antibot; Brave un HTTP 429; Yahoo HTTP 500. Usati i cataloghi e gli archivi
+pubblici accessibili, senza scraping massivo o contatti esterni.

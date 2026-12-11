@@ -28,8 +28,17 @@ def test_olympia_boss_reuses_manufacturer_and_keeps_production_year_qualified():
     assert len(releases) == 1 and releases[0]['release_date'].isoformat() == '1980-01-01'
     assert releases[0]['catalog_details']['date_scope'] == 'reference'
     assert releases[0]['catalog_details']['date_evidence']['kind'] == 'reference'
-    assert releases[0]['price'] is None
-    assert not any(i['computer_id'] == boss['id'] for i in tables['computer_images'])
+    assert releases[0]['price'] == 8000 and releases[0]['currency'] == 'DEM'
+    assert releases[0]['price_type'] == 'prezzo indicativo (circa)'
+    price_sources = releases[0]['catalog_details']['price_sources']
+    assert set(price_sources).isdisjoint(releases[0]['catalog_details']['date_sources'])
+    sources = {s['id']: s for s in tables['sources']}
+    assert all('harzretro.de/' in sources[sid]['url'] for sid in price_sources)
+    assert 'non è un prezzo di lancio verificato' in releases[0]['catalog_details']['commercialization_notes'][0]
+    photo = next(i for i in tables['computer_images'] if i['computer_id'] == boss['id'])
+    assert photo['license_name'] == 'CC BY-NC-SA 4.0'
+    assert photo['source_url'].startswith('https://iser.wisski.data.fau.de/')
+    assert photo['author'].startswith('Informatiksammlung Erlangen')
 
 
 def test_lawrie_master_enrichment_does_not_copy_specimen_hardware_to_bplus():

@@ -33,7 +33,7 @@ DETAILS = {
     'configurations':{'catalog_clean','display_name','configuration_ids','model_variant','regional_variants'},
     'specifications':{'clean','metric','resolution_state','notes'},
     'releases':{'catalog_clean','model_variant','display_model_variant','date_scope','date_evidence',
-        'date_sources','reference_dates','reference_note','commercialization_notes','date_manual'},
+        'date_sources','price_sources','reference_dates','reference_note','commercialization_notes','date_manual'},
 }
 URL_FIELDS = {'url','website','image_url','remote_url','thumbnail_url','source_url',
     'logo_url','logo_source_url','logo_license_url','description_source_url','description_license_url','license_url'}
