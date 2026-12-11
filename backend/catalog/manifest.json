@@ -1,35 +1,35 @@
 {
   "format": "hhe-public-catalog-v1",
-  "release": "catalog-20261209-121125-8b017c15",
-  "created_at": "2026-12-09T11:11:37.419257+00:00",
+  "release": "catalog-20261211-olympia-lawrie-v3",
+  "created_at": "2026-12-11T17:54:19.552756+00:00",
   "schema_sha256": "9114244c041c454ff92d0d71aa42c24aa36e7bc919e68b440451a0e77532462e",
   "counts": {
     "categories": 14,
-    "manufacturers": 161,
+    "manufacturers": 163,
     "markets": 19,
-    "sources": 7529,
-    "computers": 1102,
-    "manufacturer_sources": 350,
+    "sources": 7604,
+    "computers": 1108,
+    "manufacturer_sources": 361,
     "computer_aliases": 144,
-    "computer_category": 1105,
-    "computer_images": 908,
-    "computer_sources": 5588,
-    "configurations": 1149,
-    "facts": 1049,
-    "releases": 1127,
+    "computer_category": 1111,
+    "computer_images": 915,
+    "computer_sources": 5611,
+    "configurations": 1160,
+    "facts": 1060,
+    "releases": 1131,
     "reviews": 0,
     "sales": 0,
-    "fact_sources": 1051,
-    "release_sources": 1876,
+    "fact_sources": 1062,
+    "release_sources": 1881,
     "review_sources": 0,
     "sale_sources": 0,
-    "specifications": 9138,
-    "specification_sources": 11403
+    "specifications": 10359,
+    "specification_sources": 14103
   },
   "files": {
     "catalog.json.gz": {
-      "size": 654777,
-      "sha256": "23402ca32fa5054dfc329e661f50626f38b04a4861223a99f287d9908a936a1e"
+      "size": 681667,
+      "sha256": "9d16aa6892611f2768ab090c7cb1901d1a2b28fe6cf5ae20ca008007138cbe6c"
     },
     "media/21b3e8ac57854f71977c63d5a69f9bff.webp": {
       "size": 97288,
@@ -50,10 +50,14 @@
     "media/e4a45a80570a4c21a3e9810a4e204bb9.webp": {
       "size": 90480,
       "sha256": "f76546067c082e2c089606582189d1b463ef1c637a34589ca140569a5a53ae8b"
+    },
+    "media/lawrie-ltm-redraw-859eebd43187b9411bc3.png": {
+      "size": 1035310,
+      "sha256": "859eebd43187b9411bc3175ee8d291daf9406c4f5fa7204686d93b339af12f04"
     }
   },
-  "local_media_files": 5,
-  "external_images": 903,
+  "local_media_files": 6,
+  "external_images": 910,
   "image_credits_missing": [
     40,
     553,

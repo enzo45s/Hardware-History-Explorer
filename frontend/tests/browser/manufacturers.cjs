@@ -39,12 +39,8 @@ const {chromium}=require('playwright');
   const source=await post('/sources',{title:'Synthetic company source '+suffix,url:'https://example.org/company-history'});
   await page.goto(base);await page.getByRole('button',{name:'Amministrazione',exact:true}).click();
   await page.getByRole('button',{name:'Produttori',exact:true}).click();
-  const downloadPromise=page.waitForEvent('download');
-  await page.getByRole('button',{name:'Scarica resoconto produttori',exact:true}).click();
-  const download=await downloadPromise,stream=await download.createReadStream(),chunks=[];
-  for await(const chunk of stream)chunks.push(chunk);
-  const research=JSON.parse(Buffer.concat(chunks).toString());
-  assert.equal(download.suggestedFilename(),'profili-produttori.json');assert(research.total>0);assert.equal(research.manufacturers.length,research.total);
+  assert.equal(await page.getByRole('heading',{name:'Stato dei profili',exact:true}).count(),0);
+  assert.equal(await page.getByRole('button',{name:'Scarica resoconto produttori',exact:true}).count(),0);
   assert.equal(await page.getByRole('button',{name:'Completa profili documentati',exact:true}).count(),0);
   await page.getByRole('button',{name:'Nuovo produttore',exact:true}).click();
   for(const [label,value] of [['Nome del produttore',name],['Paese','Italia'],['Data di fondazione','1980'],['Data di cessazione','1995-06'],['Denominazione storica','Synthetic Company S.p.A.'],['Sede storica','Ivrea'],['Fondatori','Persona sintetica'],['Profilo storico in italiano','Storia sintetica italiana del produttore.\nSecondo paragrafo.'],['Attribuzione del testo','Autore testo sintetico'],['Fonte del testo','https://example.org/company-history'],['Licenza del testo','https://example.org/text-terms'],['URL del logo','https://example.org/synthetic-company-logo.svg'],['Autore del logo','Autore sintetico'],['Licenza o condizioni del logo','Condizioni sintetiche'],['Fonte del logo','https://example.org/logo-source']])await page.getByLabel(label,{exact:true}).fill(value);
@@ -69,6 +65,13 @@ const {chromium}=require('playwright');
   assert(await page.getByRole('region',{name:'Profilo dell’azienda'}).getByRole('link',{name:'Autore testo sintetico',exact:true}).isVisible());
   assert(await page.getByRole('link',{name:'Licenza del testo',exact:true}).isVisible());
   assert(await page.getByRole('img',{name:'Logo di '+name,exact:true}).isVisible());
+  // Local catalog logos remain editable and render from the same origin.
+  const localLogo='/media/synthetic-company-local-logo.svg';
+  await page.route('**'+localLogo,route=>route.fulfill({contentType:'image/svg+xml',body:'<svg xmlns="http://www.w3.org/2000/svg" width="180" height="70"><rect width="180" height="70" fill="white"/><text x="25" y="46" fill="black" font-size="30">LOCAL</text></svg>'}));
+  const localUpdate=await page.request.put(api('/manufacturers/'+maker.id),{data:{name,logo_url:localLogo}});
+  assert.equal(localUpdate.status(),200,await localUpdate.text());
+  await page.waitForFunction(({name,localLogo})=>{const im=[...document.images].find(i=>i.alt==='Logo di '+name);return im?.getAttribute('src')===localLogo&&im.complete&&im.naturalWidth===180;},{name,localLogo});
+
   if(process.env.HHE_MANUFACTURER_SCREENSHOT)await page.screenshot({path:process.env.HHE_MANUFACTURER_SCREENSHOT,fullPage:true});
   assert(await page.getByRole('region',{name:'Fonti del produttore'}).getByRole('link',{name:new RegExp(source.title)}).isVisible());
   await page.locator('.catalog-card').filter({has:page.getByRole('heading',{name:model+'A',exact:true})}).getByRole('button',{name:'Dettagli',exact:true}).click();

@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { computerSources, commercializationSource } from '../src/computer-sources.js';
+import { computerSources, commercializationSource, descriptionCredit } from '../src/computer-sources.js';
 
 test('bibliography includes scoped technical and historical citations once, without claiming verification', () => {
   const root = { id: 1, title: 'Root' }, technical = { id: 2, title: 'Technical document' }, release = { id: 3, title: 'Price document' };
@@ -21,4 +21,19 @@ test('commercialization uses one price citation even when the date citation is f
   assert.equal(commercializationSource({ sources: [{ id: 3, title: 'Without URL' }, dated] }), dated);
   assert.equal(commercializationSource({ sources: [] }), null);
   assert.equal(commercializationSource({}), null);
+});
+
+
+test('description credits follow the source author and actual license version', () => {
+  const url = 'https://chrisacorns.computinghistory.org.uk/Computers/LTMPortable.html';
+  const credit = descriptionCredit({ sources: [{ id: 1, url, author: 'Chris Whytehead' }], description_attribution: { url, license_url: 'https://creativecommons.org/licenses/by-sa/3.0/' } });
+  assert.equal(credit.author, 'Chris Whytehead');
+  assert.equal(credit.license_label, 'CC BY-SA 3.0');
+  const wiki = descriptionCredit({ description_attribution: { url: 'https://it.wikipedia.org/wiki/Acorn', license_url: 'https://creativecommons.org/licenses/by-sa/4.0/' } });
+  assert.equal(wiki.author, 'Collaboratori di Wikipedia');
+  assert.equal(wiki.license_label, 'CC BY-SA 4.0');
+  const other = descriptionCredit({ description_attribution: { url: 'https://wikipedia.org.example.org/', license_url: 'https://example.org/terms' } });
+  assert.equal(other.author, null);
+  assert.equal(other.license_label, 'Licenza del testo');
+  assert.equal(descriptionCredit({}), null);
 });

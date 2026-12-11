@@ -3,6 +3,7 @@ from datetime import date
 from uuid import uuid4
 from typing import Annotated
 import unicodedata
+import re
 
 from fastapi import APIRouter, Depends, HTTPException
 from pydantic import BaseModel, ConfigDict, Field, HttpUrl, StringConstraints, field_validator, model_validator
@@ -163,9 +164,11 @@ class ManufacturerInput(Input):
 
     @field_validator('website','logo_url','logo_source_url','logo_license_url','description_source_url','description_license_url', mode='before')
     @classmethod
-    def valid_website(cls, value):
+    def valid_website(cls, value, info):
         if value is None:
             return None
+        if info.field_name == 'logo_url' and isinstance(value, str) and re.fullmatch(r'/media/[A-Za-z0-9][A-Za-z0-9._-]{0,119}', value):
+            return value
         url = HttpUrl(value)
         if url.username is not None or url.password is not None:
             raise ValueError('URL HTTP(S) senza credenziali richiesto')

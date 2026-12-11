@@ -130,7 +130,15 @@ function descriptor(configs, component, property) {
       return v.component_type === component && v.property_name === property;
     });
     if (!specs.length || specs.some(s => !supported(s))) return null;
-    const texts = specs.map(s => clean(displaySpecification(s).text_value));
+    const texts = specs.map(s => {
+      const v = displaySpecification(s);
+      if (component === 'CPU' && property === 'Architettura') {
+        const bits = finiteNumber(v.numeric_value);
+        if (v.unit === 'bit' && bits !== null && bits > 0) return `${bits} bit`;
+        if (/^(?:non documentata|non determinata)$/i.test(clean(v.text_value))) return '';
+      }
+      return clean(v.text_value);
+    });
     if (texts.some(t => !t || t.length > 200) || new Set(texts.map(key)).size !== 1) return null;
     values.push({ text: texts[0], sources: sources(specs.flatMap(s => s.sources || [])) });
   }
@@ -473,6 +481,36 @@ function descriptorObservation(rule, all, field, label) {
     systemList(title,known,c=>c.descriptors.get(field).text,{intro:scope(known,all.length)+'.',
       notes:sets.length===1?['Caratteristica condivisa dai sistemi elencati.']:[]}))];
 }
+function cpuObservation(rule, all) {
+  const rows = all.filter(c => c.family || c.descriptors.has('CPU:Modello') || c.descriptors.has('CPU:Architettura'));
+  const architectures = rows.map(c => c.descriptors.get('CPU:Architettura')).filter(Boolean);
+  const widths = unique(architectures.map(a => a.text.match(/^(\d+) bit$/)?.[1]).filter(Boolean)).sort((a,b)=>Number(a)-Number(b));
+  const notes = groups(rows.filter(c=>c.family),c=>c.family.text).filter(([,cs])=>cs.length>1)
+    .map(([label,cs])=>`Famiglia ${label} condivisa da ${joined(cs.map(c=>c.label))}.`);
+  for (const [,cs] of groups(rows.filter(c=>c.descriptors.has('CPU:Modello')),c=>key(c.descriptors.get('CPU:Modello').text))) {
+    if (cs.length>1) notes.push(`${joined(cs.map(c=>c.label))} riportano lo stesso modello di CPU: ${cs[0].descriptors.get('CPU:Modello').text}.`);
+  }
+  if (widths.length) notes.push((widths.length===1
+    ? `La classificazione a ${widths[0]} bit indica la larghezza di riferimento per l’elaborazione dei dati.`
+    : `Le classi a ${joined(widths)} bit indicano larghezze di riferimento diverse per l’elaborazione dei dati.`)
+    + ' La larghezza del bus esterno e l’indirizzamento della memoria sono caratteristiche distinte. Il numero di bit non stabilisce da solo la velocità dei sistemi o la compatibilità del software.');
+  if (rows.some(c=>c.family?.text==='Motorola 68000' && c.descriptors.get('CPU:Architettura')?.text==='32 bit'))
+    notes.push('La famiglia Motorola 68000 è spesso descritta come 16/32 bit: qui la classe a 32 bit si riferisce al modello di programmazione, distinto dal bus esterno dei singoli processori.');
+  if (architectures.some(a=>key(a.text)==='decimale'))
+    notes.push('Le architetture decimali hanno un’organizzazione numerica diversa e non vengono assimilate automaticamente alle classi binarie a 8, 16, 32 o 64 bit.');
+  if (architectures.some(a=>/^\d+(?: \/ \d+)+ bit$/.test(a.text)))
+    notes.push('Le larghezze multiple restano distinte: il loro ruolo dipende dalle CPU documentate nella configurazione.');
+  const value = c => {
+    const architecture = c.descriptors.get('CPU:Architettura')?.text;
+    const label = !architecture ? 'architettura non documentata in modo univoco' : key(architecture)==='decimale'
+      ? 'architettura decimale' : /^\d+ bit$/.test(architecture) ? 'architettura a '+architecture : 'architettura riportata: '+architecture;
+    return [c.descriptors.get('CPU:Modello')?.text || (c.family?'':'modello CPU non documentato in modo univoco'), c.family?'famiglia '+c.family.text:'', label].filter(Boolean).join('; ');
+  };
+  const text = `${scope(rows,all.length)}, processori e architetture riportati nelle schede: ${rows.map(c=>c.label+' — '+value(c)).join('; ')}.`
+    + (notes.length?' '+notes.join(' '):'');
+  const evidence = rows.flatMap(c=>[...(c.family?.sources||[]),...(c.descriptors.get('CPU:Modello')?.sources||[]),...(c.descriptors.get('CPU:Architettura')?.sources||[])]);
+  return [observation(rule,rows,all,text,evidence,systemList('Processori e famiglie',rows,value,{notes}))];
+}
 function economicGroups(all) {
   const map = new Map();
   for (const c of all) for (const offer of c.offers) {
@@ -551,19 +589,9 @@ const rules = [
       return [observation(this,known,all,text,known.flatMap(c=>c.contexts[context.id].sources),systemList(context.label,known,
         c=>c.contexts[context.id].text+(c.contexts[context.id].partial?' (dato presente solo in parte delle configurazioni)':''),{notes}))];
     }})),
-  {id:'technical.cpu',category:'technical',priority:86,requires:['reported CPU model or recognized CPU family'],applies:all=>all.filter(c=>c.family||c.descriptors.has('CPU:Modello')).length>=2,
-    generate(all){
-      const known=all.filter(c=>c.family),sets=groups(known,c=>c.family.text);
-      const models=all.filter(c=>c.descriptors.has('CPU:Modello'));
-      if(models.length>=2&&models.length>=known.length&&groups(models,c=>key(c.descriptors.get('CPU:Modello').text)).length===1) return descriptorObservation(this,all,'CPU:Modello','lo stesso modello di CPU');
-      if(known.length<2)return descriptorObservation(this,all,'CPU:Modello','CPU');
-      const text=`${scope(known,all.length)}, le famiglie dei processori riportati sono: ${sets.map(([label,cs])=>joined(cs.map(c=>c.label))+' — '+label).join('; ')}.`
-        + (models.length ? ' Modelli CPU: '+models.map(c=>c.label+' — '+c.descriptors.get('CPU:Modello').text).join('; ')+'.' : '');
-      const listed=all.filter(c=>c.family||c.descriptors.has('CPU:Modello'));
-      return [observation(this,known,all,text,known.flatMap(c=>c.family.sources),systemList('Processori e famiglie',listed,
-        c=>[c.descriptors.get('CPU:Modello')?.text,c.family?'famiglia '+c.family.text:''].filter(Boolean).join('; '),
-        {notes:sets.filter(([,cs])=>cs.length>1).map(([label,cs])=>`Famiglia ${label} condivisa da ${joined(cs.map(c=>c.label))}.`)}))];
-    }},
+  {id:'technical.cpu',category:'technical',priority:86,requires:['reported CPU model, family or architecture in active configurations'],
+    applies:all=>all.filter(c=>c.family||c.descriptors.has('CPU:Modello')||c.descriptors.has('CPU:Architettura')).length>=2,
+    generate(all){return cpuObservation(this,all);}},
   ...[['architecture','CPU:Architettura','architetture',68],['os','Sistema operativo:Nome','indicazioni sul sistema operativo',67],['video','Video:Modalità testo','modalità video testuali',63],['resolution','Video:Risoluzione','risoluzioni video',62],['screen','Video:Schermo','caratteristiche dello schermo',61]].map(([id,field,label,priority])=>({id:'technical.'+id,topic:id==='resolution'||id==='screen'?'technical.video':'technical.'+id,category:'technical',priority,requires:['same reported descriptor in all active configurations'],applies:all=>all.filter(c=>c.descriptors.has(field)).length>=2,generate(all){return descriptorObservation(this,all,field,label);}})),
   {id:'technical.units',category:'technical',priority:52,requires:['multiple incompatible quantity domains'],applies:all=>all.filter(c=>c.metrics.ram).length>=2,
     generate(all){

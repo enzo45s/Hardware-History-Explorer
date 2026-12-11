@@ -1,0 +1,660 @@
+{
+  "release": "catalog-20261211-olympia-lawrie-v2",
+  "base_release": "catalog-20261209-architecture-v1",
+  "researched_on": "2026-12-11",
+  "counts": {
+    "categories": 14,
+    "manufacturers": 163,
+    "markets": 19,
+    "sources": 7603,
+    "computers": 1108,
+    "manufacturer_sources": 360,
+    "computer_aliases": 144,
+    "computer_category": 1111,
+    "computer_images": 915,
+    "computer_sources": 5611,
+    "configurations": 1160,
+    "facts": 1060,
+    "releases": 1131,
+    "reviews": 0,
+    "sales": 0,
+    "fact_sources": 1062,
+    "release_sources": 1881,
+    "review_sources": 0,
+    "sale_sources": 0,
+    "specifications": 10359,
+    "specification_sources": 14103
+  },
+  "external_images": 910,
+  "local_media_files": 5,
+  "image_credits_missing": [
+    40,
+    553,
+    554,
+    637,
+    684,
+    685,
+    715,
+    716,
+    717,
+    756,
+    1118,
+    1120,
+    1134,
+    1135
+  ],
+  "delta": {
+    "computers": 1,
+    "manufacturers": 0,
+    "specifications": 26,
+    "images": 2,
+    "releases": 1,
+    "sources": 7,
+    "facts": 5,
+    "qualified_prices_added": 1
+  },
+  "unchanged_existing_records": "All public table rows are byte-equivalent at column level except Computer 609, Manufacturer 112, Configuration 712/713 and RAM Specification 1899. No rows deleted; all pre-existing images, releases, prices and source records unchanged.",
+  "table_changes": {
+    "manufacturers": {
+      "updated": [
+        [
+          112
+        ]
+      ],
+      "added": [],
+      "removed": []
+    },
+    "sources": {
+      "updated": [],
+      "added": [
+        [
+          8494
+        ],
+        [
+          8500
+        ],
+        [
+          8497
+        ],
+        [
+          8496
+        ],
+        [
+          8499
+        ],
+        [
+          8495
+        ],
+        [
+          8498
+        ]
+      ],
+      "removed": []
+    },
+    "computers": {
+      "updated": [
+        [
+          609
+        ]
+      ],
+      "added": [
+        [
+          1385
+        ]
+      ],
+      "removed": []
+    },
+    "manufacturer_sources": {
+      "updated": [],
+      "added": [
+        [
+          8498,
+          112
+        ],
+        [
+          8385,
+          112
+        ],
+        [
+          8496,
+          112
+        ],
+        [
+          8494,
+          144
+        ],
+        [
+          8495,
+          144
+        ],
+        [
+          8497,
+          112
+        ]
+      ],
+      "removed": []
+    },
+    "computer_category": {
+      "updated": [],
+      "added": [
+        [
+          1385,
+          16
+        ]
+      ],
+      "removed": []
+    },
+    "computer_images": {
+      "updated": [],
+      "added": [
+        [
+          1145
+        ],
+        [
+          1144
+        ]
+      ],
+      "removed": []
+    },
+    "computer_sources": {
+      "updated": [],
+      "added": [
+        [
+          8494,
+          1385
+        ],
+        [
+          8495,
+          1385
+        ],
+        [
+          8498,
+          609
+        ],
+        [
+          8499,
+          1385
+        ],
+        [
+          8443,
+          609
+        ],
+        [
+          8432,
+          1385
+        ],
+        [
+          8500,
+          1385
+        ],
+        [
+          8496,
+          609
+        ],
+        [
+          8385,
+          609
+        ],
+        [
+          8497,
+          609
+        ]
+      ],
+      "removed": []
+    },
+    "configurations": {
+      "updated": [
+        [
+          713
+        ],
+        [
+          712
+        ]
+      ],
+      "added": [
+        [
+          1851
+        ]
+      ],
+      "removed": []
+    },
+    "facts": {
+      "updated": [],
+      "added": [
+        [
+          1092
+        ],
+        [
+          1091
+        ],
+        [
+          1090
+        ],
+        [
+          1093
+        ],
+        [
+          1089
+        ]
+      ],
+      "removed": []
+    },
+    "releases": {
+      "updated": [],
+      "added": [
+        [
+          1914
+        ]
+      ],
+      "removed": []
+    },
+    "fact_sources": {
+      "updated": [],
+      "added": [
+        [
+          8500,
+          1093
+        ],
+        [
+          8494,
+          1089
+        ],
+        [
+          8497,
+          1092
+        ],
+        [
+          8498,
+          1091
+        ],
+        [
+          8495,
+          1090
+        ]
+      ],
+      "removed": []
+    },
+    "release_sources": {
+      "updated": [],
+      "added": [
+        [
+          8500,
+          1914
+        ],
+        [
+          8495,
+          1914
+        ]
+      ],
+      "removed": []
+    },
+    "specifications": {
+      "updated": [
+        [
+          1899
+        ]
+      ],
+      "added": [
+        [
+          13911
+        ],
+        [
+          13914
+        ],
+        [
+          13892
+        ],
+        [
+          13898
+        ],
+        [
+          13895
+        ],
+        [
+          13901
+        ],
+        [
+          13907
+        ],
+        [
+          13904
+        ],
+        [
+          13910
+        ],
+        [
+          13913
+        ],
+        [
+          13891
+        ],
+        [
+          13894
+        ],
+        [
+          13900
+        ],
+        [
+          13897
+        ],
+        [
+          13903
+        ],
+        [
+          13906
+        ],
+        [
+          13912
+        ],
+        [
+          13909
+        ],
+        [
+          13915
+        ],
+        [
+          13893
+        ],
+        [
+          13890
+        ],
+        [
+          13896
+        ],
+        [
+          13899
+        ],
+        [
+          13905
+        ],
+        [
+          13902
+        ],
+        [
+          13908
+        ]
+      ],
+      "removed": []
+    },
+    "specification_sources": {
+      "updated": [],
+      "added": [
+        [
+          8497,
+          13909
+        ],
+        [
+          8497,
+          13915
+        ],
+        [
+          8497,
+          13912
+        ],
+        [
+          8494,
+          13901
+        ],
+        [
+          8494,
+          13895
+        ],
+        [
+          8494,
+          13898
+        ],
+        [
+          8432,
+          13892
+        ],
+        [
+          8497,
+          1897
+        ],
+        [
+          8497,
+          13905
+        ],
+        [
+          8497,
+          13908
+        ],
+        [
+          8494,
+          13894
+        ],
+        [
+          8497,
+          13911
+        ],
+        [
+          8494,
+          13891
+        ],
+        [
+          8497,
+          13914
+        ],
+        [
+          8494,
+          13903
+        ],
+        [
+          8494,
+          13897
+        ],
+        [
+          8494,
+          13900
+        ],
+        [
+          8497,
+          1899
+        ],
+        [
+          8497,
+          13904
+        ],
+        [
+          8497,
+          13910
+        ],
+        [
+          8494,
+          13890
+        ],
+        [
+          8494,
+          13896
+        ],
+        [
+          8497,
+          13907
+        ],
+        [
+          8497,
+          13913
+        ],
+        [
+          8494,
+          13893
+        ],
+        [
+          8494,
+          13899
+        ],
+        [
+          8494,
+          13902
+        ],
+        [
+          8497,
+          1898
+        ],
+        [
+          8497,
+          13906
+        ]
+      ],
+      "removed": []
+    }
+  },
+  "one_use_update_sha256": "6e9eff70fa8adca2c7075d256c882dec31b9860663faf9b798f415c719469b69",
+  "tests": {
+    "one_use_updater_fixtures": "4 passed: repeat with/without marker, user text/photos/specs preservation, ambiguity preflight, full transaction rollback",
+    "manufacturer_navigation": "PASS desktop/mobile, list filters/order, back/forward, nested computer, background revision, report removal",
+    "backend_suite": "854 passed, 4 skipped; two new data tests initially compared decoded dates to strings, corrected to ISO comparisons and rerun: 2 passed. Total verified: 856 passing tests.",
+    "frontend_unit": "100 passed",
+    "frontend_build": "PASS Docker Vite production build; pre-existing chunk-size advisory",
+    "manufacturer_browser": "PASS real PostgreSQL/API, CRUD/profiles/citations/logo, catalog cards, mobile/light/dark",
+    "navigation_browser": "PASS exact return position, browser back/forward, live API updates, manufacturer profile, comparison/deletion and preserved admin drafts; optional native SQL hook not enabled",
+    "manufacturer_navigation_docker": "PASS read-only real built app with synthetic intercepted data",
+    "description_credit_browser": "PASS real LTM detail displays Chris Whytehead and CC BY-SA 3.0",
+    "published_catalog_updater": "already_current_or_personal_data_preserved, no duplicates after private audit removal",
+    "compose": "PASS build and fresh startup on isolated PostgreSQL 16; cloud build uses optional trusted proxy CA, no disabled TLS verification",
+    "api": {
+      "api_details_checked": 1108,
+      "health": "ok",
+      "boss_year_scope": "reference",
+      "lawrie_description_and_photo": "CC BY-SA 3.0",
+      "retired_report_http": 404,
+      "local_media_checked": 5,
+      "release": "catalog-20261211-olympia-lawrie-v1"
+    },
+    "second_boot": "PASS existing catalog retained, 1108 computers after restart, all services healthy"
+  },
+  "limitations": {
+    "boss_photo": "Nessuna immagine identificata con condizioni aperte verificate; ISER richiede consenso per ripubblicare immagini. Non viene sostituita con una foto Olympia People o di una macchina per scrivere.",
+    "boss_price": "I prezzi secondari non documentano un listino univoco della configurazione D/Z80; nessun prezzo inventato.",
+    "lawrie_company": "Nessun logo autonomo, sede, fondatori o date societarie verificabili; campi lasciati ignoti.",
+    "lawrie_bplus": "La fonte documenta l’esistenza della versione B+, ma le specifiche misurate riguardano il Master: nessuna copia indiscriminata dei valori."
+  },
+  "followup_v2": {
+    "release": "catalog-20261211-olympia-lawrie-v2",
+    "base_release": "catalog-20261211-olympia-lawrie-v1",
+    "delta": {
+      "sources": 2,
+      "images": 1,
+      "facts": 1,
+      "qualified_prices_added": 1
+    },
+    "image_license": "CC BY-NC-SA 4.0; specific digitization terms at ISER imprint",
+    "price": {
+      "value": 8000,
+      "currency": "DEM",
+      "kind": "prezzo indicativo (circa)",
+      "source": "https://harzretro.de/sammlung/homecomputer/cpm/olympia-boss/",
+      "configuration": "unspecified, not a confirmed D price",
+      "market": "not documented",
+      "launch_verified": false
+    },
+    "price_source_scope": "price_sources preserved separately from date_sources in primary DB and public export",
+    "lawrie_logo": "LTM mark found in source photo G, user preference pending; no invented corporate logo",
+    "updater_sha256": "6e9eff70fa8adca2c7075d256c882dec31b9860663faf9b798f415c719469b69",
+    "table_changes": {
+      "sources": {
+        "updated": [],
+        "added": [
+          [
+            8499
+          ],
+          [
+            8500
+          ]
+        ]
+      },
+      "computer_images": {
+        "updated": [],
+        "added": [
+          [
+            1145
+          ]
+        ]
+      },
+      "computer_sources": {
+        "updated": [],
+        "added": [
+          [
+            8500,
+            1385
+          ],
+          [
+            8499,
+            1385
+          ]
+        ]
+      },
+      "facts": {
+        "updated": [],
+        "added": [
+          [
+            1093
+          ]
+        ]
+      },
+      "releases": {
+        "updated": [
+          [
+            1914
+          ]
+        ],
+        "added": []
+      },
+      "fact_sources": {
+        "updated": [],
+        "added": [
+          [
+            8500,
+            1093
+          ]
+        ]
+      },
+      "release_sources": {
+        "updated": [],
+        "added": [
+          [
+            8500,
+            1914
+          ]
+        ]
+      }
+    },
+    "counts": {
+      "categories": 14,
+      "manufacturers": 163,
+      "markets": 19,
+      "sources": 7603,
+      "computers": 1108,
+      "manufacturer_sources": 360,
+      "computer_aliases": 144,
+      "computer_category": 1111,
+      "computer_images": 915,
+      "computer_sources": 5611,
+      "configurations": 1160,
+      "facts": 1060,
+      "releases": 1131,
+      "reviews": 0,
+      "sales": 0,
+      "fact_sources": 1062,
+      "release_sources": 1881,
+      "review_sources": 0,
+      "sale_sources": 0,
+      "specifications": 10359,
+      "specification_sources": 14103
+    },
+    "tests": {
+      "release_cleanup_bundle": "78 passed; includes new price_sources summary test",
+      "data_commercial_dates_store_architecture": "41 passed, 1 skipped",
+      "bundle_roundtrip": "12 passed including price_sources whitelist and install persistence",
+      "updater": "6 passed; identity, idempotence, preservation, qualification and rollback",
+      "database": "PostgreSQL: direct full API representation, price/date sources distinct, all public rows compared",
+      "second_apply": "already_applied",
+      "previous_ci": "verify and powershell-syntax pass on v1 commit 3ba7a08; v2 checks will run on push"
+    }
+  },
+  "followup_v3": {
+    "release": "catalog-20261211-olympia-lawrie-v3",
+    "verification": "lawrie-logo-verification-2026-12-11.json",
+    "delta": "One local logo for Manufacturer 112 and one photograph source link. No system data, images, dates or prices changed."
+  }
+}

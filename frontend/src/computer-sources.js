@@ -10,6 +10,20 @@ export function computerSources(computer) {
   return [...sources.values()];
 }
 
+export function descriptionCredit(computer) {
+  const credit = computer.description_attribution;
+  if (!credit) return null;
+  const source = computerSources(computer).find(item => item.url === credit.url);
+  let wikipedia = false;
+  try { wikipedia = /(^|\.)wikipedia\.org$/.test(new URL(credit.url).hostname); } catch { /* Missing or relative source URL. */ }
+  const license = credit.license_url?.match(/^https?:\/\/creativecommons\.org\/licenses\/(by(?:-sa)?)\/(\d\.\d)\/?$/i);
+  return {
+    ...credit,
+    author: source?.author || (wikipedia ? 'Collaboratori di Wikipedia' : null),
+    license_label: license ? `CC ${license[1].toUpperCase()} ${license[2]}` : 'Licenza del testo',
+  };
+}
+
 // One citation per commercialization; prefer documented price evidence when present.
 export function commercializationSource(release) {
   const sources = release.sources || [];

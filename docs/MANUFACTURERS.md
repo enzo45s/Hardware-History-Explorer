@@ -20,7 +20,8 @@ In **Amministrazione → Produttori**, scegli un'azienda oppure premi
 
 - Nome, paese, denominazione storica, sede, fondatori e testo storico italiano.
 - Fondazione e cessazione con precisione `AAAA`, `AAAA-MM` o `AAAA-MM-GG`.
-- Sito web e URL HTTP(S) del logo, autore, condizioni d'uso e pagina della fonte.
+- Sito web, URL HTTP(S) o percorso locale `/media/nomefile` del logo, autore,
+  condizioni d'uso e pagina della fonte.
 - Fonti aziendali, ricercabili fra quelle presenti nella sezione **Fonti**.
 - Autore/attribuzione, fonte e licenza del testo, quando necessari. Se riscrivi
   una descrizione, controlla anche questi campi; le citazioni della scheda
@@ -34,9 +35,12 @@ automaticamente i fatti. Un logo viene mostrato nei colori originali su un
 riquadro bianco, in entrambi i temi; se manca o non è raggiungibile, viene
 usato un segnaposto riconoscibile.
 
-I loghi sono attualmente collegati tramite URL: non vengono scaricati nel
-volume delle fotografie. Backup e trasferimenti conservano URL, attribuzioni
-e fonti, mentre la disponibilità dell'immagine dipende dal sito remoto.
+I loghi possono essere collegati a URL esterni oppure a file locali del volume
+multimediale (`/media/nomefile`). Il logo LTM ridisegnato su fondo bianco è
+incluso nel catalogo distribuito con i crediti della foto sorgente, del ridisegno
+e la licenza CC BY-SA 3.0. Backup e trasferimenti conservano file locali, URL,
+attribuzioni e fonti. La disponibilità dei soli loghi esterni dipende dal sito
+remoto.
 
 ## Aggiornamento del progetto
 
@@ -93,12 +97,15 @@ I nuovi collegamenti alle fonti sono conservati anche nelle riconciliazioni
 e negli snapshot di eliminazione. Un produttore con computer associati non
 può essere eliminato.
 
-## Resoconto dei profili
+## Gestione manuale
 
-In Amministrazione → Produttori, **Scarica resoconto produttori** legge le
-informazioni mancanti e le fonti direttamente dal database. Non riapplica
-una raccolta di dati. L'API è `GET /api/admin/manufacturers/report`.
+La sezione «Stato dei profili» e il download del relativo resoconto sono stati
+rimossi dall’amministrazione, insieme all’endpoint
+`GET /api/admin/manufacturers/report`. La gestione manuale di produttori,
+loghi, descrizioni e fonti rimane disponibile.
 
-Il vecchio pulsante «Completa profili documentati», il relativo endpoint
-di applicazione e i pacchetti offline sono stati ritirati. I loghi, i testi
-e le fonti già importati restano nel database e sono modificabili normalmente.
+Il ritorno da un profilo alla lista pubblica conserva filtri, ordinamento e
+posizione verticale, sia con «Tutti i produttori» sia con Indietro del browser.
+Le schede dei computer aperte dentro un profilo conservano una posizione di
+ritorno distinta da quella della lista dei produttori. La navigazione esplicita
+verso una sezione continua invece a partire dall’alto.

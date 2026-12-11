@@ -50,11 +50,11 @@ def package(tmp_path):
         source=Source(id=91,title='Published manual',author='Original Author',url='https://example.org/manual')
         spec=Specification(id=1234,component_type='CPU',property_name='Modello',text_value='Zilog Z80',
             sources=[source],catalog_details={'clean':True,'private_note':'do-not-publish-this'})
-        c=Computer(id=75,manufacturer=Manufacturer(id=50,name='Public Maker',country='Italia'),
+        c=Computer(id=75,manufacturer=Manufacturer(id=50,name='Public Maker',country='Italia',logo_url='/media/thumb.webp'),
             model_name='Published computer',description='Testo con attribuzione.',sources=[source],
             configurations=[Configuration(variant_name='Scheda tecnica',specifications=[spec])],
             images=[ComputerImage(local_filename='photo.webp',thumbnail_url='/media/thumb.webp',author='Photo Author',license_name='CC BY 4.0',license_url='https://creativecommons.org/licenses/by/4.0/',source_url='https://example.org/photo',is_primary=True)],
-            releases=[Release(market=Market(name='Europa'),release_date=date(1982,1,1),release_precision='year',price=399,currency='GBP',sources=[source])])
+            releases=[Release(market=Market(name='Europa'),release_date=date(1982,1,1),release_precision='year',price=399,currency='GBP',sources=[source],catalog_details={'price_sources':[91]})])
         db.add(c);db.flush()
         fact=Fact(computer_id=c.id,fact_type='Contesto',statement='Public historical context')
         db.add(fact);db.flush()
@@ -106,6 +106,8 @@ def test_first_install_roundtrip_sequences_idempotence_and_attribution(client,tm
         assert install_if_empty(db,photos,root)['status']=='installed'
         c=db.get(Computer,75)
         assert c.manufacturer.name=='Public Maker' and c.releases[0].price==399
+        assert c.manufacturer.logo_url=='/media/thumb.webp' and (photos/'thumb.webp').is_file()
+        assert c.releases[0].catalog_details['price_sources']==[91]
         assert db.get(Specification,1234).text_value=='Zilog Z80'
         assert db.scalar(select(func.count()).select_from(ImportJob))==0
         before=hashes(db);db.rollback()

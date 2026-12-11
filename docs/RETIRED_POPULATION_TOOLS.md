@@ -32,7 +32,7 @@ nei test/CI; Docker le esclude anche dal contesto di build.
 | Catalogo, prezzi, identità e varianti | manutenzione incrementale già condivisa da API, editor e importatori |
 | Importazioni dell'utente | CSV/JSON, Excel prezzi, descrizioni JSON, 1000bit e altre fonti supportate |
 | Fotografie | caricamento e ricerca Commons, compresa la coda automatica |
-| Produttori | CRUD, profili pubblici, loghi/fonti e `GET /api/admin/manufacturers/report` |
+| Produttori | CRUD, profili pubblici, loghi e fonti; resoconto di copertura ritirato |
 | Migrazioni | schema, compatibilità e audit, senza ricreare computer dimostrativi |
 | Backup e ripristino | `tools/Transfer-HheArchive.ps1` e motore di trasferimento |
 | Aggiornamento cambi storici | strumento dedicato e dati offline del confronto |

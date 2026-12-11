@@ -1,0 +1,623 @@
+{
+  "counts": {
+    "categories": {
+      "before": 14,
+      "after": 14
+    },
+    "computer_aliases": {
+      "before": 144,
+      "after": 144
+    },
+    "computer_category": {
+      "before": 1105,
+      "after": 1110
+    },
+    "computer_images": {
+      "before": 908,
+      "after": 913
+    },
+    "computer_sources": {
+      "before": 5588,
+      "after": 5601
+    },
+    "computers": {
+      "before": 1102,
+      "after": 1107
+    },
+    "configurations": {
+      "before": 1149,
+      "after": 1159
+    },
+    "fact_sources": {
+      "before": 1051,
+      "after": 1057
+    },
+    "facts": {
+      "before": 1049,
+      "after": 1055
+    },
+    "manufacturer_sources": {
+      "before": 350,
+      "after": 354
+    },
+    "manufacturers": {
+      "before": 161,
+      "after": 163
+    },
+    "markets": {
+      "before": 19,
+      "after": 19
+    },
+    "release_sources": {
+      "before": 1876,
+      "after": 1879
+    },
+    "releases": {
+      "before": 1127,
+      "after": 1130
+    },
+    "review_sources": {
+      "before": 0,
+      "after": 0
+    },
+    "reviews": {
+      "before": 0,
+      "after": 0
+    },
+    "sale_sources": {
+      "before": 0,
+      "after": 0
+    },
+    "sales": {
+      "before": 0,
+      "after": 0
+    },
+    "sources": {
+      "before": 7529,
+      "after": 7596
+    },
+    "specification_sources": {
+      "before": 11403,
+      "after": 14074
+    },
+    "specifications": {
+      "before": 9138,
+      "after": 10333
+    }
+  },
+  "changed_originals": {
+    "categories": [],
+    "computer_aliases": [],
+    "computer_images": [],
+    "computers": [],
+    "configurations": [],
+    "facts": [],
+    "manufacturers": [],
+    "markets": [],
+    "releases": [],
+    "reviews": [],
+    "sales": [],
+    "sources": [],
+    "specifications": [
+      {
+        "id": 9115,
+        "fields": [
+          "numeric_value",
+          "text_value",
+          "unit"
+        ]
+      },
+      {
+        "id": 9181,
+        "fields": [
+          "property_name"
+        ]
+      },
+      {
+        "id": 9713,
+        "fields": [
+          "numeric_value",
+          "text_value",
+          "unit"
+        ]
+      },
+      {
+        "id": 9735,
+        "fields": [
+          "numeric_value",
+          "text_value",
+          "unit"
+        ]
+      },
+      {
+        "id": 9757,
+        "fields": [
+          "numeric_value",
+          "text_value",
+          "unit"
+        ]
+      },
+      {
+        "id": 10106,
+        "fields": [
+          "property_name"
+        ]
+      },
+      {
+        "id": 10115,
+        "fields": [
+          "property_name"
+        ]
+      },
+      {
+        "id": 10124,
+        "fields": [
+          "property_name"
+        ]
+      },
+      {
+        "id": 10133,
+        "fields": [
+          "property_name"
+        ]
+      },
+      {
+        "id": 10140,
+        "fields": [
+          "property_name"
+        ]
+      },
+      {
+        "id": 10143,
+        "fields": [
+          "property_name"
+        ]
+      },
+      {
+        "id": 10152,
+        "fields": [
+          "property_name"
+        ]
+      },
+      {
+        "id": 10161,
+        "fields": [
+          "property_name"
+        ]
+      },
+      {
+        "id": 10168,
+        "fields": [
+          "property_name"
+        ]
+      },
+      {
+        "id": 10178,
+        "fields": [
+          "property_name"
+        ]
+      },
+      {
+        "id": 10185,
+        "fields": [
+          "property_name"
+        ]
+      },
+      {
+        "id": 10192,
+        "fields": [
+          "property_name"
+        ]
+      },
+      {
+        "id": 10199,
+        "fields": [
+          "property_name"
+        ]
+      },
+      {
+        "id": 10206,
+        "fields": [
+          "property_name"
+        ]
+      },
+      {
+        "id": 10212,
+        "fields": [
+          "property_name"
+        ]
+      },
+      {
+        "id": 10219,
+        "fields": [
+          "property_name"
+        ]
+      },
+      {
+        "id": 10228,
+        "fields": [
+          "property_name"
+        ]
+      },
+      {
+        "id": 10237,
+        "fields": [
+          "property_name"
+        ]
+      },
+      {
+        "id": 10246,
+        "fields": [
+          "property_name"
+        ]
+      },
+      {
+        "id": 10257,
+        "fields": [
+          "property_name"
+        ]
+      },
+      {
+        "id": 10264,
+        "fields": [
+          "property_name"
+        ]
+      },
+      {
+        "id": 10271,
+        "fields": [
+          "property_name"
+        ]
+      },
+      {
+        "id": 10497,
+        "fields": [
+          "numeric_value",
+          "text_value",
+          "unit"
+        ]
+      },
+      {
+        "id": 10511,
+        "fields": [
+          "numeric_value",
+          "text_value",
+          "unit"
+        ]
+      },
+      {
+        "id": 10527,
+        "fields": [
+          "numeric_value",
+          "text_value",
+          "unit"
+        ]
+      },
+      {
+        "id": 10543,
+        "fields": [
+          "numeric_value",
+          "text_value",
+          "unit"
+        ]
+      },
+      {
+        "id": 10561,
+        "fields": [
+          "numeric_value",
+          "text_value",
+          "unit"
+        ]
+      },
+      {
+        "id": 10579,
+        "fields": [
+          "numeric_value",
+          "text_value",
+          "unit"
+        ]
+      },
+      {
+        "id": 10916,
+        "fields": [
+          "numeric_value",
+          "text_value",
+          "unit"
+        ]
+      },
+      {
+        "id": 12279,
+        "fields": [
+          "numeric_value",
+          "text_value",
+          "unit"
+        ]
+      },
+      {
+        "id": 12288,
+        "fields": [
+          "numeric_value",
+          "text_value",
+          "unit"
+        ]
+      },
+      {
+        "id": 12589,
+        "fields": [
+          "property_name"
+        ]
+      },
+      {
+        "id": 12605,
+        "fields": [
+          "property_name"
+        ]
+      },
+      {
+        "id": 12618,
+        "fields": [
+          "property_name"
+        ]
+      },
+      {
+        "id": 12629,
+        "fields": [
+          "property_name"
+        ]
+      },
+      {
+        "id": 12644,
+        "fields": [
+          "property_name"
+        ]
+      },
+      {
+        "id": 12659,
+        "fields": [
+          "property_name"
+        ]
+      },
+      {
+        "id": 12674,
+        "fields": [
+          "property_name"
+        ]
+      }
+    ]
+  },
+  "new_source_statuses": {},
+  "architecture_values": {
+    "8 bit": 658,
+    "32 bit": 276,
+    "16 bit": 181,
+    "8 / 16 bit": 2,
+    "64 bit": 16,
+    "12 bit": 2,
+    "18 bit": 1,
+    "Non documentata": 18,
+    "8 / 32 bit": 1,
+    "Decimale": 3,
+    "4 bit": 1
+  },
+  "unknown_architectures": [
+    {
+      "computer_id": 435,
+      "model": "Epson CM6032",
+      "configuration_id": 534
+    },
+    {
+      "computer_id": 436,
+      "model": "Epson CM6127",
+      "configuration_id": 535
+    },
+    {
+      "computer_id": 1175,
+      "model": "Elea 4001",
+      "configuration_id": 1571
+    },
+    {
+      "computer_id": 1177,
+      "model": "P102",
+      "configuration_id": 1573
+    },
+    {
+      "computer_id": 1178,
+      "model": "P203",
+      "configuration_id": 1574
+    },
+    {
+      "computer_id": 1179,
+      "model": "P602",
+      "configuration_id": 1575
+    },
+    {
+      "computer_id": 1180,
+      "model": "P603",
+      "configuration_id": 1576
+    },
+    {
+      "computer_id": 1184,
+      "model": "Audit 5",
+      "configuration_id": 1578
+    },
+    {
+      "computer_id": 1185,
+      "model": "Audit 7",
+      "configuration_id": 1579
+    },
+    {
+      "computer_id": 1188,
+      "model": "P6060",
+      "configuration_id": 1580
+    },
+    {
+      "computer_id": 1190,
+      "model": "P6040 SBS",
+      "configuration_id": 1582
+    },
+    {
+      "computer_id": 1191,
+      "model": "P6066",
+      "configuration_id": 1583
+    },
+    {
+      "computer_id": 1357,
+      "model": "GPS4",
+      "configuration_id": 1810
+    },
+    {
+      "computer_id": 1194,
+      "model": "BCS 2005",
+      "configuration_id": 1846
+    },
+    {
+      "computer_id": 1195,
+      "model": "BCS 2010",
+      "configuration_id": 1847
+    },
+    {
+      "computer_id": 1196,
+      "model": "BCS 2020",
+      "configuration_id": 1848
+    },
+    {
+      "computer_id": 1199,
+      "model": "BCS 2035",
+      "configuration_id": 1849
+    },
+    {
+      "computer_id": 1277,
+      "model": "M4 40 Modulo",
+      "configuration_id": 1850
+    }
+  ],
+  "base_description_credits_preserved": true,
+  "all_original_images_preserved": true,
+  "all_original_source_links_preserved": true,
+  "date": "2026-12-09",
+  "release": "catalog-20261209-architecture-v1",
+  "base_release": "catalog-20261209-121125-8b017c15",
+  "base_owner_export_sha256": "dd03e022d51651ca5ef730d711d0a8ab9474b296deaab311197420dbf7eb56b5",
+  "description_attributions": 151,
+  "new_computers": 5,
+  "new_manufacturers": 2,
+  "configurations_created_for_previously_empty_sheets": 5,
+  "architecture_fields_primary": 1159,
+  "architecture_fields_auxiliary": 3,
+  "artifact": {
+    "name": "aggiorna-catalogo-architetture.py",
+    "sha256": "ed6cf2495a30ea277ad5d6c029cf0133dd63d745c35d73b2d2aed46735e08fa7",
+    "permanent_application_module": false
+  },
+  "photos": [
+    {
+      "name": "Aquarius",
+      "HTTP": 200,
+      "bytes": 58127
+    },
+    {
+      "name": "Alto",
+      "HTTP": 200,
+      "bytes": 880557
+    },
+    {
+      "name": "Star 8010",
+      "HTTP": 200,
+      "bytes": 30766
+    },
+    {
+      "name": "820",
+      "HTTP": 200,
+      "bytes": 158520
+    },
+    {
+      "name": "6085 (Daybreak)",
+      "HTTP": 200,
+      "bytes": 134349
+    },
+    {
+      "name": "Mattel",
+      "HTTP": 200,
+      "bytes": 70133
+    },
+    {
+      "name": "Xerox",
+      "HTTP": 200,
+      "bytes": 27479
+    }
+  ],
+  "checks": {
+    "sqlite_full": {
+      "passed": 851,
+      "skipped": 4,
+      "excludes": "3 new published-data tests, run separately on the final package"
+    },
+    "sqlite_final_package": {
+      "passed": 15,
+      "includes_new_data_tests": 3
+    },
+    "postgresql_targeted": {
+      "passed": 80
+    },
+    "frontend_unit": {
+      "passed": 94
+    },
+    "frontend_build": "passed; existing chunk size warning",
+    "browser_comparisons": "passed: desktop alignment, mobile stacking, 320/390/768/1440px, both themes, per-system summaries, no writes or AI",
+    "one_use_update": "passed: native vs bus widths; narrative and source preservation; personal values; empty technical sheets; audited/markerless idempotence; ambiguity preflight; atomic rollback",
+    "docker_first_boot": "passed; all public table values equal package",
+    "docker_api": {
+      "all_system_apis_checked": 1107,
+      "local_photos_checked": 5,
+      "new_model_apis": 5,
+      "endpoints": "catalog (also used by timeline), analytics, manufacturers, compare, meta, health",
+      "result": "passed"
+    },
+    "docker_second_boot": "passed; all public table values still equal package",
+    "postgresql_final_data_recheck": {
+      "passed": 4
+    }
+  },
+  "primary_manuals": [
+    {
+      "url": "https://www.nxp.com/docs/en/reference-manual/MC68000UM.pdf",
+      "pages": 189,
+      "sha256": "89b690b1923f8a3cff508567090bcab0bcd07511c2deff8ffa393a08efda18e1"
+    },
+    {
+      "url": "https://www.westerndesigncenter.com/wdc/documentation/w65c816s.pdf",
+      "pages": 55,
+      "sha256": "b9177e1b045d2c8a801d1b23619abb4e5b29b88868fa491df7296dbc0b13447e"
+    },
+    {
+      "url": "https://bitsavers.org/pdf/xerox/6085/Xerox_6085_Flyer_Apr85.pdf",
+      "pages": 2,
+      "publication_precision": "month (April 1985); no invented day",
+      "sha256": "576bb9a9013ee5ac7b60f60fdc9ee8cb863f6103271a86f27afa882d8b754e16"
+    }
+  ],
+  "limits": {
+    "unknown_architectures": 18,
+    "decimal_configurations": 3,
+    "heterogeneous_cpu_configurations": 3,
+    "image_credits_incomplete": [
+      40,
+      553,
+      554,
+      637,
+      684,
+      685,
+      715,
+      716,
+      717,
+      756,
+      1118,
+      1120,
+      1134,
+      1135
+    ],
+    "all_new_specification_source_links": "pending",
+    "native_mac_execution": "not performed from cloud; isolated PostgreSQL/Docker and update fixtures tested",
+    "paid_ai_calls": 0
+  }
+}

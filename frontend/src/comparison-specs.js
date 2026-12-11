@@ -1,5 +1,6 @@
 import { displaySpecification, displayConfigurations } from './catalog-display.js';
 import { memorySpecifications, memoryText } from './ram-display.js';
+import { orderSpecifications } from './specification-order.js';
 
 // Missing values remain unknown; variants and units must never be silently merged.
 export function selectedConfiguration(computer, requested) {
@@ -53,7 +54,12 @@ export function comparisonSpecifications(computer, requested = 'all') {
 }
 
 export function comparisonRows(comparisons) {
-  const rows = [...new Map(comparisons.flatMap(specs => [...specs].map(([key, spec]) => [key, spec.label])))];
+  const rows = orderSpecifications([...new Map(comparisons.flatMap(specs => [...specs].map(([key, spec]) => [key, spec.label])))], ([key]) => {
+    try {
+      const [component_type, property_name] = JSON.parse(key);
+      return { component_type, property_name };
+    } catch { return {}; }
+  });
   const main = JSON.stringify(['RAM', 'Capacità']), options = JSON.stringify(['RAM', 'Opzioni di memoria']);
   const extra = rows.find(([key]) => key === options);
   if (!extra || !rows.some(([key]) => key === main)) return rows;

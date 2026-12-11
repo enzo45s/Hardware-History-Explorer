@@ -1,0 +1,3227 @@
+{
+  "version": "catalog-cpu-architecture-20261209-v1",
+  "sources": {
+    "MOS Technology 6502": {
+      "title": "Wikipedia — MOS Technology 6502",
+      "url": "https://en.wikipedia.org/w/index.php?title=MOS_Technology_6502&oldid=1389263308",
+      "author": "Collaboratori di Wikipedia",
+      "publisher": "Wikipedia",
+      "source_type": "encyclopedia",
+      "access_date": "2026-12-09"
+    },
+    "List of ARM processors": {
+      "title": "Wikipedia — List of ARM processors",
+      "url": "https://en.wikipedia.org/w/index.php?title=List_of_ARM_processors&oldid=1388042688",
+      "author": "Collaboratori di Wikipedia",
+      "publisher": "Wikipedia",
+      "source_type": "encyclopedia",
+      "access_date": "2026-12-09"
+    },
+    "WDC 65C816": {
+      "title": "WDC — W65C816S, microprocessore a 8/16 bit",
+      "url": "https://www.westerndesigncenter.com/wdc/documentation/w65c816s.pdf",
+      "publisher": "Western Design Center",
+      "source_type": "technical_manual",
+      "access_date": "2026-12-09"
+    },
+    "Motorola 6809": {
+      "title": "Wikipedia — Motorola 6809",
+      "url": "https://en.wikipedia.org/w/index.php?title=Motorola_6809&oldid=1389965581",
+      "author": "Collaboratori di Wikipedia",
+      "publisher": "Wikipedia",
+      "source_type": "encyclopedia",
+      "access_date": "2026-12-09"
+    },
+    "Intel 80186": {
+      "title": "Wikipedia — Intel 80186",
+      "url": "https://en.wikipedia.org/w/index.php?title=Intel_80186&oldid=1390338922",
+      "author": "Collaboratori di Wikipedia",
+      "publisher": "Wikipedia",
+      "source_type": "encyclopedia",
+      "access_date": "2026-12-09"
+    },
+    "StrongARM": {
+      "title": "Wikipedia — StrongARM",
+      "url": "https://en.wikipedia.org/w/index.php?title=StrongARM&oldid=1383614744",
+      "author": "Collaboratori di Wikipedia",
+      "publisher": "Wikipedia",
+      "source_type": "encyclopedia",
+      "access_date": "2026-12-09"
+    },
+    "Intel 8086": {
+      "title": "Wikipedia — Intel 8086",
+      "url": "https://en.wikipedia.org/w/index.php?title=Intel_8086&oldid=1390338925",
+      "author": "Collaboratori di Wikipedia",
+      "publisher": "Wikipedia",
+      "source_type": "encyclopedia",
+      "access_date": "2026-12-09"
+    },
+    "NEC V20": {
+      "title": "Wikipedia — NEC V20",
+      "url": "https://en.wikipedia.org/w/index.php?title=NEC_V20&oldid=1390283571",
+      "author": "Collaboratori di Wikipedia",
+      "publisher": "Wikipedia",
+      "source_type": "encyclopedia",
+      "access_date": "2026-12-09"
+    },
+    "Zilog Z80": {
+      "title": "Wikipedia — Zilog Z80",
+      "url": "https://en.wikipedia.org/w/index.php?title=Zilog_Z80&oldid=1390265121",
+      "author": "Collaboratori di Wikipedia",
+      "publisher": "Wikipedia",
+      "source_type": "encyclopedia",
+      "access_date": "2026-12-09"
+    },
+    "Zilog Z180": {
+      "title": "Wikipedia — Zilog Z180",
+      "url": "https://en.wikipedia.org/w/index.php?title=Zilog_Z180&oldid=1334780380",
+      "author": "Collaboratori di Wikipedia",
+      "publisher": "Wikipedia",
+      "source_type": "encyclopedia",
+      "access_date": "2026-12-09"
+    },
+    "Motorola 68000": {
+      "title": "Motorola/NXP — M68000 User’s Manual, modello di programmazione a 32 bit",
+      "url": "https://www.nxp.com/docs/en/reference-manual/MC68000UM.pdf",
+      "publisher": "Motorola / NXP",
+      "source_type": "technical_manual",
+      "access_date": "2026-12-09"
+    },
+    "PowerPC 600": {
+      "title": "Wikipedia — PowerPC 600",
+      "url": "https://en.wikipedia.org/w/index.php?title=PowerPC_600&oldid=1388806483",
+      "author": "Collaboratori di Wikipedia",
+      "publisher": "Wikipedia",
+      "source_type": "encyclopedia",
+      "access_date": "2026-12-09"
+    },
+    "PowerPC 7xx": {
+      "title": "Wikipedia — PowerPC 7xx",
+      "url": "https://en.wikipedia.org/w/index.php?title=PowerPC_7xx&oldid=1386181883",
+      "author": "Collaboratori di Wikipedia",
+      "publisher": "Wikipedia",
+      "source_type": "encyclopedia",
+      "access_date": "2026-12-09"
+    },
+    "DEC Alpha": {
+      "title": "Wikipedia — DEC Alpha",
+      "url": "https://en.wikipedia.org/w/index.php?title=DEC_Alpha&oldid=1389255787",
+      "author": "Collaboratori di Wikipedia",
+      "publisher": "Wikipedia",
+      "source_type": "encyclopedia",
+      "access_date": "2026-12-09"
+    },
+    "Intersil 6100": {
+      "title": "Wikipedia — Intersil 6100",
+      "url": "https://en.wikipedia.org/w/index.php?title=Intersil_6100&oldid=1385014256",
+      "author": "Collaboratori di Wikipedia",
+      "publisher": "Wikipedia",
+      "source_type": "encyclopedia",
+      "access_date": "2026-12-09"
+    },
+    "R2000 microprocessor": {
+      "title": "Wikipedia — R2000 microprocessor",
+      "url": "https://en.wikipedia.org/w/index.php?title=R2000_microprocessor&oldid=1367024586",
+      "author": "Collaboratori di Wikipedia",
+      "publisher": "Wikipedia",
+      "source_type": "encyclopedia",
+      "access_date": "2026-12-09"
+    },
+    "R3000": {
+      "title": "Wikipedia — R3000",
+      "url": "https://en.wikipedia.org/w/index.php?title=R3000&oldid=1387008456",
+      "author": "Collaboratori di Wikipedia",
+      "publisher": "Wikipedia",
+      "source_type": "encyclopedia",
+      "access_date": "2026-12-09"
+    },
+    "VAX": {
+      "title": "Wikipedia — VAX",
+      "url": "https://en.wikipedia.org/w/index.php?title=VAX&oldid=1369686526",
+      "author": "Collaboratori di Wikipedia",
+      "publisher": "Wikipedia",
+      "source_type": "encyclopedia",
+      "access_date": "2026-12-09"
+    },
+    "PDP-1": {
+      "title": "Wikipedia — PDP-1",
+      "url": "https://en.wikipedia.org/w/index.php?title=PDP-1&oldid=1389326174",
+      "author": "Collaboratori di Wikipedia",
+      "publisher": "Wikipedia",
+      "source_type": "encyclopedia",
+      "access_date": "2026-12-09"
+    },
+    "Intel 80286": {
+      "title": "Wikipedia — Intel 80286",
+      "url": "https://en.wikipedia.org/w/index.php?title=Intel_80286&oldid=1390314914",
+      "author": "Collaboratori di Wikipedia",
+      "publisher": "Wikipedia",
+      "source_type": "encyclopedia",
+      "access_date": "2026-12-09"
+    },
+    "I386": {
+      "title": "Wikipedia — I386",
+      "url": "https://en.wikipedia.org/w/index.php?title=I386&oldid=1390333667",
+      "author": "Collaboratori di Wikipedia",
+      "publisher": "Wikipedia",
+      "source_type": "encyclopedia",
+      "access_date": "2026-12-09"
+    },
+    "I486": {
+      "title": "Wikipedia — I486",
+      "url": "https://en.wikipedia.org/w/index.php?title=I486&oldid=1390333337",
+      "author": "Collaboratori di Wikipedia",
+      "publisher": "Wikipedia",
+      "source_type": "encyclopedia",
+      "access_date": "2026-12-09"
+    },
+    "Intel 8080": {
+      "title": "Wikipedia — Intel 8080",
+      "url": "https://en.wikipedia.org/w/index.php?title=Intel_8080&oldid=1390315199",
+      "author": "Collaboratori di Wikipedia",
+      "publisher": "Wikipedia",
+      "source_type": "encyclopedia",
+      "access_date": "2026-12-09"
+    },
+    "HP 9800 series": {
+      "title": "Wikipedia — HP 9800 series",
+      "url": "https://en.wikipedia.org/w/index.php?title=HP_9800_series&oldid=1362289746",
+      "author": "Collaboratori di Wikipedia",
+      "publisher": "Wikipedia",
+      "source_type": "encyclopedia",
+      "access_date": "2026-12-09"
+    },
+    "HP Series 80": {
+      "title": "Wikipedia — HP Series 80",
+      "url": "https://en.wikipedia.org/w/index.php?title=HP_Series_80&oldid=1383596667",
+      "author": "Collaboratori di Wikipedia",
+      "publisher": "Wikipedia",
+      "source_type": "encyclopedia",
+      "access_date": "2026-12-09"
+    },
+    "IBM PALM processor": {
+      "title": "Wikipedia — IBM PALM processor",
+      "url": "https://en.wikipedia.org/w/index.php?title=IBM_PALM_processor&oldid=1329124473",
+      "author": "Collaboratori di Wikipedia",
+      "publisher": "Wikipedia",
+      "source_type": "encyclopedia",
+      "access_date": "2026-12-09"
+    },
+    "IBM ROMP": {
+      "title": "Wikipedia — IBM ROMP",
+      "url": "https://en.wikipedia.org/w/index.php?title=IBM_ROMP&oldid=1329124483",
+      "author": "Collaboratori di Wikipedia",
+      "publisher": "Wikipedia",
+      "source_type": "encyclopedia",
+      "access_date": "2026-12-09"
+    },
+    "Pentium II": {
+      "title": "Wikipedia — Pentium II",
+      "url": "https://en.wikipedia.org/w/index.php?title=Pentium_II&oldid=1389655304",
+      "author": "Collaboratori di Wikipedia",
+      "publisher": "Wikipedia",
+      "source_type": "encyclopedia",
+      "access_date": "2026-12-09"
+    },
+    "Motorola 6800": {
+      "title": "Wikipedia — Motorola 6800",
+      "url": "https://en.wikipedia.org/w/index.php?title=Motorola_6800&oldid=1385660600",
+      "author": "Collaboratori di Wikipedia",
+      "publisher": "Wikipedia",
+      "source_type": "encyclopedia",
+      "access_date": "2026-12-09"
+    },
+    "Pentium (original)": {
+      "title": "Wikipedia — Pentium (original)",
+      "url": "https://en.wikipedia.org/w/index.php?title=Pentium_%28original%29&oldid=1390335111",
+      "author": "Collaboratori di Wikipedia",
+      "publisher": "Wikipedia",
+      "source_type": "encyclopedia",
+      "access_date": "2026-12-09"
+    },
+    "Pentium Pro": {
+      "title": "Wikipedia — Pentium Pro",
+      "url": "https://en.wikipedia.org/w/index.php?title=Pentium_Pro&oldid=1384086501",
+      "author": "Collaboratori di Wikipedia",
+      "publisher": "Wikipedia",
+      "source_type": "encyclopedia",
+      "access_date": "2026-12-09"
+    },
+    "Zilog Z8000": {
+      "title": "Wikipedia — Zilog Z8000",
+      "url": "https://en.wikipedia.org/w/index.php?title=Zilog_Z8000&oldid=1364267201",
+      "author": "Collaboratori di Wikipedia",
+      "publisher": "Wikipedia",
+      "source_type": "encyclopedia",
+      "access_date": "2026-12-09"
+    },
+    "R800": {
+      "title": "Wikipedia — R800",
+      "url": "https://en.wikipedia.org/w/index.php?title=R800&oldid=1368008761",
+      "author": "Collaboratori di Wikipedia",
+      "publisher": "Wikipedia",
+      "source_type": "encyclopedia",
+      "access_date": "2026-12-09"
+    },
+    "PDP-11": {
+      "title": "Wikipedia — PDP-11",
+      "url": "https://en.wikipedia.org/w/index.php?title=PDP-11&oldid=1389547684",
+      "author": "Collaboratori di Wikipedia",
+      "publisher": "Wikipedia",
+      "source_type": "encyclopedia",
+      "access_date": "2026-12-09"
+    },
+    "Sharp PC-1251": {
+      "title": "Wikipedia — Sharp PC-1251",
+      "url": "https://en.wikipedia.org/w/index.php?title=Sharp_PC-1251&oldid=1369556391",
+      "author": "Collaboratori di Wikipedia",
+      "publisher": "Wikipedia",
+      "source_type": "encyclopedia",
+      "access_date": "2026-12-09"
+    },
+    "Sharp PC-1500": {
+      "title": "Wikipedia — Sharp PC-1500",
+      "url": "https://en.wikipedia.org/w/index.php?title=Sharp_PC-1500&oldid=1388859966",
+      "author": "Collaboratori di Wikipedia",
+      "publisher": "Wikipedia",
+      "source_type": "encyclopedia",
+      "access_date": "2026-12-09"
+    },
+    "XScale": {
+      "title": "Wikipedia — XScale",
+      "url": "https://en.wikipedia.org/w/index.php?title=XScale&oldid=1389971361",
+      "author": "Collaboratori di Wikipedia",
+      "publisher": "Wikipedia",
+      "source_type": "encyclopedia",
+      "access_date": "2026-12-09"
+    },
+    "R4000": {
+      "title": "Wikipedia — R4000",
+      "url": "https://en.wikipedia.org/w/index.php?title=R4000&oldid=1385745026",
+      "author": "Collaboratori di Wikipedia",
+      "publisher": "Wikipedia",
+      "source_type": "encyclopedia",
+      "access_date": "2026-12-09"
+    },
+    "SPARC": {
+      "title": "Wikipedia — SPARC",
+      "url": "https://en.wikipedia.org/w/index.php?title=SPARC&oldid=1386184021",
+      "author": "Collaboratori di Wikipedia",
+      "publisher": "Wikipedia",
+      "source_type": "encyclopedia",
+      "access_date": "2026-12-09"
+    },
+    "Intel 8085": {
+      "title": "Wikipedia — Intel 8085",
+      "url": "https://en.wikipedia.org/w/index.php?title=Intel_8085&oldid=1390314596",
+      "author": "Collaboratori di Wikipedia",
+      "publisher": "Wikipedia",
+      "source_type": "encyclopedia",
+      "access_date": "2026-12-09"
+    },
+    "PowerPC G4": {
+      "title": "Wikipedia — PowerPC G4",
+      "url": "https://en.wikipedia.org/w/index.php?title=PowerPC_G4&oldid=1378548861",
+      "author": "Collaboratori di Wikipedia",
+      "publisher": "Wikipedia",
+      "source_type": "encyclopedia",
+      "access_date": "2026-12-09"
+    },
+    "Fairchild F8": {
+      "title": "Wikipedia — Fairchild F8",
+      "url": "https://en.wikipedia.org/w/index.php?title=Fairchild_F8&oldid=1390133056",
+      "author": "Collaboratori di Wikipedia",
+      "publisher": "Wikipedia",
+      "source_type": "encyclopedia",
+      "access_date": "2026-12-09"
+    },
+    "TMS9900": {
+      "title": "Wikipedia — TMS9900",
+      "url": "https://en.wikipedia.org/w/index.php?title=TMS9900&oldid=1390006063",
+      "author": "Collaboratori di Wikipedia",
+      "publisher": "Wikipedia",
+      "source_type": "encyclopedia",
+      "access_date": "2026-12-09"
+    },
+    "Texas Instruments TMS7000": {
+      "title": "Wikipedia — Texas Instruments TMS7000",
+      "url": "https://en.wikipedia.org/w/index.php?title=TMS7000&oldid=1367940412",
+      "author": "Collaboratori di Wikipedia",
+      "publisher": "Wikipedia",
+      "source_type": "encyclopedia",
+      "access_date": "2026-12-09"
+    },
+    "POWER1": {
+      "title": "Wikipedia — POWER1",
+      "url": "https://en.wikipedia.org/w/index.php?title=POWER1&oldid=1385649900",
+      "author": "Collaboratori di Wikipedia",
+      "publisher": "Wikipedia",
+      "source_type": "encyclopedia",
+      "access_date": "2026-12-09"
+    },
+    "Mendocino (microprocessor)": {
+      "title": "Wikipedia — Celeron",
+      "url": "https://en.wikipedia.org/w/index.php?title=Celeron&oldid=1388703485",
+      "author": "Collaboratori di Wikipedia",
+      "publisher": "Wikipedia",
+      "source_type": "encyclopedia",
+      "access_date": "2026-12-09"
+    },
+    "Commodore 128": {
+      "title": "Wikipedia — Commodore 128",
+      "url": "https://en.wikipedia.org/w/index.php?title=Commodore_128&oldid=1382849891",
+      "author": "Collaboratori di Wikipedia",
+      "publisher": "Wikipedia",
+      "source_type": "encyclopedia",
+      "access_date": "2026-12-09"
+    },
+    "6085-flyer": {
+      "title": "Xerox — 6085 Professional Computer System, brochure aprile 1985",
+      "url": "https://bitsavers.org/pdf/xerox/6085/Xerox_6085_Flyer_Apr85.pdf",
+      "publisher": "Xerox",
+      "source_type": "brochure",
+      "access_date": "2026-12-09"
+    },
+    "One Per Desk": {
+      "title": "Wikipedia — One Per Desk",
+      "url": "https://en.wikipedia.org/w/index.php?title=One_Per_Desk&oldid=1337302373",
+      "author": "Collaboratori di Wikipedia",
+      "publisher": "Wikipedia",
+      "source_type": "encyclopedia",
+      "access_date": "2026-12-09"
+    },
+    "Commodore CBM-II": {
+      "title": "Wikipedia — Commodore CBM-II",
+      "url": "https://en.wikipedia.org/w/index.php?title=Commodore_CBM-II&oldid=1336177857",
+      "author": "Collaboratori di Wikipedia",
+      "publisher": "Wikipedia",
+      "source_type": "encyclopedia",
+      "access_date": "2026-12-09"
+    },
+    "HP 9845": {
+      "title": "Wikipedia — HP 9845",
+      "url": "https://en.wikipedia.org/w/index.php?title=HP_9845&oldid=1362441520",
+      "author": "Collaboratori di Wikipedia",
+      "publisher": "Wikipedia",
+      "source_type": "encyclopedia",
+      "access_date": "2026-12-09"
+    },
+    "Sinclair QL": {
+      "title": "Wikipedia — Sinclair QL",
+      "url": "https://en.wikipedia.org/w/index.php?title=Sinclair_QL&oldid=1388076263",
+      "author": "Collaboratori di Wikipedia",
+      "publisher": "Wikipedia",
+      "source_type": "encyclopedia",
+      "access_date": "2026-12-09"
+    },
+    "Macintosh II": {
+      "title": "Wikipedia — Macintosh II",
+      "url": "https://en.wikipedia.org/w/index.php?title=Macintosh_II&oldid=1385479141",
+      "author": "Collaboratori di Wikipedia",
+      "publisher": "Wikipedia",
+      "source_type": "encyclopedia",
+      "access_date": "2026-12-09"
+    },
+    "Olivetti Elea": {
+      "title": "Wikipedia — Olivetti Elea",
+      "url": "https://en.wikipedia.org/w/index.php?title=Olivetti_Elea&oldid=1380570914",
+      "author": "Collaboratori di Wikipedia",
+      "publisher": "Wikipedia",
+      "source_type": "encyclopedia",
+      "access_date": "2026-12-09"
+    },
+    "Programma 101": {
+      "title": "Wikipedia — Programma 101",
+      "url": "https://en.wikipedia.org/w/index.php?title=Programma_101&oldid=1381663974",
+      "author": "Collaboratori di Wikipedia",
+      "publisher": "Wikipedia",
+      "source_type": "encyclopedia",
+      "access_date": "2026-12-09"
+    },
+    "Olivetti Quaderno": {
+      "title": "Wikipedia — Olivetti Quaderno",
+      "url": "https://en.wikipedia.org/w/index.php?title=Olivetti_Quaderno&oldid=1374882243",
+      "author": "Collaboratori di Wikipedia",
+      "publisher": "Wikipedia",
+      "source_type": "encyclopedia",
+      "access_date": "2026-12-09"
+    },
+    "Acorn System": {
+      "title": "Wikipedia — Acorn System",
+      "url": "https://en.wikipedia.org/w/index.php?title=Acorn_System&oldid=1336172423",
+      "author": "Collaboratori di Wikipedia",
+      "publisher": "Wikipedia",
+      "source_type": "encyclopedia",
+      "access_date": "2026-12-09"
+    },
+    "MSX2": {
+      "title": "Wikipedia — MSX",
+      "url": "https://en.wikipedia.org/w/index.php?title=MSX&oldid=1390001025",
+      "author": "Collaboratori di Wikipedia",
+      "publisher": "Wikipedia",
+      "source_type": "encyclopedia",
+      "access_date": "2026-12-09"
+    },
+    "SGI Indy": {
+      "title": "Wikipedia — SGI Indy",
+      "url": "https://en.wikipedia.org/w/index.php?title=SGI_Indy&oldid=1366427643",
+      "author": "Collaboratori di Wikipedia",
+      "publisher": "Wikipedia",
+      "source_type": "encyclopedia",
+      "access_date": "2026-12-09"
+    },
+    "SVI-728": {
+      "title": "Wikipedia — SVI-728",
+      "url": "https://en.wikipedia.org/w/index.php?title=SVI-728&oldid=1370100168",
+      "author": "Collaboratori di Wikipedia",
+      "publisher": "Wikipedia",
+      "source_type": "encyclopedia",
+      "access_date": "2026-12-09"
+    },
+    "SVI-738": {
+      "title": "Wikipedia — SVI-738",
+      "url": "https://en.wikipedia.org/w/index.php?title=SVI-738&oldid=1370100070",
+      "author": "Collaboratori di Wikipedia",
+      "publisher": "Wikipedia",
+      "source_type": "encyclopedia",
+      "access_date": "2026-12-09"
+    },
+    "Mattel Aquarius": {
+      "title": "Wikipedia — Mattel Aquarius",
+      "url": "https://en.wikipedia.org/w/index.php?title=Mattel_Aquarius&oldid=1387510023",
+      "author": "Collaboratori di Wikipedia",
+      "publisher": "Wikipedia",
+      "source_type": "encyclopedia",
+      "access_date": "2026-12-09"
+    },
+    "Xerox Alto": {
+      "title": "Wikipedia — Xerox Alto",
+      "url": "https://en.wikipedia.org/w/index.php?title=Xerox_Alto&oldid=1384240317",
+      "author": "Collaboratori di Wikipedia",
+      "publisher": "Wikipedia",
+      "source_type": "encyclopedia",
+      "access_date": "2026-12-09"
+    },
+    "Xerox Star": {
+      "title": "Wikipedia — Xerox Star",
+      "url": "https://en.wikipedia.org/w/index.php?title=Xerox_Star&oldid=1384843141",
+      "author": "Collaboratori di Wikipedia",
+      "publisher": "Wikipedia",
+      "source_type": "encyclopedia",
+      "access_date": "2026-12-09"
+    },
+    "Xerox 820": {
+      "title": "Wikipedia — Xerox 820",
+      "url": "https://en.wikipedia.org/w/index.php?title=Xerox_820&oldid=1341400092",
+      "author": "Collaboratori di Wikipedia",
+      "publisher": "Wikipedia",
+      "source_type": "encyclopedia",
+      "access_date": "2026-12-09"
+    },
+    "Xerox Daybreak": {
+      "title": "Wikipedia — Xerox Daybreak",
+      "url": "https://en.wikipedia.org/w/index.php?title=Xerox_Daybreak&oldid=1353246955",
+      "author": "Collaboratori di Wikipedia",
+      "publisher": "Wikipedia",
+      "source_type": "encyclopedia",
+      "access_date": "2026-12-09"
+    },
+    "manufacturer-Mattel": {
+      "title": "Wikipedia — Mattel",
+      "url": "https://en.wikipedia.org/w/index.php?title=Mattel&oldid=1390386782",
+      "author": "Collaboratori di Wikipedia",
+      "publisher": "Wikipedia",
+      "source_type": "encyclopedia",
+      "access_date": "2026-12-09"
+    },
+    "manufacturer-Xerox": {
+      "title": "Wikipedia — Xerox",
+      "url": "https://en.wikipedia.org/w/index.php?title=Xerox&oldid=1390388114",
+      "author": "Collaboratori di Wikipedia",
+      "publisher": "Wikipedia",
+      "source_type": "encyclopedia",
+      "access_date": "2026-12-09"
+    },
+    "pc88va": {
+      "title": "Wikipedia — PC-8800シリーズ",
+      "url": "https://ja.wikipedia.org/w/index.php?title=PC-8800%E3%82%B7%E3%83%AA%E3%83%BC%E3%82%BA&oldid=112082588",
+      "publisher": "Wikipedia",
+      "author": "Collaboratori di Wikipedia",
+      "source_type": "encyclopedia",
+      "access_date": "2026-12-09"
+    },
+    "hp2100": {
+      "title": "Wikipedia — HP 2100",
+      "url": "https://en.wikipedia.org/w/index.php?title=HP_2100&oldid=1389039198",
+      "publisher": "Wikipedia",
+      "author": "Collaboratori di Wikipedia",
+      "source_type": "encyclopedia",
+      "access_date": "2026-12-09"
+    }
+  },
+  "processor_rules": [
+    {
+      "processor": "MOS Technology 6502",
+      "bits": [
+        8
+      ],
+      "sources": [
+        "MOS Technology 6502"
+      ]
+    },
+    {
+      "processor": "ARM",
+      "bits": [
+        32
+      ],
+      "sources": [
+        "List of ARM processors"
+      ],
+      "systems": [
+        {
+          "manufacturer": "Acorn",
+          "model": "Acorn A3010"
+        },
+        {
+          "manufacturer": "Acorn",
+          "model": "Acorn A3020"
+        },
+        {
+          "manufacturer": "Acorn",
+          "model": "Acorn A4000"
+        },
+        {
+          "manufacturer": "Acorn",
+          "model": "Acorn A5000 Alpha"
+        },
+        {
+          "manufacturer": "Acorn",
+          "model": "Acorn A5000"
+        },
+        {
+          "manufacturer": "Acorn",
+          "model": "Acorn R140"
+        },
+        {
+          "manufacturer": "Acorn",
+          "model": "Acorn R225"
+        },
+        {
+          "manufacturer": "Acorn",
+          "model": "Acorn R260"
+        },
+        {
+          "manufacturer": "Acorn",
+          "model": "Archimedes 305"
+        },
+        {
+          "manufacturer": "Acorn",
+          "model": "Archimedes 310"
+        },
+        {
+          "manufacturer": "Acorn",
+          "model": "Archimedes 410/1"
+        },
+        {
+          "manufacturer": "Acorn",
+          "model": "Archimedes 420/1"
+        },
+        {
+          "manufacturer": "Acorn",
+          "model": "Archimedes 440"
+        },
+        {
+          "manufacturer": "Acorn",
+          "model": "Archimedes 440/1"
+        },
+        {
+          "manufacturer": "Acorn",
+          "model": "Archimedes 540"
+        },
+        {
+          "manufacturer": "Acorn",
+          "model": "BBC A3000"
+        }
+      ]
+    },
+    {
+      "processor": "ARM / ARM 3",
+      "bits": [
+        32
+      ],
+      "sources": [
+        "List of ARM processors"
+      ]
+    },
+    {
+      "processor": "WDC W65C816 / 65816",
+      "bits": [
+        16
+      ],
+      "sources": [
+        "WDC 65C816"
+      ]
+    },
+    {
+      "processor": "MOS Technology 6502 / 6502A",
+      "bits": [
+        8
+      ],
+      "sources": [
+        "MOS Technology 6502"
+      ]
+    },
+    {
+      "processor": "MOS Technology 6502 / 6502-6809",
+      "bits": [
+        8
+      ],
+      "sources": [
+        "MOS Technology 6502"
+      ]
+    },
+    {
+      "processor": "Motorola MC6809",
+      "bits": [
+        8
+      ],
+      "sources": [
+        "Motorola 6809"
+      ]
+    },
+    {
+      "processor": "MOS Technology 6502 / 6502A / 6809",
+      "bits": [
+        8
+      ],
+      "sources": [
+        "MOS Technology 6502",
+        "Motorola 6809"
+      ]
+    },
+    {
+      "processor": "ARM7500",
+      "bits": [
+        32
+      ],
+      "sources": [
+        "List of ARM processors"
+      ]
+    },
+    {
+      "processor": "GTE G65SC12 / 65C12",
+      "bits": [
+        8
+      ],
+      "sources": [
+        "MOS Technology 6502"
+      ]
+    },
+    {
+      "processor": "GTE G65SC12 / 65C102 / 80186",
+      "bits": [
+        8,
+        16
+      ],
+      "sources": [
+        "Intel 80186",
+        "MOS Technology 6502"
+      ]
+    },
+    {
+      "processor": "GTE G65SC12",
+      "bits": [
+        8
+      ],
+      "sources": [
+        "MOS Technology 6502"
+      ]
+    },
+    {
+      "processor": "GTE G65SC12 / 65C02 / 65C102",
+      "bits": [
+        8
+      ],
+      "sources": [
+        "MOS Technology 6502"
+      ]
+    },
+    {
+      "processor": "Intel StrongARM SA-1110",
+      "bits": [
+        32
+      ],
+      "sources": [
+        "StrongARM"
+      ]
+    },
+    {
+      "processor": "ARM7 / ARM 600",
+      "bits": [
+        32
+      ],
+      "sources": [
+        "List of ARM processors"
+      ]
+    },
+    {
+      "processor": "ARM710a / ARM710",
+      "bits": [
+        32
+      ],
+      "sources": [
+        "List of ARM processors"
+      ]
+    },
+    {
+      "processor": "Intel 8088",
+      "bits": [
+        16
+      ],
+      "sources": [
+        "Intel 8086"
+      ]
+    },
+    {
+      "processor": "NEC V20",
+      "bits": [
+        16
+      ],
+      "sources": [
+        "NEC V20"
+      ]
+    },
+    {
+      "processor": "NEC V40",
+      "bits": [
+        16
+      ],
+      "sources": [
+        "NEC V20"
+      ]
+    },
+    {
+      "processor": "UA880D",
+      "bits": [
+        8
+      ],
+      "sources": [
+        "Zilog Z80"
+      ]
+    },
+    {
+      "processor": "Zilog Z80 / Z80A",
+      "bits": [
+        8
+      ],
+      "sources": [
+        "Zilog Z80"
+      ]
+    },
+    {
+      "processor": "Zilog Z80",
+      "bits": [
+        8
+      ],
+      "sources": [
+        "Zilog Z80"
+      ]
+    },
+    {
+      "processor": "Intel 8086",
+      "bits": [
+        16
+      ],
+      "sources": [
+        "Intel 8086"
+      ]
+    },
+    {
+      "processor": "NEC V30",
+      "bits": [
+        16
+      ],
+      "sources": [
+        "NEC V20"
+      ]
+    },
+    {
+      "processor": "NEC V30 / 8086",
+      "bits": [
+        16
+      ],
+      "sources": [
+        "Intel 8086",
+        "NEC V20"
+      ]
+    },
+    {
+      "processor": "Zilog Z8S180",
+      "bits": [
+        8
+      ],
+      "sources": [
+        "Zilog Z180"
+      ]
+    },
+    {
+      "processor": "Zilog Z80A",
+      "bits": [
+        8
+      ],
+      "sources": [
+        "Zilog Z80"
+      ]
+    },
+    {
+      "processor": "WDC W65C02",
+      "bits": [
+        8
+      ],
+      "sources": [
+        "MOS Technology 6502"
+      ]
+    },
+    {
+      "processor": "WDC W65C816",
+      "bits": [
+        16
+      ],
+      "sources": [
+        "WDC 65C816"
+      ]
+    },
+    {
+      "processor": "Motorola MC68000",
+      "bits": [
+        32
+      ],
+      "sources": [
+        "Motorola 68000"
+      ]
+    },
+    {
+      "processor": "Motorola MC68040",
+      "bits": [
+        32
+      ],
+      "sources": [
+        "Motorola 68000"
+      ]
+    },
+    {
+      "processor": "Motorola MC68030",
+      "bits": [
+        32
+      ],
+      "sources": [
+        "Motorola 68000"
+      ]
+    },
+    {
+      "processor": "Motorola MC68020PMMU",
+      "bits": [
+        32
+      ],
+      "sources": [
+        "Motorola 68000"
+      ]
+    },
+    {
+      "processor": "Motorola MC68020HMMU",
+      "bits": [
+        32
+      ],
+      "sources": [
+        "Motorola 68000"
+      ]
+    },
+    {
+      "processor": "IBM PowerPC 601",
+      "bits": [
+        32
+      ],
+      "sources": [
+        "PowerPC 600"
+      ]
+    },
+    {
+      "processor": "IBM PowerPC 750",
+      "bits": [
+        32
+      ],
+      "sources": [
+        "PowerPC 7xx"
+      ]
+    },
+    {
+      "processor": "MOS Technology 6502 / 6502C",
+      "bits": [
+        8
+      ],
+      "sources": [
+        "MOS Technology 6502"
+      ]
+    },
+    {
+      "processor": "Z80A",
+      "bits": [
+        8
+      ],
+      "sources": [
+        "Zilog Z80"
+      ]
+    },
+    {
+      "processor": "Motorola MC6809E",
+      "bits": [
+        8
+      ],
+      "sources": [
+        "Motorola 6809"
+      ]
+    },
+    {
+      "processor": "Motorola MC68EC020",
+      "bits": [
+        32
+      ],
+      "sources": [
+        "Motorola 68000"
+      ]
+    },
+    {
+      "processor": "Motorola MC68EC030",
+      "bits": [
+        32
+      ],
+      "sources": [
+        "Motorola 68000"
+      ]
+    },
+    {
+      "processor": "MOS Technology 7501",
+      "bits": [
+        8
+      ],
+      "sources": [
+        "MOS Technology 6502"
+      ]
+    },
+    {
+      "processor": "MOS Technology 8502",
+      "bits": [
+        8
+      ],
+      "sources": [
+        "MOS Technology 6502"
+      ]
+    },
+    {
+      "processor": "MOS Technology 6510",
+      "bits": [
+        8
+      ],
+      "sources": [
+        "MOS Technology 6502"
+      ]
+    },
+    {
+      "processor": "DEC Alpha 21064",
+      "bits": [
+        64
+      ],
+      "sources": [
+        "DEC Alpha"
+      ]
+    },
+    {
+      "processor": "Harris HD-6120",
+      "bits": [
+        12
+      ],
+      "sources": [
+        "Intersil 6100"
+      ]
+    },
+    {
+      "processor": "MIPS R2000",
+      "bits": [
+        32
+      ],
+      "sources": [
+        "R2000 microprocessor"
+      ]
+    },
+    {
+      "processor": "MIPS R3000A",
+      "bits": [
+        32
+      ],
+      "sources": [
+        "R3000"
+      ]
+    },
+    {
+      "processor": "DEC DC341",
+      "bits": [
+        32
+      ],
+      "sources": [
+        "VAX"
+      ]
+    },
+    {
+      "processor": "DEC KD32-A",
+      "bits": [
+        32
+      ],
+      "sources": [
+        "VAX"
+      ]
+    },
+    {
+      "processor": "DEC MicroVAX 78032",
+      "bits": [
+        32
+      ],
+      "sources": [
+        "VAX"
+      ]
+    },
+    {
+      "processor": "DEC PDP-1",
+      "bits": [
+        18
+      ],
+      "sources": [
+        "PDP-1"
+      ]
+    },
+    {
+      "processor": "DEC KA785",
+      "bits": [
+        32
+      ],
+      "sources": [
+        "VAX"
+      ]
+    },
+    {
+      "processor": "Intel 80286",
+      "bits": [
+        16
+      ],
+      "sources": [
+        "Intel 80286"
+      ]
+    },
+    {
+      "processor": "Intel 80386SX",
+      "bits": [
+        32
+      ],
+      "sources": [
+        "I386"
+      ]
+    },
+    {
+      "processor": "Intel 80486",
+      "bits": [
+        32
+      ],
+      "sources": [
+        "I486"
+      ]
+    },
+    {
+      "processor": "Motorola MC6809E / 8088 / 68B09E",
+      "bits": [
+        8,
+        16
+      ],
+      "sources": [
+        "Intel 8086",
+        "Motorola 6809"
+      ]
+    },
+    {
+      "processor": "Motorola MC6809 / 68B09",
+      "bits": [
+        8
+      ],
+      "sources": [
+        "Motorola 6809"
+      ]
+    },
+    {
+      "processor": "Intel 80386",
+      "bits": [
+        32
+      ],
+      "sources": [
+        "I386"
+      ]
+    },
+    {
+      "processor": "Intel 8080",
+      "bits": [
+        8
+      ],
+      "sources": [
+        "Intel 8080"
+      ]
+    },
+    {
+      "processor": "NEC V20 / NEC V20H",
+      "bits": [
+        16
+      ],
+      "sources": [
+        "NEC V20"
+      ]
+    },
+    {
+      "processor": "Hewlett-Packard HP-09825-67907",
+      "bits": [
+        16
+      ],
+      "sources": [
+        "HP 9800 series"
+      ]
+    },
+    {
+      "processor": "Intel StrongARM SA-1110 / StrongARM",
+      "bits": [
+        32
+      ],
+      "sources": [
+        "StrongARM"
+      ]
+    },
+    {
+      "processor": "HP Capricorn",
+      "bits": [
+        8
+      ],
+      "sources": [
+        "HP Series 80"
+      ]
+    },
+    {
+      "processor": "IBM PALM",
+      "bits": [
+        16
+      ],
+      "sources": [
+        "IBM PALM processor"
+      ]
+    },
+    {
+      "processor": "IBM ROMP",
+      "bits": [
+        32
+      ],
+      "sources": [
+        "IBM ROMP"
+      ]
+    },
+    {
+      "processor": "Intel Pentium II",
+      "bits": [
+        32
+      ],
+      "sources": [
+        "Pentium II"
+      ]
+    },
+    {
+      "processor": "IBM PowerPC 603",
+      "bits": [
+        32
+      ],
+      "sources": [
+        "PowerPC 600"
+      ]
+    },
+    {
+      "processor": "Motorola MC6803",
+      "bits": [
+        8
+      ],
+      "sources": [
+        "Motorola 6800"
+      ]
+    },
+    {
+      "processor": "Motorola MC6800",
+      "bits": [
+        8
+      ],
+      "sources": [
+        "Motorola 6800"
+      ]
+    },
+    {
+      "processor": "NEC μPD780C-1",
+      "bits": [
+        8
+      ],
+      "sources": [
+        "Zilog Z80"
+      ]
+    },
+    {
+      "processor": "NEC µPD70008",
+      "bits": [
+        8
+      ],
+      "sources": [
+        "Zilog Z80"
+      ]
+    },
+    {
+      "processor": "NEC μPD8086",
+      "bits": [
+        16
+      ],
+      "sources": [
+        "Intel 8086"
+      ]
+    },
+    {
+      "processor": "Intel 80486SX",
+      "bits": [
+        32
+      ],
+      "sources": [
+        "I486"
+      ]
+    },
+    {
+      "processor": "Intel 8086-2",
+      "bits": [
+        16
+      ],
+      "sources": [
+        "Intel 8086"
+      ]
+    },
+    {
+      "processor": "Intel 80486DX2",
+      "bits": [
+        32
+      ],
+      "sources": [
+        "I486"
+      ]
+    },
+    {
+      "processor": "Intel 80486DX",
+      "bits": [
+        32
+      ],
+      "sources": [
+        "I486"
+      ]
+    },
+    {
+      "processor": "Intel Pentium",
+      "bits": [
+        32
+      ],
+      "sources": [
+        "Pentium (original)"
+      ],
+      "systems": [
+        {
+          "manufacturer": "NEC",
+          "model": "PC-9821Cx3"
+        },
+        {
+          "manufacturer": "NEC",
+          "model": "PC-9821Nr15"
+        },
+        {
+          "manufacturer": "NEC",
+          "model": "PC-9821V13"
+        },
+        {
+          "manufacturer": "NEC",
+          "model": "PC-9821V20"
+        },
+        {
+          "manufacturer": "NEC",
+          "model": "PC-9821Xa16"
+        },
+        {
+          "manufacturer": "Olivetti",
+          "model": "Echos P75"
+        },
+        {
+          "manufacturer": "Olivetti",
+          "model": "Envision P75"
+        }
+      ]
+    },
+    {
+      "processor": "Intel Pentium MMX",
+      "bits": [
+        32
+      ],
+      "sources": [
+        "Pentium (original)"
+      ]
+    },
+    {
+      "processor": "Intel Pentium Pro",
+      "bits": [
+        32
+      ],
+      "sources": [
+        "Pentium Pro"
+      ]
+    },
+    {
+      "processor": "NEC V50",
+      "bits": [
+        16
+      ],
+      "sources": [
+        "NEC V20"
+      ]
+    },
+    {
+      "processor": "Intel 8088 / 80C88",
+      "bits": [
+        16
+      ],
+      "sources": [
+        "Intel 8086"
+      ]
+    },
+    {
+      "processor": "Zilog Z8001",
+      "bits": [
+        16
+      ],
+      "sources": [
+        "Zilog Z8000"
+      ]
+    },
+    {
+      "processor": "Zilog Z8001 / Zilog Z8001B",
+      "bits": [
+        16
+      ],
+      "sources": [
+        "Zilog Z8000"
+      ]
+    },
+    {
+      "processor": "ASCII R800",
+      "bits": [
+        16
+      ],
+      "sources": [
+        "R800"
+      ]
+    },
+    {
+      "processor": "Zilog Z84C015",
+      "bits": [
+        8
+      ],
+      "sources": [
+        "Zilog Z180"
+      ]
+    },
+    {
+      "processor": "Intel 80186",
+      "bits": [
+        16
+      ],
+      "sources": [
+        "Intel 80186"
+      ]
+    },
+    {
+      "processor": "Sharp LH0080A",
+      "bits": [
+        8
+      ],
+      "sources": [
+        "Zilog Z80"
+      ]
+    },
+    {
+      "processor": "DEC T11",
+      "bits": [
+        16
+      ],
+      "sources": [
+        "PDP-11"
+      ]
+    },
+    {
+      "processor": "Zilog Z80 / Z80B",
+      "bits": [
+        8
+      ],
+      "sources": [
+        "Zilog Z80"
+      ]
+    },
+    {
+      "processor": "Zilog Z80 / LH-0080",
+      "bits": [
+        8
+      ],
+      "sources": [
+        "Zilog Z80"
+      ]
+    },
+    {
+      "processor": "Sharp SC61860",
+      "bits": [
+        8
+      ],
+      "sources": [
+        "Sharp PC-1251"
+      ]
+    },
+    {
+      "processor": "Sharp LH5801",
+      "bits": [
+        8
+      ],
+      "sources": [
+        "Sharp PC-1500"
+      ]
+    },
+    {
+      "processor": "Intel XScale PXA250",
+      "bits": [
+        32
+      ],
+      "sources": [
+        "XScale"
+      ]
+    },
+    {
+      "processor": "Intel XScale PXA270",
+      "bits": [
+        32
+      ],
+      "sources": [
+        "XScale"
+      ]
+    },
+    {
+      "processor": "Intel XScale PXA255",
+      "bits": [
+        32
+      ],
+      "sources": [
+        "XScale"
+      ]
+    },
+    {
+      "processor": "MIPS R4000",
+      "bits": [
+        64
+      ],
+      "sources": [
+        "R4000"
+      ]
+    },
+    {
+      "processor": "MIPS R4400",
+      "bits": [
+        64
+      ],
+      "sources": [
+        "R4000"
+      ]
+    },
+    {
+      "processor": "MIPS R3000",
+      "bits": [
+        32
+      ],
+      "sources": [
+        "R3000"
+      ]
+    },
+    {
+      "processor": "MIPS R4600",
+      "bits": [
+        64
+      ],
+      "sources": [
+        "R4000"
+      ]
+    },
+    {
+      "processor": "MIPS R5000",
+      "bits": [
+        64
+      ],
+      "sources": [
+        "R4000"
+      ]
+    },
+    {
+      "processor": "Motorola MC68020",
+      "bits": [
+        32
+      ],
+      "sources": [
+        "Motorola 68000"
+      ]
+    },
+    {
+      "processor": "Zilog Z80 / D780C",
+      "bits": [
+        8
+      ],
+      "sources": [
+        "Zilog Z80"
+      ]
+    },
+    {
+      "processor": "Motorola MC68020FPU",
+      "bits": [
+        32
+      ],
+      "sources": [
+        "Motorola 68000"
+      ]
+    },
+    {
+      "processor": "Sun SPARC v7",
+      "bits": [
+        32
+      ],
+      "sources": [
+        "SPARC"
+      ]
+    },
+    {
+      "processor": "Sun SPARC v7 / SPARC mbus",
+      "bits": [
+        32
+      ],
+      "sources": [
+        "SPARC"
+      ]
+    },
+    {
+      "processor": "Motorola MC68010",
+      "bits": [
+        32
+      ],
+      "sources": [
+        "Motorola 68000"
+      ]
+    },
+    {
+      "processor": "Sun SPARC v8",
+      "bits": [
+        32
+      ],
+      "sources": [
+        "SPARC"
+      ]
+    },
+    {
+      "processor": "6502B",
+      "bits": [
+        8
+      ],
+      "sources": [
+        "MOS Technology 6502"
+      ]
+    },
+    {
+      "processor": "6509",
+      "bits": [
+        8
+      ],
+      "sources": [
+        "MOS Technology 6502"
+      ]
+    },
+    {
+      "processor": "MOS Technology 6509",
+      "bits": [
+        8
+      ],
+      "sources": [
+        "MOS Technology 6502"
+      ]
+    },
+    {
+      "processor": "6301",
+      "bits": [
+        8
+      ],
+      "sources": [
+        "Motorola 6800"
+      ]
+    },
+    {
+      "processor": "68030",
+      "bits": [
+        32
+      ],
+      "sources": [
+        "Motorola 68000"
+      ]
+    },
+    {
+      "processor": "80C88",
+      "bits": [
+        16
+      ],
+      "sources": [
+        "Intel 8086"
+      ]
+    },
+    {
+      "processor": "68000",
+      "bits": [
+        32
+      ],
+      "sources": [
+        "Motorola 68000"
+      ]
+    },
+    {
+      "processor": "Intel 8080 / 8080A",
+      "bits": [
+        8
+      ],
+      "sources": [
+        "Intel 8080"
+      ]
+    },
+    {
+      "processor": "Zilog Z8000 / Z8001",
+      "bits": [
+        16
+      ],
+      "sources": [
+        "Zilog Z8000"
+      ]
+    },
+    {
+      "processor": "Intel 80486SX / 486",
+      "bits": [
+        32
+      ],
+      "sources": [
+        "I486"
+      ]
+    },
+    {
+      "processor": "Intel 80486DX4",
+      "bits": [
+        32
+      ],
+      "sources": [
+        "I486"
+      ]
+    },
+    {
+      "processor": "Intel 80486 / Intel 80486DX",
+      "bits": [
+        32
+      ],
+      "sources": [
+        "I486"
+      ]
+    },
+    {
+      "processor": "Intel 80386SL / 386SLC",
+      "bits": [
+        32
+      ],
+      "sources": [
+        "I386"
+      ]
+    },
+    {
+      "processor": "Intel 80486SL",
+      "bits": [
+        32
+      ],
+      "sources": [
+        "I486"
+      ]
+    },
+    {
+      "processor": "NEC 8080",
+      "bits": [
+        8
+      ],
+      "sources": [
+        "Intel 8080"
+      ]
+    },
+    {
+      "processor": "80C85",
+      "bits": [
+        8
+      ],
+      "sources": [
+        "Intel 8085"
+      ]
+    },
+    {
+      "processor": "8088",
+      "bits": [
+        16
+      ],
+      "sources": [
+        "Intel 8086"
+      ]
+    },
+    {
+      "processor": "8086",
+      "bits": [
+        16
+      ],
+      "sources": [
+        "Intel 8086"
+      ]
+    },
+    {
+      "processor": "80286",
+      "bits": [
+        16
+      ],
+      "sources": [
+        "Intel 80286"
+      ]
+    },
+    {
+      "processor": "286",
+      "bits": [
+        16
+      ],
+      "sources": [
+        "Intel 80286"
+      ]
+    },
+    {
+      "processor": "V30",
+      "bits": [
+        16
+      ],
+      "sources": [
+        "NEC V20"
+      ]
+    },
+    {
+      "processor": "486SX",
+      "bits": [
+        32
+      ],
+      "sources": [
+        "I486"
+      ]
+    },
+    {
+      "processor": "486DX2",
+      "bits": [
+        32
+      ],
+      "sources": [
+        "I486"
+      ]
+    },
+    {
+      "processor": "80386",
+      "bits": [
+        32
+      ],
+      "sources": [
+        "I386"
+      ]
+    },
+    {
+      "processor": "80386DX",
+      "bits": [
+        32
+      ],
+      "sources": [
+        "I386"
+      ]
+    },
+    {
+      "processor": "386DX",
+      "bits": [
+        32
+      ],
+      "sources": [
+        "I386"
+      ]
+    },
+    {
+      "processor": "MIPS R4000PC",
+      "bits": [
+        64
+      ],
+      "sources": [
+        "R4000"
+      ]
+    },
+    {
+      "processor": "AMD 386SXLV",
+      "bits": [
+        32
+      ],
+      "sources": [
+        "I386"
+      ]
+    },
+    {
+      "processor": "Pentium",
+      "bits": [
+        32
+      ],
+      "sources": [
+        "Pentium (original)"
+      ],
+      "systems": [
+        {
+          "manufacturer": "Olivetti",
+          "model": "LSX 5000"
+        }
+      ]
+    },
+    {
+      "processor": "80386SX",
+      "bits": [
+        32
+      ],
+      "sources": [
+        "I386"
+      ]
+    },
+    {
+      "processor": "PowerPC 750",
+      "bits": [
+        32
+      ],
+      "sources": [
+        "PowerPC 7xx"
+      ]
+    },
+    {
+      "processor": "PowerPC 7400",
+      "bits": [
+        32
+      ],
+      "sources": [
+        "PowerPC G4"
+      ]
+    },
+    {
+      "processor": "PowerPC G4",
+      "bits": [
+        32
+      ],
+      "sources": [
+        "PowerPC G4"
+      ]
+    },
+    {
+      "processor": "PowerPC 7410",
+      "bits": [
+        32
+      ],
+      "sources": [
+        "PowerPC G4"
+      ]
+    },
+    {
+      "processor": "Rockwell 6512AP / MOS Technology 6502",
+      "bits": [
+        8
+      ],
+      "sources": [
+        "MOS Technology 6502"
+      ]
+    },
+    {
+      "processor": "Rockwell 6502AP / MOS Technology 6502",
+      "bits": [
+        8
+      ],
+      "sources": [
+        "MOS Technology 6502"
+      ]
+    },
+    {
+      "processor": "NEC V33",
+      "bits": [
+        16
+      ],
+      "sources": [
+        "NEC V20"
+      ]
+    },
+    {
+      "processor": "DEC KA780",
+      "bits": [
+        32
+      ],
+      "sources": [
+        "VAX"
+      ]
+    },
+    {
+      "processor": "DEC KA750",
+      "bits": [
+        32
+      ],
+      "sources": [
+        "VAX"
+      ]
+    },
+    {
+      "processor": "Intel 8085A",
+      "bits": [
+        8
+      ],
+      "sources": [
+        "Intel 8085"
+      ]
+    },
+    {
+      "processor": "Intel 80386SL",
+      "bits": [
+        32
+      ],
+      "sources": [
+        "I386"
+      ]
+    },
+    {
+      "processor": "Fairchild F8",
+      "bits": [
+        8
+      ],
+      "sources": [
+        "Fairchild F8"
+      ]
+    },
+    {
+      "processor": "Z80",
+      "bits": [
+        8
+      ],
+      "sources": [
+        "Zilog Z80"
+      ]
+    },
+    {
+      "processor": "U880",
+      "bits": [
+        8
+      ],
+      "sources": [
+        "Zilog Z80"
+      ]
+    },
+    {
+      "processor": "UA880",
+      "bits": [
+        8
+      ],
+      "sources": [
+        "Zilog Z80"
+      ]
+    },
+    {
+      "processor": "Intel 8080A",
+      "bits": [
+        8
+      ],
+      "sources": [
+        "Intel 8080"
+      ]
+    },
+    {
+      "processor": "Texas Instruments TMS9900",
+      "bits": [
+        16
+      ],
+      "sources": [
+        "TMS9900"
+      ]
+    },
+    {
+      "processor": "Texas Instruments TMS70C20",
+      "bits": [
+        8
+      ],
+      "sources": [
+        "Texas Instruments TMS7000"
+      ]
+    },
+    {
+      "processor": "Texas Instruments TMS70C46",
+      "bits": [
+        8
+      ],
+      "sources": [
+        "Texas Instruments TMS7000"
+      ]
+    },
+    {
+      "processor": "Intel 80C286",
+      "bits": [
+        16
+      ],
+      "sources": [
+        "Intel 80286"
+      ]
+    },
+    {
+      "processor": "Intel 80486SX / 486DX / 486DX2",
+      "bits": [
+        32
+      ],
+      "sources": [
+        "I486"
+      ]
+    },
+    {
+      "processor": "IBM POWER1",
+      "bits": [
+        32
+      ],
+      "sources": [
+        "POWER1"
+      ]
+    },
+    {
+      "processor": "DEC Alpha 21064A",
+      "bits": [
+        64
+      ],
+      "sources": [
+        "DEC Alpha"
+      ]
+    },
+    {
+      "processor": "Intel 8088-2",
+      "bits": [
+        16
+      ],
+      "sources": [
+        "Intel 8086"
+      ]
+    },
+    {
+      "processor": "PowerPC 603e",
+      "bits": [
+        32
+      ],
+      "sources": [
+        "PowerPC 600"
+      ]
+    },
+    {
+      "processor": "Intel Celeron",
+      "bits": [
+        32
+      ],
+      "sources": [
+        "Mendocino (microprocessor)"
+      ],
+      "systems": [
+        {
+          "manufacturer": "NEC",
+          "model": "PC-9821Ra333"
+        }
+      ]
+    },
+    {
+      "processor": "8510 / Zilog Z80",
+      "bits": [
+        8
+      ],
+      "sources": [
+        "Commodore 128"
+      ],
+      "systems": [
+        {
+          "manufacturer": "Commodore",
+          "model": "Commodore 128"
+        },
+        {
+          "manufacturer": "Commodore",
+          "model": "Commodore 128DCR"
+        },
+        {
+          "manufacturer": "Commodore",
+          "model": "Commodore 128D"
+        }
+      ]
+    },
+    {
+      "processor": "NEC μPD9002",
+      "bits": [
+        16
+      ],
+      "sources": [
+        "pc88va"
+      ],
+      "systems": [
+        {
+          "manufacturer": "NEC",
+          "model": "PC-88VA"
+        },
+        {
+          "manufacturer": "NEC",
+          "model": "PC-88VA2"
+        }
+      ]
+    }
+  ],
+  "unresolved_processors": [
+    {
+      "processor": "MOS Technology Micro 8",
+      "unknown_tokens": [
+        "MOS Technology Micro 8"
+      ],
+      "systems": [
+        {
+          "manufacturer": "Olivetti",
+          "model": "Audit 5"
+        }
+      ]
+    }
+  ],
+  "system_rules": [
+    {
+      "manufacturer": "British Telecom Business Systems",
+      "model": "Merlin M1800 Tonto",
+      "bits": [
+        32
+      ],
+      "text": null,
+      "sources": [
+        "One Per Desk",
+        "Motorola 68000"
+      ],
+      "evidence": "Derivato One Per Desk, processore MC68008: architettura di programmazione a 32 bit, bus esterno a 8 bit."
+    },
+    {
+      "manufacturer": "Commodore",
+      "model": "B128",
+      "bits": [
+        8
+      ],
+      "text": null,
+      "sources": [
+        "Commodore CBM-II"
+      ],
+      "evidence": "Famiglia CBM-II, CPU MOS 6509 a 8 bit; non la scheda opzionale 8088."
+    },
+    {
+      "manufacturer": "Commodore",
+      "model": "B256",
+      "bits": [
+        8
+      ],
+      "text": null,
+      "sources": [
+        "Commodore CBM-II"
+      ],
+      "evidence": "Famiglia CBM-II, CPU MOS 6509 a 8 bit; non la scheda opzionale 8088."
+    },
+    {
+      "manufacturer": "Commodore",
+      "model": "B500",
+      "bits": [
+        8
+      ],
+      "text": null,
+      "sources": [
+        "Commodore CBM-II"
+      ],
+      "evidence": "Famiglia CBM-II, CPU MOS 6509 a 8 bit; non la scheda opzionale 8088."
+    },
+    {
+      "manufacturer": "Commodore",
+      "model": "CBM 620",
+      "bits": [
+        8
+      ],
+      "text": null,
+      "sources": [
+        "Commodore CBM-II"
+      ],
+      "evidence": "Famiglia CBM-II, CPU MOS 6509 a 8 bit; non la scheda opzionale 8088."
+    },
+    {
+      "manufacturer": "Commodore",
+      "model": "CBM 710",
+      "bits": [
+        8
+      ],
+      "text": null,
+      "sources": [
+        "Commodore CBM-II"
+      ],
+      "evidence": "Famiglia CBM-II, CPU MOS 6509 a 8 bit; non la scheda opzionale 8088."
+    },
+    {
+      "manufacturer": "HP",
+      "model": "9835A",
+      "bits": [
+        16
+      ],
+      "text": null,
+      "sources": [
+        "HP 9845"
+      ],
+      "evidence": "Processori NMOS a 16 bit della famiglia HP 9835/9845."
+    },
+    {
+      "manufacturer": "HP",
+      "model": "9835B",
+      "bits": [
+        16
+      ],
+      "text": null,
+      "sources": [
+        "HP 9845"
+      ],
+      "evidence": "Processori NMOS a 16 bit della famiglia HP 9835/9845."
+    },
+    {
+      "manufacturer": "HP",
+      "model": "9845A",
+      "bits": [
+        16
+      ],
+      "text": null,
+      "sources": [
+        "HP 9845"
+      ],
+      "evidence": "Processori NMOS a 16 bit della famiglia HP 9835/9845."
+    },
+    {
+      "manufacturer": "HP",
+      "model": "9845B",
+      "bits": [
+        16
+      ],
+      "text": null,
+      "sources": [
+        "HP 9845"
+      ],
+      "evidence": "Processori NMOS a 16 bit della famiglia HP 9835/9845."
+    },
+    {
+      "manufacturer": "HP",
+      "model": "9845C",
+      "bits": [
+        16
+      ],
+      "text": null,
+      "sources": [
+        "HP 9845"
+      ],
+      "evidence": "Processori NMOS a 16 bit della famiglia HP 9835/9845."
+    },
+    {
+      "manufacturer": "HP",
+      "model": "9845S",
+      "bits": [
+        16
+      ],
+      "text": null,
+      "sources": [
+        "HP 9845"
+      ],
+      "evidence": "Processori NMOS a 16 bit della famiglia HP 9835/9845."
+    },
+    {
+      "manufacturer": "HP",
+      "model": "9845T",
+      "bits": [
+        16
+      ],
+      "text": null,
+      "sources": [
+        "HP 9845"
+      ],
+      "evidence": "Processori NMOS a 16 bit della famiglia HP 9835/9845."
+    },
+    {
+      "manufacturer": "Sinclair",
+      "model": "QL",
+      "bits": [
+        32
+      ],
+      "text": null,
+      "sources": [
+        "Sinclair QL",
+        "Motorola 68000"
+      ],
+      "evidence": "MC68008: registri e modello di programmazione a 32 bit, bus esterno a 8 bit."
+    },
+    {
+      "manufacturer": "Apple",
+      "model": "Macintosh II",
+      "bits": [
+        32
+      ],
+      "text": null,
+      "sources": [
+        "Macintosh II",
+        "Motorola 68000"
+      ],
+      "evidence": "Motorola 68020 a 32 bit."
+    },
+    {
+      "manufacturer": "Olivetti",
+      "model": "Elea 9003",
+      "bits": [],
+      "text": "Decimale",
+      "sources": [
+        "Olivetti Elea"
+      ],
+      "evidence": "Organizzazione decimale a lunghezza variabile: non assimilata alla larghezza dei caratteri o della memoria."
+    },
+    {
+      "manufacturer": "Olivetti",
+      "model": "Elea 6001",
+      "bits": [],
+      "text": "Decimale",
+      "sources": [
+        "Olivetti Elea"
+      ],
+      "evidence": "Organizzazione decimale a lunghezza variabile: non assimilata alla larghezza dei caratteri o della memoria."
+    },
+    {
+      "manufacturer": "Olivetti",
+      "model": "Programma 101",
+      "bits": [],
+      "text": "Decimale",
+      "sources": [
+        "Programma 101"
+      ],
+      "evidence": "Calcolatore programmabile con aritmetica decimale; non è una CPU binaria da classificare arbitrariamente a 8/16/32/64 bit."
+    },
+    {
+      "manufacturer": "Olivetti",
+      "model": "Quaderno",
+      "bits": [
+        16
+      ],
+      "text": null,
+      "sources": [
+        "Olivetti Quaderno"
+      ],
+      "evidence": "Quaderno originale con NEC V30HL/V51; escluso il successivo Quaderno 33 a 32 bit."
+    },
+    {
+      "manufacturer": "Acorn",
+      "model": "System 3",
+      "bits": [
+        8
+      ],
+      "text": null,
+      "sources": [
+        "Acorn System"
+      ],
+      "evidence": "Processore MOS 6502 a 8 bit."
+    },
+    {
+      "manufacturer": "Panasonic",
+      "model": "FS-A1",
+      "bits": [
+        8
+      ],
+      "text": null,
+      "sources": [
+        "MSX2",
+        "Zilog Z80"
+      ],
+      "evidence": "CPU Z80 della generazione MSX2/MSX2+; esclusi i turbo R con R800."
+    },
+    {
+      "manufacturer": "Panasonic",
+      "model": "FS-A1WX",
+      "bits": [
+        8
+      ],
+      "text": null,
+      "sources": [
+        "MSX2",
+        "Zilog Z80"
+      ],
+      "evidence": "CPU Z80 della generazione MSX2/MSX2+; esclusi i turbo R con R800."
+    },
+    {
+      "manufacturer": "Silicon Graphics",
+      "model": "Indy",
+      "bits": [
+        64
+      ],
+      "text": null,
+      "sources": [
+        "SGI Indy",
+        "R4000"
+      ],
+      "evidence": "Opzioni MIPS R4000/R4400/R4600/R5000, tutte a 64 bit."
+    },
+    {
+      "manufacturer": "Spectravideo",
+      "model": "SVI-728",
+      "bits": [
+        8
+      ],
+      "text": null,
+      "sources": [
+        "SVI-728",
+        "Zilog Z80"
+      ],
+      "evidence": "Processore Z80 a 8 bit."
+    },
+    {
+      "manufacturer": "Spectravideo",
+      "model": "SVI-738",
+      "bits": [
+        8
+      ],
+      "text": null,
+      "sources": [
+        "SVI-738",
+        "Zilog Z80"
+      ],
+      "evidence": "Processore Z80 a 8 bit."
+    },
+    {
+      "manufacturer": "HP",
+      "model": "HP 2100",
+      "bits": [
+        16
+      ],
+      "sources": [
+        "hp2100"
+      ],
+      "evidence": "Serie di minicomputer HP 2100 a 16 bit, distinta dai successivi HP 9000."
+    }
+  ],
+  "models": [
+    {
+      "manufacturer": "Mattel",
+      "model": "Aquarius",
+      "source": "Mattel Aquarius",
+      "description": "L’Aquarius fu il breve tentativo di Mattel Electronics di entrare nel mercato degli home computer. Progettato da Radofin e commercializzato nel 1983, combinava uno Z80A, un BASIC Microsoft e una tastiera a tasti in gomma. La memoria di base molto ridotta e la grafica a semicaratteri lo distinguevano dalle console Intellivision della stessa azienda e ne limitavano gli impieghi. Mattel interruppe la commercializzazione già nell’ottobre 1983; Radofin continuò successivamente a vendere il sistema. È un esempio della forte concorrenza e dei rapidi ritiri di prodotti nel mercato domestico dei primi anni Ottanta.",
+      "announcement_date": "1983-06-01",
+      "announcement_precision": "month",
+      "category": "Home computer",
+      "photo": {
+        "remote_url": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Mattel-Aquarius-Computer-FL.jpg",
+        "thumbnail_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Mattel-Aquarius-Computer-FL.jpg/960px-Mattel-Aquarius-Computer-FL.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Mattel-Aquarius-Computer-FL.jpg",
+        "author": "Evan-Amos",
+        "license_name": "Public domain",
+        "license_url": "https://commons.wikimedia.org/wiki/Template:PD-self",
+        "caption": "Mattel Aquarius; fotografia di Evan-Amos."
+      },
+      "specifications": [
+        {
+          "component_type": "CPU",
+          "property_name": "Modello",
+          "numeric_value": null,
+          "text_value": "Zilog Z80A",
+          "unit": null,
+          "sources": [
+            "Mattel Aquarius"
+          ]
+        },
+        {
+          "component_type": "CPU",
+          "property_name": "Frequenza",
+          "numeric_value": 3.5,
+          "text_value": null,
+          "unit": "MHz",
+          "sources": [
+            "Mattel Aquarius"
+          ]
+        },
+        {
+          "component_type": "CPU",
+          "property_name": "Architettura",
+          "numeric_value": 8,
+          "text_value": null,
+          "unit": "bit",
+          "sources": [
+            "Zilog Z80"
+          ]
+        },
+        {
+          "component_type": "RAM",
+          "property_name": "Capacità",
+          "numeric_value": 4,
+          "text_value": null,
+          "unit": "KiB",
+          "sources": [
+            "Mattel Aquarius"
+          ]
+        },
+        {
+          "component_type": "RAM",
+          "property_name": "Opzioni di memoria",
+          "numeric_value": null,
+          "text_value": "Espandibile fino a 36 KB",
+          "unit": null,
+          "sources": [
+            "Mattel Aquarius"
+          ]
+        },
+        {
+          "component_type": "ROM",
+          "property_name": "Capacità",
+          "numeric_value": 8,
+          "text_value": null,
+          "unit": "KiB",
+          "sources": [
+            "Mattel Aquarius"
+          ]
+        },
+        {
+          "component_type": "Video",
+          "property_name": "Modalità testo",
+          "numeric_value": null,
+          "text_value": "40 × 24 caratteri; 16 colori",
+          "unit": null,
+          "sources": [
+            "Mattel Aquarius"
+          ]
+        },
+        {
+          "component_type": "Video",
+          "property_name": "Grafica",
+          "numeric_value": null,
+          "text_value": "Semigrafica 80 × 72; nessuna modalità bitmap liberamente indirizzabile",
+          "unit": null,
+          "sources": [
+            "Mattel Aquarius"
+          ]
+        },
+        {
+          "component_type": "Sistema operativo",
+          "property_name": "Nome",
+          "numeric_value": null,
+          "text_value": "Microsoft BASIC",
+          "unit": null,
+          "sources": [
+            "Mattel Aquarius"
+          ]
+        },
+        {
+          "component_type": "Storage",
+          "property_name": "Supporti",
+          "numeric_value": null,
+          "text_value": "Cassette e cartucce ROM",
+          "unit": null,
+          "sources": [
+            "Mattel Aquarius"
+          ]
+        }
+      ],
+      "price": {
+        "amount": 160,
+        "currency": "USD",
+        "type": "prezzo riportato",
+        "context": "Prezzo riportato per il computer; non il pacchetto completo di espansioni."
+      },
+      "facts": []
+    },
+    {
+      "manufacturer": "Xerox",
+      "model": "Alto",
+      "source": "Xerox Alto",
+      "description": "Sviluppato al Palo Alto Research Center, l’Alto divenne operativo nel 1973 come strumento di ricerca, non come normale prodotto in vendita. Il monitor verticale a bitmap, il mouse e la rete Ethernet permisero di sperimentare nuove forme di lavoro con testi, immagini e documenti condivisi. Su queste macchine maturarono ambienti Smalltalk e programmi come l’editor Bravo, importanti per l’evoluzione delle interfacce grafiche. Xerox distribuì gli Alto nei propri laboratori e ad alcune università. Molte idee sperimentate qui confluirono nello Star e influenzarono i successivi personal computer con interfaccia grafica.",
+      "announcement_date": "1973-03-01",
+      "announcement_precision": "day",
+      "category": "Workstation",
+      "photo": {
+        "remote_url": "https://upload.wikimedia.org/wikipedia/commons/7/75/Xerox_Alto_full.jpg",
+        "thumbnail_url": "https://upload.wikimedia.org/wikipedia/commons/7/75/Xerox_Alto_full.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Xerox_Alto_full.jpg",
+        "author": "Saschapohflepp",
+        "license_name": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "caption": "Workstation Xerox Alto con monitor verticale, tastiera e mouse."
+      },
+      "specifications": [
+        {
+          "component_type": "CPU",
+          "property_name": "Modello",
+          "numeric_value": null,
+          "text_value": "Xerox Alto CPU",
+          "unit": null,
+          "sources": [
+            "Xerox Alto"
+          ]
+        },
+        {
+          "component_type": "CPU",
+          "property_name": "Architettura",
+          "numeric_value": 16,
+          "text_value": null,
+          "unit": "bit",
+          "sources": [
+            "Xerox Alto"
+          ]
+        },
+        {
+          "component_type": "CPU",
+          "property_name": "Organizzazione",
+          "numeric_value": null,
+          "text_value": "CPU personalizzata in logica TTL; istruzioni e dati a 16 bit, microcodice a 32 bit",
+          "unit": null,
+          "sources": [
+            "Xerox Alto"
+          ]
+        },
+        {
+          "component_type": "CPU",
+          "property_name": "Frequenza",
+          "numeric_value": 5.88,
+          "text_value": null,
+          "unit": "MHz",
+          "sources": [
+            "Xerox Alto"
+          ]
+        },
+        {
+          "component_type": "RAM",
+          "property_name": "Opzioni di memoria",
+          "numeric_value": null,
+          "text_value": "Le dotazioni variano fra Alto I e Alto II; non viene attribuito un unico valore di base a tutta la famiglia.",
+          "unit": null,
+          "sources": [
+            "Xerox Alto"
+          ]
+        },
+        {
+          "component_type": "Video",
+          "property_name": "Risoluzione",
+          "numeric_value": null,
+          "text_value": "606 × 808 pixel, monocromatico, schermo verticale",
+          "unit": null,
+          "sources": [
+            "Xerox Alto"
+          ]
+        },
+        {
+          "component_type": "Storage",
+          "property_name": "Disco rigido",
+          "numeric_value": 2.5,
+          "text_value": null,
+          "unit": "MB",
+          "sources": [
+            "Xerox Alto"
+          ]
+        },
+        {
+          "component_type": "Sistema operativo",
+          "property_name": "Nome",
+          "numeric_value": null,
+          "text_value": "Alto OS; ambienti Smalltalk e BCPL",
+          "unit": null,
+          "sources": [
+            "Xerox Alto"
+          ]
+        },
+        {
+          "component_type": "Connettività",
+          "property_name": "Rete",
+          "numeric_value": null,
+          "text_value": "Ethernet sperimentale",
+          "unit": null,
+          "sources": [
+            "Xerox Alto"
+          ]
+        },
+        {
+          "component_type": "Input",
+          "property_name": "Dispositivi",
+          "numeric_value": null,
+          "text_value": "Tastiera, mouse a tre pulsanti; keyset opzionale",
+          "unit": null,
+          "sources": [
+            "Xerox Alto"
+          ]
+        }
+      ],
+      "price": null,
+      "facts": [
+        {
+          "type": "Contesto storico",
+          "statement": "Sistema di ricerca del PARC, non offerto come normale prodotto commerciale. Il costo di costruzione non viene presentato come prezzo di vendita."
+        },
+        {
+          "type": "Configurazione documentata",
+          "statement": "La scheda comprende la famiglia Alto. Le dotazioni di memoria cambiano fra generazioni: in assenza di una configurazione univoca non è assegnata una RAM di base unica."
+        }
+      ]
+    },
+    {
+      "manufacturer": "Xerox",
+      "model": "Star 8010",
+      "source": "Xerox Star",
+      "description": "Presentato il 27 aprile 1981 come Xerox 8010 Information System, lo Star portò nell’ufficio commerciale molte idee sviluppate con l’Alto: documenti rappresentati da icone, cartelle, finestre, mouse e servizi condivisi in rete. Il progetto riguardava un ambiente di lavoro completo, con file server, posta elettronica e stampa laser, non soltanto un computer isolato. Il software era sviluppato soprattutto in Mesa e poggiava sul sistema Pilot. Il costo elevato e l’impostazione integrata ne limitarono la diffusione, ma lo Star rimase un riferimento nella storia delle interfacce grafiche e dell’automazione d’ufficio.",
+      "announcement_date": "1981-04-27",
+      "announcement_precision": "day",
+      "category": "Workstation",
+      "photo": {
+        "remote_url": "https://upload.wikimedia.org/wikipedia/commons/0/09/Xerox_Star_8010.jpg",
+        "thumbnail_url": "https://upload.wikimedia.org/wikipedia/commons/0/09/Xerox_Star_8010.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Xerox_Star_8010.jpg",
+        "author": "Marcin Wichary; ritaglio di Al Lemos",
+        "license_name": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "caption": "Xerox Star 8010 in esposizione."
+      },
+      "specifications": [
+        {
+          "component_type": "CPU",
+          "property_name": "Modello",
+          "numeric_value": null,
+          "text_value": "Xerox Dandelion / AMD Am2900",
+          "unit": null,
+          "sources": [
+            "Xerox Star"
+          ]
+        },
+        {
+          "component_type": "CPU",
+          "property_name": "Architettura",
+          "numeric_value": 16,
+          "text_value": null,
+          "unit": "bit",
+          "sources": [
+            "Xerox Star"
+          ]
+        },
+        {
+          "component_type": "CPU",
+          "property_name": "Organizzazione",
+          "numeric_value": null,
+          "text_value": "Processore microprogrammato a bit-slice per il linguaggio macchina Mesa",
+          "unit": null,
+          "sources": [
+            "Xerox Star"
+          ]
+        },
+        {
+          "component_type": "RAM",
+          "property_name": "Capacità",
+          "numeric_value": 384,
+          "text_value": null,
+          "unit": "KiB",
+          "sources": [
+            "Xerox Star"
+          ]
+        },
+        {
+          "component_type": "RAM",
+          "property_name": "Opzioni di memoria",
+          "numeric_value": null,
+          "text_value": "Espandibile fino a 1,5 MB",
+          "unit": null,
+          "sources": [
+            "Xerox Star"
+          ]
+        },
+        {
+          "component_type": "Video",
+          "property_name": "Risoluzione",
+          "numeric_value": null,
+          "text_value": "1024 × 808 pixel, monocromatico; monitor da 17 pollici",
+          "unit": null,
+          "sources": [
+            "Xerox Star"
+          ]
+        },
+        {
+          "component_type": "Storage",
+          "property_name": "Disco rigido",
+          "numeric_value": 10,
+          "text_value": null,
+          "unit": "MB",
+          "sources": [
+            "Xerox Star"
+          ]
+        },
+        {
+          "component_type": "Storage",
+          "property_name": "Opzioni",
+          "numeric_value": null,
+          "text_value": "Dischi da 29 o 40 MB e floppy da 8 pollici",
+          "unit": null,
+          "sources": [
+            "Xerox Star"
+          ]
+        },
+        {
+          "component_type": "Sistema operativo",
+          "property_name": "Nome",
+          "numeric_value": null,
+          "text_value": "Pilot / Star",
+          "unit": null,
+          "sources": [
+            "Xerox Star"
+          ]
+        },
+        {
+          "component_type": "Connettività",
+          "property_name": "Rete",
+          "numeric_value": null,
+          "text_value": "Ethernet",
+          "unit": null,
+          "sources": [
+            "Xerox Star"
+          ]
+        },
+        {
+          "component_type": "Input",
+          "property_name": "Dispositivi",
+          "numeric_value": null,
+          "text_value": "Tastiera e mouse a due pulsanti",
+          "unit": null,
+          "sources": [
+            "Xerox Star"
+          ]
+        }
+      ],
+      "price": {
+        "amount": 16595,
+        "currency": "USD",
+        "type": "prezzo riportato",
+        "context": "Prezzo riportato per una workstation, distinto dal costo del sistema d’ufficio completo con server e stampante."
+      },
+      "facts": []
+    },
+    {
+      "manufacturer": "Xerox",
+      "model": "820",
+      "source": "Xerox 820",
+      "description": "Lo Xerox 820 fu presentato nel giugno 1981 per il lavoro d’ufficio basato su CP/M. A differenza dello Star, usava un’interfaccia testuale e un processore Z80A: rappresentava quindi una strada più convenzionale verso il personal computer professionale. L’hardware derivava dal progetto Big Board di Ferguson, adattato e commercializzato da Xerox. Il sistema comprendeva monitor, tastiera separata e unità a dischetti. Arrivò poco prima dell’IBM PC, in un mercato nel quale gli standard professionali stavano cambiando rapidamente; l’820-II ne sviluppò poi la linea, con caratteristiche diverse da quelle del modello originale.",
+      "announcement_date": "1981-06-01",
+      "announcement_precision": "month",
+      "category": "Personal computer",
+      "photo": {
+        "remote_url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Xerox_820.jpg",
+        "thumbnail_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Xerox_820.jpg/960px-Xerox_820.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Xerox_820.jpg",
+        "author": "Maurizio Indaco",
+        "license_name": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "caption": "Xerox 820; fotografia di Maurizio Indaco."
+      },
+      "specifications": [
+        {
+          "component_type": "CPU",
+          "property_name": "Modello",
+          "numeric_value": null,
+          "text_value": "Zilog Z80A",
+          "unit": null,
+          "sources": [
+            "Xerox 820"
+          ]
+        },
+        {
+          "component_type": "CPU",
+          "property_name": "Frequenza",
+          "numeric_value": 2.5,
+          "text_value": null,
+          "unit": "MHz",
+          "sources": [
+            "Xerox 820"
+          ]
+        },
+        {
+          "component_type": "CPU",
+          "property_name": "Architettura",
+          "numeric_value": 8,
+          "text_value": null,
+          "unit": "bit",
+          "sources": [
+            "Zilog Z80"
+          ]
+        },
+        {
+          "component_type": "RAM",
+          "property_name": "Capacità",
+          "numeric_value": 64,
+          "text_value": null,
+          "unit": "KiB",
+          "sources": [
+            "Xerox 820"
+          ]
+        },
+        {
+          "component_type": "Video",
+          "property_name": "Modalità testo",
+          "numeric_value": null,
+          "text_value": "80 × 24 caratteri, monocromatico",
+          "unit": null,
+          "sources": [
+            "Xerox 820"
+          ]
+        },
+        {
+          "component_type": "Storage",
+          "property_name": "Supporti",
+          "numeric_value": null,
+          "text_value": "Due floppy da 5,25 pollici nella configurazione di riferimento; opzione da 8 pollici",
+          "unit": null,
+          "sources": [
+            "Xerox 820"
+          ]
+        },
+        {
+          "component_type": "Sistema operativo",
+          "property_name": "Nome",
+          "numeric_value": null,
+          "text_value": "CP/M 2.2",
+          "unit": null,
+          "sources": [
+            "Xerox 820"
+          ]
+        },
+        {
+          "component_type": "Connettività",
+          "property_name": "Porte",
+          "numeric_value": null,
+          "text_value": "RS-232; interfaccia per stampante",
+          "unit": null,
+          "sources": [
+            "Xerox 820"
+          ]
+        }
+      ],
+      "price": {
+        "amount": 2995,
+        "currency": "USD",
+        "type": "prezzo riportato",
+        "context": "Sistema con due unità da 5,25 pollici; la versione con dischi da 8 pollici aveva un prezzo diverso."
+      },
+      "facts": []
+    },
+    {
+      "manufacturer": "Xerox",
+      "model": "6085 (Daybreak)",
+      "source": "Xerox Daybreak",
+      "description": "Il 6085, conosciuto anche come Daybreak, proseguì dal 1985 l’esperienza dello Star con l’ambiente grafico ViewPoint. Era una workstation per documenti e lavoro in rete, dotata di disco rigido ed Ethernet; un’opzione con coprocessore permetteva di eseguire anche programmi per IBM PC. La piattaforma fu proposta inoltre come Xerox 1186 per applicazioni Lisp. Il 6085 testimonia il tentativo di rendere più accessibile l’ufficio grafico integrato di Xerox mentre i personal computer compatibili conquistavano il mercato. Le dotazioni variarono negli anni: la configurazione qui riportata segue la brochure Xerox dell’aprile 1985.",
+      "announcement_date": "1985-01-01",
+      "announcement_precision": "year",
+      "category": "Workstation",
+      "photo": {
+        "remote_url": "https://upload.wikimedia.org/wikipedia/commons/a/aa/XeroxWorkstation.jpg",
+        "thumbnail_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/XeroxWorkstation.jpg/960px-XeroxWorkstation.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:XeroxWorkstation.jpg",
+        "author": "William Ward",
+        "license_name": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "caption": "Xerox 6085 Daybreak; fotografia di William Ward."
+      },
+      "specifications": [
+        {
+          "component_type": "CPU",
+          "property_name": "Modello",
+          "numeric_value": null,
+          "text_value": "Xerox DOVE",
+          "unit": null,
+          "sources": [
+            "Xerox Daybreak"
+          ]
+        },
+        {
+          "component_type": "CPU",
+          "property_name": "Frequenza",
+          "numeric_value": 8,
+          "text_value": null,
+          "unit": "MHz",
+          "sources": [
+            "Xerox Daybreak"
+          ]
+        },
+        {
+          "component_type": "CPU",
+          "property_name": "Architettura",
+          "numeric_value": 16,
+          "text_value": null,
+          "unit": "bit",
+          "sources": [
+            "Xerox Daybreak"
+          ]
+        },
+        {
+          "component_type": "CPU",
+          "property_name": "Organizzazione",
+          "numeric_value": null,
+          "text_value": "Processore Mesa; scheda opzionale con Intel 80186 per emulazione PC e I/O",
+          "unit": null,
+          "sources": [
+            "Xerox Daybreak"
+          ]
+        },
+        {
+          "component_type": "RAM",
+          "property_name": "Capacità",
+          "numeric_value": 640,
+          "text_value": null,
+          "unit": "KiB",
+          "sources": [
+            "6085-flyer"
+          ]
+        },
+        {
+          "component_type": "RAM",
+          "property_name": "Opzioni di memoria",
+          "numeric_value": null,
+          "text_value": "Espandibile a 3712 KB in incrementi da 512 KB (brochure aprile 1985)",
+          "unit": null,
+          "sources": [
+            "6085-flyer"
+          ]
+        },
+        {
+          "component_type": "Storage",
+          "property_name": "Disco rigido",
+          "numeric_value": 10,
+          "text_value": null,
+          "unit": "MB",
+          "sources": [
+            "6085-flyer"
+          ]
+        },
+        {
+          "component_type": "Storage",
+          "property_name": "Opzioni",
+          "numeric_value": null,
+          "text_value": "Dischi da 20, 40 o 80 MB; floppy da 5,25 pollici opzionale",
+          "unit": null,
+          "sources": [
+            "6085-flyer"
+          ]
+        },
+        {
+          "component_type": "Video",
+          "property_name": "Monitor",
+          "numeric_value": null,
+          "text_value": "15 o 19 pollici, monocromatico",
+          "unit": null,
+          "sources": [
+            "6085-flyer"
+          ]
+        },
+        {
+          "component_type": "Sistema operativo",
+          "property_name": "Nome",
+          "numeric_value": null,
+          "text_value": "Pilot / ViewPoint",
+          "unit": null,
+          "sources": [
+            "Xerox Daybreak"
+          ]
+        },
+        {
+          "component_type": "Connettività",
+          "property_name": "Rete",
+          "numeric_value": null,
+          "text_value": "Ethernet",
+          "unit": null,
+          "sources": [
+            "Xerox Daybreak"
+          ]
+        },
+        {
+          "component_type": "Connettività",
+          "property_name": "Porte",
+          "numeric_value": null,
+          "text_value": "Due RS-232C e alloggiamento di espansione",
+          "unit": null,
+          "sources": [
+            "6085-flyer"
+          ]
+        }
+      ],
+      "price": null,
+      "facts": [
+        {
+          "type": "Configurazione documentata",
+          "statement": "La brochure Xerox dell’aprile 1985 riporta 640 KB, espandibili a 3712 KB. La dotazione da 1,1 MB e il prezzo di 4995 USD riportati in documentazione successiva non sono attribuiti automaticamente a questa configurazione.",
+          "source": "6085-flyer"
+        }
+      ]
+    }
+  ],
+  "manufacturers": [
+    {
+      "name": "Mattel",
+      "country": "Stati Uniti",
+      "founded": "1945-01-01",
+      "founded_precision": "year",
+      "legal_name": "Mattel, Inc.",
+      "website": "https://www.mattel.com/",
+      "description": "Mattel è un’azienda statunitense fondata nel 1945 e nota soprattutto per i giocattoli. Con Mattel Electronics entrò nell’elettronica di consumo e nei videogiochi, producendo la console Intellivision. Nel 1983 propose anche l’home computer Aquarius, progettato da Radofin: un’esperienza breve, ma significativa della convergenza fra giocattoli elettronici e informatica domestica.",
+      "source": "manufacturer-Mattel",
+      "logo": {
+        "remote_url": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Mattel_%282019%29.svg",
+        "thumbnail_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Mattel_%282019%29.svg/960px-Mattel_%282019%29.svg.png",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Mattel_(2019).svg",
+        "author": "Mattel, Inc.",
+        "license_name": "Public domain",
+        "license_url": "https://commons.wikimedia.org/wiki/Template:PD-textlogo",
+        "caption": "Logo Mattel"
+      }
+    },
+    {
+      "name": "Xerox",
+      "country": "Stati Uniti",
+      "founded": "1906-01-01",
+      "founded_precision": "year",
+      "legal_name": "Xerox Corporation",
+      "website": "https://www.xerox.com/",
+      "description": "Xerox nacque negli Stati Uniti nel 1906 come Haloid e si affermò con la riproduzione xerografica dei documenti. Il Palo Alto Research Center, aperto nel 1970, contribuì allo sviluppo dell’interfaccia grafica, delle reti Ethernet e della stampa laser. Dai prototipi Alto alle workstation Star e 6085, l’azienda cercò di trasformare queste ricerche in un ambiente d’ufficio integrato, influenzando profondamente l’evoluzione dei personal computer.",
+      "source": "manufacturer-Xerox",
+      "logo": {
+        "remote_url": "https://upload.wikimedia.org/wikipedia/commons/6/68/Xerox_logo.svg",
+        "thumbnail_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Xerox_logo.svg/960px-Xerox_logo.svg.png",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Xerox_logo.svg",
+        "author": "Xerox Corporation",
+        "license_name": "Public domain",
+        "license_url": "https://commons.wikimedia.org/wiki/Template:PD-textlogo",
+        "caption": "Logo Xerox"
+      }
+    }
+  ],
+  "base_release": "catalog-20261209-121125-8b017c15",
+  "architecture_policy": {
+    "basis": "Modello di programmazione e ampiezza nativa della CPU; non bus dati, indirizzi, microistruzioni o precisione floating point.",
+    "m68000": "32 bit architetturali (famiglia comunemente denominata 16/32 bit); bus esterni anche a 8 o 16 bit.",
+    "r800": "16 bit: ALU documentata a 16 bit; bus esterno a 8 bit.",
+    "rare_widths": "Conservate le larghezze native documentate, incluse 4, 12 e 18 bit.",
+    "decimal": "Decimale, senza equivalenza binaria inventata.",
+    "missing": "Non documentata; nessun valore numerico dedotto dal solo nome del sistema.",
+    "verification": "Nuove associazioni a fonti in stato pending; la ricerca non equivale a verifica umana."
+  }
+}

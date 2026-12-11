@@ -130,6 +130,25 @@ def computer_plan(db, computer):
                 raise ValueError('Una specifica sostiene più campi incompatibili: revisione necessaria.')
             used.add(target)
             specs.append({'id':target,'configuration_id':cfg['id'],**spec_values(row),'original_ids':originals})
+    # Enriching a previously consolidated sheet must not discard its retired
+    # configuration IDs or rewrite a curated label just because another CPU
+    # property was added. Only actual merges need a newly computed label.
+    stored_configs = {row['id']: row for row in original['configurations']}
+    for cfg in configs:
+        members = [stored_configs[cid] for cid in cfg['original_ids'] if cid in stored_configs]
+        previous = [row['catalog_details'] or {} for row in members]
+        details = cfg['catalog_details']
+        details['configuration_ids'] = sorted(set(details['configuration_ids']) | {
+            cid for row in previous for cid in row.get('configuration_ids', [])})
+        regions = sorted(set(details.get('regional_variants', [])) | {
+            region for row in previous for region in row.get('regional_variants', [])})
+        if regions:
+            details['regional_variants'] = regions
+        if len(members) == 1 and previous[0].get('catalog_clean'):
+            cfg['variant_name'] = members[0]['variant_name']
+            details['display_name'] = cfg['variant_name']
+            if previous[0].get('model_variant') and not details.get('model_variant'):
+                details['model_variant'] = previous[0]['model_variant']
     # Display names need not have been SQL-unique. Identify distinct hardware
     # with actual technical attributes rather than silently dropping a variant.
     from collections import defaultdict
@@ -154,7 +173,7 @@ def computer_plan(db, computer):
         target = row['id'] if row['id'] in candidates else min(candidates)
         used_releases.add(target)
         details = {'catalog_clean':True}
-        for key in ('model_variant','display_model_variant','date_scope','date_evidence','date_sources','reference_dates','reference_note','commercialization_notes','date_manual'):
+        for key in ('model_variant','display_model_variant','date_scope','date_evidence','date_sources','price_sources','reference_dates','reference_note','commercialization_notes','date_manual'):
             if row.get(key):details[key]=row[key]
         if row.get('field_sources',{}).get('release_date'):
             details['date_sources']=row['field_sources']['release_date']

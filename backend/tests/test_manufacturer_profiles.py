@@ -48,6 +48,23 @@ def test_invalid_profile_updates_are_atomic(client,changes):
     assert client.get(f"/api/manufacturers/{created['id']}").json()==before
 
 
+def test_local_logo_is_served_and_can_be_saved_again_without_relaxing_other_urls(client):
+    from PIL import Image
+    from app.main import UPLOAD_DIR
+    Image.new('RGB',(8,4),'gold').save(UPLOAD_DIR/'synthetic-company-logo.png')
+    created=client.post('/api/manufacturers',json={'name':'Local logo company','logo_url':'/media/synthetic-company-logo.png'})
+    assert created.status_code==201,created.text
+    mid=created.json()['id']
+    assert client.get(f'/api/manufacturers/{mid}/profile').json()['logo_url']=='/media/synthetic-company-logo.png'
+    image=client.get('/media/synthetic-company-logo.png')
+    assert image.status_code==200 and image.headers['content-type']=='image/png'
+    assert client.put(f'/api/manufacturers/{mid}',json={'name':'Local logo company','logo_url':'/media/synthetic-company-logo.png'}).status_code==200
+    for changes in [{'website':'/media/logo.png'},{'logo_source_url':'/media/logo.png'},
+                    *({'logo_url':value} for value in ('/media/../private.png','/media/%2e%2e/private.png','/media/logo.png?x=1','//example.org/logo.png'))]:
+        assert client.put(f'/api/manufacturers/{mid}',json={'name':'Must remain unchanged',**changes}).status_code==422
+    assert client.get(f'/api/manufacturers/{mid}/profile').json()['name']=='Local logo company'
+
+
 def test_profile_columns_upgrade_legacy_database_repeatably():
     engine=create_engine('sqlite://')
     with engine.begin() as conn:
