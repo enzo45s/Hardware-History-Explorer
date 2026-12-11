@@ -4,14 +4,17 @@ HHE può distribuire su GitHub un'istantanea del catalogo già compilato. Al
 primo avvio l'API la installa nelle tabelle PostgreSQL esistenti, con gli stessi
 identificativi e collegamenti. Non serve rieseguire le ricerche o i popolamenti
 storici. La versione corrente include il pacchetto
-`catalog-20261209-architecture-v1`: **1.107 sistemi, 163 produttori,
-10.333 specifiche, 1.130 commercializzazioni e 7.596 fonti**. Include 5 immagini
-locali e 908 esterne. È derivato dall’ultimo export del Mac, con cinque nuove
-schede Mattel/Xerox e il campo CPU · Architettura. Conserva le scelte personali,
+`catalog-20261211-olympia-lawrie-v1`: **1.108 sistemi, 163 produttori,
+10.359 specifiche, 1.131 commercializzazioni e 7.601 fonti**. Include 5 immagini
+locali e 909 esterne. È derivato dall’ultimo export del Mac, con cinque nuove
+schede Mattel/Xerox, il campo CPU · Architettura, Olympia BOSS e
+l’arricchimento del Lawrie LTM Portable e del produttore. Conserva le scelte personali,
 l’accorpamento HP 9000 e i 14 crediti fotografici incompleti già presenti.
 
-La [revisione corrente](datasets/catalog-architecture-2026-12-09/README.md)
-documenta fonti, classificazioni, limiti e aggiornamento del database esistente.
+La [revisione corrente](datasets/olympia-lawrie-2026-12-11/README.md)
+documenta fonti, limiti e aggiornamento del database esistente. La
+[revisione delle architetture](datasets/catalog-architecture-2026-12-09/README.md)
+conserva i criteri delle classificazioni CPU.
 La [sincronizzazione del Mac](datasets/owner-catalog-2026-12-09/README.md)
 rimane la base autoritativa; nessun vecchio popolamento viene riapplicato.
 Un aggiornamento del codice non sovrascrive i database già popolati.
@@ -35,7 +38,7 @@ La ricerca precedente ha recuperato 24 crediti fotografici, descritti nella
 [revisione HP/Mac](datasets/hp-mac-credits-2026-12/README.md). Il successivo
 export del Mac è autoritativo e conserva anche le nuove scelte fotografiche;
 non vengono riapplicate le correzioni precedenti. Il
-[resoconto corrente](public-catalog-verification-2026-12-09.json) include le
+[resoconto corrente](public-catalog-verification-2026-12-11.json) include le
 immagini con crediti incompleti e le condizioni delle rispettive fonti.
 I testi di licenza e gli avvisi di copyright recuperati dai metadati storici
 si trovano in [backend/licenses/catalog](../backend/licenses/catalog/README.md)

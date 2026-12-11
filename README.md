@@ -31,12 +31,15 @@ I servizi restano associati all'interfaccia locale.
 
 Questa versione include il [catalogo pubblico](docs/PUBLIC_CATALOG.md), basato
 sul database del proprietario esportato dal Mac il **9 dicembre 2026** e
-arricchito con Aquarius, quattro sistemi Xerox e le architetture CPU:
-**1.107 sistemi, 163 produttori, 10.333 specifiche e 7.596 fonti**.
+arricchito con Aquarius, quattro sistemi Xerox, le architetture CPU, Olympia
+BOSS e la revisione Lawrie LTM:
+**1.108 sistemi, 163 produttori, 10.359 specifiche e 7.601 fonti**.
 Il primo avvio con volumi nuovi lo carica automaticamente, con prezzi,
-attribuzioni, 5 fotografie locali e 908 immagini esterne collegate.
-La [revisione del catalogo](docs/datasets/catalog-architecture-2026-12-09/README.md)
-documenta fonti, classificazione dei processori e casi non documentati.
+attribuzioni, 5 fotografie locali e 909 immagini esterne collegate.
+La [revisione corrente](docs/datasets/olympia-lawrie-2026-12-11/README.md)
+documenta fonti e limiti dei nuovi dati; la
+[classificazione dei processori](docs/datasets/catalog-architecture-2026-12-09/README.md)
+conserva i criteri delle architetture CPU.
 Aggiornare il codice su un'istanza esistente conserva i dati:
 **non occorre reimportare il database né rieseguire popolamenti**.
 Le nuove correzioni a un archivio già presente si applicano con il file

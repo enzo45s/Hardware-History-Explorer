@@ -1,35 +1,35 @@
 {
   "format": "hhe-public-catalog-v1",
-  "release": "catalog-20261209-architecture-v1",
-  "created_at": "2026-12-09T13:44:14.122453+00:00",
+  "release": "catalog-20261211-olympia-lawrie-v1",
+  "created_at": "2026-12-11T12:52:07.659693+00:00",
   "schema_sha256": "9114244c041c454ff92d0d71aa42c24aa36e7bc919e68b440451a0e77532462e",
   "counts": {
     "categories": 14,
     "manufacturers": 163,
     "markets": 19,
-    "sources": 7596,
-    "computers": 1107,
-    "manufacturer_sources": 354,
+    "sources": 7601,
+    "computers": 1108,
+    "manufacturer_sources": 360,
     "computer_aliases": 144,
-    "computer_category": 1110,
-    "computer_images": 913,
-    "computer_sources": 5601,
-    "configurations": 1159,
-    "facts": 1055,
-    "releases": 1130,
+    "computer_category": 1111,
+    "computer_images": 914,
+    "computer_sources": 5609,
+    "configurations": 1160,
+    "facts": 1059,
+    "releases": 1131,
     "reviews": 0,
     "sales": 0,
-    "fact_sources": 1057,
-    "release_sources": 1879,
+    "fact_sources": 1061,
+    "release_sources": 1880,
     "review_sources": 0,
     "sale_sources": 0,
-    "specifications": 10333,
-    "specification_sources": 14074
+    "specifications": 10359,
+    "specification_sources": 14103
   },
   "files": {
     "catalog.json.gz": {
-      "size": 678240,
-      "sha256": "f4ab23a87fe5bf4609e646186dad7164b169307ba5e66458d60162999021fb11"
+      "size": 681066,
+      "sha256": "40d8bfa45988516583294fb52d0d73fbff8a9716899688e5ac4c4668cfb717c7"
     },
     "media/21b3e8ac57854f71977c63d5a69f9bff.webp": {
       "size": 97288,
@@ -53,7 +53,7 @@
     }
   },
   "local_media_files": 5,
-  "external_images": 908,
+  "external_images": 909,
   "image_credits_missing": [
     40,
     553,

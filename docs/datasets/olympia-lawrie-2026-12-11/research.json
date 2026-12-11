@@ -1,0 +1,474 @@
+{
+  "version": "olympia-lawrie-20261211-v1",
+  "base_release": "catalog-20261209-architecture-v1",
+  "researched_on": "2026-12-11",
+  "sources": {
+    "boss_manual": {
+      "title": "Olympia — System BOSS, descrizione originale del sistema",
+      "url": "https://altoma.re/files/olympia/boss/olympia_system_boss.pdf",
+      "publisher": "Olympia-Werke AG",
+      "source_type": "technical_manual",
+      "access_date": "2026-12-11"
+    },
+    "boss_museum": {
+      "title": "Informatiksammlung Erlangen — I1974, Olympia BOSS D Z80",
+      "url": "https://iser.wisski.data.fau.de/wisski/navigate/9350/view",
+      "publisher": "Friedrich-Alexander-Universität Erlangen-Nürnberg",
+      "source_type": "museum",
+      "access_date": "2026-12-11"
+    },
+    "ltm_archive": {
+      "title": "Chris’s Acorns — LTM Portable, esemplare BBC Master",
+      "url": "https://chrisacorns.computinghistory.org.uk/Computers/LTMPortable.html",
+      "author": "Chris Whytehead",
+      "publisher": "Chris’s Acorns / Centre for Computing History",
+      "source_type": "collection",
+      "access_date": "2026-12-11"
+    },
+    "ltm_company": {
+      "title": "Chris’s Acorns — Lawrie T&M Ltd",
+      "url": "https://chrisacorns.computinghistory.org.uk/Companies.html#LTM",
+      "author": "Chris Whytehead",
+      "publisher": "Chris’s Acorns / Centre for Computing History",
+      "source_type": "collection",
+      "access_date": "2026-12-11"
+    },
+    "ltm_museum": {
+      "title": "Centre for Computing History — LTM Portable, CH35252",
+      "url": "https://www.computinghistory.org.uk/det/35252/LTM-Portable/",
+      "publisher": "Centre for Computing History",
+      "source_type": "museum",
+      "access_date": "2026-12-11"
+    },
+    "ltm_terms": {
+      "title": "Chris’s Acorns — condizioni di riutilizzo CC BY-SA 3.0",
+      "url": "https://chrisacorns.computinghistory.org.uk/",
+      "author": "Chris Whytehead",
+      "publisher": "Chris’s Acorns / Centre for Computing History",
+      "source_type": "website",
+      "access_date": "2026-12-11"
+    },
+    "z80": {
+      "title": "Wikipedia — Zilog Z80",
+      "url": "https://en.wikipedia.org/w/index.php?title=Zilog_Z80&oldid=1390265121",
+      "author": "Collaboratori di Wikipedia",
+      "publisher": "Wikipedia",
+      "source_type": "encyclopedia",
+      "access_date": "2026-12-09"
+    },
+    "6502": {
+      "title": "Wikipedia — MOS Technology 6502",
+      "url": "https://en.wikipedia.org/w/index.php?title=MOS_Technology_6502&oldid=1389263308",
+      "author": "Collaboratori di Wikipedia",
+      "publisher": "Wikipedia",
+      "source_type": "encyclopedia",
+      "access_date": "2026-12-09"
+    }
+  },
+  "boss": {
+    "manufacturer": "Olympia",
+    "model": "BOSS",
+    "description": "Il BOSS fu il sistema di Olympia per l’informatizzazione del lavoro d’ufficio: la sigla era presentata nella documentazione come “Büro Orientierte Systeme Software”. Rivolto ad attività amministrative e gestionali, offriva programmi per contabilità, magazzino e lavoro professionale, con ambienti CP/M e Prologue. La brochure distingueva quattro allestimenti soprattutto per la capacità dei dischi; il modello D introduceva un disco rigido Winchester da 5 MB. Questa scheda usa come riferimento la configurazione D con Z80 a 4 MHz descritta nel manuale originale. Un esemplare D/Z80 conservato dalla collezione informatica dell’Università di Erlangen è datato 1980: è una data di produzione documentata, non la prova di un giorno preciso di lancio.",
+    "reference_year": 1980,
+    "configuration": {
+      "name": "BOSS D · Z80",
+      "description": "Configurazione di riferimento del manuale Olympia: Z80, 64 KB e disco rigido. Gli altri allestimenti sono descritti nelle note.",
+      "specifications": [
+        {
+          "component_type": "CPU",
+          "component_name": null,
+          "property_name": "Modello",
+          "numeric_value": null,
+          "text_value": "Zilog Z80",
+          "unit": null,
+          "sources": [
+            "boss_manual"
+          ]
+        },
+        {
+          "component_type": "CPU",
+          "component_name": null,
+          "property_name": "Frequenza",
+          "numeric_value": 4,
+          "text_value": null,
+          "unit": "MHz",
+          "sources": [
+            "boss_manual"
+          ]
+        },
+        {
+          "component_type": "CPU",
+          "component_name": null,
+          "property_name": "Architettura",
+          "numeric_value": 8,
+          "text_value": null,
+          "unit": "bit",
+          "sources": [
+            "z80"
+          ]
+        },
+        {
+          "component_type": "RAM",
+          "component_name": null,
+          "property_name": "Capacità",
+          "numeric_value": 64,
+          "text_value": null,
+          "unit": "KiB",
+          "sources": [
+            "boss_manual"
+          ]
+        },
+        {
+          "component_type": "Video",
+          "component_name": null,
+          "property_name": "Schermo",
+          "numeric_value": null,
+          "text_value": "CRT da 12 pollici, monocromatico verde",
+          "unit": null,
+          "sources": [
+            "boss_manual"
+          ]
+        },
+        {
+          "component_type": "Video",
+          "component_name": null,
+          "property_name": "Modalità testo",
+          "numeric_value": null,
+          "text_value": "80 colonne × 28 righe",
+          "unit": null,
+          "sources": [
+            "boss_manual"
+          ]
+        },
+        {
+          "component_type": "Video",
+          "component_name": null,
+          "property_name": "Risoluzione",
+          "numeric_value": null,
+          "text_value": "320 × 96 pixel sul monitor descritto nel manuale",
+          "unit": null,
+          "sources": [
+            "boss_manual"
+          ]
+        },
+        {
+          "component_type": "Video",
+          "component_name": null,
+          "property_name": "Uscita video",
+          "numeric_value": null,
+          "text_value": "Uscita TTL per monitor esterno a 8 colori; distinta dal monitor verde integrato",
+          "unit": null,
+          "sources": [
+            "boss_manual"
+          ]
+        },
+        {
+          "component_type": "Storage",
+          "component_name": null,
+          "property_name": "Disco rigido",
+          "numeric_value": 5,
+          "text_value": null,
+          "unit": "MB",
+          "sources": [
+            "boss_manual"
+          ]
+        },
+        {
+          "component_type": "Storage",
+          "component_name": null,
+          "property_name": "Floppy",
+          "numeric_value": null,
+          "text_value": "Un’unità da 5,25 pollici e 608 KB nel manuale del modello D",
+          "unit": null,
+          "sources": [
+            "boss_manual"
+          ]
+        },
+        {
+          "component_type": "Sistema operativo",
+          "component_name": null,
+          "property_name": "Nome",
+          "numeric_value": null,
+          "text_value": "CP/M / Prologue",
+          "unit": null,
+          "sources": [
+            "boss_manual"
+          ]
+        },
+        {
+          "component_type": "Software",
+          "component_name": null,
+          "property_name": "Linguaggi",
+          "numeric_value": null,
+          "text_value": "BASIC, BAL, FORTRAN, COBOL, Pascal e assembler",
+          "unit": null,
+          "sources": [
+            "boss_manual"
+          ]
+        },
+        {
+          "component_type": "Connettività",
+          "component_name": null,
+          "property_name": "Porte",
+          "numeric_value": null,
+          "text_value": "V.24 / RS-232C; Centronics; uscite video e TTL",
+          "unit": null,
+          "sources": [
+            "boss_manual"
+          ]
+        },
+        {
+          "component_type": "Tastiera",
+          "component_name": null,
+          "property_name": "Descrizione",
+          "numeric_value": null,
+          "text_value": "Tastierino numerico; 8 tasti programmabili; tasti cursore",
+          "unit": null,
+          "sources": [
+            "boss_manual"
+          ]
+        }
+      ]
+    },
+    "facts": [
+      {
+        "type": "Configurazioni documentate",
+        "statement": "Il manuale System BOSS descrive A, B, C e D con CPU Z80 e 64 KB. La principale differenza riguarda i supporti: A con due floppy da 140 KB, B da 256 KB, C da circa 600 KB; D con Winchester da 5 MB. Le capacità sono riportate come dichiarate nella brochure.",
+        "source": "boss_manual"
+      },
+      {
+        "type": "Contesto cronologico",
+        "statement": "La collezione ISER data al 1980 il proprio esemplare BOSS D/Z80. È una datazione dell’esemplare, non una conferma del giorno di annuncio o del prezzo al lancio.",
+        "source": "boss_museum"
+      }
+    ]
+  },
+  "lawrie": {
+    "manufacturer": "Lawrie T&M Ltd.",
+    "manufacturer_description": "Lawrie T&M Ltd è documentata nell’ecosistema Acorn per le versioni trasportabili LTM dei BBC Micro e BBC Master. L’attività consisteva nell’integrare una piattaforma Acorn con monitor, unità a dischetti e tastiera in un contenitore con maniglia. Il Master conservato nella collezione Chris Whytehead mostra un computer da trasportare fra postazioni, alimentato dalla rete, più che un portatile a batteria. La collezione e il Centre for Computing History costituiscono oggi riferimenti utili per ricostruire questi prodotti; le date di fondazione, i fondatori e una sede aziendale certa non risultano documentati nelle fonti consultate.",
+    "model": "LTM Portable",
+    "expected_description": "LTM Portable è un calcolatore di Lawrie T&M Ltd..",
+    "description": "L’LTM Portable trasformava l’ambiente dei BBC Micro in una macchina trasportabile con monitor e unità a dischetti nello stesso contenitore. Sono documentati esemplari basati sul BBC Model B+ e sul successivo BBC Master: non si tratta soltanto di due quantità di RAM, ma di piattaforme differenti. Il Master della collezione Chris Whytehead, poi donata al Centre for Computing History, ha una scheda Acorn standard, un monitor verde da 8 pollici, due floppy da 5,25 pollici e una tastiera ripiegabile. Pesa 17,5 kg e richiede alimentazione di rete. Sull’esemplare è presente un’etichetta del Radio Investigation Service HQ, che documenta l’uso di quella macchina senza attribuire la stessa destinazione a tutta la produzione. Il museo data al 1986 il Master conservato nella propria raccolta.",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "photo": {
+      "remote_url": "https://chrisacorns.computinghistory.org.uk/Pics/LTMPortableA.jpg",
+      "thumbnail_url": null,
+      "caption": "LTM Portable nella versione BBC Master, acceso con Acorn MOS 3.20. Fotografia di Chris Whytehead / Chris’s Acorns.",
+      "author": "Chris Whytehead / Chris’s Acorns",
+      "license_name": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "source_url": "https://chrisacorns.computinghistory.org.uk/Computers/LTMPortable.html"
+    },
+    "configurations": [
+      {
+        "tag": "B+",
+        "name": "BBC B+",
+        "old_name": "LTM Portable · 64 KiB RAM",
+        "description": "Versione basata sul BBC Model B+; distinta dalla piattaforma Master.",
+        "specifications": []
+      },
+      {
+        "tag": "Master",
+        "name": "BBC Master",
+        "old_name": "LTM Portable · 128 KiB RAM",
+        "description": "Esemplare Master PMS 040/RF documentato da Chris Whytehead, con scheda Acorn Issue 2 e coprocessore interno.",
+        "specifications": [
+          {
+            "component_type": "CPU",
+            "component_name": null,
+            "property_name": "Modello",
+            "numeric_value": null,
+            "text_value": "GTE G65SC12",
+            "unit": null,
+            "sources": [
+              "ltm_archive"
+            ]
+          },
+          {
+            "component_type": "CPU",
+            "component_name": null,
+            "property_name": "Frequenza",
+            "numeric_value": 2,
+            "text_value": null,
+            "unit": "MHz",
+            "sources": [
+              "ltm_archive"
+            ]
+          },
+          {
+            "component_type": "CPU",
+            "component_name": null,
+            "property_name": "Architettura",
+            "numeric_value": 8,
+            "text_value": null,
+            "unit": "bit",
+            "sources": [
+              "6502"
+            ]
+          },
+          {
+            "component_type": "RAM",
+            "component_name": null,
+            "property_name": "Capacità",
+            "numeric_value": 128,
+            "text_value": null,
+            "unit": "KiB",
+            "sources": [
+              "ltm_archive"
+            ]
+          },
+          {
+            "component_type": "ROM",
+            "component_name": null,
+            "property_name": "Capacità",
+            "numeric_value": 128,
+            "text_value": null,
+            "unit": "KiB",
+            "sources": [
+              "ltm_archive"
+            ]
+          },
+          {
+            "component_type": "Video",
+            "component_name": null,
+            "property_name": "Schermo",
+            "numeric_value": null,
+            "text_value": "Monitor integrato da 8 pollici, monocromatico verde",
+            "unit": null,
+            "sources": [
+              "ltm_archive"
+            ]
+          },
+          {
+            "component_type": "Storage",
+            "component_name": null,
+            "property_name": "Floppy",
+            "numeric_value": null,
+            "text_value": "Due unità da 5,25 pollici; selezione 40/80 tracce",
+            "unit": null,
+            "sources": [
+              "ltm_archive"
+            ]
+          },
+          {
+            "component_type": "Storage",
+            "component_name": null,
+            "property_name": "Controller floppy",
+            "numeric_value": null,
+            "text_value": "VL1772-02PC",
+            "unit": null,
+            "sources": [
+              "ltm_archive"
+            ]
+          },
+          {
+            "component_type": "Sistema operativo",
+            "component_name": null,
+            "property_name": "Nome",
+            "numeric_value": null,
+            "text_value": "Acorn MOS 3.20",
+            "unit": null,
+            "sources": [
+              "ltm_archive"
+            ]
+          },
+          {
+            "component_type": "Software",
+            "component_name": null,
+            "property_name": "Filing system",
+            "numeric_value": null,
+            "text_value": "ADFS 1.50; DFS 2.24",
+            "unit": null,
+            "sources": [
+              "ltm_archive"
+            ]
+          },
+          {
+            "component_type": "CPU",
+            "component_name": "Coprocessore interno Acorn ADC06",
+            "property_name": "Modello (Coprocessore)",
+            "numeric_value": null,
+            "text_value": "65C102",
+            "unit": null,
+            "sources": [
+              "ltm_archive"
+            ]
+          },
+          {
+            "component_type": "Connettività",
+            "component_name": null,
+            "property_name": "Porte",
+            "numeric_value": null,
+            "text_value": "Audio, cassette, RS-423, analogica, RGB, Tube, bus 1 MHz, user port e stampante",
+            "unit": null,
+            "sources": [
+              "ltm_archive"
+            ]
+          },
+          {
+            "component_type": "Connettività",
+            "component_name": null,
+            "property_name": "Econet",
+            "numeric_value": null,
+            "text_value": "Predisposizione presente; modulo non installato nell’esemplare documentato",
+            "unit": null,
+            "sources": [
+              "ltm_archive"
+            ]
+          },
+          {
+            "component_type": "Alimentazione",
+            "component_name": null,
+            "property_name": "Tipo",
+            "numeric_value": null,
+            "text_value": "Alimentazione di rete; il sistema non funziona come un portatile a batteria",
+            "unit": null,
+            "sources": [
+              "ltm_archive"
+            ]
+          },
+          {
+            "component_type": "Dimensioni",
+            "component_name": null,
+            "property_name": "Ingombro",
+            "numeric_value": null,
+            "text_value": "Circa 590 × 510 × 190 mm, maniglia compresa; misurazioni del collezionista",
+            "unit": null,
+            "sources": [
+              "ltm_archive"
+            ]
+          },
+          {
+            "component_type": "Peso",
+            "component_name": null,
+            "property_name": "Massa",
+            "numeric_value": 17.5,
+            "text_value": null,
+            "unit": "kg",
+            "sources": [
+              "ltm_archive"
+            ]
+          }
+        ]
+      }
+    ],
+    "facts": [
+      {
+        "type": "Contesto cronologico",
+        "statement": "Il Centre for Computing History data al 1986 l’esemplare LTM Portable basato sul Master. Questo riferimento non determina la data di lancio dell’intera famiglia né sostituisce le datazioni già censite per la versione B+.",
+        "source": "ltm_museum"
+      },
+      {
+        "type": "Impiego documentato",
+        "statement": "L’esemplare Master documentato da Chris Whytehead porta un’etichetta “RISHQ No. 560”, riferita al Radio Investigation Service HQ. Il riscontro riguarda questo esemplare, non tutti i computer LTM Portable prodotti.",
+        "source": "ltm_archive"
+      }
+    ]
+  },
+  "limits": {
+    "boss_photo": "Nessuna immagine identificata con condizioni aperte verificate; ISER richiede consenso per ripubblicare immagini. Non viene sostituita con una foto Olympia People o di una macchina per scrivere.",
+    "boss_price": "I prezzi secondari non documentano un listino univoco della configurazione D/Z80; nessun prezzo inventato.",
+    "lawrie_company": "Nessun logo autonomo, sede, fondatori o date societarie verificabili; campi lasciati ignoti.",
+    "lawrie_bplus": "La fonte documenta l’esistenza della versione B+, ma le specifiche misurate riguardano il Master: nessuna copia indiscriminata dei valori."
+  }
+}
